@@ -1,0 +1,54 @@
+{
+  "promotion": "not_authorized",
+  "timestamp_provenance": "locally asserted",
+  "sports": {
+    "CFB": {
+      "n": 61,
+      "blocks": 1,
+      "delta_log_loss": 0.02492902845100049,
+      "status": "insufficient_data",
+      "interval": null,
+      "settled_without_baseline": 0
+    },
+    "NBA": {
+      "n": 30,
+      "blocks": 1,
+      "delta_log_loss": -0.019061029274558976,
+      "status": "insufficient_data",
+      "interval": null,
+      "settled_without_baseline": 0
+    },
+    "NCAAB": {
+      "n": 200,
+      "blocks": 1,
+      "delta_log_loss": 0.05455592175854309,
+      "status": "insufficient_data",
+      "interval": null,
+      "settled_without_baseline": 0
+    },
+    "NFL": {
+      "n": 11,
+      "blocks": 1,
+      "delta_log_loss": -0.1053709567975384,
+      "status": "insufficient_data",
+      "interval": null,
+      "settled_without_baseline": 0
+    },
+    "NHL": {
+      "n": 30,
+      "blocks": 1,
+      "delta_log_loss": -0.027105780501570906,
+      "status": "insufficient_data",
+      "interval": null,
+      "settled_without_baseline": 0
+    },
+    "soccer": {
+      "n": 10,
+      "blocks": 1,
+      "delta_log_loss": 0.07245062036671336,
+      "status": "insufficient_data",
+      "interval": null,
+      "settled_without_baseline": 0
+    }
+  }
+}

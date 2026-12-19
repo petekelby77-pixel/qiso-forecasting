@@ -1,0 +1,38 @@
+name: QISO Auto-Deploy & Test Gate
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pillow pytest
+
+      - name: Run full pytest suite (blocks deploy on any failure)
+        id: tests
+        run: pytest -q
+
+      - name: Plain-English test failure summary
+        if: failure()
+        run: |
+          echo "Deploy blocked: one or more QISO tests failed. The live server was not updated."
+
+      - name: Deploy gate passed
+        if: success() && github.ref == 'refs/heads/main'
+        run: |
+          echo "All QISO tests passed. Safe to deploy commit ${GITHUB_SHA}."

@@ -1,0 +1,2933 @@
+[
+ {
+  "properties": {
+   "Event": "Notre Dame Fighting Irish @ Syracuse Orange",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858314",
+   "Prediction": "CFB winner: Notre Dame Fighting Irish (Notre Dame Fighting Irish @ Syracuse Orange, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Notre Dame Fighting Irish win \u2014 model 85.0% vs market 92.6% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.8496,
+   "Market Probability": 0.9258,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28NDSYR-ND"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Notre Dame Fighting Irish @ Syracuse Orange",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858314",
+   "Prediction": "CFB O/U: Under 53.5 (Notre Dame Fighting Irish @ Syracuse Orange, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Under 53.5 \u2014 model total 50.5 vs market total 53.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 51.4, v2 50.5)",
+   "Model Probability": 0.5732
+  }
+ },
+ {
+  "properties": {
+   "Event": "Boston College Eagles @ Miami Hurricanes",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858311",
+   "Prediction": "CFB winner: Miami Hurricanes (Boston College Eagles @ Miami Hurricanes, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Miami Hurricanes win \u2014 model 90.8% vs market 93.1% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.9081,
+   "Market Probability": 0.9311
+  }
+ },
+ {
+  "properties": {
+   "Event": "Boston College Eagles @ Miami Hurricanes",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858311",
+   "Prediction": "CFB O/U: Under 55.5 (Boston College Eagles @ Miami Hurricanes, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Under 55.5 \u2014 model total 53.1 vs market total 55.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 53.7, v2 53.1)",
+   "Model Probability": 0.5584
+  }
+ },
+ {
+  "properties": {
+   "Event": "Louisville Cardinals @ Kentucky Wildcats",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856761",
+   "Prediction": "CFB winner: Louisville Cardinals (Louisville Cardinals @ Kentucky Wildcats, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Louisville Cardinals win \u2014 model 79.0% vs market 56.4% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7902,
+   "Market Probability": 0.5635,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Louisville Cardinals @ Kentucky Wildcats",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856761",
+   "Prediction": "CFB O/U: Under 53.5 (Louisville Cardinals @ Kentucky Wildcats, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Under 53.5 \u2014 model total 52.2 vs market total 53.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 49.7, v2 52.2)",
+   "Model Probability": 0.5317
+  }
+ },
+ {
+  "properties": {
+   "Event": "Michigan Wolverines @ Ohio State Buckeyes",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858540",
+   "Prediction": "CFB winner: Ohio State Buckeyes (Michigan Wolverines @ Ohio State Buckeyes, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Ohio State Buckeyes win \u2014 model 73.2% vs market 76.6% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7325,
+   "Market Probability": 0.7659
+  }
+ },
+ {
+  "properties": {
+   "Event": "Michigan Wolverines @ Ohio State Buckeyes",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858540",
+   "Prediction": "CFB O/U: Over 37.5 (Michigan Wolverines @ Ohio State Buckeyes, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Over 37.5 \u2014 model total 43.4 vs market total 37.5 (espn:draftkings); tier A (tier backtest 43% of 101 test games vs market); totals model v2 (v1 51.1, v2 43.4)",
+   "Model Probability": 0.641
+  }
+ },
+ {
+  "properties": {
+   "Event": "NC State Wolfpack @ North Carolina Tar Heels",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858313",
+   "Prediction": "CFB winner: North Carolina Tar Heels (NC State Wolfpack @ North Carolina Tar Heels, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "North Carolina Tar Heels win \u2014 model 52.4% vs market 66.4% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5244,
+   "Market Probability": 0.6636
+  }
+ },
+ {
+  "properties": {
+   "Event": "NC State Wolfpack @ North Carolina Tar Heels",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858313",
+   "Prediction": "CFB O/U: Under 53.5 (NC State Wolfpack @ North Carolina Tar Heels, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Under 53.5 \u2014 model total 50.1 vs market total 53.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 56.3, v2 50.1)",
+   "Model Probability": 0.5831
+  }
+ },
+ {
+  "properties": {
+   "Event": "UConn Huskies @ Wyoming Cowboys",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401861969",
+   "Prediction": "CFB winner: Wyoming Cowboys (UConn Huskies @ Wyoming Cowboys, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Wyoming Cowboys win \u2014 model 52.1% vs market 39.6% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5211,
+   "Market Probability": 0.3962,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28CONNWYO-WYO"
+  }
+ },
+ {
+  "properties": {
+   "Event": "UConn Huskies @ Wyoming Cowboys",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401861969",
+   "Prediction": "CFB O/U: Over 44.5 (UConn Huskies @ Wyoming Cowboys, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Over 44.5 \u2014 model total 51.0 vs market total 44.5 (espn:draftkings); tier A (tier backtest 43% of 101 test games vs market); totals model v2 (v1 53.3, v2 51.0)",
+   "Model Probability": 0.6549
+  }
+ },
+ {
+  "properties": {
+   "Event": "Navy Midshipmen @ Charlotte 49ers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401862842",
+   "Prediction": "CFB winner: Navy Midshipmen (Navy Midshipmen @ Charlotte 49ers, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Navy Midshipmen win \u2014 model 78.5% vs market 85.2% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7846,
+   "Market Probability": 0.8525,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28NAVYCHAR-NAVY"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Navy Midshipmen @ Charlotte 49ers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401862842",
+   "Prediction": "CFB O/U: Over 52.5 (Navy Midshipmen @ Charlotte 49ers, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Over 52.5 \u2014 model total 54.7 vs market total 52.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 56.0, v2 54.7)",
+   "Model Probability": 0.5542
+  }
+ },
+ {
+  "properties": {
+   "Event": "Central Michigan Chippewas @ Ball State Cardinals",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401866474",
+   "Prediction": "CFB winner: Central Michigan Chippewas (Central Michigan Chippewas @ Ball State Cardinals, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Central Michigan Chippewas win \u2014 model 51.1% vs market 60.0% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5114,
+   "Market Probability": 0.5996
+  }
+ },
+ {
+  "properties": {
+   "Event": "Central Michigan Chippewas @ Ball State Cardinals",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401866474",
+   "Prediction": "CFB O/U: Under 49.5 (Central Michigan Chippewas @ Ball State Cardinals, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Under 49.5 \u2014 model total 49.4 vs market total 49.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 53.8, v2 49.4)",
+   "Model Probability": 0.5034
+  }
+ },
+ {
+  "properties": {
+   "Event": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401869954",
+   "Prediction": "CFB winner: Louisiana Tech Bulldogs (Louisiana Tech Bulldogs @ Georgia Southern Eagles, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Louisiana Tech Bulldogs win \u2014 model 59.9% vs market 48.3% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5992,
+   "Market Probability": 0.4826,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28LTGASO-LT"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401869954",
+   "Prediction": "CFB O/U: Under 52.5 (Louisiana Tech Bulldogs @ Georgia Southern Eagles, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Under 52.5 \u2014 model total 51.3 vs market total 52.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 52.9, v2 51.3)",
+   "Model Probability": 0.5298
+  }
+ },
+ {
+  "properties": {
+   "Event": "Harvard Crimson @ Monmouth Hawks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934095",
+   "Prediction": "CFB winner: Monmouth Hawks (Harvard Crimson @ Monmouth Hawks, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Monmouth Hawks win \u2014 model 56.8% vs market 41.8% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5675,
+   "Market Probability": 0.4184,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28HARVMONM-MONM"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Harvard Crimson @ Monmouth Hawks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934095",
+   "Prediction": "CFB O/U: Over 51.5 (Harvard Crimson @ Monmouth Hawks, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Over 51.5 \u2014 model total 54.9 vs market total 51.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 55.3, v2 54.9)",
+   "Model Probability": 0.5826
+  }
+ },
+ {
+  "properties": {
+   "Event": "UAlbany Great Danes @ Lehigh Mountain Hawks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934097",
+   "Prediction": "CFB winner: Lehigh Mountain Hawks (UAlbany Great Danes @ Lehigh Mountain Hawks, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Lehigh Mountain Hawks win \u2014 model 69.5% vs market 70.1% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6951,
+   "Market Probability": 0.7013
+  }
+ },
+ {
+  "properties": {
+   "Event": "UAlbany Great Danes @ Lehigh Mountain Hawks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934097",
+   "Prediction": "CFB O/U: Over 44.5 (UAlbany Great Danes @ Lehigh Mountain Hawks, 2026-11-28 09:00 PST)",
+   "Predicted Outcome": "Over 44.5 \u2014 model total 50.6 vs market total 44.5 (espn:draftkings); tier A (tier backtest 43% of 101 test games vs market); totals model v2 (v1 51.2, v2 50.6)",
+   "Model Probability": 0.6479
+  }
+ },
+ {
+  "properties": {
+   "Event": "Illinois Fighting Illini @ Northwestern Wildcats",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858537",
+   "Prediction": "CFB winner: Northwestern Wildcats (Illinois Fighting Illini @ Northwestern Wildcats, 2026-11-28 09:30 PST)",
+   "Predicted Outcome": "Northwestern Wildcats win \u2014 model 56.6% vs market 63.7% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5659,
+   "Market Probability": 0.6369,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28ILLNW-NW"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Illinois Fighting Illini @ Northwestern Wildcats",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858537",
+   "Prediction": "CFB O/U: Under 48.5 (Illinois Fighting Illini @ Northwestern Wildcats, 2026-11-28 09:30 PST)",
+   "Predicted Outcome": "Under 48.5 \u2014 model total 46.7 vs market total 48.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 51.9, v2 46.7)",
+   "Model Probability": 0.544
+  }
+ },
+ {
+  "properties": {
+   "Event": "LSU Tigers @ Arkansas Razorbacks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856758",
+   "Prediction": "CFB winner: LSU Tigers (LSU Tigers @ Arkansas Razorbacks, 2026-11-28 09:45 PST)",
+   "Predicted Outcome": "LSU Tigers win \u2014 model 62.6% vs market 83.7% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.626,
+   "Market Probability": 0.8371,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28LSUARK-LSU"
+  }
+ },
+ {
+  "properties": {
+   "Event": "LSU Tigers @ Arkansas Razorbacks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856758",
+   "Prediction": "CFB O/U: Under 49.5 (LSU Tigers @ Arkansas Razorbacks, 2026-11-28 09:45 PST)",
+   "Predicted Outcome": "Under 49.5 \u2014 model total 47.7 vs market total 49.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 52.2, v2 47.7)",
+   "Model Probability": 0.5437
+  }
+ },
+ {
+  "properties": {
+   "Event": "Kennesaw State Owls @ Western Kentucky Hilltoppers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401870804",
+   "Prediction": "CFB winner: Kennesaw State Owls (Kennesaw State Owls @ Western Kentucky Hilltoppers, 2026-11-28 10:00 PST)",
+   "Predicted Outcome": "Kennesaw State Owls win \u2014 model 60.9% vs market 60.4% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6089,
+   "Market Probability": 0.6038
+  }
+ },
+ {
+  "properties": {
+   "Event": "Kennesaw State Owls @ Western Kentucky Hilltoppers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401870804",
+   "Prediction": "CFB O/U: Under 54.5 (Kennesaw State Owls @ Western Kentucky Hilltoppers, 2026-11-28 10:00 PST)",
+   "Predicted Outcome": "Under 54.5 \u2014 model total 53.8 vs market total 54.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 52.0, v2 53.8)",
+   "Model Probability": 0.518
+  }
+ },
+ {
+  "properties": {
+   "Event": "Marshall Thundering Herd @ UL Monroe Warhawks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401871102",
+   "Prediction": "CFB winner: Marshall Thundering Herd (Marshall Thundering Herd @ UL Monroe Warhawks, 2026-11-28 10:00 PST)",
+   "Predicted Outcome": "Marshall Thundering Herd win \u2014 model 63.2% vs market 70.5% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6325,
+   "Market Probability": 0.705
+  }
+ },
+ {
+  "properties": {
+   "Event": "Marshall Thundering Herd @ UL Monroe Warhawks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401871102",
+   "Prediction": "CFB O/U: Under 51.5 (Marshall Thundering Herd @ UL Monroe Warhawks, 2026-11-28 10:00 PST)",
+   "Predicted Outcome": "Under 51.5 \u2014 model total 49.7 vs market total 51.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 50.2, v2 49.7)",
+   "Model Probability": 0.5442
+  }
+ },
+ {
+  "properties": {
+   "Event": "Southern Miss Golden Eagles @ Old Dominion Monarchs",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401871103",
+   "Prediction": "CFB winner: Southern Miss Golden Eagles (Southern Miss Golden Eagles @ Old Dominion Monarchs, 2026-11-28 10:00 PST)",
+   "Predicted Outcome": "Southern Miss Golden Eagles win \u2014 model 50.9% vs market 35.5% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5089,
+   "Market Probability": 0.3553,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28USMODU-USM"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Southern Miss Golden Eagles @ Old Dominion Monarchs",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401871103",
+   "Prediction": "CFB O/U: Over 48.5 (Southern Miss Golden Eagles @ Old Dominion Monarchs, 2026-11-28 10:00 PST)",
+   "Predicted Outcome": "Over 48.5 \u2014 model total 52.4 vs market total 48.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 53.0, v2 52.4)",
+   "Model Probability": 0.5946
+  }
+ },
+ {
+  "properties": {
+   "Event": "Idaho State Bengals @ North Dakota Fighting Hawks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934096",
+   "Prediction": "CFB winner: North Dakota Fighting Hawks (Idaho State Bengals @ North Dakota Fighting Hawks, 2026-11-28 10:00 PST)",
+   "Predicted Outcome": "North Dakota Fighting Hawks win \u2014 model 59.1% vs market 78.9% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5911,
+   "Market Probability": 0.789
+  }
+ },
+ {
+  "properties": {
+   "Event": "Idaho State Bengals @ North Dakota Fighting Hawks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934096",
+   "Prediction": "CFB O/U: Under 53.5 (Idaho State Bengals @ North Dakota Fighting Hawks, 2026-11-28 10:00 PST)",
+   "Predicted Outcome": "Under 53.5 \u2014 model total 51.1 vs market total 53.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 53.9, v2 51.1)",
+   "Model Probability": 0.5586
+  }
+ },
+ {
+  "properties": {
+   "Event": "Florida Atlantic Owls @ East Carolina Pirates",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401862837",
+   "Prediction": "CFB winner: Florida Atlantic Owls (Florida Atlantic Owls @ East Carolina Pirates, 2026-11-28 10:00 PST)",
+   "Predicted Outcome": "Florida Atlantic Owls win \u2014 model 53.9% vs market 42.8% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.539,
+   "Market Probability": 0.4279,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28FAUECU-FAU"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Florida Atlantic Owls @ East Carolina Pirates",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401862837",
+   "Prediction": "CFB O/U: Under 58.5 (Florida Atlantic Owls @ East Carolina Pirates, 2026-11-28 10:00 PST)",
+   "Predicted Outcome": "Under 58.5 \u2014 model total 54.7 vs market total 58.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 51.0, v2 54.7)",
+   "Model Probability": 0.5927
+  }
+ },
+ {
+  "properties": {
+   "Event": "Dayton Flyers @ Tennessee Tech Golden Eagles",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934100",
+   "Prediction": "CFB winner: Dayton Flyers (Dayton Flyers @ Tennessee Tech Golden Eagles, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Dayton Flyers win \u2014 model 54.1% vs market 8.6% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5415,
+   "Market Probability": 0.0864,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28DAYTNTC-DAY"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Dayton Flyers @ Tennessee Tech Golden Eagles",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934100",
+   "Prediction": "CFB O/U: Over 51.5 (Dayton Flyers @ Tennessee Tech Golden Eagles, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Over 51.5 \u2014 model total 52.3 vs market total 51.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 53.0, v2 52.3)",
+   "Model Probability": 0.5204
+  }
+ },
+ {
+  "properties": {
+   "Event": "UCF Knights @ Colorado Buffaloes",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856875",
+   "Prediction": "CFB winner: UCF Knights (UCF Knights @ Colorado Buffaloes, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "UCF Knights win \u2014 model 58.2% vs market 45.7% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5821,
+   "Market Probability": 0.4573,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28UCFCOLO-UCF"
+  }
+ },
+ {
+  "properties": {
+   "Event": "UCF Knights @ Colorado Buffaloes",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856875",
+   "Prediction": "CFB O/U: Over 45.5 (UCF Knights @ Colorado Buffaloes, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Over 45.5 \u2014 model total 51.9 vs market total 45.5 (espn:draftkings); tier A (tier backtest 43% of 101 test games vs market); totals model v2 (v1 53.1, v2 51.9)",
+   "Model Probability": 0.6536
+  }
+ },
+ {
+  "properties": {
+   "Event": "Kansas State Wildcats @ Iowa State Cyclones",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856878",
+   "Prediction": "CFB winner: Iowa State Cyclones (Kansas State Wildcats @ Iowa State Cyclones, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Iowa State Cyclones win \u2014 model 66.6% vs market 65.8% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6659,
+   "Market Probability": 0.6575
+  }
+ },
+ {
+  "properties": {
+   "Event": "Kansas State Wildcats @ Iowa State Cyclones",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856878",
+   "Prediction": "CFB O/U: Over 52.5 (Kansas State Wildcats @ Iowa State Cyclones, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Over 52.5 \u2014 model total 56.1 vs market total 52.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 57.1, v2 56.1)",
+   "Model Probability": 0.5882
+  }
+ },
+ {
+  "properties": {
+   "Event": "Army Black Knights @ Rice Owls",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401862841",
+   "Prediction": "CFB winner: Army Black Knights (Army Black Knights @ Rice Owls, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Army Black Knights win \u2014 model 66.6% vs market 63.1% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6659,
+   "Market Probability": 0.6309,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28ARMYRICE-ARMY"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Army Black Knights @ Rice Owls",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401862841",
+   "Prediction": "CFB O/U: Over 45.5 (Army Black Knights @ Rice Owls, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Over 45.5 \u2014 model total 50.2 vs market total 45.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 56.8, v2 50.2)",
+   "Model Probability": 0.6153
+  }
+ },
+ {
+  "properties": {
+   "Event": "Grambling Tigers @ Southern Jaguars",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401868957",
+   "Prediction": "CFB winner: Southern Jaguars (Grambling Tigers @ Southern Jaguars, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Southern Jaguars win \u2014 model 62.8% vs market 56.5% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6276,
+   "Market Probability": 0.5647
+  }
+ },
+ {
+  "properties": {
+   "Event": "Grambling Tigers @ Southern Jaguars",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401868957",
+   "Prediction": "CFB O/U: Under 60.5 (Grambling Tigers @ Southern Jaguars, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Under 60.5 \u2014 model total 57.4 vs market total 60.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 54.8, v2 57.4)",
+   "Model Probability": 0.5754
+  }
+ },
+ {
+  "properties": {
+   "Event": "Coastal Carolina Chanticleers @ James Madison Dukes",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401869947",
+   "Prediction": "CFB winner: James Madison Dukes (Coastal Carolina Chanticleers @ James Madison Dukes, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "James Madison Dukes win \u2014 model 88.1% vs market 87.2% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.8813,
+   "Market Probability": 0.8721,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28CCARJMU-JMU"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Coastal Carolina Chanticleers @ James Madison Dukes",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401869947",
+   "Prediction": "CFB O/U: Over 54.5 (Coastal Carolina Chanticleers @ James Madison Dukes, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Over 54.5 \u2014 model total 55.9 vs market total 54.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 56.8, v2 55.9)",
+   "Model Probability": 0.5339
+  }
+ },
+ {
+  "properties": {
+   "Event": "Louisiana Ragin' Cajuns @ Georgia State Panthers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401869959",
+   "Prediction": "CFB winner: Louisiana Ragin' Cajuns (Louisiana Ragin' Cajuns @ Georgia State Panthers, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Louisiana Ragin' Cajuns win \u2014 model 77.1% vs market 63.7% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7707,
+   "Market Probability": 0.6369
+  }
+ },
+ {
+  "properties": {
+   "Event": "Louisiana Ragin' Cajuns @ Georgia State Panthers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401869959",
+   "Prediction": "CFB O/U: Under 55.5 (Louisiana Ragin' Cajuns @ Georgia State Panthers, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Under 55.5 \u2014 model total 55.2 vs market total 55.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 55.1, v2 55.2)",
+   "Model Probability": 0.5064
+  }
+ },
+ {
+  "properties": {
+   "Event": "Liberty Flames @ Missouri State Bears",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401871063",
+   "Prediction": "CFB winner: Liberty Flames (Liberty Flames @ Missouri State Bears, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Liberty Flames win \u2014 model 79.2% vs market 87.2% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7919,
+   "Market Probability": 0.8721
+  }
+ },
+ {
+  "properties": {
+   "Event": "Liberty Flames @ Missouri State Bears",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401871063",
+   "Prediction": "CFB O/U: Under 52.5 (Liberty Flames @ Missouri State Bears, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Under 52.5 \u2014 model total 50.6 vs market total 52.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 52.6, v2 50.6)",
+   "Model Probability": 0.5469
+  }
+ },
+ {
+  "properties": {
+   "Event": "Sam Houston Bearkats @ Florida International Panthers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401871082",
+   "Prediction": "CFB winner: Florida International Panthers (Sam Houston Bearkats @ Florida International Panthers, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Florida International Panthers win \u2014 model 75.0% vs market 79.1% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7496,
+   "Market Probability": 0.7914,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28SHSUFIU-FIU"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Sam Houston Bearkats @ Florida International Panthers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401871082",
+   "Prediction": "CFB O/U: Over 41.5 (Sam Houston Bearkats @ Florida International Panthers, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Over 41.5 \u2014 model total 44.3 vs market total 41.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 53.8, v2 44.3)",
+   "Model Probability": 0.5681
+  }
+ },
+ {
+  "properties": {
+   "Event": "New Mexico State Aggies @ Middle Tennessee Blue Raiders",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401871083",
+   "Prediction": "CFB winner: Middle Tennessee Blue Raiders (New Mexico State Aggies @ Middle Tennessee Blue Raiders, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Middle Tennessee Blue Raiders win \u2014 model 76.4% vs market 58.3% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7642,
+   "Market Probability": 0.583
+  }
+ },
+ {
+  "properties": {
+   "Event": "New Mexico State Aggies @ Middle Tennessee Blue Raiders",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401871083",
+   "Prediction": "CFB O/U: Over 51.5 (New Mexico State Aggies @ Middle Tennessee Blue Raiders, 2026-11-28 11:00 PST)",
+   "Predicted Outcome": "Over 51.5 \u2014 model total 54.1 vs market total 51.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 55.0, v2 54.1)",
+   "Model Probability": 0.5637
+  }
+ },
+ {
+  "properties": {
+   "Event": "Western Illinois Leathernecks @ Weber State Wildcats",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934099",
+   "Prediction": "CFB winner: Western Illinois Leathernecks (Western Illinois Leathernecks @ Weber State Wildcats, 2026-11-28 12:00 PST)",
+   "Predicted Outcome": "Western Illinois Leathernecks win \u2014 model 70.6% vs market 40.9% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7057,
+   "Market Probability": 0.4091
+  }
+ },
+ {
+  "properties": {
+   "Event": "Western Illinois Leathernecks @ Weber State Wildcats",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934099",
+   "Prediction": "CFB O/U: Under 64.5 (Western Illinois Leathernecks @ Weber State Wildcats, 2026-11-28 12:00 PST)",
+   "Predicted Outcome": "Under 64.5 \u2014 model total 60.1 vs market total 64.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 53.2, v2 60.1)",
+   "Model Probability": 0.6063
+  }
+ },
+ {
+  "properties": {
+   "Event": "Troy Trojans @ Arkansas State Red Wolves",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401869939",
+   "Prediction": "CFB winner: Arkansas State Red Wolves (Troy Trojans @ Arkansas State Red Wolves, 2026-11-28 12:00 PST)",
+   "Predicted Outcome": "Arkansas State Red Wolves win \u2014 model 66.3% vs market 62.3% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6634,
+   "Market Probability": 0.6225
+  }
+ },
+ {
+  "properties": {
+   "Event": "Troy Trojans @ Arkansas State Red Wolves",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401869939",
+   "Prediction": "CFB O/U: Over 47.5 (Troy Trojans @ Arkansas State Red Wolves, 2026-11-28 12:00 PST)",
+   "Predicted Outcome": "Over 47.5 \u2014 model total 47.8 vs market total 47.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 51.6, v2 47.8)",
+   "Model Probability": 0.5062
+  }
+ },
+ {
+  "properties": {
+   "Event": "South Carolina Gamecocks @ Clemson Tigers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856764",
+   "Prediction": "CFB winner: Clemson Tigers (South Carolina Gamecocks @ Clemson Tigers, 2026-11-28 12:00 PST)",
+   "Predicted Outcome": "Clemson Tigers win \u2014 model 70.0% vs market 30.0% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7,
+   "Market Probability": 0.2998,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28SCARCLEM-CLEM"
+  }
+ },
+ {
+  "properties": {
+   "Event": "South Carolina Gamecocks @ Clemson Tigers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856764",
+   "Prediction": "CFB O/U: Over 42.5 (South Carolina Gamecocks @ Clemson Tigers, 2026-11-28 12:00 PST)",
+   "Predicted Outcome": "Over 42.5 \u2014 model total 43.7 vs market total 42.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 47.8, v2 43.7)",
+   "Model Probability": 0.5285
+  }
+ },
+ {
+  "properties": {
+   "Event": "Virginia Cavaliers @ Virginia Tech Hokies",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858317",
+   "Prediction": "CFB winner: Virginia Cavaliers (Virginia Cavaliers @ Virginia Tech Hokies, 2026-11-28 12:00 PST)",
+   "Predicted Outcome": "Virginia Cavaliers win \u2014 model 55.9% vs market 43.6% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5585,
+   "Market Probability": 0.4365
+  }
+ },
+ {
+  "properties": {
+   "Event": "Virginia Cavaliers @ Virginia Tech Hokies",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858317",
+   "Prediction": "CFB O/U: Under 50.5 (Virginia Cavaliers @ Virginia Tech Hokies, 2026-11-28 12:00 PST)",
+   "Predicted Outcome": "Under 50.5 \u2014 model total 50.5 vs market total 50.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 53.4, v2 50.5)",
+   "Model Probability": 0.5007
+  }
+ },
+ {
+  "properties": {
+   "Event": "Jacksonville State Gamecocks @ Delaware Blue Hens",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401871062",
+   "Prediction": "CFB winner: Delaware Blue Hens (Jacksonville State Gamecocks @ Delaware Blue Hens, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Delaware Blue Hens win \u2014 model 50.2% vs market 57.2% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5016,
+   "Market Probability": 0.5721
+  }
+ },
+ {
+  "properties": {
+   "Event": "Jacksonville State Gamecocks @ Delaware Blue Hens",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401871062",
+   "Prediction": "CFB O/U: Under 58.5 (Jacksonville State Gamecocks @ Delaware Blue Hens, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Under 58.5 \u2014 model total 55.2 vs market total 58.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 54.9, v2 55.2)",
+   "Model Probability": 0.5817
+  }
+ },
+ {
+  "properties": {
+   "Event": "Massachusetts Minutemen @ Bowling Green Falcons",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401866475",
+   "Prediction": "CFB winner: Bowling Green Falcons (Massachusetts Minutemen @ Bowling Green Falcons, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Bowling Green Falcons win \u2014 model 60.2% vs market 59.3% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6024,
+   "Market Probability": 0.5934
+  }
+ },
+ {
+  "properties": {
+   "Event": "Massachusetts Minutemen @ Bowling Green Falcons",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401866475",
+   "Prediction": "CFB O/U: Over 41.5 (Massachusetts Minutemen @ Bowling Green Falcons, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Over 41.5 \u2014 model total 45.0 vs market total 41.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 53.0, v2 45.0)",
+   "Model Probability": 0.5867
+  }
+ },
+ {
+  "properties": {
+   "Event": "UTEP Miners @ Northern Illinois Huskies",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401864550",
+   "Prediction": "CFB winner: Northern Illinois Huskies (UTEP Miners @ Northern Illinois Huskies, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Northern Illinois Huskies win \u2014 model 63.9% vs market 65.8% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.639,
+   "Market Probability": 0.6575,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28UTEPNIU-NIU"
+  }
+ },
+ {
+  "properties": {
+   "Event": "UTEP Miners @ Northern Illinois Huskies",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401864550",
+   "Prediction": "CFB O/U: Under 51.5 (UTEP Miners @ Northern Illinois Huskies, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Under 51.5 \u2014 model total 50.8 vs market total 51.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 54.0, v2 50.8)",
+   "Model Probability": 0.5162
+  }
+ },
+ {
+  "properties": {
+   "Event": "Tulane Green Wave @ South Florida Bulls",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401862839",
+   "Prediction": "CFB winner: South Florida Bulls (Tulane Green Wave @ South Florida Bulls, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "South Florida Bulls win \u2014 model 60.0% vs market 70.5% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6,
+   "Market Probability": 0.705,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28TULNUSF-USF"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Tulane Green Wave @ South Florida Bulls",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401862839",
+   "Prediction": "CFB O/U: Over 44.5 (Tulane Green Wave @ South Florida Bulls, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Over 44.5 \u2014 model total 47.2 vs market total 44.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 52.2, v2 47.2)",
+   "Model Probability": 0.5667
+  }
+ },
+ {
+  "properties": {
+   "Event": "Cincinnati Bearcats @ BYU Cougars",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856876",
+   "Prediction": "CFB winner: BYU Cougars (Cincinnati Bearcats @ BYU Cougars, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "BYU Cougars win \u2014 model 74.8% vs market 86.3% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.748,
+   "Market Probability": 0.863,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28CINBYU-BYU"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Cincinnati Bearcats @ BYU Cougars",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856876",
+   "Prediction": "CFB O/U: Under 54.5 (Cincinnati Bearcats @ BYU Cougars, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Under 54.5 \u2014 model total 53.6 vs market total 54.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 53.4, v2 53.6)",
+   "Model Probability": 0.5229
+  }
+ },
+ {
+  "properties": {
+   "Event": "SMU Mustangs @ Stanford Cardinal",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858316",
+   "Prediction": "CFB winner: Stanford Cardinal (SMU Mustangs @ Stanford Cardinal, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Stanford Cardinal win \u2014 model 54.5% vs market 28.2% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5447,
+   "Market Probability": 0.282,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28SMUSTAN-STAN"
+  }
+ },
+ {
+  "properties": {
+   "Event": "SMU Mustangs @ Stanford Cardinal",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858316",
+   "Prediction": "CFB O/U: Under 60.5 (SMU Mustangs @ Stanford Cardinal, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Under 60.5 \u2014 model total 55.4 vs market total 60.5 (espn:draftkings); tier A (tier backtest 43% of 101 test games vs market); totals model v2 (v1 55.7, v2 55.4)",
+   "Model Probability": 0.6242
+  }
+ },
+ {
+  "properties": {
+   "Event": "USC Trojans @ UCLA Bruins",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858543",
+   "Prediction": "CFB winner: UCLA Bruins (USC Trojans @ UCLA Bruins, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "UCLA Bruins win \u2014 model 64.5% vs market 36.3% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6455,
+   "Market Probability": 0.3631,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28USCUCLA-UCLA"
+  }
+ },
+ {
+  "properties": {
+   "Event": "USC Trojans @ UCLA Bruins",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858543",
+   "Prediction": "CFB O/U: Over 46.5 (USC Trojans @ UCLA Bruins, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Over 46.5 \u2014 model total 48.1 vs market total 46.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 49.9, v2 48.1)",
+   "Model Probability": 0.5396
+  }
+ },
+ {
+  "properties": {
+   "Event": "Duke Blue Devils @ Wake Forest Demon Deacons",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858312",
+   "Prediction": "CFB winner: Wake Forest Demon Deacons (Duke Blue Devils @ Wake Forest Demon Deacons, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Wake Forest Demon Deacons win \u2014 model 84.7% vs market 83.7% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.8472,
+   "Market Probability": 0.8371,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28DUKEWAKE-WAKE"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Duke Blue Devils @ Wake Forest Demon Deacons",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858312",
+   "Prediction": "CFB O/U: Under 55.5 (Duke Blue Devils @ Wake Forest Demon Deacons, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Under 55.5 \u2014 model total 54.0 vs market total 55.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 59.8, v2 54.0)",
+   "Model Probability": 0.5376
+  }
+ },
+ {
+  "properties": {
+   "Event": "Georgia Tech Yellow Jackets @ Georgia Bulldogs",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856760",
+   "Prediction": "CFB winner: Georgia Bulldogs (Georgia Tech Yellow Jackets @ Georgia Bulldogs, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Georgia Bulldogs win \u2014 model 93.5% vs market 95.8% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.935,
+   "Market Probability": 0.9578
+  }
+ },
+ {
+  "properties": {
+   "Event": "Georgia Tech Yellow Jackets @ Georgia Bulldogs",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856760",
+   "Prediction": "CFB O/U: Under 55.5 (Georgia Tech Yellow Jackets @ Georgia Bulldogs, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Under 55.5 \u2014 model total 52.4 vs market total 55.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 55.2, v2 52.4)",
+   "Model Probability": 0.5756
+  }
+ },
+ {
+  "properties": {
+   "Event": "Penn State Nittany Lions @ Maryland Terrapins",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858539",
+   "Prediction": "CFB winner: Penn State Nittany Lions (Penn State Nittany Lions @ Maryland Terrapins, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Penn State Nittany Lions win \u2014 model 68.2% vs market 71.4% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6821,
+   "Market Probability": 0.7136
+  }
+ },
+ {
+  "properties": {
+   "Event": "Penn State Nittany Lions @ Maryland Terrapins",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858539",
+   "Prediction": "CFB O/U: Over 47.5 (Penn State Nittany Lions @ Maryland Terrapins, 2026-11-28 12:30 PST)",
+   "Predicted Outcome": "Over 47.5 \u2014 model total 51.9 vs market total 47.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 53.5, v2 51.9)",
+   "Model Probability": 0.6077
+  }
+ },
+ {
+  "properties": {
+   "Event": "UAB Blazers @ North Texas Mean Green",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401862843",
+   "Prediction": "CFB winner: North Texas Mean Green (UAB Blazers @ North Texas Mean Green, 2026-11-28 13:00 PST)",
+   "Predicted Outcome": "North Texas Mean Green win \u2014 model 74.2% vs market 55.1% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7423,
+   "Market Probability": 0.5514,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28UABUNT-UNT"
+  }
+ },
+ {
+  "properties": {
+   "Event": "UAB Blazers @ North Texas Mean Green",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401862843",
+   "Prediction": "CFB O/U: Over 44.5 (UAB Blazers @ North Texas Mean Green, 2026-11-28 13:00 PST)",
+   "Predicted Outcome": "Over 44.5 \u2014 model total 56.4 vs market total 44.5 (espn:draftkings); tier A (tier backtest 43% of 101 test games vs market); totals model v2 (v1 55.1, v2 56.4)",
+   "Model Probability": 0.7683
+  }
+ },
+ {
+  "properties": {
+   "Event": "Illinois State Redbirds @ Austin Peay Governors",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934098",
+   "Prediction": "CFB winner: Austin Peay Governors (Illinois State Redbirds @ Austin Peay Governors, 2026-11-28 13:00 PST)",
+   "Predicted Outcome": "Austin Peay Governors win \u2014 model 60.6% vs market 59.2% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6057,
+   "Market Probability": 0.5925
+  }
+ },
+ {
+  "properties": {
+   "Event": "Illinois State Redbirds @ Austin Peay Governors",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934098",
+   "Prediction": "CFB O/U: Under 54.5 (Illinois State Redbirds @ Austin Peay Governors, 2026-11-28 13:00 PST)",
+   "Predicted Outcome": "Under 54.5 \u2014 model total 51.0 vs market total 54.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 52.7, v2 51.0)",
+   "Model Probability": 0.5858
+  }
+ },
+ {
+  "properties": {
+   "Event": "Long Island University Sharks @ Northern Arizona Lumberjacks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934101",
+   "Prediction": "CFB winner: Northern Arizona Lumberjacks (Long Island University Sharks @ Northern Arizona Lumberjacks, 2026-11-28 13:00 PST)",
+   "Predicted Outcome": "Northern Arizona Lumberjacks win \u2014 model 77.3% vs market 92.8% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7732,
+   "Market Probability": 0.9281
+  }
+ },
+ {
+  "properties": {
+   "Event": "Long Island University Sharks @ Northern Arizona Lumberjacks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934101",
+   "Prediction": "CFB O/U: Under 50.5 (Long Island University Sharks @ Northern Arizona Lumberjacks, 2026-11-28 13:00 PST)",
+   "Predicted Outcome": "Under 50.5 \u2014 model total 45.6 vs market total 50.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 51.1, v2 45.6)",
+   "Model Probability": 0.6193
+  }
+ },
+ {
+  "properties": {
+   "Event": "Michigan State Spartans @ Rutgers Scarlet Knights",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858542",
+   "Prediction": "CFB winner: Rutgers Scarlet Knights (Michigan State Spartans @ Rutgers Scarlet Knights, 2026-11-28 13:15 PST)",
+   "Predicted Outcome": "Rutgers Scarlet Knights win \u2014 model 57.0% vs market 44.9% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5699,
+   "Market Probability": 0.4486
+  }
+ },
+ {
+  "properties": {
+   "Event": "Michigan State Spartans @ Rutgers Scarlet Knights",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858542",
+   "Prediction": "CFB O/U: Over 45.5 (Michigan State Spartans @ Rutgers Scarlet Knights, 2026-11-28 13:15 PST)",
+   "Predicted Outcome": "Over 45.5 \u2014 model total 48.3 vs market total 45.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 50.1, v2 48.3)",
+   "Model Probability": 0.5681
+  }
+ },
+ {
+  "properties": {
+   "Event": "Oklahoma Sooners @ Missouri Tigers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856763",
+   "Prediction": "CFB winner: Oklahoma Sooners (Oklahoma Sooners @ Missouri Tigers, 2026-11-28 13:15 PST)",
+   "Predicted Outcome": "Oklahoma Sooners win \u2014 model 58.6% vs market 48.3% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5862,
+   "Market Probability": 0.4826,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ-OKLA"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Oklahoma Sooners @ Missouri Tigers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856763",
+   "Prediction": "CFB O/U: Over 41.5 (Oklahoma Sooners @ Missouri Tigers, 2026-11-28 13:15 PST)",
+   "Predicted Outcome": "Over 41.5 \u2014 model total 42.9 vs market total 41.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 49.5, v2 42.9)",
+   "Model Probability": 0.5352
+  }
+ },
+ {
+  "properties": {
+   "Event": "Boise State Broncos @ Colorado State Rams",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401860926",
+   "Prediction": "CFB winner: Boise State Broncos (Boise State Broncos @ Colorado State Rams, 2026-11-28 15:00 PST)",
+   "Predicted Outcome": "Boise State Broncos win \u2014 model 90.5% vs market 91.2% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.9049,
+   "Market Probability": 0.9124
+  }
+ },
+ {
+  "properties": {
+   "Event": "Boise State Broncos @ Colorado State Rams",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401860926",
+   "Prediction": "CFB O/U: Under 76.5 (Boise State Broncos @ Colorado State Rams, 2026-11-28 15:00 PST)",
+   "Predicted Outcome": "Under 76.5 \u2014 model total 71.4 vs market total 76.5 (espn:draftkings); tier A (tier backtest 43% of 101 test games vs market); totals model v2 (v1 57.6, v2 71.4)",
+   "Model Probability": 0.6228
+  }
+ },
+ {
+  "properties": {
+   "Event": "Kansas Jayhawks @ Oklahoma State Cowboys",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856877",
+   "Prediction": "CFB winner: Oklahoma State Cowboys (Kansas Jayhawks @ Oklahoma State Cowboys, 2026-11-28 15:15 PST)",
+   "Predicted Outcome": "Oklahoma State Cowboys win \u2014 model 69.4% vs market 66.4% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6943,
+   "Market Probability": 0.6636
+  }
+ },
+ {
+  "properties": {
+   "Event": "Kansas Jayhawks @ Oklahoma State Cowboys",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856877",
+   "Prediction": "CFB O/U: Under 65.5 (Kansas Jayhawks @ Oklahoma State Cowboys, 2026-11-28 15:15 PST)",
+   "Predicted Outcome": "Under 65.5 \u2014 model total 61.2 vs market total 65.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 60.5, v2 61.2)",
+   "Model Probability": 0.6056
+  }
+ },
+ {
+  "properties": {
+   "Event": "San Diego State Aztecs @ Washington State Cougars",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401860929",
+   "Prediction": "CFB winner: San Diego State Aztecs (San Diego State Aztecs @ Washington State Cougars, 2026-11-28 15:30 PST)",
+   "Predicted Outcome": "San Diego State Aztecs win \u2014 model 66.0% vs market 41.7% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6602,
+   "Market Probability": 0.417
+  }
+ },
+ {
+  "properties": {
+   "Event": "San Diego State Aztecs @ Washington State Cougars",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401860929",
+   "Prediction": "CFB O/U: Over 46.5 (San Diego State Aztecs @ Washington State Cougars, 2026-11-28 15:30 PST)",
+   "Predicted Outcome": "Over 46.5 \u2014 model total 49.3 vs market total 46.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 55.0, v2 49.3)",
+   "Model Probability": 0.5686
+  }
+ },
+ {
+  "properties": {
+   "Event": "Tennessee Volunteers @ Vanderbilt Commodores",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856765",
+   "Prediction": "CFB winner: Tennessee Volunteers (Tennessee Volunteers @ Vanderbilt Commodores, 2026-11-28 16:00 PST)",
+   "Predicted Outcome": "Tennessee Volunteers win \u2014 model 75.3% vs market 81.2% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7528,
+   "Market Probability": 0.8119,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28TENNVAN-TENN"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Tennessee Volunteers @ Vanderbilt Commodores",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856765",
+   "Prediction": "CFB O/U: Over 42.5 (Tennessee Volunteers @ Vanderbilt Commodores, 2026-11-28 16:00 PST)",
+   "Predicted Outcome": "Over 42.5 \u2014 model total 46.9 vs market total 42.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 50.9, v2 46.9)",
+   "Model Probability": 0.6058
+  }
+ },
+ {
+  "properties": {
+   "Event": "Purdue Boilermakers @ Indiana Hoosiers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858538",
+   "Prediction": "CFB winner: Indiana Hoosiers (Purdue Boilermakers @ Indiana Hoosiers, 2026-11-28 16:00 PST)",
+   "Predicted Outcome": "Indiana Hoosiers win \u2014 model 93.0% vs market 92.6% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.9301,
+   "Market Probability": 0.9258,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28PURIND-IND"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Purdue Boilermakers @ Indiana Hoosiers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858538",
+   "Prediction": "CFB O/U: Under 52.5 (Purdue Boilermakers @ Indiana Hoosiers, 2026-11-28 16:00 PST)",
+   "Predicted Outcome": "Under 52.5 \u2014 model total 49.3 vs market total 52.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 52.0, v2 49.3)",
+   "Model Probability": 0.5783
+  }
+ },
+ {
+  "properties": {
+   "Event": "Auburn Tigers @ Alabama Crimson Tide",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856757",
+   "Prediction": "CFB winner: Alabama Crimson Tide (Auburn Tigers @ Alabama Crimson Tide, 2026-11-28 16:30 PST)",
+   "Predicted Outcome": "Alabama Crimson Tide win \u2014 model 72.0% vs market 82.7% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7195,
+   "Market Probability": 0.8271,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28AUBALA-ALA"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Auburn Tigers @ Alabama Crimson Tide",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856757",
+   "Prediction": "CFB O/U: Under 51.5 (Auburn Tigers @ Alabama Crimson Tide, 2026-11-28 16:30 PST)",
+   "Predicted Outcome": "Under 51.5 \u2014 model total 50.8 vs market total 51.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 52.2, v2 50.8)",
+   "Model Probability": 0.5165
+  }
+ },
+ {
+  "properties": {
+   "Event": "Washington Huskies @ Oregon Ducks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858541",
+   "Prediction": "CFB winner: Oregon Ducks (Washington Huskies @ Oregon Ducks, 2026-11-28 16:30 PST)",
+   "Predicted Outcome": "Oregon Ducks win \u2014 model 72.6% vs market 82.2% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.726,
+   "Market Probability": 0.8223,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28WASHORE-ORE"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Washington Huskies @ Oregon Ducks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858541",
+   "Prediction": "CFB O/U: Under 51.5 (Washington Huskies @ Oregon Ducks, 2026-11-28 16:30 PST)",
+   "Predicted Outcome": "Under 51.5 \u2014 model total 50.0 vs market total 51.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 51.0, v2 50.0)",
+   "Model Probability": 0.5357
+  }
+ },
+ {
+  "properties": {
+   "Event": "Pittsburgh Panthers @ California Golden Bears",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858315",
+   "Prediction": "CFB winner: Pittsburgh Panthers (Pittsburgh Panthers @ California Golden Bears, 2026-11-28 16:30 PST)",
+   "Predicted Outcome": "Pittsburgh Panthers win \u2014 model 66.6% vs market 74.8% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6659,
+   "Market Probability": 0.7478,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28PITTCAL-PITT"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Pittsburgh Panthers @ California Golden Bears",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401858315",
+   "Prediction": "CFB O/U: Over 47.5 (Pittsburgh Panthers @ California Golden Bears, 2026-11-28 16:30 PST)",
+   "Predicted Outcome": "Over 47.5 \u2014 model total 51.0 vs market total 47.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 52.9, v2 51.0)",
+   "Model Probability": 0.586
+  }
+ },
+ {
+  "properties": {
+   "Event": "Incarnate Word Cardinals @ Montana Grizzlies",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934102",
+   "Prediction": "CFB winner: Incarnate Word Cardinals (Incarnate Word Cardinals @ Montana Grizzlies, 2026-11-28 17:00 PST)",
+   "Predicted Outcome": "Incarnate Word Cardinals win \u2014 model 69.6% vs market 29.9% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6959,
+   "Market Probability": 0.2994,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28IWMONT-IW"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Incarnate Word Cardinals @ Montana Grizzlies",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401934102",
+   "Prediction": "CFB O/U: Under 65.5 (Incarnate Word Cardinals @ Montana Grizzlies, 2026-11-28 17:00 PST)",
+   "Predicted Outcome": "Under 65.5 \u2014 model total 65.2 vs market total 65.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 57.7, v2 65.2)",
+   "Model Probability": 0.5086
+  }
+ },
+ {
+  "properties": {
+   "Event": "Arizona State Sun Devils @ Arizona Wildcats",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856873",
+   "Prediction": "CFB winner: Arizona Wildcats (Arizona State Sun Devils @ Arizona Wildcats, 2026-11-28 18:00 PST)",
+   "Predicted Outcome": "Arizona Wildcats win \u2014 model 69.4% vs market 72.6% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6943,
+   "Market Probability": 0.7258,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ARIZ"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Arizona State Sun Devils @ Arizona Wildcats",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856873",
+   "Prediction": "CFB O/U: Under 53.5 (Arizona State Sun Devils @ Arizona Wildcats, 2026-11-28 18:00 PST)",
+   "Predicted Outcome": "Under 53.5 \u2014 model total 53.4 vs market total 53.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 54.0, v2 53.4)",
+   "Model Probability": 0.502
+  }
+ },
+ {
+  "properties": {
+   "Event": "Nevada Wolf Pack @ UNLV Rebels",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401864548",
+   "Prediction": "CFB winner: UNLV Rebels (Nevada Wolf Pack @ UNLV Rebels, 2026-11-28 18:00 PST)",
+   "Predicted Outcome": "UNLV Rebels win \u2014 model 75.8% vs market 66.4% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7585,
+   "Market Probability": 0.6636,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28NEVUNLV-UNLV"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Nevada Wolf Pack @ UNLV Rebels",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401864548",
+   "Prediction": "CFB O/U: Over 44.5 (Nevada Wolf Pack @ UNLV Rebels, 2026-11-28 18:00 PST)",
+   "Predicted Outcome": "Over 44.5 \u2014 model total 45.4 vs market total 44.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 50.1, v2 45.4)",
+   "Model Probability": 0.5221
+  }
+ },
+ {
+  "properties": {
+   "Event": "Baylor Bears @ Houston Cougars",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856874",
+   "Prediction": "CFB winner: Houston Cougars (Baylor Bears @ Houston Cougars, 2026-11-28 18:30 PST)",
+   "Predicted Outcome": "Houston Cougars win \u2014 model 67.2% vs market 59.3% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6724,
+   "Market Probability": 0.5934,
+   "Kalshi Ticker": "KXNCAAFGAME-26NOV28BAYHOU-HOU"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Baylor Bears @ Houston Cougars",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401856874",
+   "Prediction": "CFB O/U: Under 56.5 (Baylor Bears @ Houston Cougars, 2026-11-28 18:30 PST)",
+   "Predicted Outcome": "Under 56.5 \u2014 model total 51.1 vs market total 56.5 (espn:draftkings); tier A (tier backtest 43% of 101 test games vs market); totals model v2 (v1 53.9, v2 51.1)",
+   "Model Probability": 0.6312
+  }
+ },
+ {
+  "properties": {
+   "Event": "Texas State Bobcats @ Utah State Aggies",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401860928",
+   "Prediction": "CFB winner: Texas State Bobcats (Texas State Bobcats @ Utah State Aggies, 2026-11-28 18:30 PST)",
+   "Predicted Outcome": "Texas State Bobcats win \u2014 model 74.3% vs market 71.4% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7431,
+   "Market Probability": 0.7136
+  }
+ },
+ {
+  "properties": {
+   "Event": "Texas State Bobcats @ Utah State Aggies",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401860928",
+   "Prediction": "CFB O/U: Under 53.5 (Texas State Bobcats @ Utah State Aggies, 2026-11-28 18:30 PST)",
+   "Predicted Outcome": "Under 53.5 \u2014 model total 52.8 vs market total 53.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 52.0, v2 52.8)",
+   "Model Probability": 0.5165
+  }
+ },
+ {
+  "properties": {
+   "Event": "Oregon State Beavers @ Fresno State Bulldogs",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401860927",
+   "Prediction": "CFB winner: Fresno State Bulldogs (Oregon State Beavers @ Fresno State Bulldogs, 2026-11-28 19:00 PST)",
+   "Predicted Outcome": "Fresno State Bulldogs win \u2014 model 60.4% vs market 54.3% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6041,
+   "Market Probability": 0.5427
+  }
+ },
+ {
+  "properties": {
+   "Event": "Oregon State Beavers @ Fresno State Bulldogs",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401860927",
+   "Prediction": "CFB O/U: Under 59.5 (Oregon State Beavers @ Fresno State Bulldogs, 2026-11-28 19:00 PST)",
+   "Predicted Outcome": "Under 59.5 \u2014 model total 57.1 vs market total 59.5 (espn:draftkings); tier C (tier backtest 50% of 408 test games vs market); totals model v2 (v1 57.3, v2 57.1)",
+   "Model Probability": 0.5596
+  }
+ },
+ {
+  "properties": {
+   "Event": "Sacramento State Hornets @ Hawai'i Rainbow Warriors",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401864547",
+   "Prediction": "CFB winner: Hawai'i Rainbow Warriors (Sacramento State Hornets @ Hawai'i Rainbow Warriors, 2026-11-28 20:00 PST)",
+   "Predicted Outcome": "Hawai'i Rainbow Warriors win \u2014 model 68.0% vs market 81.7% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6797,
+   "Market Probability": 0.8173
+  }
+ },
+ {
+  "properties": {
+   "Event": "Sacramento State Hornets @ Hawai'i Rainbow Warriors",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:51Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/college-football/game/_/gameId/401864547",
+   "Prediction": "CFB O/U: Over 39.5 (Sacramento State Hornets @ Hawai'i Rainbow Warriors, 2026-11-28 20:00 PST)",
+   "Predicted Outcome": "Over 39.5 \u2014 model total 43.3 vs market total 39.5 (espn:draftkings); tier B (tier backtest 50% of 220 test games vs market); totals model v2 (v1 50.6, v2 43.3)",
+   "Model Probability": 0.593
+  }
+ },
+ {
+  "properties": {
+   "Event": "Orlando Magic @ Washington Wizards",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:49Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910046",
+   "Prediction": "NBA winner: Orlando Magic (Orlando Magic @ Washington Wizards, 2026-11-28 14:00 PST)",
+   "Predicted Outcome": "Orlando Magic win \u2014 model 63.4% vs market 60.8% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6343,
+   "Market Probability": 0.6082,
+   "Kalshi Ticker": "KXNBAGAME-26NOV28ORLWAS-ORL"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Orlando Magic @ Washington Wizards",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:49Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910046",
+   "Prediction": "NBA O/U: Over 219.5 (Orlando Magic @ Washington Wizards, 2026-11-28 14:00 PST)",
+   "Predicted Outcome": "Over 219.5 \u2014 model total 230.9 vs market total 219.5 (espn:draftkings); tier A (tier backtest 52% of 237 test games vs market); totals model v1 (v1 230.9, v2 223.4)",
+   "Model Probability": 0.7209
+  }
+ },
+ {
+  "properties": {
+   "Event": "Brooklyn Nets @ Charlotte Hornets",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:49Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910047",
+   "Prediction": "NBA winner: Charlotte Hornets (Brooklyn Nets @ Charlotte Hornets, 2026-11-28 15:00 PST)",
+   "Predicted Outcome": "Charlotte Hornets win \u2014 model 75.6% vs market 68.5% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7557,
+   "Market Probability": 0.6849,
+   "Kalshi Ticker": "KXNBAGAME-26NOV28BKNCHA-CHA"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Brooklyn Nets @ Charlotte Hornets",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:49Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910047",
+   "Prediction": "NBA O/U: Over 212.5 (Brooklyn Nets @ Charlotte Hornets, 2026-11-28 15:00 PST)",
+   "Predicted Outcome": "Over 212.5 \u2014 model total 230.9 vs market total 212.5 (espn:draftkings); tier A (tier backtest 52% of 237 test games vs market); totals model v1 (v1 230.9, v2 214.8)",
+   "Model Probability": 0.8276
+  }
+ },
+ {
+  "properties": {
+   "Event": "Indiana Pacers @ Chicago Bulls",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:49Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910048",
+   "Prediction": "NBA winner: Chicago Bulls (Indiana Pacers @ Chicago Bulls, 2026-11-28 17:00 PST)",
+   "Predicted Outcome": "Chicago Bulls win \u2014 model 73.3% vs market 54.3% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7329,
+   "Market Probability": 0.5427,
+   "Kalshi Ticker": "KXNBAGAME-26NOV28INDCHI-CHI"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Indiana Pacers @ Chicago Bulls",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:49Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910048",
+   "Prediction": "NBA O/U: Under 233.5 (Indiana Pacers @ Chicago Bulls, 2026-11-28 17:00 PST)",
+   "Predicted Outcome": "Under 233.5 \u2014 model total 228.9 vs market total 233.5 (espn:draftkings); tier B (tier backtest 51% of 87 test games vs market); totals model v1 (v1 230.9, v2 234.2); injury adj -2.0 (star Norman Powell (20.8 ppg) Out)",
+   "Model Probability": 0.5928
+  }
+ },
+ {
+  "properties": {
+   "Event": "Oklahoma City Thunder @ Milwaukee Bucks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:49Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910049",
+   "Prediction": "NBA winner: Oklahoma City Thunder (Oklahoma City Thunder @ Milwaukee Bucks, 2026-11-28 17:00 PST)",
+   "Predicted Outcome": "Oklahoma City Thunder win \u2014 model 73.7% vs market 81.5% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7371,
+   "Market Probability": 0.8153,
+   "Kalshi Ticker": "KXNBAGAME-26NOV28OKCMIL-OKC"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Oklahoma City Thunder @ Milwaukee Bucks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:49Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910049",
+   "Prediction": "NBA O/U: Over 228.5 (Oklahoma City Thunder @ Milwaukee Bucks, 2026-11-28 17:00 PST)",
+   "Predicted Outcome": "Over 228.5 \u2014 model total 233.2 vs market total 228.5 (espn:draftkings); tier B (tier backtest 51% of 87 test games vs market); totals model v1 (v1 233.2, v2 223.1)",
+   "Model Probability": 0.5934
+  }
+ },
+ {
+  "properties": {
+   "Event": "Philadelphia 76ers @ Houston Rockets",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:49Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910050",
+   "Prediction": "NBA winner: Houston Rockets (Philadelphia 76ers @ Houston Rockets, 2026-11-28 17:30 PST)",
+   "Predicted Outcome": "Houston Rockets win \u2014 model 55.7% vs market 81.2% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5571,
+   "Market Probability": 0.812,
+   "Kalshi Ticker": "KXNBAGAME-26NOV28PHIHOU-HOU"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Philadelphia 76ers @ Houston Rockets",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261128,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:49Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910050",
+   "Prediction": "NBA O/U: Over 219.5 (Philadelphia 76ers @ Houston Rockets, 2026-11-28 17:30 PST)",
+   "Predicted Outcome": "Over 219.5 \u2014 model total 224.2 vs market total 219.5 (espn:draftkings); tier B (tier backtest 51% of 87 test games vs market); totals model v1 (v1 228.2, v2 220.1); injury adj -4.0 (star Joel Embiid (20.0 ppg) Out | star Jaylen Brown (21.4 ppg) Out)",
+   "Model Probability": 0.5946
+  }
+ },
+ {
+  "properties": {
+   "Event": "Miami Heat @ Cleveland Cavaliers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:27:59Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910054",
+   "Prediction": "NBA winner: Miami Heat (Miami Heat @ Cleveland Cavaliers, 2026-11-29 12:30 PST)",
+   "Predicted Outcome": "Miami Heat win \u2014 model 52.1% vs market 49.0% (Kalshi ask); winner model = v1 score model",
+   "Model Probability": 0.5214,
+   "Market Probability": 0.49,
+   "Kalshi Ticker": "KXNBAGAME-26NOV29MIACLE-MIA"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Boston Celtics @ San Antonio Spurs",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:27:59Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910052",
+   "Prediction": "NBA winner: San Antonio Spurs (Boston Celtics @ San Antonio Spurs, 2026-11-29 13:00 PST)",
+   "Predicted Outcome": "San Antonio Spurs win \u2014 model 62.1% vs market 64.0% (Kalshi ask); winner model = v1 score model",
+   "Model Probability": 0.6214,
+   "Market Probability": 0.64,
+   "Kalshi Ticker": "KXNBAGAME-26NOV29BOSSAS-SAS"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Los Angeles Lakers @ Memphis Grizzlies",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:27:59Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910051",
+   "Prediction": "NBA winner: Los Angeles Lakers (Los Angeles Lakers @ Memphis Grizzlies, 2026-11-29 13:00 PST)",
+   "Predicted Outcome": "Los Angeles Lakers win \u2014 model 55.3% vs market 61.0% (Kalshi ask); winner model = v1 score model",
+   "Model Probability": 0.5529,
+   "Market Probability": 0.61,
+   "Kalshi Ticker": "KXNBAGAME-26NOV29LALMEM-LAL"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Phoenix Suns @ Utah Jazz",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:27:59Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910053",
+   "Prediction": "NBA winner: Phoenix Suns (Phoenix Suns @ Utah Jazz, 2026-11-29 14:00 PST)",
+   "Predicted Outcome": "Phoenix Suns win \u2014 model 67.7% vs market 66.0% (Kalshi ask); winner model = v1 score model",
+   "Model Probability": 0.6771,
+   "Market Probability": 0.66,
+   "Kalshi Ticker": "KXNBAGAME-26NOV29PHXUTA-PHX"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Atlanta Hawks @ New York Knicks",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:27:59Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910056",
+   "Prediction": "NBA winner: New York Knicks (Atlanta Hawks @ New York Knicks, 2026-11-29 15:00 PST)",
+   "Predicted Outcome": "New York Knicks win \u2014 model 57.9% vs market 71.0% (Kalshi ask); winner model = v1 score model",
+   "Model Probability": 0.5786,
+   "Market Probability": 0.71,
+   "Kalshi Ticker": "KXNBAGAME-26NOV29ATLNYK-NYK"
+  }
+ },
+ {
+  "properties": {
+   "Event": "New Orleans Pelicans @ Portland Trail Blazers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:27:59Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910058",
+   "Prediction": "NBA winner: Portland Trail Blazers (New Orleans Pelicans @ Portland Trail Blazers, 2026-11-29 15:00 PST)",
+   "Predicted Outcome": "Portland Trail Blazers win \u2014 model 81.0% vs market 83.0% (Kalshi ask); winner model = v1 score model",
+   "Model Probability": 0.81,
+   "Market Probability": 0.83,
+   "Kalshi Ticker": "KXNBAGAME-26NOV29NOPPOR-POR"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Denver Nuggets @ Toronto Raptors",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:27:59Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910057",
+   "Prediction": "NBA winner: Denver Nuggets (Denver Nuggets @ Toronto Raptors, 2026-11-29 15:00 PST)",
+   "Predicted Outcome": "Denver Nuggets win \u2014 model 57.3% vs market 63.0% (Kalshi ask); winner model = v1 score model",
+   "Model Probability": 0.5729,
+   "Market Probability": 0.63,
+   "Kalshi Ticker": "KXNBAGAME-26NOV29DENTOR-DEN"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Orlando Magic @ Detroit Pistons",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:27:59Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910055",
+   "Prediction": "NBA winner: Detroit Pistons (Orlando Magic @ Detroit Pistons, 2026-11-29 15:00 PST)",
+   "Predicted Outcome": "Detroit Pistons win \u2014 model 67.7% vs market 71.0% (Kalshi ask); winner model = v1 score model",
+   "Model Probability": 0.6771,
+   "Market Probability": 0.71,
+   "Kalshi Ticker": "KXNBAGAME-26NOV29ORLDET-DET"
+  }
+ },
+ {
+  "properties": {
+   "Event": "LA Clippers @ Golden State Warriors",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:27:59Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910059",
+   "Prediction": "NBA winner: Golden State Warriors (LA Clippers @ Golden State Warriors, 2026-11-29 17:30 PST)",
+   "Predicted Outcome": "Golden State Warriors win \u2014 model 60.7% vs market n/a (none); winner model = v1 score model",
+   "Model Probability": 0.6071
+  }
+ },
+ {
+  "properties": {
+   "Event": "Minnesota Timberwolves @ Sacramento Kings",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:27:59Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nba/game/_/gameId/401910060",
+   "Prediction": "NBA winner: Minnesota Timberwolves (Minnesota Timberwolves @ Sacramento Kings, 2026-11-29 18:00 PST)",
+   "Predicted Outcome": "Minnesota Timberwolves win \u2014 model 79.6% vs market 82.0% (Kalshi ask); winner model = v1 score model",
+   "Model Probability": 0.7957,
+   "Market Probability": 0.82,
+   "Kalshi Ticker": "KXNBAGAME-26NOV29MINSAC-MIN"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Baltimore Ravens @ Houston Texans",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873085",
+   "Prediction": "NFL winner: Houston Texans (Baltimore Ravens @ Houston Texans, 2026-11-29 10:00 PST)",
+   "Predicted Outcome": "Houston Texans win \u2014 model 76.3% vs market 73.9% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7634,
+   "Market Probability": 0.7392,
+   "Kalshi Ticker": "KXNFLGAME-26NOV29BALHOU-HOU"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Baltimore Ravens @ Houston Texans",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873085",
+   "Prediction": "NFL O/U: Under 47.5 (Baltimore Ravens @ Houston Texans, 2026-11-29 10:00 PST)",
+   "Predicted Outcome": "Under 47.5 \u2014 model total 45.7 vs market total 47.5 (espn:draftkings); tier C (tier backtest 54% of 37 test games vs market); totals model v1 (v1 45.7, v2 47.4)",
+   "Model Probability": 0.549
+  }
+ },
+ {
+  "properties": {
+   "Event": "Tennessee Titans @ Jacksonville Jaguars",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873090",
+   "Prediction": "NFL winner: Jacksonville Jaguars (Tennessee Titans @ Jacksonville Jaguars, 2026-11-29 10:00 PST)",
+   "Predicted Outcome": "Jacksonville Jaguars win \u2014 model 85.0% vs market 86.8% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.8495,
+   "Market Probability": 0.8683,
+   "Kalshi Ticker": "KXNFLGAME-26NOV29TENJAC-JAC"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Tennessee Titans @ Jacksonville Jaguars",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873090",
+   "Prediction": "NFL O/U: Over 48.5 (Tennessee Titans @ Jacksonville Jaguars, 2026-11-29 10:00 PST)",
+   "Predicted Outcome": "Over 48.5 \u2014 model total 50.0 vs market total 48.5 (espn:draftkings); tier C (tier backtest 54% of 37 test games vs market); totals model v1 (v1 50.0, v2 49.2)",
+   "Model Probability": 0.5412
+  }
+ },
+ {
+  "properties": {
+   "Event": "New York Jets @ Miami Dolphins",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873089",
+   "Prediction": "NFL winner: New York Jets (New York Jets @ Miami Dolphins, 2026-11-29 10:00 PST)",
+   "Predicted Outcome": "New York Jets win \u2014 model 57.0% vs market 69.3% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5699,
+   "Market Probability": 0.6931,
+   "Kalshi Ticker": "KXNFLGAME-26NOV29NYJMIA-NYJ"
+  }
+ },
+ {
+  "properties": {
+   "Event": "New York Jets @ Miami Dolphins",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873089",
+   "Prediction": "NFL O/U: Over 39.5 (New York Jets @ Miami Dolphins, 2026-11-29 10:00 PST)",
+   "Predicted Outcome": "Over 39.5 \u2014 model total 45.5 vs market total 39.5 (espn:draftkings); tier A (tier backtest 45% of 55 test games vs market); totals model v1 (v1 45.5, v2 43.7)",
+   "Model Probability": 0.6523
+  }
+ },
+ {
+  "properties": {
+   "Event": "New York Giants @ Indianapolis Colts",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873088",
+   "Prediction": "NFL winner: New York Giants (New York Giants @ Indianapolis Colts, 2026-11-29 10:00 PST)",
+   "Predicted Outcome": "New York Giants win \u2014 model 64.5% vs market 69.8% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6452,
+   "Market Probability": 0.698,
+   "Kalshi Ticker": "KXNFLGAME-26NOV29NYGIND-NYG"
+  }
+ },
+ {
+  "properties": {
+   "Event": "New York Giants @ Indianapolis Colts",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873088",
+   "Prediction": "NFL O/U: Over 41.5 (New York Giants @ Indianapolis Colts, 2026-11-29 10:00 PST)",
+   "Predicted Outcome": "Over 41.5 \u2014 model total 43.4 vs market total 41.5 (espn:draftkings); tier C (tier backtest 54% of 37 test games vs market); totals model v1 (v1 43.4, v2 46.9)",
+   "Model Probability": 0.5478
+  }
+ },
+ {
+  "properties": {
+   "Event": "New Orleans Saints @ Cincinnati Bengals",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873087",
+   "Prediction": "NFL winner: Cincinnati Bengals (New Orleans Saints @ Cincinnati Bengals, 2026-11-29 10:00 PST)",
+   "Predicted Outcome": "Cincinnati Bengals win \u2014 model 75.3% vs market 81.4% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7527,
+   "Market Probability": 0.8139,
+   "Kalshi Ticker": "KXNFLGAME-26NOV29NOCIN-CIN"
+  }
+ },
+ {
+  "properties": {
+   "Event": "New Orleans Saints @ Cincinnati Bengals",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873087",
+   "Prediction": "NFL O/U: Under 48.5 (New Orleans Saints @ Cincinnati Bengals, 2026-11-29 10:00 PST)",
+   "Predicted Outcome": "Under 48.5 \u2014 model total 47.0 vs market total 48.5 (espn:draftkings); tier C (tier backtest 54% of 37 test games vs market); totals model v1 (v1 47.0, v2 50.2)",
+   "Model Probability": 0.5397
+  }
+ },
+ {
+  "properties": {
+   "Event": "Atlanta Falcons @ Minnesota Vikings",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873084",
+   "Prediction": "NFL winner: Atlanta Falcons (Atlanta Falcons @ Minnesota Vikings, 2026-11-29 10:00 PST)",
+   "Predicted Outcome": "Atlanta Falcons win \u2014 model 58.1% vs market 27.3% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5806,
+   "Market Probability": 0.2731,
+   "Kalshi Ticker": "KXNFLGAME-26NOV29ATLMIN-ATL"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Atlanta Falcons @ Minnesota Vikings",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873084",
+   "Prediction": "NFL O/U: Over 41.5 (Atlanta Falcons @ Minnesota Vikings, 2026-11-29 10:00 PST)",
+   "Predicted Outcome": "Over 41.5 \u2014 model total 42.7 vs market total 41.5 (espn:draftkings); tier C (tier backtest 54% of 37 test games vs market); totals model v1 (v1 42.7, v2 40.5)",
+   "Model Probability": 0.5312
+  }
+ },
+ {
+  "properties": {
+   "Event": "New England Patriots @ Los Angeles Chargers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873093",
+   "Prediction": "NFL winner: New England Patriots (New England Patriots @ Los Angeles Chargers, 2026-11-29 13:05 PST)",
+   "Predicted Outcome": "New England Patriots win \u2014 model 82.8% vs market 57.7% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.828,
+   "Market Probability": 0.5766,
+   "Kalshi Ticker": "KXNFLGAME-26NOV29NELAC-NE"
+  }
+ },
+ {
+  "properties": {
+   "Event": "New England Patriots @ Los Angeles Chargers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873093",
+   "Prediction": "NFL O/U: Over 34.5 (New England Patriots @ Los Angeles Chargers, 2026-11-29 13:05 PST)",
+   "Predicted Outcome": "Over 34.5 \u2014 model total 37.0 vs market total 34.5 (espn:draftkings); tier B (tier backtest 52% of 27 test games vs market); totals model v1 (v1 42.0, v2 41.3); injury adj -5.0 (QB Justin Herbert Out | QB Drake Maye Out)",
+   "Model Probability": 0.5671
+  }
+ },
+ {
+  "properties": {
+   "Event": "Washington Commanders @ Arizona Cardinals",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873092",
+   "Prediction": "NFL winner: Washington Commanders (Washington Commanders @ Arizona Cardinals, 2026-11-29 13:25 PST)",
+   "Predicted Outcome": "Washington Commanders win \u2014 model 66.7% vs market 74.6% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.6667,
+   "Market Probability": 0.7456,
+   "Kalshi Ticker": "KXNFLGAME-26NOV29WASARI-WAS"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Washington Commanders @ Arizona Cardinals",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873092",
+   "Prediction": "NFL O/U: Under 41.5 (Washington Commanders @ Arizona Cardinals, 2026-11-29 13:25 PST)",
+   "Predicted Outcome": "Under 41.5 \u2014 model total 40.8 vs market total 41.5 (espn:draftkings); tier C (tier backtest 54% of 37 test games vs market); totals model v1 (v1 43.3, v2 47.1); injury adj -2.5 (QB Carson Beck Out)",
+   "Model Probability": 0.5189
+  }
+ },
+ {
+  "properties": {
+   "Event": "Seattle Seahawks @ San Francisco 49ers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873091",
+   "Prediction": "NFL winner: Seattle Seahawks (Seattle Seahawks @ San Francisco 49ers, 2026-11-29 13:25 PST)",
+   "Predicted Outcome": "Seattle Seahawks win \u2014 model 51.6% vs market 52.6% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.5161,
+   "Market Probability": 0.5264,
+   "Kalshi Ticker": "KXNFLGAME-26NOV29SEASF-SEA"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Seattle Seahawks @ San Francisco 49ers",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873091",
+   "Prediction": "NFL O/U: Under 42.5 (Seattle Seahawks @ San Francisco 49ers, 2026-11-29 13:25 PST)",
+   "Predicted Outcome": "Under 42.5 \u2014 model total 41.9 vs market total 42.5 (espn:draftkings); tier C (tier backtest 54% of 37 test games vs market); totals model v1 (v1 44.4, v2 44.5); injury adj -2.5 (QB Brock Purdy Out)",
+   "Model Probability": 0.5152
+  }
+ },
+ {
+  "properties": {
+   "Event": "Las Vegas Raiders @ Cleveland Browns",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873086",
+   "Prediction": "NFL winner: Cleveland Browns (Las Vegas Raiders @ Cleveland Browns, 2026-11-29 17:20 PST)",
+   "Predicted Outcome": "Cleveland Browns win \u2014 model 77.4% vs market 67.9% (sportsbook no-vig); winner model = v1 score model",
+   "Model Probability": 0.7742,
+   "Market Probability": 0.6788,
+   "Kalshi Ticker": "KXNFLGAME-26NOV29LVCLE-CLE"
+  }
+ },
+ {
+  "properties": {
+   "Event": "Las Vegas Raiders @ Cleveland Browns",
+   "Run ID": "qiso-totals-v2-20261128-0828PT",
+   "Model Version": "QISO totals v2 (off/def ratings + rest + injury adj) 2026-11-28",
+   "Date": 20261129,
+   "Checkbox": "__NO__",
+   "date:Run Time:start": "2026-11-28T16:27:59Z",
+   "date:Run Time:is_datetime": 1,
+   "date:Market Snapshot Time:start": "2026-11-28T16:26:46Z",
+   "date:Market Snapshot Time:is_datetime": 1,
+   "userDefined:URL": "https://www.espn.com/nfl/game/_/gameId/401873086",
+   "Prediction": "NFL O/U: Over 38.5 (Las Vegas Raiders @ Cleveland Browns, 2026-11-29 17:20 PST)",
+   "Predicted Outcome": "Over 38.5 \u2014 model total 44.1 vs market total 38.5 (espn:draftkings); tier A (tier backtest 45% of 55 test games vs market); totals model v1 (v1 44.1, v2 47.5)",
+   "Model Probability": 0.6424
+  }
+ }
+]

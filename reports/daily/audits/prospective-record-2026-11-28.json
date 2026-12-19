@@ -1,0 +1,53 @@
+{
+  "report": "/workspace/uploaded-system/reports/daily/2026-11-28_2026-11-28T144947.946544Z.json",
+  "generated_at_utc": "2026-11-28T14:49:47.946544+00:00",
+  "recorded": 0,
+  "already_recorded": 237,
+  "rejected": [],
+  "no_candidate": 0,
+  "by_sport": {},
+  "ledger": {
+    "CFB": {
+      "pending": 62,
+      "settled": 0,
+      "candidate": null,
+      "paired_candidate": null,
+      "paired_baseline": null
+    },
+    "NBA": {
+      "pending": 15,
+      "settled": 0,
+      "candidate": null,
+      "paired_candidate": null,
+      "paired_baseline": null
+    },
+    "NCAAB": {
+      "pending": 126,
+      "settled": 0,
+      "candidate": null,
+      "paired_candidate": null,
+      "paired_baseline": null
+    },
+    "NFL": {
+      "pending": 10,
+      "settled": 0,
+      "candidate": null,
+      "paired_candidate": null,
+      "paired_baseline": null
+    },
+    "NHL": {
+      "pending": 15,
+      "settled": 0,
+      "candidate": null,
+      "paired_candidate": null,
+      "paired_baseline": null
+    },
+    "soccer": {
+      "pending": 9,
+      "settled": 0,
+      "candidate": null,
+      "paired_candidate": null,
+      "paired_baseline": null
+    }
+  }
+}

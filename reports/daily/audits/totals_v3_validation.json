@@ -1,0 +1,347 @@
+{
+  "version": "QISO totals v3 (pace + off/def + rest + injury + extreme-line filter) 2026-12-19",
+  "generated_at_utc": "2026-12-19T16:58:22.704463+00:00",
+  "breakeven_110": 0.5238,
+  "sports": {
+    "nfl": {
+      "sport": "nfl",
+      "test_games_with_market": 100,
+      "test_first_date": "2026-10-18",
+      "test_last_date": "2026-12-03",
+      "v3_params": {
+        "eta": 0.04,
+        "lam": 0.01,
+        "pace_eta": 0.04,
+        "pace_w": 0.4,
+        "train_mae": 11.1376
+      },
+      "v3_rest_beta": [
+        0.3574,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "v3_residual_sd": 13.909,
+      "extreme_line_filter": {
+        "z_thresh": 0.5,
+        "train_hit_rate": 0.4079,
+        "train_n": 76,
+        "test_selected_n": 63,
+        "pct_slate_filtered_out": 37.0
+      },
+      "oos_all_games": {
+        "market_mae": 10.4,
+        "v1_mae": 11.176,
+        "v1_ou": {
+          "n": 100,
+          "wins": 52,
+          "losses": 48,
+          "hit_rate": 0.52,
+          "roi_110": -0.0073
+        },
+        "v2_mae": 11.238,
+        "v2_ou": {
+          "n": 100,
+          "wins": 54,
+          "losses": 46,
+          "hit_rate": 0.54,
+          "roi_110": 0.0309
+        },
+        "v3_mae": 11.119,
+        "v3_ou": {
+          "n": 100,
+          "wins": 52,
+          "losses": 48,
+          "hit_rate": 0.52,
+          "roi_110": -0.0073
+        }
+      },
+      "oos_selective_extreme_line": {
+        "market_mae": 9.706,
+        "v3_mae": 10.582,
+        "v3_ou": {
+          "n": 63,
+          "wins": 30,
+          "losses": 33,
+          "hit_rate": 0.4762,
+          "roi_110": -0.0909
+        }
+      },
+      "use_v3": false,
+      "decision": "experimental_only (OOS selective O/U 47.6% (n=63) did not clear 52.38% breakeven)"
+    },
+    "nba": {
+      "sport": "nba",
+      "test_games_with_market": 393,
+      "test_first_date": "2026-10-05",
+      "test_last_date": "2026-12-05",
+      "v3_params": {
+        "eta": 0.04,
+        "lam": 0.01,
+        "pace_eta": 0.04,
+        "pace_w": 0.25,
+        "train_mae": 14.8836
+      },
+      "v3_rest_beta": [
+        -1.8312,
+        2.0965,
+        1.7345,
+        1.8876,
+        -0.0782
+      ],
+      "v3_residual_sd": 18.857,
+      "extreme_line_filter": {
+        "z_thresh": 1.5,
+        "train_hit_rate": 0.5361,
+        "train_n": 97,
+        "test_selected_n": 28,
+        "pct_slate_filtered_out": 92.9
+      },
+      "oos_all_games": {
+        "market_mae": 14.289,
+        "v1_mae": 15.946,
+        "v1_ou": {
+          "n": 393,
+          "wins": 188,
+          "losses": 205,
+          "hit_rate": 0.4784,
+          "roi_110": -0.0867
+        },
+        "v2_mae": 15.078,
+        "v2_ou": {
+          "n": 393,
+          "wins": 172,
+          "losses": 221,
+          "hit_rate": 0.4377,
+          "roi_110": -0.1645
+        },
+        "v3_mae": 15.178,
+        "v3_ou": {
+          "n": 393,
+          "wins": 187,
+          "losses": 206,
+          "hit_rate": 0.4758,
+          "roi_110": -0.0916
+        }
+      },
+      "oos_selective_extreme_line": {
+        "market_mae": 12.607,
+        "v3_mae": 13.689,
+        "v3_ou": {
+          "n": 28,
+          "wins": 12,
+          "losses": 16,
+          "hit_rate": 0.4286,
+          "roi_110": -0.1818
+        }
+      },
+      "use_v3": false,
+      "decision": "experimental_only (MAE 15.178 did not beat min(v2=15.078, v1=15.946); OOS selective O/U 42.9% (n=28) did not clear 52.38% breakeven)"
+    },
+    "cfb": {
+      "sport": "cfb",
+      "test_games_with_market": 698,
+      "test_first_date": "2026-10-23",
+      "test_last_date": "2026-12-05",
+      "v3_params": {
+        "eta": 0.07,
+        "lam": 0.03,
+        "pace_eta": 0.04,
+        "pace_w": 0.25,
+        "train_mae": 13.2234
+      },
+      "v3_rest_beta": [
+        -0.0911,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "v3_residual_sd": 16.304,
+      "extreme_line_filter": {
+        "z_thresh": 0.75,
+        "train_hit_rate": 0.4988,
+        "train_n": 409,
+        "test_selected_n": 354,
+        "pct_slate_filtered_out": 49.3
+      },
+      "oos_all_games": {
+        "market_mae": 12.669,
+        "v1_mae": 14.467,
+        "v1_ou": {
+          "n": 698,
+          "wins": 327,
+          "losses": 371,
+          "hit_rate": 0.4685,
+          "roi_110": -0.1056
+        },
+        "v2_mae": 13.112,
+        "v2_ou": {
+          "n": 698,
+          "wins": 346,
+          "losses": 352,
+          "hit_rate": 0.4957,
+          "roi_110": -0.0537
+        },
+        "v3_mae": 13.036,
+        "v3_ou": {
+          "n": 698,
+          "wins": 355,
+          "losses": 343,
+          "hit_rate": 0.5086,
+          "roi_110": -0.029
+        }
+      },
+      "oos_selective_extreme_line": {
+        "market_mae": 12.206,
+        "v3_mae": 12.731,
+        "v3_ou": {
+          "n": 354,
+          "wins": 182,
+          "losses": 172,
+          "hit_rate": 0.5141,
+          "roi_110": -0.0185
+        }
+      },
+      "use_v3": false,
+      "decision": "experimental_only (OOS selective O/U 51.4% (n=354) did not clear 52.38% breakeven)"
+    },
+    "cbb": {
+      "sport": "cbb",
+      "test_games_with_market": 1422,
+      "test_first_date": "2026-11-05",
+      "test_last_date": "2026-12-05",
+      "v3_params": {
+        "eta": 0.04,
+        "lam": 0.01,
+        "pace_eta": 0.04,
+        "pace_w": 0.4,
+        "train_mae": 13.8304
+      },
+      "v3_rest_beta": [
+        0.5623,
+        -1.8717,
+        -3.3432,
+        -0.1562,
+        -0.2208
+      ],
+      "v3_residual_sd": 17.418,
+      "extreme_line_filter": {
+        "z_thresh": 1.25,
+        "train_hit_rate": 0.5417,
+        "train_n": 168,
+        "test_selected_n": 302,
+        "pct_slate_filtered_out": 78.8
+      },
+      "oos_all_games": {
+        "market_mae": 13.02,
+        "v1_mae": 15.21,
+        "v1_ou": {
+          "n": 1422,
+          "wins": 726,
+          "losses": 696,
+          "hit_rate": 0.5105,
+          "roi_110": -0.0253
+        },
+        "v2_mae": 13.857,
+        "v2_ou": {
+          "n": 1422,
+          "wins": 710,
+          "losses": 712,
+          "hit_rate": 0.4993,
+          "roi_110": -0.0468
+        },
+        "v3_mae": 13.882,
+        "v3_ou": {
+          "n": 1422,
+          "wins": 712,
+          "losses": 710,
+          "hit_rate": 0.5007,
+          "roi_110": -0.0441
+        }
+      },
+      "oos_selective_extreme_line": {
+        "market_mae": 13.911,
+        "v3_mae": 15.302,
+        "v3_ou": {
+          "n": 302,
+          "wins": 149,
+          "losses": 153,
+          "hit_rate": 0.4934,
+          "roi_110": -0.0581
+        }
+      },
+      "use_v3": false,
+      "decision": "experimental_only (MAE 13.882 did not beat min(v2=13.857, v1=15.210); OOS selective O/U 49.3% (n=302) did not clear 52.38% breakeven)"
+    },
+    "nhl": {
+      "sport": "nhl",
+      "test_games_with_market": 441,
+      "test_first_date": "2026-10-04",
+      "test_last_date": "2026-12-05",
+      "v3_params": {
+        "eta": 0.02,
+        "lam": 0.03,
+        "pace_eta": 0.02,
+        "pace_w": 0.25,
+        "train_mae": 1.8223
+      },
+      "v3_rest_beta": [
+        0.1233,
+        -0.2315,
+        -0.138,
+        0.0437,
+        -0.1786
+      ],
+      "v3_residual_sd": 2.297,
+      "extreme_line_filter": {
+        "z_thresh": 1.25,
+        "train_hit_rate": 0.5435,
+        "train_n": 138,
+        "test_selected_n": 136,
+        "pct_slate_filtered_out": 69.2
+      },
+      "oos_all_games": {
+        "market_mae": 1.849,
+        "v1_mae": 1.87,
+        "v1_ou": {
+          "n": 441,
+          "wins": 214,
+          "losses": 227,
+          "hit_rate": 0.4853,
+          "roi_110": -0.0736
+        },
+        "v2_mae": 1.867,
+        "v2_ou": {
+          "n": 441,
+          "wins": 206,
+          "losses": 235,
+          "hit_rate": 0.4671,
+          "roi_110": -0.1082
+        },
+        "v3_mae": 1.877,
+        "v3_ou": {
+          "n": 441,
+          "wins": 208,
+          "losses": 233,
+          "hit_rate": 0.4717,
+          "roi_110": -0.0996
+        }
+      },
+      "oos_selective_extreme_line": {
+        "market_mae": 1.831,
+        "v3_mae": 1.862,
+        "v3_ou": {
+          "n": 136,
+          "wins": 69,
+          "losses": 67,
+          "hit_rate": 0.5074,
+          "roi_110": -0.0314
+        }
+      },
+      "use_v3": false,
+      "decision": "experimental_only (MAE 1.877 did not beat min(v2=1.867, v1=1.870); OOS selective O/U 50.7% (n=136) did not clear 52.38% breakeven)"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+event_id,sport,selection,p_model,p_market,decimal_odds,edge_pp,ev_per_dollar,research_flag,note
+DEMO,nba,home,0.65,0.5,2.0,15.000000000000002,0.30000000000000004,True,"UNVALIDATED: does not account for model uncertainty, liquidity, fees, slippage or correlated exposures"

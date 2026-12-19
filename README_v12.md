@@ -1,0 +1,2 @@
+# v0.12 cache audit
+Run `python -m challenger.feed_audit --as-of 2026-11-27T17:30:57Z` and `python -m pytest -q`. Add `--probe` for network retrieval. Cached fixtures are not verified live data. NBA direct ESPN retrieval attempted in this run failed with temporary DNS resolution error. No prospective forecasts recorded; frozen protocol starts Nov 28 UTC. Existing forecasting code unchanged. Roll back to v0.11 archive if needed.

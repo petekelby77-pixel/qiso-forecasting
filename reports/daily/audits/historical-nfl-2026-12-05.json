@@ -1,0 +1,66 @@
+{
+  "training_games": 5566,
+  "test_games": 1856,
+  "test_first_date": "2020-01-11",
+  "test_last_date": "2026-11-22",
+  "accuracy": 0.6422413793103449,
+  "baseline_accuracy": 0.5377155172413793,
+  "brier_3way": 0.4455006001610157,
+  "log_loss": 0.6659878454453367,
+  "baseline_log_loss": 0.6927933969730836,
+  "spread_mae": 10.221648978190244,
+  "total_mae": 10.721340607211124,
+  "home_win_calibration": [
+    {
+      "count": 28,
+      "mean_probability": 0.16897081413210446,
+      "observed_frequency": 0.39285714285714285
+    },
+    {
+      "count": 174,
+      "mean_probability": 0.26488279157912087,
+      "observed_frequency": 0.29310344827586204
+    },
+    {
+      "count": 239,
+      "mean_probability": 0.3526004409052054,
+      "observed_frequency": 0.39330543933054396
+    },
+    {
+      "count": 366,
+      "mean_probability": 0.4546878978396694,
+      "observed_frequency": 0.40437158469945356
+    },
+    {
+      "count": 367,
+      "mean_probability": 0.5526549666481108,
+      "observed_frequency": 0.5367847411444142
+    },
+    {
+      "count": 350,
+      "mean_probability": 0.6516385048643113,
+      "observed_frequency": 0.6628571428571428
+    },
+    {
+      "count": 241,
+      "mean_probability": 0.7457316438376537,
+      "observed_frequency": 0.7551867219917012
+    },
+    {
+      "count": 88,
+      "mean_probability": 0.8341682958618443,
+      "observed_frequency": 0.9090909090909091
+    },
+    {
+      "count": 3,
+      "mean_probability": 0.9118876941457588,
+      "observed_frequency": 1.0
+    }
+  ],
+  "source": "data/nflverse_normalized.csv",
+  "source_independently_verified": false,
+  "draws_excluded": true,
+  "method": "Fixed chronological train/calibration/test; pregame features update from earlier dates only",
+  "market_comparison": null,
+  "roi": null
+}

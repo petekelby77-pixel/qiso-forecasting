@@ -1,0 +1,2 @@
+# v0.21 — prospective audit integration
+Run `python -m challenger.prospective_audit --db PATH` against an existing prospective ledger. The command verifies frozen code/archive hashes, filters by manifest version, compares only paired settled forecasts per sport, and reports excluded unpaired settlements. Empty sports remain explicitly insufficient. Local timestamps are not externally authenticated. No automatic promotion. No real prospective ledger was found in this package; the new test uses synthetic records only.

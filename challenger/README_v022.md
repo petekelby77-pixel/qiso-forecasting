@@ -1,0 +1,2 @@
+# v0.22 — retired-model settlement recovery
+The scoreboard bridge now reconciles pending forecasts from all model versions, not only the currently active manifest. Conflicting recorded start times are skipped rather than guessed. This preserves prospective evidence across model rollbacks. Regression test uses synthetic records; no live results were retrieved. Frozen model files remain unchanged. Run `python -m pytest -q`. Single-writer ledger operation remains required.

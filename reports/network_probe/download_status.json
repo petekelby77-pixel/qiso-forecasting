@@ -1,0 +1,7 @@
+[
+  {
+    "source": "nflverse",
+    "status": "error",
+    "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  }
+]

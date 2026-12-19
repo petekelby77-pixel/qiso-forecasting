@@ -1,0 +1,2 @@
+# v0.19 static publication alternative
+Run `python static_dashboard.py public` in the verified full archive. Publish only the generated index.html and status.json to a static host. No historical CSVs, model code, credentials or ledger are included. The page is a snapshot of locally verified research metadata, not a live service. Regenerate after each verified release. This alternative does not require Python hosting, but still requires authorization to publish. Roll back to v0.18 or its static snapshot if necessary. No model changes.

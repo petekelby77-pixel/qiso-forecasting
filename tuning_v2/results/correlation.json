@@ -1,0 +1,48 @@
+{
+ "nfl": {
+  "n_games": 4370,
+  "corr_margin_resid_vs_total_resid": 0.028,
+  "corr_abs_margin_resid_vs_total_resid": 0.065,
+  "P_over": 0.496,
+  "P_favcover": 0.489,
+  "P_favcover_and_over": 0.241,
+  "product_favcover_x_over": 0.242,
+  "P_favcover_and_under": 0.248,
+  "product_favcover_x_under": 0.246,
+  "daily_total_resid": {
+   "days_with_6plus_games": 288,
+   "var_of_daily_mean": 12.485,
+   "expected_if_independent": 13.837,
+   "ratio": 0.9
+  },
+  "daily_home_cover_share": {
+   "days": 288,
+   "var": 0.0184,
+   "expected_if_independent": 0.0203,
+   "ratio": 0.91
+  }
+ },
+ "cfb": {
+  "n_games": 3053,
+  "corr_margin_resid_vs_total_resid": 0.071,
+  "corr_abs_margin_resid_vs_total_resid": 0.081,
+  "P_over": 0.503,
+  "P_favcover": 0.492,
+  "P_favcover_and_over": 0.264,
+  "product_favcover_x_over": 0.247,
+  "P_favcover_and_under": 0.228,
+  "product_favcover_x_under": 0.244,
+  "daily_total_resid": {
+   "days_with_6plus_games": 66,
+   "var_of_daily_mean": 15.01,
+   "expected_if_independent": 10.509,
+   "ratio": 1.43
+  },
+  "daily_home_cover_share": {
+   "days": 66,
+   "var": 0.0135,
+   "expected_if_independent": 0.0107,
+   "ratio": 1.26
+  }
+ }
+}

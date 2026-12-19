@@ -1,0 +1,482 @@
+"""Read-only deployment surface + voice/alert/archive/drift/parlay/share-card APIs."""
+import html
+import json
+import os
+import sqlite3
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import parse_qs, urlparse
+
+from challenger.freeze import digest
+from challenger.ledger_cli import verify
+from challenger.prospective_ledger import Ledger
+
+try:
+    from drift_detector import DEFAULT_DRIFT_PATH, run_from_ledger
+    from injury_sync import DEFAULT_MERGED_PATH
+    from line_move_alerts import DEFAULT_ALERTS_PATH, active_alerts, dismiss_alert
+    from parlay_builder import build_parlay
+    from prediction_loop import PredictionLoop
+    from qiso_watchdog import DEFAULT_EVENTS, read_watchdog_stats
+    from season_archive import DEFAULT_ARCHIVE_DIR, list_archives
+    from share_card import DEFAULT_CARDS_DIR, generate_share_card
+    from voice_commands import build_first_screen_data, route_voice_command, _load_latest_picks
+    from weather_adjust import compute_weather_adjustment
+except ImportError:
+    DEFAULT_DRIFT_PATH = Path('logs/drift_alerts.json')
+    DEFAULT_MERGED_PATH = Path('data/live/injuries_merged.json')
+    DEFAULT_ALERTS_PATH = Path('logs/line_move_alerts.json')
+    DEFAULT_EVENTS = Path('logs/watchdog_events.jsonl')
+    DEFAULT_ARCHIVE_DIR = Path('data/season_archives')
+    DEFAULT_CARDS_DIR = Path('outputs/share_cards')
+    run_from_ledger = lambda **kw: {'alert_count': 0, 'spoken_summary': 'Stable.'}
+    active_alerts = lambda *a, **kw: []
+    dismiss_alert = lambda *a, **kw: None
+    build_parlay = lambda legs, stake=100.0: {'n_legs': len(legs), 'stake': stake}
+    PredictionLoop = None
+    read_watchdog_stats = lambda *a, **kw: {'total_restarts': 0}
+    list_archives = lambda *a, **kw: []
+    generate_share_card = lambda **kw: {}
+    build_first_screen_data = lambda **kw: {'lines': ['QISO', '', '', 'All clear.'], 'spoken_text': 'QISO all clear.'}
+    route_voice_command = lambda q, **kw: {'intent': 'unavailable', 'spoken_text': 'Voice router unavailable.'}
+    _load_latest_picks = lambda *a, **kw: []
+    compute_weather_adjustment = lambda *a, **kw: {'points_changed': 0.0}
+
+ROOT = Path(__file__).resolve().parent
+MANIFEST = ROOT / 'challenger/results/prospective_freeze.json'
+DAILY = Path(os.environ.get('QISO_DAILY_DIR', str(ROOT / 'reports/daily')))
+LIVE = Path(os.environ.get('QISO_LIVE_DIR', str(ROOT / 'data/live')))
+_LOOP_SESSIONS = {}
+
+
+def ledger_status(path, manifest):
+    if not path:
+        return {'state': 'not_configured', 'sports': {}}
+    try:
+        db = sqlite3.connect(Path(path).resolve().as_uri() + '?mode=ro', uri=True, timeout=2)
+        try:
+            ledger = Ledger.__new__(Ledger)
+            ledger.db = db
+            ledger.version = digest(manifest)
+            return {'state': 'available', 'sports': ledger.report(), 'timestamp_provenance': 'locally asserted'}
+        finally:
+            db.close()
+    except (sqlite3.Error, ValueError, TypeError, KeyError):
+        return {'state': 'unavailable', 'sports': {}}
+
+
+def market_status(path):
+    """Read-only aggregate; never create a database or expose contract details."""
+    if not path:
+        return {'state': 'not_configured'}
+    try:
+        db = sqlite3.connect(Path(path).resolve().as_uri() + '?mode=ro', uri=True, timeout=2)
+        try:
+            db.execute('BEGIN')
+            rows = db.execute(
+                "SELECT COALESCE(result,'pending'),COUNT(*) FROM "
+                "(SELECT DISTINCT provider,contract FROM observations) "
+                "LEFT JOIN outcomes USING(provider,contract) GROUP BY 1"
+            ).fetchall()
+            count, latest = db.execute('SELECT COUNT(*),MAX(observed) FROM observations').fetchone()
+            return {
+                'state': 'available',
+                'contracts': {**dict.fromkeys(('pending', 'won', 'lost', 'void'), 0), **dict(rows)},
+                'observations': count,
+                'latest_observed': latest,
+                'timestamp_provenance': 'locally asserted',
+                'verified_advantage': False,
+            }
+        finally:
+            db.close()
+    except (sqlite3.Error, ValueError, TypeError):
+        return {'state': 'unavailable'}
+
+
+def status():
+    m = verify(ROOT, MANIFEST)
+    return {
+        'status': 'research_only',
+        'live_feed': 'not_connected',
+        'sports': {
+            k: {
+                'historical_rows': v['archive_rows'],
+                'last_archive_date': v['last_archive_date'],
+                'candidate': v['candidate'],
+            }
+            for k, v in m['sports'].items()
+        },
+        'market_status': market_status(os.environ.get('QMI_LEDGER_PATH')),
+        'prospective_status': ledger_status(os.environ.get('QISO_LEDGER_PATH'), MANIFEST),
+    }
+
+
+def _shared_nav(active: str = 'home') -> str:
+    items = [
+        ('home', '/', 'Home'),
+        ('daily', '/daily', "Today's Picks"),
+        ('report', '/daily/report', 'Full Model Report'),
+    ]
+    links = []
+    for key, href, label in items:
+        cls = 'nav-link active' if key == active else 'nav-link'
+        links.append(f'<a class="{cls}" href="{href}">{label}</a>')
+    return (
+        '<nav class="topbar">'
+        '<div class="brand"><strong>R · Rock City Read</strong> <span>QISO</span></div>'
+        '<div class="nav-links">' + ''.join(links) + '</div>'
+        '</nav>'
+    )
+
+
+def page(s):
+    fs = build_first_screen_data(check_server=False)
+    lines = fs['lines']
+    wd = read_watchdog_stats(DEFAULT_EVENTS)
+    act_alerts = active_alerts(DEFAULT_ALERTS_PATH)
+    drift_info = {'alert_count': 0, 'spoken_summary': 'All tracked sports are stable.'}
+    if DEFAULT_DRIFT_PATH.exists():
+        try:
+            drift_info = json.loads(DEFAULT_DRIFT_PATH.read_text(encoding='utf-8'))
+        except Exception:
+            pass
+
+    ps = s.get('prospective_status', {}).get('sports', {})
+    total_settled = sum(int(v.get('settled', 0)) for v in ps.values()) if isinstance(ps, dict) else 0
+    sport_cards = []
+    for sp, info in s.get('sports', {}).items():
+        settled_n = int(ps.get(sp, {}).get('settled', 0)) if isinstance(ps, dict) else 0
+        sport_cards.append(
+            f'<div class="card"><h3>{html.escape(sp)}</h3>'
+            f'<p class="big">{settled_n} settled games</p>'
+            f'<p class="muted">History: {int(info["historical_rows"]):,} games through {html.escape(str(info["last_archive_date"]))}</p>'
+            f'</div>'
+        )
+
+    alert_banner = ''
+    if act_alerts:
+        first_a = act_alerts[0]
+        alert_banner = (
+            '<div id="alert-banner" class="alert-banner">'
+            f'<div><strong>Line Move Alert ({len(act_alerts)}):</strong> {html.escape(first_a["spoken_summary"])}</div>'
+            f'<button class="btn-small" onclick="dismissAlerts()">Dismiss</button>'
+            '</div>'
+        )
+
+    drift_badge_cls = 'pill warn' if drift_info.get('alert_count', 0) > 0 else 'pill ok'
+    drift_badge_txt = (
+        f"Drift Alert: {drift_info['alert_count']} sport(s)"
+        if drift_info.get('alert_count', 0) > 0
+        else "Model Drift: Stable"
+    )
+
+    summary_json = html.escape(json.dumps(s['prospective_status'], indent=2))
+    market_json = html.escape(json.dumps(s.get('market_status', {}), indent=2))
+    spoken_js = json.dumps(fs['spoken_text'])
+
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rock City Read | QISO</title>
+<style>
+:root{{--bg:#0b1220;--panel:#111c30;--border:#263854;--text:#f8fafc;--muted:#cbd5e1;--gold:#e2c37e;--green:#10b981;--amber:#f59e0b;--red:#ef4444;}}
+*{{box-sizing:border-box}}
+body{{background:var(--bg);color:var(--text);font:18px/1.55 system-ui,-apple-system,sans-serif;margin:0;padding:0}}
+.topbar{{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;background:#080e1a;border-bottom:1px solid var(--border);flex-wrap:wrap;gap:12px}}
+.brand strong{{color:var(--gold);font-size:1.15rem}} .brand span{{color:var(--muted);font-size:.9rem;margin-left:6px}}
+.nav-links{{display:flex;gap:10px;flex-wrap:wrap}}
+.nav-link{{color:var(--muted);text-decoration:none;padding:8px 14px;border-radius:10px;font-weight:600}}
+.nav-link.active,.nav-link:hover{{background:var(--panel);color:var(--text)}}
+main{{max-width:980px;margin:28px auto;padding:0 20px 60px}}
+.first-screen{{background:var(--panel);border:2px solid var(--border);border-radius:20px;padding:28px;margin-bottom:24px}}
+.four-lines{{list-style:none;padding:0;margin:0 0 22px 0;display:grid;gap:14px}}
+.four-lines li{{background:#0c1626;border-left:4px solid var(--gold);padding:14px 18px;border-radius:10px;font-size:1.15rem}}
+.btn-row{{display:flex;gap:12px;flex-wrap:wrap;align-items:center}}
+button,.btn{{background:var(--gold);color:#0b1220;border:none;padding:12px 20px;border-radius:12px;font-size:1rem;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}}
+.btn-sec{{background:#1e293b;color:var(--text);border:1px solid var(--border)}}
+.btn-small{{background:#1e293b;color:var(--text);border:1px solid var(--border);padding:6px 12px;border-radius:8px;font-size:.9rem;cursor:pointer}}
+.hidden-dash{{display:none;margin-top:24px}}
+.hidden-dash.open{{display:block}}
+.alert-banner{{background:#451a03;border:1px solid var(--amber);color:#fef3c7;padding:14px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}}
+.voice-bar{{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:16px;margin:18px 0;display:flex;gap:10px;flex-wrap:wrap;align-items:center}}
+.voice-bar input{{flex:1;min-width:220px;background:#0c1626;color:var(--text);border:1px solid var(--border);border-radius:10px;padding:12px 14px;font-size:1rem}}
+.voice-reply{{margin-top:10px;color:#a7f3d0;font-weight:500}}
+.banner{{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:22px;margin-bottom:20px}}
+.cards{{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:16px 0}}
+.card{{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px}}
+.card h3{{margin:0 0 6px 0;color:var(--gold)}}
+.big{{font-size:1.25rem;font-weight:700;margin:4px 0}}
+.muted{{color:var(--muted);font-size:.92rem;margin:4px 0}}
+.pill{{display:inline-block;padding:6px 12px;border-radius:999px;font-size:.88rem;font-weight:700;margin-right:8px}}
+.pill.ok{{background:#064e3b;color:#a7f3d0}} .pill.warn{{background:#78350f;color:#fde68a}}
+details{{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:14px 18px;margin-top:24px}}
+summary{{cursor:pointer;font-weight:700;color:var(--gold)}}
+pre{{overflow:auto;background:#080e1a;padding:12px;border-radius:10px;font-size:.85rem}}
+</style></head><body>
+{_shared_nav('home')}
+<main>
+{alert_banner}
+<section class="first-screen" id="first-screen" aria-label="Four-Line First Screen">
+  <ol class="four-lines">
+    <li id="line-1">{html.escape(lines[0])}</li>
+    <li id="line-2">{html.escape(lines[1])}</li>
+    <li id="line-3">{html.escape(lines[2])}</li>
+    <li id="line-4">{html.escape(lines[3])}</li>
+  </ol>
+  <div class="btn-row">
+    <button onclick="readFirstScreen()">Read Aloud</button>
+    <button class="btn-sec" id="toggle-dash-btn" onclick="openFullDashboard()">Open Full Dashboard</button>
+    <a class="btn btn-sec" href="/daily">See Today's Top Picks &rarr;</a>
+  </div>
+</section>
+
+<div id="full-dashboard" class="hidden-dash">
+  <section class="voice-bar" aria-label="Voice Command Bar">
+    <button onclick="startVoiceListen()">Tap to Speak</button>
+    <input id="voice-input" type="text" placeholder="Ask QISO: e.g. show me today's NFL picks, server status, any line alerts..." />
+    <button class="btn-sec" onclick="sendVoiceCommand()">Ask</button>
+    <div id="voice-reply" class="voice-reply"></div>
+  </section>
+
+  <section class="banner">
+    <h2 style="margin-top:0;color:var(--gold)">Quick Summary</h2>
+    <p>QISO is running in paper-research mode with <strong>{total_settled:,} settled games</strong> tracked across six leagues. Watchdog restarts logged: <strong>{wd['total_restarts']}</strong>.</p>
+    <div>
+      <span class="pill ok">Server Healthy</span>
+      <span class="{drift_badge_cls}">{html.escape(drift_badge_txt)}</span>
+    </div>
+  </section>
+
+  <h2 style="color:var(--gold)">Leagues Tracked</h2>
+  <div class="cards">{''.join(sport_cards)}</div>
+
+  <details>
+    <summary>Show technical data (Prospective paper ledger &amp; QMI market ledger)</summary>
+    <h3>Prospective paper ledger</h3>
+    <pre>{summary_json}</pre>
+    <h3>QMI market ledger</h3>
+    <pre>{market_json}</pre>
+  </details>
+  <p class="muted" style="margin-top:18px">Paper research only. No betting functionality.</p>
+</div>
+</main>
+<script>
+const FIRST_SCREEN_SPOKEN = {spoken_js};
+function speak(txt) {{
+  if ('speechSynthesis' in window) {{
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(new SpeechSynthesisUtterance(txt));
+  }}
+}}
+function readFirstScreen() {{ speak(FIRST_SCREEN_SPOKEN); }}
+function openFullDashboard() {{
+  const el = document.getElementById('full-dashboard');
+  el.classList.add('open');
+  document.getElementById('toggle-dash-btn').style.display = 'none';
+}}
+async function sendVoiceCommand(cmd) {{
+  const q = cmd || document.getElementById('voice-input').value;
+  if (!q) return;
+  const r = await fetch('/api/voice?q=' + encodeURIComponent(q));
+  const d = await r.json();
+  document.getElementById('voice-reply').textContent = d.spoken_text || '';
+  speak(d.spoken_text || '');
+}}
+function startVoiceListen() {{
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) {{ alert('Voice recognition is not supported in this browser; type your question in the box.'); return; }}
+  const rec = new SR(); rec.lang = 'en-US';
+  rec.onresult = (e) => {{ const t = e.results[0][0].transcript; document.getElementById('voice-input').value = t; sendVoiceCommand(t); }};
+  rec.start();
+}}
+async function dismissAlerts() {{
+  await fetch('/api/alerts/dismiss', {{method:'POST', headers:{{'Content-Type':'application/json'}}, body:JSON.stringify({{id:'all'}})}});
+  const b = document.getElementById('alert-banner'); if (b) b.remove();
+}}
+</script></body></html>'''
+
+
+def latest_daily():
+    """Newest generated daily research report (HTML), or None when none exists."""
+    try:
+        pages = sorted(p for p in DAILY.glob('*.html') if p.is_file() and p.name != 'live_board.html')
+    except OSError:
+        return None
+    return pages[-1] if pages else None
+
+
+def live_json():
+    out = {}
+    for name in ('feeds_status', 'live_status'):
+        try:
+            out[name] = json.loads((LIVE / f'{name}.json').read_text())
+        except (OSError, ValueError):
+            out[name] = None
+    return out
+
+
+class Handler(BaseHTTPRequestHandler):
+    def _send(self, body, ctype, code=200):
+        self.send_response(code)
+        self.send_header('Content-Type', ctype)
+        self.send_header('Content-Length', str(len(body)))
+        self.send_header('Cache-Control', 'no-store')
+        self.end_headers()
+        self.wfile.write(body)
+
+    def _read_json_body(self):
+        n = int(self.headers.get('Content-Length', '0') or 0)
+        if n <= 0:
+            return {}
+        try:
+            return json.loads(self.rfile.read(n).decode('utf-8'))
+        except Exception:
+            return {}
+
+    def do_GET(self):
+        parsed = urlparse(self.path)
+        path = parsed.path
+        qs = parse_qs(parsed.query)
+
+        if path in ('/daily', '/daily/report'):
+            board = DAILY / 'live_board.html'
+            target = board if path == '/daily' and board.is_file() else latest_daily()
+            if target is None:
+                self.send_error(404, 'No daily report generated yet')
+                return
+            self._send(target.read_bytes(), 'text/html; charset=utf-8')
+            return
+
+        if path == '/api/live':
+            self._send(json.dumps(live_json()).encode(), 'application/json')
+            return
+
+        if path == '/api/first-screen':
+            self._send(json.dumps(build_first_screen_data()).encode(), 'application/json')
+            return
+
+        if path == '/api/voice':
+            q = (qs.get('q') or [''])[0]
+            res = route_voice_command(q)
+            self._send(json.dumps(res).encode(), 'application/json')
+            return
+
+        if path == '/api/alerts':
+            self._send(json.dumps({'alerts': active_alerts(DEFAULT_ALERTS_PATH)}).encode(), 'application/json')
+            return
+
+        if path == '/api/archives':
+            self._send(json.dumps({'archives': list_archives(DEFAULT_ARCHIVE_DIR)}).encode(), 'application/json')
+            return
+
+        if path == '/api/drift':
+            if DEFAULT_DRIFT_PATH.exists():
+                data = json.loads(DEFAULT_DRIFT_PATH.read_text(encoding='utf-8'))
+            else:
+                data = run_from_ledger(output_path=None)
+            self._send(json.dumps(data).encode(), 'application/json')
+            return
+
+        if path == '/api/injuries':
+            if DEFAULT_MERGED_PATH.exists():
+                data = json.loads(DEFAULT_MERGED_PATH.read_text(encoding='utf-8'))
+            else:
+                data = {'total_records': 0, 'records': []}
+            self._send(json.dumps(data).encode(), 'application/json')
+            return
+
+        if path == '/api/weather':
+            team = (qs.get('team') or ['CIN'])[0]
+            raw_tot = float((qs.get('total') or ['45.0'])[0])
+            rec = compute_weather_adjustment(team, raw_tot, conditions=None)
+            self._send(json.dumps(rec).encode(), 'application/json')
+            return
+
+        if path == '/api/share-card':
+            game = (qs.get('game') or ['Packers @ Dolphins'])[0]
+            league = (qs.get('league') or ['NFL'])[0]
+            call = (qs.get('call') or ['Packers ML'])[0]
+            tier = (qs.get('tier') or ['Tier A'])[0]
+            meta = generate_share_card(game=game, league=league, call=call, confidence=tier, output_dir=DEFAULT_CARDS_DIR)
+            if (qs.get('format') or ['json'])[0] == 'png':
+                self._send(Path(meta['path']).read_bytes(), 'image/png')
+            else:
+                self._send(json.dumps(meta).encode(), 'application/json')
+            return
+
+        if path not in ('/', '/healthz', '/api/status'):
+            self.send_error(404)
+            return
+
+        try:
+            s = status()
+        except Exception:
+            self.send_error(503, 'Archive verification failed')
+            return
+
+        body = (page(s) if path == '/' else json.dumps({'ok': True} if path == '/healthz' else s)).encode()
+        self._send(body, 'text/html; charset=utf-8' if path == '/' else 'application/json')
+
+    def do_POST(self):
+        path = urlparse(self.path).path
+        payload = self._read_json_body()
+
+        if path == '/api/voice':
+            res = route_voice_command(str(payload.get('command') or payload.get('q') or ''))
+            self._send(json.dumps(res).encode(), 'application/json')
+            return
+
+        if path == '/api/alerts/dismiss':
+            aid = str(payload.get('id') or 'all')
+            res = dismiss_alert(aid, path=DEFAULT_ALERTS_PATH)
+            self._send(json.dumps({'dismissed': bool(res), 'id': aid}).encode(), 'application/json')
+            return
+
+        if path == '/api/parlay':
+            legs = payload.get('legs') or []
+            stake = float(payload.get('stake', 100.0))
+            res = build_parlay(legs, stake=stake)
+            self._send(json.dumps(res).encode(), 'application/json')
+            return
+
+        if path == '/api/share-card':
+            meta = generate_share_card(
+                game=str(payload.get('game', 'Matchup')),
+                league=str(payload.get('league', 'NFL')),
+                call=str(payload.get('call', 'Pick')),
+                confidence=str(payload.get('confidence', 'Tier A')),
+                output_dir=DEFAULT_CARDS_DIR,
+            )
+            self._send(json.dumps(meta).encode(), 'application/json')
+            return
+
+        if path == '/api/loop':
+            sid = str(payload.get('session_id') or 'default')
+            if sid not in _LOOP_SESSIONS and PredictionLoop is not None:
+                slate = payload.get('slate')
+                if slate is None:
+                    slate = [
+                        {
+                            'event_id': str(r.get('event_id', '')),
+                            'league': str(r.get('sport', '')).upper(),
+                            'away': str(r.get('away', '')),
+                            'home': str(r.get('home', '')),
+                            'game': f"{r.get('away', '')} @ {r.get('home', '')}",
+                            'pick': str(r.get('pick', '')),
+                            'confidence': 'Tier A' if float(r.get('pick_prob') or 0) >= 0.72 else 'Tier B',
+                            'model_prob': r.get('pick_prob'),
+                            'market_prob': r.get('market_novig_pick'),
+                            'odds': r.get('market_ml_home') if r.get('pick') == r.get('home') else r.get('market_ml_away'),
+                            'reason': 'model edge on recent form and ratings',
+                        }
+                        for r in _load_latest_picks()
+                    ]
+                _LOOP_SESSIONS[sid] = PredictionLoop(slate)
+            res = _LOOP_SESSIONS[sid].handle_utterance(str(payload.get('utterance') or payload.get('command') or ''))
+            self._send(json.dumps(res).encode(), 'application/json')
+            return
+
+        self.send_error(404)
+
+
+if __name__ == '__main__':
+    ThreadingHTTPServer(('0.0.0.0', int(os.environ.get('PORT', '8000'))), Handler).serve_forever()

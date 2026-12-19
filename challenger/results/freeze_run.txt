@@ -1,0 +1,60 @@
+{
+  "status": "research_only",
+  "minimum_new_forecasts": 1000,
+  "prospective_not_before": "2026-11-28T00:00:00Z",
+  "sports": {
+    "NFL": {
+      "archive_rows": 1856,
+      "last_archive_date": "2026-11-22",
+      "sha256": "4a43a0ee77956866406242fadf6ee54132b9af6bc7a970a480eaf7dea9b699c7",
+      "source": "NFL_bayesian.csv",
+      "candidate": "p_bayes"
+    },
+    "CFB": {
+      "archive_rows": 2062,
+      "last_archive_date": "2026-11-22",
+      "sha256": "30d90614dbeef6ed3a7afedf0ee5e179c2b49d1df5640658f94377caefbd17ac",
+      "source": "CFB_bayesian.csv",
+      "candidate": "p_bayes"
+    },
+    "NBA": {
+      "archive_rows": 9058,
+      "last_archive_date": "2025-12-08",
+      "sha256": "69a8345eaacf02bd176e069e63f6135689c110f4ede80ca75d18c3787c31905c",
+      "source": "NBA_bayesian.csv",
+      "candidate": "equal p/p_bayes"
+    },
+    "NCAAB": {
+      "archive_rows": 26750,
+      "last_archive_date": "2019-03-13",
+      "sha256": "cc1c48e574bd86f3572aa284102d18718aa08a4a737e61fcc342aeceb1726d17",
+      "source": "NCAAB_bayesian.csv",
+      "candidate": "equal p/p_bayes"
+    },
+    "NHL": {
+      "archive_rows": 1109,
+      "last_archive_date": "2025-04-17",
+      "sha256": "2ce0e0b63ab3a057f04eac4839b4edcb50bbe18baf166ae63170c277a854a46e",
+      "source": "NHL_distribution.csv",
+      "candidate": "overtime corrected normal"
+    },
+    "soccer": {
+      "archive_rows": 939,
+      "last_archive_date": "2026-05-24",
+      "sha256": "138f9af8e74f5ecb9f9fb0ee37a6fea3dfbd9f19fa083bc84e4f4ca77c1132ad",
+      "source": "soccer_distribution.csv",
+      "candidate": "Skellam"
+    }
+  },
+  "code_sha256": {
+    "bayesian.py": "bdac6d644c7870a88b3a50101d10a421eba8c6328750a003901e256f2ea76665",
+    "distributions.py": "ca3d8b69d2a03862f4758c67b6945b050e5bf951174d9fe17972bcb7c3d39e1c",
+    "freeze.py": "dad0d8764563d116980a99a05391fd274cfa838491947888b86cdcca5439365c",
+    "multisport.py": "26a0d1c2d4aba2bf051f85b47c963a27ae9ea1405d61624de90a0a493f6b5240",
+    "prequential.py": "63ea3927cad8062184e8daaf433e2479b6a8e5cac0ed9070aa66d7db73c27ccf",
+    "residual_team.py": "0e7c8c73d0196759a74ea94d3cdd0e7764246bfbfb37c8680a2a3cf5781244f3",
+    "run.py": "c7cc869fa0758984e071da57ce29f437f14a249684cdf26f69835e0777ec974a",
+    "shrunk_residual.py": "ba6360fc5a79b221bb2130a77871b7a82f1be48d9c5e52547c81e73bab672e78",
+    "window_audit.py": "f7f25657fb2ee6abc9af803004e2c202ec2c966d62073f1b7f866b03cda2e87e"
+  }
+}

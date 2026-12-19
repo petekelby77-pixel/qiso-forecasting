@@ -1,0 +1,15 @@
+{
+  "rows": 288,
+  "sports": [
+    "nfl"
+  ],
+  "seasons": {
+    "nfl": [
+      2022,
+      2023,
+      2024
+    ]
+  },
+  "multi_season_evaluation": true,
+  "caveat": "Season metrics are prequential, with models trained on earlier games; first season is excluded. No live odds or verified profitability."
+}

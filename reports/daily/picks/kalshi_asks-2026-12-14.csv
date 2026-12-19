@@ -1,0 +1,41 @@
+sport,event_id,selection,team,ticker,yes_ask,yes_bid,observed_utc,note
+cfb,401874404,home_win,North Texas Mean Green,KXNCAAFGAME-26DEC15UNTBUFF-UNT,0.7900,0.7800,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+cfb,401874404,away_win,Buffalo Bulls,KXNCAAFGAME-26DEC15UNTBUFF-BUFF,0.2200,0.2000,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910113,home_win,Utah Jazz,KXNBAGAME-26DEC14MINUTA-UTA,0.3700,0.3600,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910113,away_win,Minnesota Timberwolves,KXNBAGAME-26DEC14MINUTA-MIN,0.6400,0.6300,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910104,home_win,Charlotte Hornets,KXNBAGAME-26DEC14TORCHA-CHA,0.5100,0.5000,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910104,away_win,Toronto Raptors,KXNBAGAME-26DEC14TORCHA-TOR,0.5000,0.4900,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910105,home_win,Detroit Pistons,KXNBAGAME-26DEC14BKNDET-DET,0.7600,0.7400,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910105,away_win,Brooklyn Nets,KXNBAGAME-26DEC14BKNDET-BKN,0.2600,0.2500,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910106,home_win,Orlando Magic,KXNBAGAME-26DEC14PHIORL-ORL,0.4700,0.4600,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910106,away_win,Philadelphia 76ers,KXNBAGAME-26DEC14PHIORL-PHI,0.5400,0.5300,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910107,home_win,Boston Celtics,KXNBAGAME-26DEC14WASBOS-BOS,0.7200,0.7100,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910107,away_win,Washington Wizards,KXNBAGAME-26DEC14WASBOS-WAS,0.2900,0.2800,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910108,home_win,Chicago Bulls,KXNBAGAME-26DEC14MIACHI-CHI,0.2700,0.2600,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910108,away_win,Miami Heat,KXNBAGAME-26DEC14MIACHI-MIA,0.7500,0.7400,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910109,home_win,Dallas Mavericks,KXNBAGAME-26DEC14MILDAL-DAL,0.7400,0.7300,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910109,away_win,Milwaukee Bucks,KXNBAGAME-26DEC14MILDAL-MIL,0.2800,0.2700,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910110,home_win,Memphis Grizzlies,KXNBAGAME-26DEC14GSWMEM-MEM,0.5000,0.4900,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910110,away_win,Golden State Warriors,KXNBAGAME-26DEC14GSWMEM-GSW,0.5100,0.5000,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910111,home_win,Houston Rockets,KXNBAGAME-26DEC14NYKHOU-HOU,0.6100,0.6000,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910111,away_win,New York Knicks,KXNBAGAME-26DEC14NYKHOU-NYK,0.4000,0.3900,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910112,home_win,Phoenix Suns,KXNBAGAME-26DEC14ATLPHX-PHX,0.5300,0.5200,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910112,away_win,Atlanta Hawks,KXNBAGAME-26DEC14ATLPHX-ATL,0.4900,0.4700,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910114,home_win,Los Angeles Lakers,KXNBAGAME-26DEC14NOPLAL-LAL,0.7200,0.7100,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910114,away_win,New Orleans Pelicans,KXNBAGAME-26DEC14NOPLAL-NOP,0.3000,0.2900,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910115,home_win,Cleveland Cavaliers,KXNBAGAME-26DEC15SASCLE-CLE,0.3600,0.3400,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910115,away_win,San Antonio Spurs,KXNBAGAME-26DEC15SASCLE-SAS,0.6600,0.6500,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910116,home_win,Portland Trail Blazers,KXNBAGAME-26DEC15DENPOR-POR,0.5200,0.5100,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401910116,away_win,Denver Nuggets,KXNBAGAME-26DEC15DENPOR-DEN,0.5000,0.4800,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nfl,401873123,home_win,Jacksonville Jaguars,KXNFLGAME-26DEC14PITJAC-JAC,0.7100,0.7000,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nfl,401873123,away_win,Pittsburgh Steelers,KXNFLGAME-26DEC14PITJAC-PIT,0.3000,0.2900,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892930,home_win,San Jose Sharks,KXNHLGAME-26DEC14VANSJ-SJ,0.6600,0.6500,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892930,away_win,Vancouver Canucks,KXNHLGAME-26DEC14VANSJ-VAN,0.3400,0.3300,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892929,home_win,Colorado Avalanche,KXNHLGAME-26DEC14UTACOL-COL,0.5900,0.5800,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892929,away_win,Utah Mammoth,KXNHLGAME-26DEC14UTACOL-UTA,0.4200,0.4100,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892928,home_win,Montreal Canadiens,KXNHLGAME-26DEC14EDMMTL-MTL,0.5200,0.5100,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892928,away_win,Edmonton Oilers,KXNHLGAME-26DEC14EDMMTL-EDM,0.4900,0.4800,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892926,home_win,Ottawa Senators,KXNHLGAME-26DEC14BUFOTT-OTT,0.6000,0.5900,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892926,away_win,Buffalo Sabres,KXNHLGAME-26DEC14BUFOTT-BUF,0.4100,0.4000,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892927,home_win,Philadelphia Flyers,KXNHLGAME-26DEC14FLAPHI-PHI,0.4700,0.4600,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892927,away_win,Florida Panthers,KXNHLGAME-26DEC14FLAPHI-FLA,0.5400,0.5300,2026-12-14T17:38:30.723667+00:00,Kalshi public YES ask; fees excluded; informational only

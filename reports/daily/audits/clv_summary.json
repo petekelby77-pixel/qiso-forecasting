@@ -1,0 +1,18 @@
+{
+  "generated_at_utc": "2026-12-19T16:58:23.401392+00:00",
+  "total_recorded": 0,
+  "total_closed": 0,
+  "overall": {
+    "n_closed": 0,
+    "n_prob": 0,
+    "mean_clv_prob_pts": null,
+    "median_clv_prob_pts": null,
+    "pct_beat_close_prob": null,
+    "n_spread": 0,
+    "mean_clv_spread_pts": null,
+    "n_total": 0,
+    "mean_clv_total_pts": null
+  },
+  "by_sport": {},
+  "by_market": {}
+}

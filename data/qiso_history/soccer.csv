@@ -1,0 +1,1141 @@
+event_id,date,sport,home_team,away_team,home_score,away_score,neutral_site,source
+2023-08-11-Burnley-Man City,2023-08-11,soccer,Burnley,Man City,0,3,0,football-datasets
+2023-08-12-Arsenal-Nott'm Forest,2023-08-12,soccer,Arsenal,Nott'm Forest,2,1,0,football-datasets
+2023-08-12-Bournemouth-West Ham,2023-08-12,soccer,Bournemouth,West Ham,1,1,0,football-datasets
+2023-08-12-Brighton-Luton,2023-08-12,soccer,Brighton,Luton,4,1,0,football-datasets
+2023-08-12-Everton-Fulham,2023-08-12,soccer,Everton,Fulham,0,1,0,football-datasets
+2023-08-12-Sheffield United-Crystal Palace,2023-08-12,soccer,Sheffield United,Crystal Palace,0,1,0,football-datasets
+2023-08-12-Newcastle-Aston Villa,2023-08-12,soccer,Newcastle,Aston Villa,5,1,0,football-datasets
+2023-08-13-Chelsea-Liverpool,2023-08-13,soccer,Chelsea,Liverpool,1,1,0,football-datasets
+2023-08-13-Brentford-Tottenham,2023-08-13,soccer,Brentford,Tottenham,2,2,0,football-datasets
+2023-08-14-Man United-Wolves,2023-08-14,soccer,Man United,Wolves,1,0,0,football-datasets
+2023-08-18-Nott'm Forest-Sheffield United,2023-08-18,soccer,Nott'm Forest,Sheffield United,2,1,0,football-datasets
+2023-08-19-Fulham-Brentford,2023-08-19,soccer,Fulham,Brentford,0,3,0,football-datasets
+2023-08-19-Liverpool-Bournemouth,2023-08-19,soccer,Liverpool,Bournemouth,3,1,0,football-datasets
+2023-08-19-Wolves-Brighton,2023-08-19,soccer,Wolves,Brighton,1,4,0,football-datasets
+2023-08-19-Tottenham-Man United,2023-08-19,soccer,Tottenham,Man United,2,0,0,football-datasets
+2023-08-19-Man City-Newcastle,2023-08-19,soccer,Man City,Newcastle,1,0,0,football-datasets
+2023-08-20-Aston Villa-Everton,2023-08-20,soccer,Aston Villa,Everton,4,0,0,football-datasets
+2023-08-20-West Ham-Chelsea,2023-08-20,soccer,West Ham,Chelsea,3,1,0,football-datasets
+2023-08-21-Crystal Palace-Arsenal,2023-08-21,soccer,Crystal Palace,Arsenal,0,1,0,football-datasets
+2023-08-25-Chelsea-Luton,2023-08-25,soccer,Chelsea,Luton,3,0,0,football-datasets
+2023-08-26-Bournemouth-Tottenham,2023-08-26,soccer,Bournemouth,Tottenham,0,2,0,football-datasets
+2023-08-26-Arsenal-Fulham,2023-08-26,soccer,Arsenal,Fulham,2,2,0,football-datasets
+2023-08-26-Brentford-Crystal Palace,2023-08-26,soccer,Brentford,Crystal Palace,1,1,0,football-datasets
+2023-08-26-Everton-Wolves,2023-08-26,soccer,Everton,Wolves,0,1,0,football-datasets
+2023-08-26-Man United-Nott'm Forest,2023-08-26,soccer,Man United,Nott'm Forest,3,2,0,football-datasets
+2023-08-26-Brighton-West Ham,2023-08-26,soccer,Brighton,West Ham,1,3,0,football-datasets
+2023-08-27-Newcastle-Liverpool,2023-08-27,soccer,Newcastle,Liverpool,1,2,0,football-datasets
+2023-08-27-Sheffield United-Man City,2023-08-27,soccer,Sheffield United,Man City,1,2,0,football-datasets
+2023-08-27-Burnley-Aston Villa,2023-08-27,soccer,Burnley,Aston Villa,1,3,0,football-datasets
+2023-09-01-Luton-West Ham,2023-09-01,soccer,Luton,West Ham,1,2,0,football-datasets
+2023-09-02-Sheffield United-Everton,2023-09-02,soccer,Sheffield United,Everton,2,2,0,football-datasets
+2023-09-02-Brentford-Bournemouth,2023-09-02,soccer,Brentford,Bournemouth,2,2,0,football-datasets
+2023-09-02-Burnley-Tottenham,2023-09-02,soccer,Burnley,Tottenham,2,5,0,football-datasets
+2023-09-02-Chelsea-Nott'm Forest,2023-09-02,soccer,Chelsea,Nott'm Forest,0,1,0,football-datasets
+2023-09-02-Man City-Fulham,2023-09-02,soccer,Man City,Fulham,5,1,0,football-datasets
+2023-09-02-Brighton-Newcastle,2023-09-02,soccer,Brighton,Newcastle,3,1,0,football-datasets
+2023-09-03-Arsenal-Man United,2023-09-03,soccer,Arsenal,Man United,3,1,0,football-datasets
+2023-09-03-Crystal Palace-Wolves,2023-09-03,soccer,Crystal Palace,Wolves,3,2,0,football-datasets
+2023-09-03-Liverpool-Aston Villa,2023-09-03,soccer,Liverpool,Aston Villa,3,0,0,football-datasets
+2023-09-16-Wolves-Liverpool,2023-09-16,soccer,Wolves,Liverpool,1,3,0,football-datasets
+2023-09-16-Aston Villa-Crystal Palace,2023-09-16,soccer,Aston Villa,Crystal Palace,3,1,0,football-datasets
+2023-09-16-Fulham-Luton,2023-09-16,soccer,Fulham,Luton,1,0,0,football-datasets
+2023-09-16-Man United-Brighton,2023-09-16,soccer,Man United,Brighton,1,3,0,football-datasets
+2023-09-16-Tottenham-Sheffield United,2023-09-16,soccer,Tottenham,Sheffield United,2,1,0,football-datasets
+2023-09-16-West Ham-Man City,2023-09-16,soccer,West Ham,Man City,1,3,0,football-datasets
+2023-09-16-Newcastle-Brentford,2023-09-16,soccer,Newcastle,Brentford,1,0,0,football-datasets
+2023-09-17-Everton-Arsenal,2023-09-17,soccer,Everton,Arsenal,0,1,0,football-datasets
+2023-09-17-Bournemouth-Chelsea,2023-09-17,soccer,Bournemouth,Chelsea,0,0,0,football-datasets
+2023-09-18-Nott'm Forest-Burnley,2023-09-18,soccer,Nott'm Forest,Burnley,1,1,0,football-datasets
+2023-09-23-Crystal Palace-Fulham,2023-09-23,soccer,Crystal Palace,Fulham,0,0,0,football-datasets
+2023-09-23-Luton-Wolves,2023-09-23,soccer,Luton,Wolves,1,1,0,football-datasets
+2023-09-23-Man City-Nott'm Forest,2023-09-23,soccer,Man City,Nott'm Forest,2,0,0,football-datasets
+2023-09-23-Brentford-Everton,2023-09-23,soccer,Brentford,Everton,1,3,0,football-datasets
+2023-09-23-Burnley-Man United,2023-09-23,soccer,Burnley,Man United,0,1,0,football-datasets
+2023-09-24-Sheffield United-Newcastle,2023-09-24,soccer,Sheffield United,Newcastle,0,8,0,football-datasets
+2023-09-24-Liverpool-West Ham,2023-09-24,soccer,Liverpool,West Ham,3,1,0,football-datasets
+2023-09-24-Brighton-Bournemouth,2023-09-24,soccer,Brighton,Bournemouth,3,1,0,football-datasets
+2023-09-24-Arsenal-Tottenham,2023-09-24,soccer,Arsenal,Tottenham,2,2,0,football-datasets
+2023-09-24-Chelsea-Aston Villa,2023-09-24,soccer,Chelsea,Aston Villa,0,1,0,football-datasets
+2023-09-30-Aston Villa-Brighton,2023-09-30,soccer,Aston Villa,Brighton,6,1,0,football-datasets
+2023-09-30-Bournemouth-Arsenal,2023-09-30,soccer,Bournemouth,Arsenal,0,4,0,football-datasets
+2023-09-30-Everton-Luton,2023-09-30,soccer,Everton,Luton,1,2,0,football-datasets
+2023-09-30-Man United-Crystal Palace,2023-09-30,soccer,Man United,Crystal Palace,0,1,0,football-datasets
+2023-09-30-Newcastle-Burnley,2023-09-30,soccer,Newcastle,Burnley,2,0,0,football-datasets
+2023-09-30-West Ham-Sheffield United,2023-09-30,soccer,West Ham,Sheffield United,2,0,0,football-datasets
+2023-09-30-Wolves-Man City,2023-09-30,soccer,Wolves,Man City,2,1,0,football-datasets
+2023-09-30-Tottenham-Liverpool,2023-09-30,soccer,Tottenham,Liverpool,2,1,0,football-datasets
+2023-10-01-Nott'm Forest-Brentford,2023-10-01,soccer,Nott'm Forest,Brentford,1,1,0,football-datasets
+2023-10-02-Fulham-Chelsea,2023-10-02,soccer,Fulham,Chelsea,0,2,0,football-datasets
+2023-10-03-Luton-Burnley,2023-10-03,soccer,Luton,Burnley,1,2,0,football-datasets
+2023-10-07-Man United-Brentford,2023-10-07,soccer,Man United,Brentford,2,1,0,football-datasets
+2023-10-07-Crystal Palace-Nott'm Forest,2023-10-07,soccer,Crystal Palace,Nott'm Forest,0,0,0,football-datasets
+2023-10-07-Fulham-Sheffield United,2023-10-07,soccer,Fulham,Sheffield United,3,1,0,football-datasets
+2023-10-07-Everton-Bournemouth,2023-10-07,soccer,Everton,Bournemouth,3,0,0,football-datasets
+2023-10-07-Burnley-Chelsea,2023-10-07,soccer,Burnley,Chelsea,1,4,0,football-datasets
+2023-10-07-Luton-Tottenham,2023-10-07,soccer,Luton,Tottenham,0,1,0,football-datasets
+2023-10-08-Brighton-Liverpool,2023-10-08,soccer,Brighton,Liverpool,2,2,0,football-datasets
+2023-10-08-West Ham-Newcastle,2023-10-08,soccer,West Ham,Newcastle,2,2,0,football-datasets
+2023-10-08-Wolves-Aston Villa,2023-10-08,soccer,Wolves,Aston Villa,1,1,0,football-datasets
+2023-10-08-Arsenal-Man City,2023-10-08,soccer,Arsenal,Man City,1,0,0,football-datasets
+2023-10-21-Sheffield United-Man United,2023-10-21,soccer,Sheffield United,Man United,1,2,0,football-datasets
+2023-10-21-Chelsea-Arsenal,2023-10-21,soccer,Chelsea,Arsenal,2,2,0,football-datasets
+2023-10-21-Nott'm Forest-Luton,2023-10-21,soccer,Nott'm Forest,Luton,2,2,0,football-datasets
+2023-10-21-Newcastle-Crystal Palace,2023-10-21,soccer,Newcastle,Crystal Palace,4,0,0,football-datasets
+2023-10-21-Man City-Brighton,2023-10-21,soccer,Man City,Brighton,2,1,0,football-datasets
+2023-10-21-Brentford-Burnley,2023-10-21,soccer,Brentford,Burnley,3,0,0,football-datasets
+2023-10-21-Bournemouth-Wolves,2023-10-21,soccer,Bournemouth,Wolves,1,2,0,football-datasets
+2023-10-21-Liverpool-Everton,2023-10-21,soccer,Liverpool,Everton,2,0,0,football-datasets
+2023-10-22-Aston Villa-West Ham,2023-10-22,soccer,Aston Villa,West Ham,4,1,0,football-datasets
+2023-10-23-Tottenham-Fulham,2023-10-23,soccer,Tottenham,Fulham,2,0,0,football-datasets
+2023-10-27-Crystal Palace-Tottenham,2023-10-27,soccer,Crystal Palace,Tottenham,1,2,0,football-datasets
+2023-10-28-Wolves-Newcastle,2023-10-28,soccer,Wolves,Newcastle,2,2,0,football-datasets
+2023-10-28-Bournemouth-Burnley,2023-10-28,soccer,Bournemouth,Burnley,2,1,0,football-datasets
+2023-10-28-Chelsea-Brentford,2023-10-28,soccer,Chelsea,Brentford,0,2,0,football-datasets
+2023-10-28-Arsenal-Sheffield United,2023-10-28,soccer,Arsenal,Sheffield United,5,0,0,football-datasets
+2023-10-29-West Ham-Everton,2023-10-29,soccer,West Ham,Everton,0,1,0,football-datasets
+2023-10-29-Aston Villa-Luton,2023-10-29,soccer,Aston Villa,Luton,3,1,0,football-datasets
+2023-10-29-Brighton-Fulham,2023-10-29,soccer,Brighton,Fulham,1,1,0,football-datasets
+2023-10-29-Liverpool-Nott'm Forest,2023-10-29,soccer,Liverpool,Nott'm Forest,3,0,0,football-datasets
+2023-10-29-Man United-Man City,2023-10-29,soccer,Man United,Man City,0,3,0,football-datasets
+2023-11-04-Fulham-Man United,2023-11-04,soccer,Fulham,Man United,0,1,0,football-datasets
+2023-11-04-Brentford-West Ham,2023-11-04,soccer,Brentford,West Ham,3,2,0,football-datasets
+2023-11-04-Burnley-Crystal Palace,2023-11-04,soccer,Burnley,Crystal Palace,0,2,0,football-datasets
+2023-11-04-Everton-Brighton,2023-11-04,soccer,Everton,Brighton,1,1,0,football-datasets
+2023-11-04-Man City-Bournemouth,2023-11-04,soccer,Man City,Bournemouth,6,1,0,football-datasets
+2023-11-04-Sheffield United-Wolves,2023-11-04,soccer,Sheffield United,Wolves,2,1,0,football-datasets
+2023-11-04-Newcastle-Arsenal,2023-11-04,soccer,Newcastle,Arsenal,1,0,0,football-datasets
+2023-11-05-Nott'm Forest-Aston Villa,2023-11-05,soccer,Nott'm Forest,Aston Villa,2,0,0,football-datasets
+2023-11-05-Luton-Liverpool,2023-11-05,soccer,Luton,Liverpool,1,1,0,football-datasets
+2023-11-06-Tottenham-Chelsea,2023-11-06,soccer,Tottenham,Chelsea,1,4,0,football-datasets
+2023-11-11-Wolves-Tottenham,2023-11-11,soccer,Wolves,Tottenham,2,1,0,football-datasets
+2023-11-11-Arsenal-Burnley,2023-11-11,soccer,Arsenal,Burnley,3,1,0,football-datasets
+2023-11-11-Crystal Palace-Everton,2023-11-11,soccer,Crystal Palace,Everton,2,3,0,football-datasets
+2023-11-11-Man United-Luton,2023-11-11,soccer,Man United,Luton,1,0,0,football-datasets
+2023-11-11-Bournemouth-Newcastle,2023-11-11,soccer,Bournemouth,Newcastle,2,0,0,football-datasets
+2023-11-12-Chelsea-Man City,2023-11-12,soccer,Chelsea,Man City,4,4,0,football-datasets
+2023-11-12-Liverpool-Brentford,2023-11-12,soccer,Liverpool,Brentford,3,0,0,football-datasets
+2023-11-12-West Ham-Nott'm Forest,2023-11-12,soccer,West Ham,Nott'm Forest,3,2,0,football-datasets
+2023-11-12-Aston Villa-Fulham,2023-11-12,soccer,Aston Villa,Fulham,3,1,0,football-datasets
+2023-11-12-Brighton-Sheffield United,2023-11-12,soccer,Brighton,Sheffield United,1,1,0,football-datasets
+2023-11-25-Brentford-Arsenal,2023-11-25,soccer,Brentford,Arsenal,0,1,0,football-datasets
+2023-11-25-Man City-Liverpool,2023-11-25,soccer,Man City,Liverpool,1,1,0,football-datasets
+2023-11-25-Burnley-West Ham,2023-11-25,soccer,Burnley,West Ham,1,2,0,football-datasets
+2023-11-25-Luton-Crystal Palace,2023-11-25,soccer,Luton,Crystal Palace,2,1,0,football-datasets
+2023-11-25-Newcastle-Chelsea,2023-11-25,soccer,Newcastle,Chelsea,4,1,0,football-datasets
+2023-11-25-Nott'm Forest-Brighton,2023-11-25,soccer,Nott'm Forest,Brighton,2,3,0,football-datasets
+2023-11-25-Sheffield United-Bournemouth,2023-11-25,soccer,Sheffield United,Bournemouth,1,3,0,football-datasets
+2023-11-26-Everton-Man United,2023-11-26,soccer,Everton,Man United,0,3,0,football-datasets
+2023-11-26-Tottenham-Aston Villa,2023-11-26,soccer,Tottenham,Aston Villa,1,2,0,football-datasets
+2023-11-27-Fulham-Wolves,2023-11-27,soccer,Fulham,Wolves,3,2,0,football-datasets
+2023-12-02-Arsenal-Wolves,2023-12-02,soccer,Arsenal,Wolves,2,1,0,football-datasets
+2023-12-02-Brentford-Luton,2023-12-02,soccer,Brentford,Luton,3,1,0,football-datasets
+2023-12-02-Burnley-Sheffield United,2023-12-02,soccer,Burnley,Sheffield United,5,0,0,football-datasets
+2023-12-02-Nott'm Forest-Everton,2023-12-02,soccer,Nott'm Forest,Everton,0,1,0,football-datasets
+2023-12-02-Newcastle-Man United,2023-12-02,soccer,Newcastle,Man United,1,0,0,football-datasets
+2023-12-03-Bournemouth-Aston Villa,2023-12-03,soccer,Bournemouth,Aston Villa,2,2,0,football-datasets
+2023-12-03-Chelsea-Brighton,2023-12-03,soccer,Chelsea,Brighton,3,2,0,football-datasets
+2023-12-03-Liverpool-Fulham,2023-12-03,soccer,Liverpool,Fulham,4,3,0,football-datasets
+2023-12-03-West Ham-Crystal Palace,2023-12-03,soccer,West Ham,Crystal Palace,1,1,0,football-datasets
+2023-12-03-Man City-Tottenham,2023-12-03,soccer,Man City,Tottenham,3,3,0,football-datasets
+2023-12-05-Wolves-Burnley,2023-12-05,soccer,Wolves,Burnley,1,0,0,football-datasets
+2023-12-05-Luton-Arsenal,2023-12-05,soccer,Luton,Arsenal,3,4,0,football-datasets
+2023-12-06-Man United-Chelsea,2023-12-06,soccer,Man United,Chelsea,2,1,0,football-datasets
+2023-12-06-Aston Villa-Man City,2023-12-06,soccer,Aston Villa,Man City,1,0,0,football-datasets
+2023-12-06-Sheffield United-Liverpool,2023-12-06,soccer,Sheffield United,Liverpool,0,2,0,football-datasets
+2023-12-06-Crystal Palace-Bournemouth,2023-12-06,soccer,Crystal Palace,Bournemouth,0,2,0,football-datasets
+2023-12-06-Fulham-Nott'm Forest,2023-12-06,soccer,Fulham,Nott'm Forest,5,0,0,football-datasets
+2023-12-06-Brighton-Brentford,2023-12-06,soccer,Brighton,Brentford,2,1,0,football-datasets
+2023-12-07-Everton-Newcastle,2023-12-07,soccer,Everton,Newcastle,3,0,0,football-datasets
+2023-12-07-Tottenham-West Ham,2023-12-07,soccer,Tottenham,West Ham,1,2,0,football-datasets
+2023-12-09-Aston Villa-Arsenal,2023-12-09,soccer,Aston Villa,Arsenal,1,0,0,football-datasets
+2023-12-09-Sheffield United-Brentford,2023-12-09,soccer,Sheffield United,Brentford,1,0,0,football-datasets
+2023-12-09-Wolves-Nott'm Forest,2023-12-09,soccer,Wolves,Nott'm Forest,1,1,0,football-datasets
+2023-12-09-Brighton-Burnley,2023-12-09,soccer,Brighton,Burnley,1,1,0,football-datasets
+2023-12-09-Crystal Palace-Liverpool,2023-12-09,soccer,Crystal Palace,Liverpool,1,2,0,football-datasets
+2023-12-09-Man United-Bournemouth,2023-12-09,soccer,Man United,Bournemouth,0,3,0,football-datasets
+2023-12-10-Everton-Chelsea,2023-12-10,soccer,Everton,Chelsea,2,0,0,football-datasets
+2023-12-10-Fulham-West Ham,2023-12-10,soccer,Fulham,West Ham,5,0,0,football-datasets
+2023-12-10-Luton-Man City,2023-12-10,soccer,Luton,Man City,1,2,0,football-datasets
+2023-12-10-Tottenham-Newcastle,2023-12-10,soccer,Tottenham,Newcastle,4,1,0,football-datasets
+2023-12-15-Nott'm Forest-Tottenham,2023-12-15,soccer,Nott'm Forest,Tottenham,0,2,0,football-datasets
+2023-12-16-Burnley-Everton,2023-12-16,soccer,Burnley,Everton,0,2,0,football-datasets
+2023-12-16-Newcastle-Fulham,2023-12-16,soccer,Newcastle,Fulham,3,0,0,football-datasets
+2023-12-16-Man City-Crystal Palace,2023-12-16,soccer,Man City,Crystal Palace,2,2,0,football-datasets
+2023-12-16-Chelsea-Sheffield United,2023-12-16,soccer,Chelsea,Sheffield United,2,0,0,football-datasets
+2023-12-17-Arsenal-Brighton,2023-12-17,soccer,Arsenal,Brighton,2,0,0,football-datasets
+2023-12-17-Brentford-Aston Villa,2023-12-17,soccer,Brentford,Aston Villa,1,2,0,football-datasets
+2023-12-17-West Ham-Wolves,2023-12-17,soccer,West Ham,Wolves,3,0,0,football-datasets
+2023-12-17-Liverpool-Man United,2023-12-17,soccer,Liverpool,Man United,0,0,0,football-datasets
+2023-12-21-Crystal Palace-Brighton,2023-12-21,soccer,Crystal Palace,Brighton,1,1,0,football-datasets
+2023-12-22-Aston Villa-Sheffield United,2023-12-22,soccer,Aston Villa,Sheffield United,1,1,0,football-datasets
+2023-12-23-West Ham-Man United,2023-12-23,soccer,West Ham,Man United,2,0,0,football-datasets
+2023-12-23-Fulham-Burnley,2023-12-23,soccer,Fulham,Burnley,0,2,0,football-datasets
+2023-12-23-Luton-Newcastle,2023-12-23,soccer,Luton,Newcastle,1,0,0,football-datasets
+2023-12-23-Nott'm Forest-Bournemouth,2023-12-23,soccer,Nott'm Forest,Bournemouth,2,3,0,football-datasets
+2023-12-23-Tottenham-Everton,2023-12-23,soccer,Tottenham,Everton,2,1,0,football-datasets
+2023-12-23-Liverpool-Arsenal,2023-12-23,soccer,Liverpool,Arsenal,1,1,0,football-datasets
+2023-12-24-Wolves-Chelsea,2023-12-24,soccer,Wolves,Chelsea,2,1,0,football-datasets
+2023-12-26-Man United-Aston Villa,2023-12-26,soccer,Man United,Aston Villa,3,2,0,football-datasets
+2023-12-26-Sheffield United-Luton,2023-12-26,soccer,Sheffield United,Luton,2,3,0,football-datasets
+2023-12-26-Burnley-Liverpool,2023-12-26,soccer,Burnley,Liverpool,0,2,0,football-datasets
+2023-12-26-Newcastle-Nott'm Forest,2023-12-26,soccer,Newcastle,Nott'm Forest,1,3,0,football-datasets
+2023-12-26-Bournemouth-Fulham,2023-12-26,soccer,Bournemouth,Fulham,3,0,0,football-datasets
+2023-12-27-Brentford-Wolves,2023-12-27,soccer,Brentford,Wolves,1,4,0,football-datasets
+2023-12-27-Chelsea-Crystal Palace,2023-12-27,soccer,Chelsea,Crystal Palace,2,1,0,football-datasets
+2023-12-27-Everton-Man City,2023-12-27,soccer,Everton,Man City,1,3,0,football-datasets
+2023-12-28-Brighton-Tottenham,2023-12-28,soccer,Brighton,Tottenham,4,2,0,football-datasets
+2023-12-28-Arsenal-West Ham,2023-12-28,soccer,Arsenal,West Ham,0,2,0,football-datasets
+2023-12-30-Aston Villa-Burnley,2023-12-30,soccer,Aston Villa,Burnley,3,2,0,football-datasets
+2023-12-30-Luton-Chelsea,2023-12-30,soccer,Luton,Chelsea,2,3,0,football-datasets
+2023-12-30-Crystal Palace-Brentford,2023-12-30,soccer,Crystal Palace,Brentford,3,1,0,football-datasets
+2023-12-30-Man City-Sheffield United,2023-12-30,soccer,Man City,Sheffield United,2,0,0,football-datasets
+2023-12-30-Wolves-Everton,2023-12-30,soccer,Wolves,Everton,3,0,0,football-datasets
+2023-12-30-Nott'm Forest-Man United,2023-12-30,soccer,Nott'm Forest,Man United,2,1,0,football-datasets
+2023-12-31-Fulham-Arsenal,2023-12-31,soccer,Fulham,Arsenal,2,1,0,football-datasets
+2023-12-31-Tottenham-Bournemouth,2023-12-31,soccer,Tottenham,Bournemouth,3,1,0,football-datasets
+2024-01-01-Liverpool-Newcastle,2024-01-01,soccer,Liverpool,Newcastle,4,2,0,football-datasets
+2024-01-02-West Ham-Brighton,2024-01-02,soccer,West Ham,Brighton,0,0,0,football-datasets
+2024-01-12-Burnley-Luton,2024-01-12,soccer,Burnley,Luton,1,1,0,football-datasets
+2024-01-13-Chelsea-Fulham,2024-01-13,soccer,Chelsea,Fulham,1,0,0,football-datasets
+2024-01-13-Newcastle-Man City,2024-01-13,soccer,Newcastle,Man City,2,3,0,football-datasets
+2024-01-14-Everton-Aston Villa,2024-01-14,soccer,Everton,Aston Villa,0,0,0,football-datasets
+2024-01-14-Man United-Tottenham,2024-01-14,soccer,Man United,Tottenham,2,2,0,football-datasets
+2024-01-20-Arsenal-Crystal Palace,2024-01-20,soccer,Arsenal,Crystal Palace,5,0,0,football-datasets
+2024-01-20-Brentford-Nott'm Forest,2024-01-20,soccer,Brentford,Nott'm Forest,3,2,0,football-datasets
+2024-01-21-Sheffield United-West Ham,2024-01-21,soccer,Sheffield United,West Ham,2,2,0,football-datasets
+2024-01-21-Bournemouth-Liverpool,2024-01-21,soccer,Bournemouth,Liverpool,0,4,0,football-datasets
+2024-01-22-Brighton-Wolves,2024-01-22,soccer,Brighton,Wolves,0,0,0,football-datasets
+2024-01-30-Nott'm Forest-Arsenal,2024-01-30,soccer,Nott'm Forest,Arsenal,1,2,0,football-datasets
+2024-01-30-Fulham-Everton,2024-01-30,soccer,Fulham,Everton,0,0,0,football-datasets
+2024-01-30-Luton-Brighton,2024-01-30,soccer,Luton,Brighton,4,0,0,football-datasets
+2024-01-30-Crystal Palace-Sheffield United,2024-01-30,soccer,Crystal Palace,Sheffield United,3,2,0,football-datasets
+2024-01-30-Aston Villa-Newcastle,2024-01-30,soccer,Aston Villa,Newcastle,1,3,0,football-datasets
+2024-01-31-Liverpool-Chelsea,2024-01-31,soccer,Liverpool,Chelsea,4,1,0,football-datasets
+2024-01-31-Man City-Burnley,2024-01-31,soccer,Man City,Burnley,3,1,0,football-datasets
+2024-01-31-Tottenham-Brentford,2024-01-31,soccer,Tottenham,Brentford,3,2,0,football-datasets
+2024-02-01-Wolves-Man United,2024-02-01,soccer,Wolves,Man United,3,4,0,football-datasets
+2024-02-01-West Ham-Bournemouth,2024-02-01,soccer,West Ham,Bournemouth,1,1,0,football-datasets
+2024-02-03-Everton-Tottenham,2024-02-03,soccer,Everton,Tottenham,2,2,0,football-datasets
+2024-02-03-Brighton-Crystal Palace,2024-02-03,soccer,Brighton,Crystal Palace,4,1,0,football-datasets
+2024-02-03-Burnley-Fulham,2024-02-03,soccer,Burnley,Fulham,2,2,0,football-datasets
+2024-02-03-Newcastle-Luton,2024-02-03,soccer,Newcastle,Luton,4,4,0,football-datasets
+2024-02-03-Sheffield United-Aston Villa,2024-02-03,soccer,Sheffield United,Aston Villa,0,5,0,football-datasets
+2024-02-04-Man United-West Ham,2024-02-04,soccer,Man United,West Ham,3,0,0,football-datasets
+2024-02-04-Arsenal-Liverpool,2024-02-04,soccer,Arsenal,Liverpool,3,1,0,football-datasets
+2024-02-04-Bournemouth-Nott'm Forest,2024-02-04,soccer,Bournemouth,Nott'm Forest,1,1,0,football-datasets
+2024-02-04-Chelsea-Wolves,2024-02-04,soccer,Chelsea,Wolves,2,4,0,football-datasets
+2024-02-05-Brentford-Man City,2024-02-05,soccer,Brentford,Man City,1,3,0,football-datasets
+2024-02-10-Nott'm Forest-Newcastle,2024-02-10,soccer,Nott'm Forest,Newcastle,2,3,0,football-datasets
+2024-02-10-Man City-Everton,2024-02-10,soccer,Man City,Everton,2,0,0,football-datasets
+2024-02-10-Fulham-Bournemouth,2024-02-10,soccer,Fulham,Bournemouth,3,1,0,football-datasets
+2024-02-10-Liverpool-Burnley,2024-02-10,soccer,Liverpool,Burnley,3,1,0,football-datasets
+2024-02-10-Luton-Sheffield United,2024-02-10,soccer,Luton,Sheffield United,1,3,0,football-datasets
+2024-02-10-Tottenham-Brighton,2024-02-10,soccer,Tottenham,Brighton,2,1,0,football-datasets
+2024-02-10-Wolves-Brentford,2024-02-10,soccer,Wolves,Brentford,0,2,0,football-datasets
+2024-02-11-Aston Villa-Man United,2024-02-11,soccer,Aston Villa,Man United,1,2,0,football-datasets
+2024-02-11-West Ham-Arsenal,2024-02-11,soccer,West Ham,Arsenal,0,6,0,football-datasets
+2024-02-12-Crystal Palace-Chelsea,2024-02-12,soccer,Crystal Palace,Chelsea,1,3,0,football-datasets
+2024-02-17-Brentford-Liverpool,2024-02-17,soccer,Brentford,Liverpool,1,4,0,football-datasets
+2024-02-17-Burnley-Arsenal,2024-02-17,soccer,Burnley,Arsenal,0,5,0,football-datasets
+2024-02-17-Fulham-Aston Villa,2024-02-17,soccer,Fulham,Aston Villa,1,2,0,football-datasets
+2024-02-17-Newcastle-Bournemouth,2024-02-17,soccer,Newcastle,Bournemouth,2,2,0,football-datasets
+2024-02-17-Nott'm Forest-West Ham,2024-02-17,soccer,Nott'm Forest,West Ham,2,0,0,football-datasets
+2024-02-17-Tottenham-Wolves,2024-02-17,soccer,Tottenham,Wolves,1,2,0,football-datasets
+2024-02-17-Man City-Chelsea,2024-02-17,soccer,Man City,Chelsea,1,1,0,football-datasets
+2024-02-18-Sheffield United-Brighton,2024-02-18,soccer,Sheffield United,Brighton,0,5,0,football-datasets
+2024-02-18-Luton-Man United,2024-02-18,soccer,Luton,Man United,1,2,0,football-datasets
+2024-02-19-Everton-Crystal Palace,2024-02-19,soccer,Everton,Crystal Palace,1,1,0,football-datasets
+2024-02-20-Man City-Brentford,2024-02-20,soccer,Man City,Brentford,1,0,0,football-datasets
+2024-02-21-Liverpool-Luton,2024-02-21,soccer,Liverpool,Luton,4,1,0,football-datasets
+2024-02-24-Arsenal-Newcastle,2024-02-24,soccer,Arsenal,Newcastle,4,1,0,football-datasets
+2024-02-24-Bournemouth-Man City,2024-02-24,soccer,Bournemouth,Man City,0,1,0,football-datasets
+2024-02-24-Man United-Fulham,2024-02-24,soccer,Man United,Fulham,1,2,0,football-datasets
+2024-02-24-Aston Villa-Nott'm Forest,2024-02-24,soccer,Aston Villa,Nott'm Forest,4,2,0,football-datasets
+2024-02-24-Brighton-Everton,2024-02-24,soccer,Brighton,Everton,1,1,0,football-datasets
+2024-02-24-Crystal Palace-Burnley,2024-02-24,soccer,Crystal Palace,Burnley,3,0,0,football-datasets
+2024-02-25-Wolves-Sheffield United,2024-02-25,soccer,Wolves,Sheffield United,1,0,0,football-datasets
+2024-02-26-West Ham-Brentford,2024-02-26,soccer,West Ham,Brentford,4,2,0,football-datasets
+2024-03-02-Brentford-Chelsea,2024-03-02,soccer,Brentford,Chelsea,2,2,0,football-datasets
+2024-03-02-Everton-West Ham,2024-03-02,soccer,Everton,West Ham,1,3,0,football-datasets
+2024-03-02-Fulham-Brighton,2024-03-02,soccer,Fulham,Brighton,3,0,0,football-datasets
+2024-03-02-Newcastle-Wolves,2024-03-02,soccer,Newcastle,Wolves,3,0,0,football-datasets
+2024-03-02-Nott'm Forest-Liverpool,2024-03-02,soccer,Nott'm Forest,Liverpool,0,1,0,football-datasets
+2024-03-02-Tottenham-Crystal Palace,2024-03-02,soccer,Tottenham,Crystal Palace,3,1,0,football-datasets
+2024-03-02-Luton-Aston Villa,2024-03-02,soccer,Luton,Aston Villa,2,3,0,football-datasets
+2024-03-03-Burnley-Bournemouth,2024-03-03,soccer,Burnley,Bournemouth,0,2,0,football-datasets
+2024-03-03-Man City-Man United,2024-03-03,soccer,Man City,Man United,3,1,0,football-datasets
+2024-03-04-Sheffield United-Arsenal,2024-03-04,soccer,Sheffield United,Arsenal,0,6,0,football-datasets
+2024-03-09-Arsenal-Brentford,2024-03-09,soccer,Arsenal,Brentford,2,1,0,football-datasets
+2024-03-09-Wolves-Fulham,2024-03-09,soccer,Wolves,Fulham,2,1,0,football-datasets
+2024-03-09-Man United-Everton,2024-03-09,soccer,Man United,Everton,2,0,0,football-datasets
+2024-03-09-Bournemouth-Sheffield United,2024-03-09,soccer,Bournemouth,Sheffield United,2,2,0,football-datasets
+2024-03-09-Crystal Palace-Luton,2024-03-09,soccer,Crystal Palace,Luton,1,1,0,football-datasets
+2024-03-10-Aston Villa-Tottenham,2024-03-10,soccer,Aston Villa,Tottenham,0,4,0,football-datasets
+2024-03-10-Brighton-Nott'm Forest,2024-03-10,soccer,Brighton,Nott'm Forest,1,0,0,football-datasets
+2024-03-10-West Ham-Burnley,2024-03-10,soccer,West Ham,Burnley,2,2,0,football-datasets
+2024-03-10-Liverpool-Man City,2024-03-10,soccer,Liverpool,Man City,1,1,0,football-datasets
+2024-03-11-Chelsea-Newcastle,2024-03-11,soccer,Chelsea,Newcastle,3,2,0,football-datasets
+2024-03-13-Bournemouth-Luton,2024-03-13,soccer,Bournemouth,Luton,4,3,0,football-datasets
+2024-03-16-Burnley-Brentford,2024-03-16,soccer,Burnley,Brentford,2,1,0,football-datasets
+2024-03-16-Luton-Nott'm Forest,2024-03-16,soccer,Luton,Nott'm Forest,1,1,0,football-datasets
+2024-03-16-Fulham-Tottenham,2024-03-16,soccer,Fulham,Tottenham,3,0,0,football-datasets
+2024-03-17-West Ham-Aston Villa,2024-03-17,soccer,West Ham,Aston Villa,1,1,0,football-datasets
+2024-03-30-Aston Villa-Wolves,2024-03-30,soccer,Aston Villa,Wolves,2,0,0,football-datasets
+2024-03-30-Tottenham-Luton,2024-03-30,soccer,Tottenham,Luton,2,1,0,football-datasets
+2024-03-30-Brentford-Man United,2024-03-30,soccer,Brentford,Man United,1,1,0,football-datasets
+2024-03-30-Sheffield United-Fulham,2024-03-30,soccer,Sheffield United,Fulham,3,3,0,football-datasets
+2024-03-30-Chelsea-Burnley,2024-03-30,soccer,Chelsea,Burnley,2,2,0,football-datasets
+2024-03-30-Nott'm Forest-Crystal Palace,2024-03-30,soccer,Nott'm Forest,Crystal Palace,1,1,0,football-datasets
+2024-03-30-Bournemouth-Everton,2024-03-30,soccer,Bournemouth,Everton,2,1,0,football-datasets
+2024-03-30-Newcastle-West Ham,2024-03-30,soccer,Newcastle,West Ham,4,3,0,football-datasets
+2024-03-31-Liverpool-Brighton,2024-03-31,soccer,Liverpool,Brighton,2,1,0,football-datasets
+2024-03-31-Man City-Arsenal,2024-03-31,soccer,Man City,Arsenal,0,0,0,football-datasets
+2024-04-02-West Ham-Tottenham,2024-04-02,soccer,West Ham,Tottenham,1,1,0,football-datasets
+2024-04-02-Bournemouth-Crystal Palace,2024-04-02,soccer,Bournemouth,Crystal Palace,1,0,0,football-datasets
+2024-04-02-Burnley-Wolves,2024-04-02,soccer,Burnley,Wolves,1,1,0,football-datasets
+2024-04-02-Newcastle-Everton,2024-04-02,soccer,Newcastle,Everton,1,1,0,football-datasets
+2024-04-02-Nott'm Forest-Fulham,2024-04-02,soccer,Nott'm Forest,Fulham,3,1,0,football-datasets
+2024-04-03-Arsenal-Luton,2024-04-03,soccer,Arsenal,Luton,2,0,0,football-datasets
+2024-04-03-Brentford-Brighton,2024-04-03,soccer,Brentford,Brighton,0,0,0,football-datasets
+2024-04-03-Man City-Aston Villa,2024-04-03,soccer,Man City,Aston Villa,4,1,0,football-datasets
+2024-04-04-Liverpool-Sheffield United,2024-04-04,soccer,Liverpool,Sheffield United,3,1,0,football-datasets
+2024-04-04-Chelsea-Man United,2024-04-04,soccer,Chelsea,Man United,4,3,0,football-datasets
+2024-04-06-Wolves-West Ham,2024-04-06,soccer,Wolves,West Ham,1,2,0,football-datasets
+2024-04-06-Brighton-Arsenal,2024-04-06,soccer,Brighton,Arsenal,0,3,0,football-datasets
+2024-04-06-Luton-Bournemouth,2024-04-06,soccer,Luton,Bournemouth,2,1,0,football-datasets
+2024-04-06-Everton-Burnley,2024-04-06,soccer,Everton,Burnley,1,0,0,football-datasets
+2024-04-06-Aston Villa-Brentford,2024-04-06,soccer,Aston Villa,Brentford,3,3,0,football-datasets
+2024-04-06-Crystal Palace-Man City,2024-04-06,soccer,Crystal Palace,Man City,2,4,0,football-datasets
+2024-04-06-Fulham-Newcastle,2024-04-06,soccer,Fulham,Newcastle,0,1,0,football-datasets
+2024-04-07-Man United-Liverpool,2024-04-07,soccer,Man United,Liverpool,2,2,0,football-datasets
+2024-04-07-Sheffield United-Chelsea,2024-04-07,soccer,Sheffield United,Chelsea,2,2,0,football-datasets
+2024-04-07-Tottenham-Nott'm Forest,2024-04-07,soccer,Tottenham,Nott'm Forest,3,1,0,football-datasets
+2024-04-13-Burnley-Brighton,2024-04-13,soccer,Burnley,Brighton,1,1,0,football-datasets
+2024-04-13-Newcastle-Tottenham,2024-04-13,soccer,Newcastle,Tottenham,4,0,0,football-datasets
+2024-04-13-Brentford-Sheffield United,2024-04-13,soccer,Brentford,Sheffield United,2,0,0,football-datasets
+2024-04-13-Man City-Luton,2024-04-13,soccer,Man City,Luton,5,1,0,football-datasets
+2024-04-13-Nott'm Forest-Wolves,2024-04-13,soccer,Nott'm Forest,Wolves,2,2,0,football-datasets
+2024-04-13-Bournemouth-Man United,2024-04-13,soccer,Bournemouth,Man United,2,2,0,football-datasets
+2024-04-14-Liverpool-Crystal Palace,2024-04-14,soccer,Liverpool,Crystal Palace,0,1,0,football-datasets
+2024-04-14-West Ham-Fulham,2024-04-14,soccer,West Ham,Fulham,0,2,0,football-datasets
+2024-04-14-Arsenal-Aston Villa,2024-04-14,soccer,Arsenal,Aston Villa,0,2,0,football-datasets
+2024-04-15-Chelsea-Everton,2024-04-15,soccer,Chelsea,Everton,6,0,0,football-datasets
+2024-04-20-Wolves-Arsenal,2024-04-20,soccer,Wolves,Arsenal,0,2,0,football-datasets
+2024-04-20-Sheffield United-Burnley,2024-04-20,soccer,Sheffield United,Burnley,1,4,0,football-datasets
+2024-04-20-Luton-Brentford,2024-04-20,soccer,Luton,Brentford,1,5,0,football-datasets
+2024-04-21-Everton-Nott'm Forest,2024-04-21,soccer,Everton,Nott'm Forest,2,0,0,football-datasets
+2024-04-21-Aston Villa-Bournemouth,2024-04-21,soccer,Aston Villa,Bournemouth,3,1,0,football-datasets
+2024-04-21-Crystal Palace-West Ham,2024-04-21,soccer,Crystal Palace,West Ham,5,2,0,football-datasets
+2024-04-21-Fulham-Liverpool,2024-04-21,soccer,Fulham,Liverpool,1,3,0,football-datasets
+2024-04-23-Arsenal-Chelsea,2024-04-23,soccer,Arsenal,Chelsea,5,0,0,football-datasets
+2024-04-24-Wolves-Bournemouth,2024-04-24,soccer,Wolves,Bournemouth,0,1,0,football-datasets
+2024-04-24-Crystal Palace-Newcastle,2024-04-24,soccer,Crystal Palace,Newcastle,2,0,0,football-datasets
+2024-04-24-Everton-Liverpool,2024-04-24,soccer,Everton,Liverpool,2,0,0,football-datasets
+2024-04-24-Man United-Sheffield United,2024-04-24,soccer,Man United,Sheffield United,4,2,0,football-datasets
+2024-04-25-Brighton-Man City,2024-04-25,soccer,Brighton,Man City,0,4,0,football-datasets
+2024-04-27-Everton-Brentford,2024-04-27,soccer,Everton,Brentford,1,0,0,football-datasets
+2024-04-27-Wolves-Luton,2024-04-27,soccer,Wolves,Luton,2,1,0,football-datasets
+2024-04-27-Newcastle-Sheffield United,2024-04-27,soccer,Newcastle,Sheffield United,5,1,0,football-datasets
+2024-04-27-Aston Villa-Chelsea,2024-04-27,soccer,Aston Villa,Chelsea,2,2,0,football-datasets
+2024-04-27-Fulham-Crystal Palace,2024-04-27,soccer,Fulham,Crystal Palace,1,1,0,football-datasets
+2024-04-27-West Ham-Liverpool,2024-04-27,soccer,West Ham,Liverpool,2,2,0,football-datasets
+2024-04-27-Man United-Burnley,2024-04-27,soccer,Man United,Burnley,1,1,0,football-datasets
+2024-04-28-Bournemouth-Brighton,2024-04-28,soccer,Bournemouth,Brighton,3,0,0,football-datasets
+2024-04-28-Tottenham-Arsenal,2024-04-28,soccer,Tottenham,Arsenal,2,3,0,football-datasets
+2024-04-28-Nott'm Forest-Man City,2024-04-28,soccer,Nott'm Forest,Man City,0,2,0,football-datasets
+2024-05-02-Chelsea-Tottenham,2024-05-02,soccer,Chelsea,Tottenham,2,0,0,football-datasets
+2024-05-03-Luton-Everton,2024-05-03,soccer,Luton,Everton,1,1,0,football-datasets
+2024-05-04-Man City-Wolves,2024-05-04,soccer,Man City,Wolves,5,1,0,football-datasets
+2024-05-04-Sheffield United-Nott'm Forest,2024-05-04,soccer,Sheffield United,Nott'm Forest,1,3,0,football-datasets
+2024-05-04-Burnley-Newcastle,2024-05-04,soccer,Burnley,Newcastle,1,4,0,football-datasets
+2024-05-04-Arsenal-Bournemouth,2024-05-04,soccer,Arsenal,Bournemouth,3,0,0,football-datasets
+2024-05-04-Brentford-Fulham,2024-05-04,soccer,Brentford,Fulham,0,0,0,football-datasets
+2024-05-05-Brighton-Aston Villa,2024-05-05,soccer,Brighton,Aston Villa,1,0,0,football-datasets
+2024-05-05-Chelsea-West Ham,2024-05-05,soccer,Chelsea,West Ham,5,0,0,football-datasets
+2024-05-05-Liverpool-Tottenham,2024-05-05,soccer,Liverpool,Tottenham,4,2,0,football-datasets
+2024-05-06-Crystal Palace-Man United,2024-05-06,soccer,Crystal Palace,Man United,4,0,0,football-datasets
+2024-05-11-West Ham-Luton,2024-05-11,soccer,West Ham,Luton,3,1,0,football-datasets
+2024-05-11-Nott'm Forest-Chelsea,2024-05-11,soccer,Nott'm Forest,Chelsea,2,3,0,football-datasets
+2024-05-11-Wolves-Crystal Palace,2024-05-11,soccer,Wolves,Crystal Palace,1,3,0,football-datasets
+2024-05-11-Tottenham-Burnley,2024-05-11,soccer,Tottenham,Burnley,2,1,0,football-datasets
+2024-05-11-Bournemouth-Brentford,2024-05-11,soccer,Bournemouth,Brentford,1,2,0,football-datasets
+2024-05-11-Everton-Sheffield United,2024-05-11,soccer,Everton,Sheffield United,1,0,0,football-datasets
+2024-05-11-Newcastle-Brighton,2024-05-11,soccer,Newcastle,Brighton,1,1,0,football-datasets
+2024-05-11-Fulham-Man City,2024-05-11,soccer,Fulham,Man City,0,4,0,football-datasets
+2024-05-12-Man United-Arsenal,2024-05-12,soccer,Man United,Arsenal,0,1,0,football-datasets
+2024-05-13-Aston Villa-Liverpool,2024-05-13,soccer,Aston Villa,Liverpool,3,3,0,football-datasets
+2024-05-14-Tottenham-Man City,2024-05-14,soccer,Tottenham,Man City,0,2,0,football-datasets
+2024-05-15-Brighton-Chelsea,2024-05-15,soccer,Brighton,Chelsea,1,2,0,football-datasets
+2024-05-15-Man United-Newcastle,2024-05-15,soccer,Man United,Newcastle,3,2,0,football-datasets
+2024-05-19-Sheffield United-Tottenham,2024-05-19,soccer,Sheffield United,Tottenham,0,3,0,football-datasets
+2024-05-19-Man City-West Ham,2024-05-19,soccer,Man City,West Ham,3,1,0,football-datasets
+2024-05-19-Liverpool-Wolves,2024-05-19,soccer,Liverpool,Wolves,2,0,0,football-datasets
+2024-05-19-Crystal Palace-Aston Villa,2024-05-19,soccer,Crystal Palace,Aston Villa,5,0,0,football-datasets
+2024-05-19-Luton-Fulham,2024-05-19,soccer,Luton,Fulham,2,4,0,football-datasets
+2024-05-19-Burnley-Nott'm Forest,2024-05-19,soccer,Burnley,Nott'm Forest,1,2,0,football-datasets
+2024-05-19-Brighton-Man United,2024-05-19,soccer,Brighton,Man United,0,2,0,football-datasets
+2024-05-19-Brentford-Newcastle,2024-05-19,soccer,Brentford,Newcastle,2,4,0,football-datasets
+2024-05-19-Arsenal-Everton,2024-05-19,soccer,Arsenal,Everton,2,1,0,football-datasets
+2024-05-19-Chelsea-Bournemouth,2024-05-19,soccer,Chelsea,Bournemouth,2,1,0,football-datasets
+2024-08-16-Man United-Fulham,2024-08-16,soccer,Man United,Fulham,1,0,0,football-datasets
+2024-08-17-West Ham-Aston Villa,2024-08-17,soccer,West Ham,Aston Villa,1,2,0,football-datasets
+2024-08-17-Nott'm Forest-Bournemouth,2024-08-17,soccer,Nott'm Forest,Bournemouth,1,1,0,football-datasets
+2024-08-17-Newcastle-Southampton,2024-08-17,soccer,Newcastle,Southampton,1,0,0,football-datasets
+2024-08-17-Everton-Brighton,2024-08-17,soccer,Everton,Brighton,0,3,0,football-datasets
+2024-08-17-Ipswich-Liverpool,2024-08-17,soccer,Ipswich,Liverpool,0,2,0,football-datasets
+2024-08-17-Arsenal-Wolves,2024-08-17,soccer,Arsenal,Wolves,2,0,0,football-datasets
+2024-08-18-Brentford-Crystal Palace,2024-08-18,soccer,Brentford,Crystal Palace,2,1,0,football-datasets
+2024-08-18-Chelsea-Man City,2024-08-18,soccer,Chelsea,Man City,0,2,0,football-datasets
+2024-08-19-Leicester-Tottenham,2024-08-19,soccer,Leicester,Tottenham,1,1,0,football-datasets
+2024-08-24-Southampton-Nott'm Forest,2024-08-24,soccer,Southampton,Nott'm Forest,0,1,0,football-datasets
+2024-08-24-Aston Villa-Arsenal,2024-08-24,soccer,Aston Villa,Arsenal,0,2,0,football-datasets
+2024-08-24-Man City-Ipswich,2024-08-24,soccer,Man City,Ipswich,4,1,0,football-datasets
+2024-08-24-Tottenham-Everton,2024-08-24,soccer,Tottenham,Everton,4,0,0,football-datasets
+2024-08-24-Crystal Palace-West Ham,2024-08-24,soccer,Crystal Palace,West Ham,0,2,0,football-datasets
+2024-08-24-Brighton-Man United,2024-08-24,soccer,Brighton,Man United,2,1,0,football-datasets
+2024-08-24-Fulham-Leicester,2024-08-24,soccer,Fulham,Leicester,2,1,0,football-datasets
+2024-08-25-Bournemouth-Newcastle,2024-08-25,soccer,Bournemouth,Newcastle,1,1,0,football-datasets
+2024-08-25-Wolves-Chelsea,2024-08-25,soccer,Wolves,Chelsea,2,6,0,football-datasets
+2024-08-25-Liverpool-Brentford,2024-08-25,soccer,Liverpool,Brentford,2,0,0,football-datasets
+2024-08-31-West Ham-Man City,2024-08-31,soccer,West Ham,Man City,1,3,0,football-datasets
+2024-08-31-Nott'm Forest-Wolves,2024-08-31,soccer,Nott'm Forest,Wolves,1,1,0,football-datasets
+2024-08-31-Leicester-Aston Villa,2024-08-31,soccer,Leicester,Aston Villa,1,2,0,football-datasets
+2024-08-31-Ipswich-Fulham,2024-08-31,soccer,Ipswich,Fulham,1,1,0,football-datasets
+2024-08-31-Everton-Bournemouth,2024-08-31,soccer,Everton,Bournemouth,2,3,0,football-datasets
+2024-08-31-Brentford-Southampton,2024-08-31,soccer,Brentford,Southampton,3,1,0,football-datasets
+2024-08-31-Arsenal-Brighton,2024-08-31,soccer,Arsenal,Brighton,1,1,0,football-datasets
+2024-09-01-Chelsea-Crystal Palace,2024-09-01,soccer,Chelsea,Crystal Palace,1,1,0,football-datasets
+2024-09-01-Newcastle-Tottenham,2024-09-01,soccer,Newcastle,Tottenham,2,1,0,football-datasets
+2024-09-01-Man United-Liverpool,2024-09-01,soccer,Man United,Liverpool,0,3,0,football-datasets
+2024-09-14-Aston Villa-Everton,2024-09-14,soccer,Aston Villa,Everton,3,2,0,football-datasets
+2024-09-14-Bournemouth-Chelsea,2024-09-14,soccer,Bournemouth,Chelsea,0,1,0,football-datasets
+2024-09-14-Man City-Brentford,2024-09-14,soccer,Man City,Brentford,2,1,0,football-datasets
+2024-09-14-Liverpool-Nott'm Forest,2024-09-14,soccer,Liverpool,Nott'm Forest,0,1,0,football-datasets
+2024-09-14-Brighton-Ipswich,2024-09-14,soccer,Brighton,Ipswich,0,0,0,football-datasets
+2024-09-14-Crystal Palace-Leicester,2024-09-14,soccer,Crystal Palace,Leicester,2,2,0,football-datasets
+2024-09-14-Southampton-Man United,2024-09-14,soccer,Southampton,Man United,0,3,0,football-datasets
+2024-09-14-Fulham-West Ham,2024-09-14,soccer,Fulham,West Ham,1,1,0,football-datasets
+2024-09-15-Tottenham-Arsenal,2024-09-15,soccer,Tottenham,Arsenal,0,1,0,football-datasets
+2024-09-15-Wolves-Newcastle,2024-09-15,soccer,Wolves,Newcastle,1,2,0,football-datasets
+2024-09-21-Crystal Palace-Man United,2024-09-21,soccer,Crystal Palace,Man United,0,0,0,football-datasets
+2024-09-21-West Ham-Chelsea,2024-09-21,soccer,West Ham,Chelsea,0,3,0,football-datasets
+2024-09-21-Aston Villa-Wolves,2024-09-21,soccer,Aston Villa,Wolves,3,1,0,football-datasets
+2024-09-21-Fulham-Newcastle,2024-09-21,soccer,Fulham,Newcastle,3,1,0,football-datasets
+2024-09-21-Leicester-Everton,2024-09-21,soccer,Leicester,Everton,1,1,0,football-datasets
+2024-09-21-Liverpool-Bournemouth,2024-09-21,soccer,Liverpool,Bournemouth,3,0,0,football-datasets
+2024-09-21-Southampton-Ipswich,2024-09-21,soccer,Southampton,Ipswich,1,1,0,football-datasets
+2024-09-21-Tottenham-Brentford,2024-09-21,soccer,Tottenham,Brentford,3,1,0,football-datasets
+2024-09-22-Man City-Arsenal,2024-09-22,soccer,Man City,Arsenal,2,2,0,football-datasets
+2024-09-22-Brighton-Nott'm Forest,2024-09-22,soccer,Brighton,Nott'm Forest,2,2,0,football-datasets
+2024-09-28-Newcastle-Man City,2024-09-28,soccer,Newcastle,Man City,1,1,0,football-datasets
+2024-09-28-Arsenal-Leicester,2024-09-28,soccer,Arsenal,Leicester,4,2,0,football-datasets
+2024-09-28-Brentford-West Ham,2024-09-28,soccer,Brentford,West Ham,1,1,0,football-datasets
+2024-09-28-Chelsea-Brighton,2024-09-28,soccer,Chelsea,Brighton,4,2,0,football-datasets
+2024-09-28-Everton-Crystal Palace,2024-09-28,soccer,Everton,Crystal Palace,2,1,0,football-datasets
+2024-09-28-Nott'm Forest-Fulham,2024-09-28,soccer,Nott'm Forest,Fulham,0,1,0,football-datasets
+2024-09-28-Wolves-Liverpool,2024-09-28,soccer,Wolves,Liverpool,1,2,0,football-datasets
+2024-09-29-Ipswich-Aston Villa,2024-09-29,soccer,Ipswich,Aston Villa,2,2,0,football-datasets
+2024-09-29-Man United-Tottenham,2024-09-29,soccer,Man United,Tottenham,0,3,0,football-datasets
+2024-09-30-Bournemouth-Southampton,2024-09-30,soccer,Bournemouth,Southampton,3,1,0,football-datasets
+2024-10-05-West Ham-Ipswich,2024-10-05,soccer,West Ham,Ipswich,4,1,0,football-datasets
+2024-10-05-Man City-Fulham,2024-10-05,soccer,Man City,Fulham,3,2,0,football-datasets
+2024-10-05-Leicester-Bournemouth,2024-10-05,soccer,Leicester,Bournemouth,1,0,0,football-datasets
+2024-10-05-Everton-Newcastle,2024-10-05,soccer,Everton,Newcastle,0,0,0,football-datasets
+2024-10-05-Arsenal-Southampton,2024-10-05,soccer,Arsenal,Southampton,3,1,0,football-datasets
+2024-10-05-Crystal Palace-Liverpool,2024-10-05,soccer,Crystal Palace,Liverpool,0,1,0,football-datasets
+2024-10-05-Brentford-Wolves,2024-10-05,soccer,Brentford,Wolves,5,3,0,football-datasets
+2024-10-06-Aston Villa-Man United,2024-10-06,soccer,Aston Villa,Man United,0,0,0,football-datasets
+2024-10-06-Chelsea-Nott'm Forest,2024-10-06,soccer,Chelsea,Nott'm Forest,1,1,0,football-datasets
+2024-10-06-Brighton-Tottenham,2024-10-06,soccer,Brighton,Tottenham,3,2,0,football-datasets
+2024-10-19-Bournemouth-Arsenal,2024-10-19,soccer,Bournemouth,Arsenal,2,0,0,football-datasets
+2024-10-19-Southampton-Leicester,2024-10-19,soccer,Southampton,Leicester,2,3,0,football-datasets
+2024-10-19-Newcastle-Brighton,2024-10-19,soccer,Newcastle,Brighton,0,1,0,football-datasets
+2024-10-19-Man United-Brentford,2024-10-19,soccer,Man United,Brentford,2,1,0,football-datasets
+2024-10-19-Fulham-Aston Villa,2024-10-19,soccer,Fulham,Aston Villa,1,3,0,football-datasets
+2024-10-19-Tottenham-West Ham,2024-10-19,soccer,Tottenham,West Ham,4,1,0,football-datasets
+2024-10-19-Ipswich-Everton,2024-10-19,soccer,Ipswich,Everton,0,2,0,football-datasets
+2024-10-20-Wolves-Man City,2024-10-20,soccer,Wolves,Man City,1,2,0,football-datasets
+2024-10-20-Liverpool-Chelsea,2024-10-20,soccer,Liverpool,Chelsea,2,1,0,football-datasets
+2024-10-21-Nott'm Forest-Crystal Palace,2024-10-21,soccer,Nott'm Forest,Crystal Palace,1,0,0,football-datasets
+2024-10-25-Leicester-Nott'm Forest,2024-10-25,soccer,Leicester,Nott'm Forest,1,3,0,football-datasets
+2024-10-26-Everton-Fulham,2024-10-26,soccer,Everton,Fulham,1,1,0,football-datasets
+2024-10-26-Brighton-Wolves,2024-10-26,soccer,Brighton,Wolves,2,2,0,football-datasets
+2024-10-26-Man City-Southampton,2024-10-26,soccer,Man City,Southampton,1,0,0,football-datasets
+2024-10-26-Aston Villa-Bournemouth,2024-10-26,soccer,Aston Villa,Bournemouth,1,1,0,football-datasets
+2024-10-26-Brentford-Ipswich,2024-10-26,soccer,Brentford,Ipswich,4,3,0,football-datasets
+2024-10-27-Chelsea-Newcastle,2024-10-27,soccer,Chelsea,Newcastle,2,1,0,football-datasets
+2024-10-27-Crystal Palace-Tottenham,2024-10-27,soccer,Crystal Palace,Tottenham,1,0,0,football-datasets
+2024-10-27-West Ham-Man United,2024-10-27,soccer,West Ham,Man United,2,1,0,football-datasets
+2024-10-27-Arsenal-Liverpool,2024-10-27,soccer,Arsenal,Liverpool,2,2,0,football-datasets
+2024-11-02-Liverpool-Brighton,2024-11-02,soccer,Liverpool,Brighton,2,1,0,football-datasets
+2024-11-02-Newcastle-Arsenal,2024-11-02,soccer,Newcastle,Arsenal,1,0,0,football-datasets
+2024-11-02-Bournemouth-Man City,2024-11-02,soccer,Bournemouth,Man City,2,1,0,football-datasets
+2024-11-02-Ipswich-Leicester,2024-11-02,soccer,Ipswich,Leicester,1,1,0,football-datasets
+2024-11-02-Nott'm Forest-West Ham,2024-11-02,soccer,Nott'm Forest,West Ham,3,0,0,football-datasets
+2024-11-02-Southampton-Everton,2024-11-02,soccer,Southampton,Everton,1,0,0,football-datasets
+2024-11-02-Wolves-Crystal Palace,2024-11-02,soccer,Wolves,Crystal Palace,2,2,0,football-datasets
+2024-11-03-Tottenham-Aston Villa,2024-11-03,soccer,Tottenham,Aston Villa,4,1,0,football-datasets
+2024-11-03-Man United-Chelsea,2024-11-03,soccer,Man United,Chelsea,1,1,0,football-datasets
+2024-11-04-Fulham-Brentford,2024-11-04,soccer,Fulham,Brentford,2,1,0,football-datasets
+2024-11-09-Crystal Palace-Fulham,2024-11-09,soccer,Crystal Palace,Fulham,0,2,0,football-datasets
+2024-11-09-Liverpool-Aston Villa,2024-11-09,soccer,Liverpool,Aston Villa,2,0,0,football-datasets
+2024-11-09-Brighton-Man City,2024-11-09,soccer,Brighton,Man City,2,1,0,football-datasets
+2024-11-09-Brentford-Bournemouth,2024-11-09,soccer,Brentford,Bournemouth,3,2,0,football-datasets
+2024-11-09-West Ham-Everton,2024-11-09,soccer,West Ham,Everton,0,0,0,football-datasets
+2024-11-09-Wolves-Southampton,2024-11-09,soccer,Wolves,Southampton,2,0,0,football-datasets
+2024-11-10-Man United-Leicester,2024-11-10,soccer,Man United,Leicester,3,0,0,football-datasets
+2024-11-10-Nott'm Forest-Newcastle,2024-11-10,soccer,Nott'm Forest,Newcastle,1,3,0,football-datasets
+2024-11-10-Tottenham-Ipswich,2024-11-10,soccer,Tottenham,Ipswich,1,2,0,football-datasets
+2024-11-10-Chelsea-Arsenal,2024-11-10,soccer,Chelsea,Arsenal,1,1,0,football-datasets
+2024-11-23-Fulham-Wolves,2024-11-23,soccer,Fulham,Wolves,1,4,0,football-datasets
+2024-11-23-Leicester-Chelsea,2024-11-23,soccer,Leicester,Chelsea,1,2,0,football-datasets
+2024-11-23-Arsenal-Nott'm Forest,2024-11-23,soccer,Arsenal,Nott'm Forest,3,0,0,football-datasets
+2024-11-23-Aston Villa-Crystal Palace,2024-11-23,soccer,Aston Villa,Crystal Palace,2,2,0,football-datasets
+2024-11-23-Bournemouth-Brighton,2024-11-23,soccer,Bournemouth,Brighton,1,2,0,football-datasets
+2024-11-23-Everton-Brentford,2024-11-23,soccer,Everton,Brentford,0,0,0,football-datasets
+2024-11-23-Man City-Tottenham,2024-11-23,soccer,Man City,Tottenham,0,4,0,football-datasets
+2024-11-24-Southampton-Liverpool,2024-11-24,soccer,Southampton,Liverpool,2,3,0,football-datasets
+2024-11-24-Ipswich-Man United,2024-11-24,soccer,Ipswich,Man United,1,1,0,football-datasets
+2024-11-25-Newcastle-West Ham,2024-11-25,soccer,Newcastle,West Ham,0,2,0,football-datasets
+2024-11-29-Brighton-Southampton,2024-11-29,soccer,Brighton,Southampton,1,1,0,football-datasets
+2024-11-30-Brentford-Leicester,2024-11-30,soccer,Brentford,Leicester,4,1,0,football-datasets
+2024-11-30-Crystal Palace-Newcastle,2024-11-30,soccer,Crystal Palace,Newcastle,1,1,0,football-datasets
+2024-11-30-Nott'm Forest-Ipswich,2024-11-30,soccer,Nott'm Forest,Ipswich,1,0,0,football-datasets
+2024-11-30-Wolves-Bournemouth,2024-11-30,soccer,Wolves,Bournemouth,2,4,0,football-datasets
+2024-11-30-West Ham-Arsenal,2024-11-30,soccer,West Ham,Arsenal,2,5,0,football-datasets
+2024-12-01-Chelsea-Aston Villa,2024-12-01,soccer,Chelsea,Aston Villa,3,0,0,football-datasets
+2024-12-01-Man United-Everton,2024-12-01,soccer,Man United,Everton,4,0,0,football-datasets
+2024-12-01-Tottenham-Fulham,2024-12-01,soccer,Tottenham,Fulham,1,1,0,football-datasets
+2024-12-01-Liverpool-Man City,2024-12-01,soccer,Liverpool,Man City,2,0,0,football-datasets
+2024-12-03-Ipswich-Crystal Palace,2024-12-03,soccer,Ipswich,Crystal Palace,0,1,0,football-datasets
+2024-12-03-Leicester-West Ham,2024-12-03,soccer,Leicester,West Ham,3,1,0,football-datasets
+2024-12-04-Arsenal-Man United,2024-12-04,soccer,Arsenal,Man United,2,0,0,football-datasets
+2024-12-04-Southampton-Chelsea,2024-12-04,soccer,Southampton,Chelsea,1,5,0,football-datasets
+2024-12-04-Aston Villa-Brentford,2024-12-04,soccer,Aston Villa,Brentford,3,1,0,football-datasets
+2024-12-04-Man City-Nott'm Forest,2024-12-04,soccer,Man City,Nott'm Forest,3,0,0,football-datasets
+2024-12-04-Everton-Wolves,2024-12-04,soccer,Everton,Wolves,4,0,0,football-datasets
+2024-12-04-Newcastle-Liverpool,2024-12-04,soccer,Newcastle,Liverpool,3,3,0,football-datasets
+2024-12-05-Fulham-Brighton,2024-12-05,soccer,Fulham,Brighton,3,1,0,football-datasets
+2024-12-05-Bournemouth-Tottenham,2024-12-05,soccer,Bournemouth,Tottenham,1,0,0,football-datasets
+2024-12-07-Aston Villa-Southampton,2024-12-07,soccer,Aston Villa,Southampton,1,0,0,football-datasets
+2024-12-07-Brentford-Newcastle,2024-12-07,soccer,Brentford,Newcastle,4,2,0,football-datasets
+2024-12-07-Crystal Palace-Man City,2024-12-07,soccer,Crystal Palace,Man City,2,2,0,football-datasets
+2024-12-07-Man United-Nott'm Forest,2024-12-07,soccer,Man United,Nott'm Forest,2,3,0,football-datasets
+2024-12-08-Tottenham-Chelsea,2024-12-08,soccer,Tottenham,Chelsea,3,4,0,football-datasets
+2024-12-08-Leicester-Brighton,2024-12-08,soccer,Leicester,Brighton,2,2,0,football-datasets
+2024-12-08-Ipswich-Bournemouth,2024-12-08,soccer,Ipswich,Bournemouth,1,2,0,football-datasets
+2024-12-08-Fulham-Arsenal,2024-12-08,soccer,Fulham,Arsenal,1,1,0,football-datasets
+2024-12-09-West Ham-Wolves,2024-12-09,soccer,West Ham,Wolves,2,1,0,football-datasets
+2024-12-14-Arsenal-Everton,2024-12-14,soccer,Arsenal,Everton,0,0,0,football-datasets
+2024-12-14-Liverpool-Fulham,2024-12-14,soccer,Liverpool,Fulham,2,2,0,football-datasets
+2024-12-14-Newcastle-Leicester,2024-12-14,soccer,Newcastle,Leicester,4,0,0,football-datasets
+2024-12-14-Wolves-Ipswich,2024-12-14,soccer,Wolves,Ipswich,1,2,0,football-datasets
+2024-12-14-Nott'm Forest-Aston Villa,2024-12-14,soccer,Nott'm Forest,Aston Villa,2,1,0,football-datasets
+2024-12-15-Southampton-Tottenham,2024-12-15,soccer,Southampton,Tottenham,0,5,0,football-datasets
+2024-12-15-Chelsea-Brentford,2024-12-15,soccer,Chelsea,Brentford,2,1,0,football-datasets
+2024-12-15-Brighton-Crystal Palace,2024-12-15,soccer,Brighton,Crystal Palace,1,3,0,football-datasets
+2024-12-15-Man City-Man United,2024-12-15,soccer,Man City,Man United,1,2,0,football-datasets
+2024-12-16-Bournemouth-West Ham,2024-12-16,soccer,Bournemouth,West Ham,1,1,0,football-datasets
+2024-12-21-Aston Villa-Man City,2024-12-21,soccer,Aston Villa,Man City,2,1,0,football-datasets
+2024-12-21-Brentford-Nott'm Forest,2024-12-21,soccer,Brentford,Nott'm Forest,0,2,0,football-datasets
+2024-12-21-Ipswich-Newcastle,2024-12-21,soccer,Ipswich,Newcastle,0,4,0,football-datasets
+2024-12-21-West Ham-Brighton,2024-12-21,soccer,West Ham,Brighton,1,1,0,football-datasets
+2024-12-21-Crystal Palace-Arsenal,2024-12-21,soccer,Crystal Palace,Arsenal,1,5,0,football-datasets
+2024-12-22-Everton-Chelsea,2024-12-22,soccer,Everton,Chelsea,0,0,0,football-datasets
+2024-12-22-Fulham-Southampton,2024-12-22,soccer,Fulham,Southampton,0,0,0,football-datasets
+2024-12-22-Leicester-Wolves,2024-12-22,soccer,Leicester,Wolves,0,3,0,football-datasets
+2024-12-22-Man United-Bournemouth,2024-12-22,soccer,Man United,Bournemouth,0,3,0,football-datasets
+2024-12-22-Tottenham-Liverpool,2024-12-22,soccer,Tottenham,Liverpool,3,6,0,football-datasets
+2024-12-26-Newcastle-Aston Villa,2024-12-26,soccer,Newcastle,Aston Villa,3,0,0,football-datasets
+2024-12-26-Liverpool-Leicester,2024-12-26,soccer,Liverpool,Leicester,3,1,0,football-datasets
+2024-12-26-Wolves-Man United,2024-12-26,soccer,Wolves,Man United,2,0,0,football-datasets
+2024-12-26-Southampton-West Ham,2024-12-26,soccer,Southampton,West Ham,0,1,0,football-datasets
+2024-12-26-Chelsea-Fulham,2024-12-26,soccer,Chelsea,Fulham,1,2,0,football-datasets
+2024-12-26-Bournemouth-Crystal Palace,2024-12-26,soccer,Bournemouth,Crystal Palace,0,0,0,football-datasets
+2024-12-26-Man City-Everton,2024-12-26,soccer,Man City,Everton,1,1,0,football-datasets
+2024-12-26-Nott'm Forest-Tottenham,2024-12-26,soccer,Nott'm Forest,Tottenham,1,0,0,football-datasets
+2024-12-27-Brighton-Brentford,2024-12-27,soccer,Brighton,Brentford,0,0,0,football-datasets
+2024-12-27-Arsenal-Ipswich,2024-12-27,soccer,Arsenal,Ipswich,1,0,0,football-datasets
+2024-12-29-West Ham-Liverpool,2024-12-29,soccer,West Ham,Liverpool,0,5,0,football-datasets
+2024-12-29-Leicester-Man City,2024-12-29,soccer,Leicester,Man City,0,2,0,football-datasets
+2024-12-29-Crystal Palace-Southampton,2024-12-29,soccer,Crystal Palace,Southampton,2,1,0,football-datasets
+2024-12-29-Everton-Nott'm Forest,2024-12-29,soccer,Everton,Nott'm Forest,0,2,0,football-datasets
+2024-12-29-Fulham-Bournemouth,2024-12-29,soccer,Fulham,Bournemouth,2,2,0,football-datasets
+2024-12-29-Tottenham-Wolves,2024-12-29,soccer,Tottenham,Wolves,2,2,0,football-datasets
+2024-12-30-Ipswich-Chelsea,2024-12-30,soccer,Ipswich,Chelsea,2,0,0,football-datasets
+2024-12-30-Man United-Newcastle,2024-12-30,soccer,Man United,Newcastle,0,2,0,football-datasets
+2024-12-30-Aston Villa-Brighton,2024-12-30,soccer,Aston Villa,Brighton,2,2,0,football-datasets
+2025-01-01-Brentford-Arsenal,2025-01-01,soccer,Brentford,Arsenal,1,3,0,football-datasets
+2025-01-04-Southampton-Brentford,2025-01-04,soccer,Southampton,Brentford,0,5,0,football-datasets
+2025-01-04-Brighton-Arsenal,2025-01-04,soccer,Brighton,Arsenal,1,1,0,football-datasets
+2025-01-04-Man City-West Ham,2025-01-04,soccer,Man City,West Ham,4,1,0,football-datasets
+2025-01-04-Tottenham-Newcastle,2025-01-04,soccer,Tottenham,Newcastle,1,2,0,football-datasets
+2025-01-04-Bournemouth-Everton,2025-01-04,soccer,Bournemouth,Everton,1,0,0,football-datasets
+2025-01-04-Aston Villa-Leicester,2025-01-04,soccer,Aston Villa,Leicester,2,1,0,football-datasets
+2025-01-04-Crystal Palace-Chelsea,2025-01-04,soccer,Crystal Palace,Chelsea,1,1,0,football-datasets
+2025-01-05-Fulham-Ipswich,2025-01-05,soccer,Fulham,Ipswich,2,2,0,football-datasets
+2025-01-05-Liverpool-Man United,2025-01-05,soccer,Liverpool,Man United,2,2,0,football-datasets
+2025-01-06-Wolves-Nott'm Forest,2025-01-06,soccer,Wolves,Nott'm Forest,0,3,0,football-datasets
+2025-01-14-Nott'm Forest-Liverpool,2025-01-14,soccer,Nott'm Forest,Liverpool,1,1,0,football-datasets
+2025-01-14-West Ham-Fulham,2025-01-14,soccer,West Ham,Fulham,3,2,0,football-datasets
+2025-01-14-Brentford-Man City,2025-01-14,soccer,Brentford,Man City,2,2,0,football-datasets
+2025-01-14-Chelsea-Bournemouth,2025-01-14,soccer,Chelsea,Bournemouth,2,2,0,football-datasets
+2025-01-15-Everton-Aston Villa,2025-01-15,soccer,Everton,Aston Villa,0,1,0,football-datasets
+2025-01-15-Leicester-Crystal Palace,2025-01-15,soccer,Leicester,Crystal Palace,0,2,0,football-datasets
+2025-01-15-Newcastle-Wolves,2025-01-15,soccer,Newcastle,Wolves,3,0,0,football-datasets
+2025-01-15-Arsenal-Tottenham,2025-01-15,soccer,Arsenal,Tottenham,2,1,0,football-datasets
+2025-01-16-Ipswich-Brighton,2025-01-16,soccer,Ipswich,Brighton,0,2,0,football-datasets
+2025-01-16-Man United-Southampton,2025-01-16,soccer,Man United,Southampton,3,1,0,football-datasets
+2025-01-18-Arsenal-Aston Villa,2025-01-18,soccer,Arsenal,Aston Villa,2,2,0,football-datasets
+2025-01-18-West Ham-Crystal Palace,2025-01-18,soccer,West Ham,Crystal Palace,0,2,0,football-datasets
+2025-01-18-Newcastle-Bournemouth,2025-01-18,soccer,Newcastle,Bournemouth,1,4,0,football-datasets
+2025-01-18-Brentford-Liverpool,2025-01-18,soccer,Brentford,Liverpool,0,2,0,football-datasets
+2025-01-18-Leicester-Fulham,2025-01-18,soccer,Leicester,Fulham,0,2,0,football-datasets
+2025-01-19-Everton-Tottenham,2025-01-19,soccer,Everton,Tottenham,3,2,0,football-datasets
+2025-01-19-Man United-Brighton,2025-01-19,soccer,Man United,Brighton,1,3,0,football-datasets
+2025-01-19-Nott'm Forest-Southampton,2025-01-19,soccer,Nott'm Forest,Southampton,3,2,0,football-datasets
+2025-01-19-Ipswich-Man City,2025-01-19,soccer,Ipswich,Man City,0,6,0,football-datasets
+2025-01-20-Chelsea-Wolves,2025-01-20,soccer,Chelsea,Wolves,3,1,0,football-datasets
+2025-01-25-Man City-Chelsea,2025-01-25,soccer,Man City,Chelsea,3,1,0,football-datasets
+2025-01-25-Bournemouth-Nott'm Forest,2025-01-25,soccer,Bournemouth,Nott'm Forest,5,0,0,football-datasets
+2025-01-25-Brighton-Everton,2025-01-25,soccer,Brighton,Everton,0,1,0,football-datasets
+2025-01-25-Liverpool-Ipswich,2025-01-25,soccer,Liverpool,Ipswich,4,1,0,football-datasets
+2025-01-25-Southampton-Newcastle,2025-01-25,soccer,Southampton,Newcastle,1,3,0,football-datasets
+2025-01-25-Wolves-Arsenal,2025-01-25,soccer,Wolves,Arsenal,0,1,0,football-datasets
+2025-01-26-Fulham-Man United,2025-01-26,soccer,Fulham,Man United,0,1,0,football-datasets
+2025-01-26-Aston Villa-West Ham,2025-01-26,soccer,Aston Villa,West Ham,1,1,0,football-datasets
+2025-01-26-Tottenham-Leicester,2025-01-26,soccer,Tottenham,Leicester,1,2,0,football-datasets
+2025-01-26-Crystal Palace-Brentford,2025-01-26,soccer,Crystal Palace,Brentford,1,2,0,football-datasets
+2025-02-01-Nott'm Forest-Brighton,2025-02-01,soccer,Nott'm Forest,Brighton,7,0,0,football-datasets
+2025-02-01-Bournemouth-Liverpool,2025-02-01,soccer,Bournemouth,Liverpool,0,2,0,football-datasets
+2025-02-01-Everton-Leicester,2025-02-01,soccer,Everton,Leicester,4,0,0,football-datasets
+2025-02-01-Ipswich-Southampton,2025-02-01,soccer,Ipswich,Southampton,1,2,0,football-datasets
+2025-02-01-Newcastle-Fulham,2025-02-01,soccer,Newcastle,Fulham,1,2,0,football-datasets
+2025-02-01-Wolves-Aston Villa,2025-02-01,soccer,Wolves,Aston Villa,2,0,0,football-datasets
+2025-02-02-Arsenal-Man City,2025-02-02,soccer,Arsenal,Man City,5,1,0,football-datasets
+2025-02-02-Brentford-Tottenham,2025-02-02,soccer,Brentford,Tottenham,0,2,0,football-datasets
+2025-02-02-Man United-Crystal Palace,2025-02-02,soccer,Man United,Crystal Palace,0,2,0,football-datasets
+2025-02-03-Chelsea-West Ham,2025-02-03,soccer,Chelsea,West Ham,2,1,0,football-datasets
+2025-02-12-Everton-Liverpool,2025-02-12,soccer,Everton,Liverpool,2,2,0,football-datasets
+2025-02-14-Brighton-Chelsea,2025-02-14,soccer,Brighton,Chelsea,3,0,0,football-datasets
+2025-02-15-Southampton-Bournemouth,2025-02-15,soccer,Southampton,Bournemouth,1,3,0,football-datasets
+2025-02-15-Crystal Palace-Everton,2025-02-15,soccer,Crystal Palace,Everton,1,2,0,football-datasets
+2025-02-15-West Ham-Brentford,2025-02-15,soccer,West Ham,Brentford,0,1,0,football-datasets
+2025-02-15-Man City-Newcastle,2025-02-15,soccer,Man City,Newcastle,4,0,0,football-datasets
+2025-02-15-Aston Villa-Ipswich,2025-02-15,soccer,Aston Villa,Ipswich,1,1,0,football-datasets
+2025-02-15-Leicester-Arsenal,2025-02-15,soccer,Leicester,Arsenal,0,2,0,football-datasets
+2025-02-15-Fulham-Nott'm Forest,2025-02-15,soccer,Fulham,Nott'm Forest,2,1,0,football-datasets
+2025-02-16-Liverpool-Wolves,2025-02-16,soccer,Liverpool,Wolves,2,1,0,football-datasets
+2025-02-16-Tottenham-Man United,2025-02-16,soccer,Tottenham,Man United,1,0,0,football-datasets
+2025-02-19-Aston Villa-Liverpool,2025-02-19,soccer,Aston Villa,Liverpool,2,2,0,football-datasets
+2025-02-21-Leicester-Brentford,2025-02-21,soccer,Leicester,Brentford,0,4,0,football-datasets
+2025-02-22-Southampton-Brighton,2025-02-22,soccer,Southampton,Brighton,0,4,0,football-datasets
+2025-02-22-Everton-Man United,2025-02-22,soccer,Everton,Man United,2,2,0,football-datasets
+2025-02-22-Arsenal-West Ham,2025-02-22,soccer,Arsenal,West Ham,0,1,0,football-datasets
+2025-02-22-Bournemouth-Wolves,2025-02-22,soccer,Bournemouth,Wolves,0,1,0,football-datasets
+2025-02-22-Fulham-Crystal Palace,2025-02-22,soccer,Fulham,Crystal Palace,0,2,0,football-datasets
+2025-02-22-Ipswich-Tottenham,2025-02-22,soccer,Ipswich,Tottenham,1,4,0,football-datasets
+2025-02-22-Aston Villa-Chelsea,2025-02-22,soccer,Aston Villa,Chelsea,2,1,0,football-datasets
+2025-02-23-Man City-Liverpool,2025-02-23,soccer,Man City,Liverpool,0,2,0,football-datasets
+2025-02-23-Newcastle-Nott'm Forest,2025-02-23,soccer,Newcastle,Nott'm Forest,4,3,0,football-datasets
+2025-02-25-Chelsea-Southampton,2025-02-25,soccer,Chelsea,Southampton,4,0,0,football-datasets
+2025-02-25-Wolves-Fulham,2025-02-25,soccer,Wolves,Fulham,1,2,0,football-datasets
+2025-02-25-Crystal Palace-Aston Villa,2025-02-25,soccer,Crystal Palace,Aston Villa,4,1,0,football-datasets
+2025-02-25-Brighton-Bournemouth,2025-02-25,soccer,Brighton,Bournemouth,2,1,0,football-datasets
+2025-02-26-Brentford-Everton,2025-02-26,soccer,Brentford,Everton,1,1,0,football-datasets
+2025-02-26-Man United-Ipswich,2025-02-26,soccer,Man United,Ipswich,3,2,0,football-datasets
+2025-02-26-Nott'm Forest-Arsenal,2025-02-26,soccer,Nott'm Forest,Arsenal,0,0,0,football-datasets
+2025-02-26-Tottenham-Man City,2025-02-26,soccer,Tottenham,Man City,0,1,0,football-datasets
+2025-02-26-Liverpool-Newcastle,2025-02-26,soccer,Liverpool,Newcastle,2,0,0,football-datasets
+2025-02-27-West Ham-Leicester,2025-02-27,soccer,West Ham,Leicester,2,0,0,football-datasets
+2025-03-08-Wolves-Everton,2025-03-08,soccer,Wolves,Everton,1,1,0,football-datasets
+2025-03-08-Brentford-Aston Villa,2025-03-08,soccer,Brentford,Aston Villa,0,1,0,football-datasets
+2025-03-08-Liverpool-Southampton,2025-03-08,soccer,Liverpool,Southampton,3,1,0,football-datasets
+2025-03-08-Nott'm Forest-Man City,2025-03-08,soccer,Nott'm Forest,Man City,1,0,0,football-datasets
+2025-03-08-Brighton-Fulham,2025-03-08,soccer,Brighton,Fulham,2,1,0,football-datasets
+2025-03-08-Crystal Palace-Ipswich,2025-03-08,soccer,Crystal Palace,Ipswich,1,0,0,football-datasets
+2025-03-09-Tottenham-Bournemouth,2025-03-09,soccer,Tottenham,Bournemouth,2,2,0,football-datasets
+2025-03-09-Chelsea-Leicester,2025-03-09,soccer,Chelsea,Leicester,1,0,0,football-datasets
+2025-03-09-Man United-Arsenal,2025-03-09,soccer,Man United,Arsenal,1,1,0,football-datasets
+2025-03-10-West Ham-Newcastle,2025-03-10,soccer,West Ham,Newcastle,0,1,0,football-datasets
+2025-03-15-Everton-West Ham,2025-03-15,soccer,Everton,West Ham,1,1,0,football-datasets
+2025-03-15-Ipswich-Nott'm Forest,2025-03-15,soccer,Ipswich,Nott'm Forest,2,4,0,football-datasets
+2025-03-15-Man City-Brighton,2025-03-15,soccer,Man City,Brighton,2,2,0,football-datasets
+2025-03-15-Southampton-Wolves,2025-03-15,soccer,Southampton,Wolves,1,2,0,football-datasets
+2025-03-15-Bournemouth-Brentford,2025-03-15,soccer,Bournemouth,Brentford,1,2,0,football-datasets
+2025-03-16-Arsenal-Chelsea,2025-03-16,soccer,Arsenal,Chelsea,1,0,0,football-datasets
+2025-03-16-Fulham-Tottenham,2025-03-16,soccer,Fulham,Tottenham,2,0,0,football-datasets
+2025-03-16-Leicester-Man United,2025-03-16,soccer,Leicester,Man United,0,3,0,football-datasets
+2025-04-01-Nott'm Forest-Man United,2025-04-01,soccer,Nott'm Forest,Man United,1,0,0,football-datasets
+2025-04-01-Arsenal-Fulham,2025-04-01,soccer,Arsenal,Fulham,2,1,0,football-datasets
+2025-04-01-Wolves-West Ham,2025-04-01,soccer,Wolves,West Ham,1,0,0,football-datasets
+2025-04-02-Southampton-Crystal Palace,2025-04-02,soccer,Southampton,Crystal Palace,1,1,0,football-datasets
+2025-04-02-Bournemouth-Ipswich,2025-04-02,soccer,Bournemouth,Ipswich,1,2,0,football-datasets
+2025-04-02-Brighton-Aston Villa,2025-04-02,soccer,Brighton,Aston Villa,0,3,0,football-datasets
+2025-04-02-Man City-Leicester,2025-04-02,soccer,Man City,Leicester,2,0,0,football-datasets
+2025-04-02-Newcastle-Brentford,2025-04-02,soccer,Newcastle,Brentford,2,1,0,football-datasets
+2025-04-02-Liverpool-Everton,2025-04-02,soccer,Liverpool,Everton,1,0,0,football-datasets
+2025-04-03-Chelsea-Tottenham,2025-04-03,soccer,Chelsea,Tottenham,1,0,0,football-datasets
+2025-04-05-Everton-Arsenal,2025-04-05,soccer,Everton,Arsenal,1,1,0,football-datasets
+2025-04-05-Crystal Palace-Brighton,2025-04-05,soccer,Crystal Palace,Brighton,2,1,0,football-datasets
+2025-04-05-Ipswich-Wolves,2025-04-05,soccer,Ipswich,Wolves,1,2,0,football-datasets
+2025-04-05-West Ham-Bournemouth,2025-04-05,soccer,West Ham,Bournemouth,2,2,0,football-datasets
+2025-04-05-Aston Villa-Nott'm Forest,2025-04-05,soccer,Aston Villa,Nott'm Forest,2,1,0,football-datasets
+2025-04-06-Tottenham-Southampton,2025-04-06,soccer,Tottenham,Southampton,3,1,0,football-datasets
+2025-04-06-Man United-Man City,2025-04-06,soccer,Man United,Man City,0,0,0,football-datasets
+2025-04-06-Brentford-Chelsea,2025-04-06,soccer,Brentford,Chelsea,0,0,0,football-datasets
+2025-04-06-Fulham-Liverpool,2025-04-06,soccer,Fulham,Liverpool,3,2,0,football-datasets
+2025-04-07-Leicester-Newcastle,2025-04-07,soccer,Leicester,Newcastle,0,3,0,football-datasets
+2025-04-12-Man City-Crystal Palace,2025-04-12,soccer,Man City,Crystal Palace,5,2,0,football-datasets
+2025-04-12-Brighton-Leicester,2025-04-12,soccer,Brighton,Leicester,2,2,0,football-datasets
+2025-04-12-Nott'm Forest-Everton,2025-04-12,soccer,Nott'm Forest,Everton,0,1,0,football-datasets
+2025-04-12-Southampton-Aston Villa,2025-04-12,soccer,Southampton,Aston Villa,0,3,0,football-datasets
+2025-04-12-Arsenal-Brentford,2025-04-12,soccer,Arsenal,Brentford,1,1,0,football-datasets
+2025-04-13-Newcastle-Man United,2025-04-13,soccer,Newcastle,Man United,4,1,0,football-datasets
+2025-04-13-Wolves-Tottenham,2025-04-13,soccer,Wolves,Tottenham,4,2,0,football-datasets
+2025-04-13-Liverpool-West Ham,2025-04-13,soccer,Liverpool,West Ham,2,1,0,football-datasets
+2025-04-13-Chelsea-Ipswich,2025-04-13,soccer,Chelsea,Ipswich,2,2,0,football-datasets
+2025-04-14-Bournemouth-Fulham,2025-04-14,soccer,Bournemouth,Fulham,1,0,0,football-datasets
+2025-04-16-Newcastle-Crystal Palace,2025-04-16,soccer,Newcastle,Crystal Palace,5,0,0,football-datasets
+2025-04-19-Brentford-Brighton,2025-04-19,soccer,Brentford,Brighton,4,2,0,football-datasets
+2025-04-19-Crystal Palace-Bournemouth,2025-04-19,soccer,Crystal Palace,Bournemouth,0,0,0,football-datasets
+2025-04-19-Everton-Man City,2025-04-19,soccer,Everton,Man City,0,2,0,football-datasets
+2025-04-19-West Ham-Southampton,2025-04-19,soccer,West Ham,Southampton,1,1,0,football-datasets
+2025-04-19-Aston Villa-Newcastle,2025-04-19,soccer,Aston Villa,Newcastle,4,1,0,football-datasets
+2025-04-20-Fulham-Chelsea,2025-04-20,soccer,Fulham,Chelsea,1,2,0,football-datasets
+2025-04-20-Ipswich-Arsenal,2025-04-20,soccer,Ipswich,Arsenal,0,4,0,football-datasets
+2025-04-20-Man United-Wolves,2025-04-20,soccer,Man United,Wolves,0,1,0,football-datasets
+2025-04-20-Leicester-Liverpool,2025-04-20,soccer,Leicester,Liverpool,0,1,0,football-datasets
+2025-04-21-Tottenham-Nott'm Forest,2025-04-21,soccer,Tottenham,Nott'm Forest,1,2,0,football-datasets
+2025-04-22-Man City-Aston Villa,2025-04-22,soccer,Man City,Aston Villa,2,1,0,football-datasets
+2025-04-23-Arsenal-Crystal Palace,2025-04-23,soccer,Arsenal,Crystal Palace,2,2,0,football-datasets
+2025-04-26-Wolves-Leicester,2025-04-26,soccer,Wolves,Leicester,3,0,0,football-datasets
+2025-04-26-Southampton-Fulham,2025-04-26,soccer,Southampton,Fulham,1,2,0,football-datasets
+2025-04-26-Chelsea-Everton,2025-04-26,soccer,Chelsea,Everton,1,0,0,football-datasets
+2025-04-26-Brighton-West Ham,2025-04-26,soccer,Brighton,West Ham,3,2,0,football-datasets
+2025-04-26-Newcastle-Ipswich,2025-04-26,soccer,Newcastle,Ipswich,3,0,0,football-datasets
+2025-04-27-Bournemouth-Man United,2025-04-27,soccer,Bournemouth,Man United,1,1,0,football-datasets
+2025-04-27-Liverpool-Tottenham,2025-04-27,soccer,Liverpool,Tottenham,5,1,0,football-datasets
+2025-05-01-Nott'm Forest-Brentford,2025-05-01,soccer,Nott'm Forest,Brentford,0,2,0,football-datasets
+2025-05-02-Man City-Wolves,2025-05-02,soccer,Man City,Wolves,1,0,0,football-datasets
+2025-05-03-Aston Villa-Fulham,2025-05-03,soccer,Aston Villa,Fulham,1,0,0,football-datasets
+2025-05-03-Everton-Ipswich,2025-05-03,soccer,Everton,Ipswich,2,2,0,football-datasets
+2025-05-03-Leicester-Southampton,2025-05-03,soccer,Leicester,Southampton,2,0,0,football-datasets
+2025-05-03-Arsenal-Bournemouth,2025-05-03,soccer,Arsenal,Bournemouth,1,2,0,football-datasets
+2025-05-04-Brentford-Man United,2025-05-04,soccer,Brentford,Man United,4,3,0,football-datasets
+2025-05-04-Brighton-Newcastle,2025-05-04,soccer,Brighton,Newcastle,1,1,0,football-datasets
+2025-05-04-West Ham-Tottenham,2025-05-04,soccer,West Ham,Tottenham,1,1,0,football-datasets
+2025-05-04-Chelsea-Liverpool,2025-05-04,soccer,Chelsea,Liverpool,3,1,0,football-datasets
+2025-05-05-Crystal Palace-Nott'm Forest,2025-05-05,soccer,Crystal Palace,Nott'm Forest,1,1,0,football-datasets
+2025-05-10-Bournemouth-Aston Villa,2025-05-10,soccer,Bournemouth,Aston Villa,0,1,0,football-datasets
+2025-05-10-Wolves-Brighton,2025-05-10,soccer,Wolves,Brighton,0,2,0,football-datasets
+2025-05-10-Southampton-Man City,2025-05-10,soccer,Southampton,Man City,0,0,0,football-datasets
+2025-05-10-Ipswich-Brentford,2025-05-10,soccer,Ipswich,Brentford,0,1,0,football-datasets
+2025-05-10-Fulham-Everton,2025-05-10,soccer,Fulham,Everton,1,3,0,football-datasets
+2025-05-11-Newcastle-Chelsea,2025-05-11,soccer,Newcastle,Chelsea,2,0,0,football-datasets
+2025-05-11-Man United-West Ham,2025-05-11,soccer,Man United,West Ham,0,2,0,football-datasets
+2025-05-11-Nott'm Forest-Leicester,2025-05-11,soccer,Nott'm Forest,Leicester,2,2,0,football-datasets
+2025-05-11-Tottenham-Crystal Palace,2025-05-11,soccer,Tottenham,Crystal Palace,0,2,0,football-datasets
+2025-05-11-Liverpool-Arsenal,2025-05-11,soccer,Liverpool,Arsenal,2,2,0,football-datasets
+2025-05-16-Aston Villa-Tottenham,2025-05-16,soccer,Aston Villa,Tottenham,2,0,0,football-datasets
+2025-05-16-Chelsea-Man United,2025-05-16,soccer,Chelsea,Man United,1,0,0,football-datasets
+2025-05-18-Everton-Southampton,2025-05-18,soccer,Everton,Southampton,2,0,0,football-datasets
+2025-05-18-West Ham-Nott'm Forest,2025-05-18,soccer,West Ham,Nott'm Forest,1,2,0,football-datasets
+2025-05-18-Brentford-Fulham,2025-05-18,soccer,Brentford,Fulham,2,3,0,football-datasets
+2025-05-18-Leicester-Ipswich,2025-05-18,soccer,Leicester,Ipswich,2,0,0,football-datasets
+2025-05-18-Arsenal-Newcastle,2025-05-18,soccer,Arsenal,Newcastle,1,0,0,football-datasets
+2025-05-19-Brighton-Liverpool,2025-05-19,soccer,Brighton,Liverpool,3,2,0,football-datasets
+2025-05-20-Man City-Bournemouth,2025-05-20,soccer,Man City,Bournemouth,3,1,0,football-datasets
+2025-05-20-Crystal Palace-Wolves,2025-05-20,soccer,Crystal Palace,Wolves,4,2,0,football-datasets
+2025-05-25-Bournemouth-Leicester,2025-05-25,soccer,Bournemouth,Leicester,2,0,0,football-datasets
+2025-05-25-Fulham-Man City,2025-05-25,soccer,Fulham,Man City,0,2,0,football-datasets
+2025-05-25-Ipswich-West Ham,2025-05-25,soccer,Ipswich,West Ham,1,3,0,football-datasets
+2025-05-25-Liverpool-Crystal Palace,2025-05-25,soccer,Liverpool,Crystal Palace,1,1,0,football-datasets
+2025-05-25-Man United-Aston Villa,2025-05-25,soccer,Man United,Aston Villa,2,0,0,football-datasets
+2025-05-25-Newcastle-Everton,2025-05-25,soccer,Newcastle,Everton,0,1,0,football-datasets
+2025-05-25-Nott'm Forest-Chelsea,2025-05-25,soccer,Nott'm Forest,Chelsea,0,1,0,football-datasets
+2025-05-25-Southampton-Arsenal,2025-05-25,soccer,Southampton,Arsenal,1,2,0,football-datasets
+2025-05-25-Tottenham-Brighton,2025-05-25,soccer,Tottenham,Brighton,1,4,0,football-datasets
+2025-05-25-Wolves-Brentford,2025-05-25,soccer,Wolves,Brentford,1,1,0,football-datasets
+2025-08-15-Liverpool-Bournemouth,2025-08-15,soccer,Liverpool,Bournemouth,4,2,0,football-datasets
+2025-08-16-Tottenham-Burnley,2025-08-16,soccer,Tottenham,Burnley,3,0,0,football-datasets
+2025-08-16-Sunderland-West Ham,2025-08-16,soccer,Sunderland,West Ham,3,0,0,football-datasets
+2025-08-16-Wolves-Man City,2025-08-16,soccer,Wolves,Man City,0,4,0,football-datasets
+2025-08-16-Aston Villa-Newcastle,2025-08-16,soccer,Aston Villa,Newcastle,0,0,0,football-datasets
+2025-08-16-Brighton-Fulham,2025-08-16,soccer,Brighton,Fulham,1,1,0,football-datasets
+2025-08-17-Chelsea-Crystal Palace,2025-08-17,soccer,Chelsea,Crystal Palace,0,0,0,football-datasets
+2025-08-17-Nott'm Forest-Brentford,2025-08-17,soccer,Nott'm Forest,Brentford,3,1,0,football-datasets
+2025-08-17-Man United-Arsenal,2025-08-17,soccer,Man United,Arsenal,0,1,0,football-datasets
+2025-08-18-Leeds-Everton,2025-08-18,soccer,Leeds,Everton,1,0,0,football-datasets
+2025-08-22-West Ham-Chelsea,2025-08-22,soccer,West Ham,Chelsea,1,5,0,football-datasets
+2025-08-23-Arsenal-Leeds,2025-08-23,soccer,Arsenal,Leeds,5,0,0,football-datasets
+2025-08-23-Burnley-Sunderland,2025-08-23,soccer,Burnley,Sunderland,2,0,0,football-datasets
+2025-08-23-Bournemouth-Wolves,2025-08-23,soccer,Bournemouth,Wolves,1,0,0,football-datasets
+2025-08-23-Man City-Tottenham,2025-08-23,soccer,Man City,Tottenham,0,2,0,football-datasets
+2025-08-23-Brentford-Aston Villa,2025-08-23,soccer,Brentford,Aston Villa,1,0,0,football-datasets
+2025-08-24-Crystal Palace-Nott'm Forest,2025-08-24,soccer,Crystal Palace,Nott'm Forest,1,1,0,football-datasets
+2025-08-24-Everton-Brighton,2025-08-24,soccer,Everton,Brighton,2,0,0,football-datasets
+2025-08-24-Fulham-Man United,2025-08-24,soccer,Fulham,Man United,1,1,0,football-datasets
+2025-08-25-Newcastle-Liverpool,2025-08-25,soccer,Newcastle,Liverpool,2,3,0,football-datasets
+2025-08-30-Wolves-Everton,2025-08-30,soccer,Wolves,Everton,2,3,0,football-datasets
+2025-08-30-Leeds-Newcastle,2025-08-30,soccer,Leeds,Newcastle,0,0,0,football-datasets
+2025-08-30-Tottenham-Bournemouth,2025-08-30,soccer,Tottenham,Bournemouth,0,1,0,football-datasets
+2025-08-30-Man United-Burnley,2025-08-30,soccer,Man United,Burnley,3,2,0,football-datasets
+2025-08-30-Sunderland-Brentford,2025-08-30,soccer,Sunderland,Brentford,2,1,0,football-datasets
+2025-08-30-Chelsea-Fulham,2025-08-30,soccer,Chelsea,Fulham,2,0,0,football-datasets
+2025-08-31-Brighton-Man City,2025-08-31,soccer,Brighton,Man City,2,1,0,football-datasets
+2025-08-31-Nott'm Forest-West Ham,2025-08-31,soccer,Nott'm Forest,West Ham,0,3,0,football-datasets
+2025-08-31-Liverpool-Arsenal,2025-08-31,soccer,Liverpool,Arsenal,1,0,0,football-datasets
+2025-08-31-Aston Villa-Crystal Palace,2025-08-31,soccer,Aston Villa,Crystal Palace,0,3,0,football-datasets
+2025-09-13-Fulham-Leeds,2025-09-13,soccer,Fulham,Leeds,1,0,0,football-datasets
+2025-09-13-Arsenal-Nott'm Forest,2025-09-13,soccer,Arsenal,Nott'm Forest,3,0,0,football-datasets
+2025-09-13-Bournemouth-Brighton,2025-09-13,soccer,Bournemouth,Brighton,2,1,0,football-datasets
+2025-09-13-Crystal Palace-Sunderland,2025-09-13,soccer,Crystal Palace,Sunderland,0,0,0,football-datasets
+2025-09-13-Everton-Aston Villa,2025-09-13,soccer,Everton,Aston Villa,0,0,0,football-datasets
+2025-09-13-Newcastle-Wolves,2025-09-13,soccer,Newcastle,Wolves,1,0,0,football-datasets
+2025-09-13-West Ham-Tottenham,2025-09-13,soccer,West Ham,Tottenham,0,3,0,football-datasets
+2025-09-13-Brentford-Chelsea,2025-09-13,soccer,Brentford,Chelsea,2,2,0,football-datasets
+2025-09-14-Burnley-Liverpool,2025-09-14,soccer,Burnley,Liverpool,0,1,0,football-datasets
+2025-09-14-Man City-Man United,2025-09-14,soccer,Man City,Man United,3,0,0,football-datasets
+2025-09-20-Brighton-Tottenham,2025-09-20,soccer,Brighton,Tottenham,2,2,0,football-datasets
+2025-09-20-Man United-Chelsea,2025-09-20,soccer,Man United,Chelsea,2,1,0,football-datasets
+2025-09-20-Fulham-Brentford,2025-09-20,soccer,Fulham,Brentford,3,1,0,football-datasets
+2025-09-20-Wolves-Leeds,2025-09-20,soccer,Wolves,Leeds,1,3,0,football-datasets
+2025-09-20-Liverpool-Everton,2025-09-20,soccer,Liverpool,Everton,2,1,0,football-datasets
+2025-09-20-Burnley-Nott'm Forest,2025-09-20,soccer,Burnley,Nott'm Forest,1,1,0,football-datasets
+2025-09-20-West Ham-Crystal Palace,2025-09-20,soccer,West Ham,Crystal Palace,1,2,0,football-datasets
+2025-09-21-Bournemouth-Newcastle,2025-09-21,soccer,Bournemouth,Newcastle,0,0,0,football-datasets
+2025-09-21-Sunderland-Aston Villa,2025-09-21,soccer,Sunderland,Aston Villa,1,1,0,football-datasets
+2025-09-21-Arsenal-Man City,2025-09-21,soccer,Arsenal,Man City,1,1,0,football-datasets
+2025-09-27-Tottenham-Wolves,2025-09-27,soccer,Tottenham,Wolves,1,1,0,football-datasets
+2025-09-27-Brentford-Man United,2025-09-27,soccer,Brentford,Man United,3,1,0,football-datasets
+2025-09-27-Chelsea-Brighton,2025-09-27,soccer,Chelsea,Brighton,1,3,0,football-datasets
+2025-09-27-Crystal Palace-Liverpool,2025-09-27,soccer,Crystal Palace,Liverpool,2,1,0,football-datasets
+2025-09-27-Leeds-Bournemouth,2025-09-27,soccer,Leeds,Bournemouth,2,2,0,football-datasets
+2025-09-27-Man City-Burnley,2025-09-27,soccer,Man City,Burnley,5,1,0,football-datasets
+2025-09-27-Nott'm Forest-Sunderland,2025-09-27,soccer,Nott'm Forest,Sunderland,0,1,0,football-datasets
+2025-09-28-Newcastle-Arsenal,2025-09-28,soccer,Newcastle,Arsenal,1,2,0,football-datasets
+2025-09-28-Aston Villa-Fulham,2025-09-28,soccer,Aston Villa,Fulham,3,1,0,football-datasets
+2025-09-29-Everton-West Ham,2025-09-29,soccer,Everton,West Ham,1,1,0,football-datasets
+2025-10-03-Bournemouth-Fulham,2025-10-03,soccer,Bournemouth,Fulham,3,1,0,football-datasets
+2025-10-04-Leeds-Tottenham,2025-10-04,soccer,Leeds,Tottenham,1,2,0,football-datasets
+2025-10-04-Arsenal-West Ham,2025-10-04,soccer,Arsenal,West Ham,2,0,0,football-datasets
+2025-10-04-Man United-Sunderland,2025-10-04,soccer,Man United,Sunderland,2,0,0,football-datasets
+2025-10-04-Chelsea-Liverpool,2025-10-04,soccer,Chelsea,Liverpool,2,1,0,football-datasets
+2025-10-05-Aston Villa-Burnley,2025-10-05,soccer,Aston Villa,Burnley,2,1,0,football-datasets
+2025-10-05-Everton-Crystal Palace,2025-10-05,soccer,Everton,Crystal Palace,2,1,0,football-datasets
+2025-10-05-Newcastle-Nott'm Forest,2025-10-05,soccer,Newcastle,Nott'm Forest,2,0,0,football-datasets
+2025-10-05-Wolves-Brighton,2025-10-05,soccer,Wolves,Brighton,1,1,0,football-datasets
+2025-10-05-Brentford-Man City,2025-10-05,soccer,Brentford,Man City,0,1,0,football-datasets
+2025-10-18-Fulham-Arsenal,2025-10-18,soccer,Fulham,Arsenal,0,1,0,football-datasets
+2025-10-18-Man City-Everton,2025-10-18,soccer,Man City,Everton,2,0,0,football-datasets
+2025-10-18-Crystal Palace-Bournemouth,2025-10-18,soccer,Crystal Palace,Bournemouth,3,3,0,football-datasets
+2025-10-18-Sunderland-Wolves,2025-10-18,soccer,Sunderland,Wolves,2,0,0,football-datasets
+2025-10-18-Brighton-Newcastle,2025-10-18,soccer,Brighton,Newcastle,2,1,0,football-datasets
+2025-10-18-Nott'm Forest-Chelsea,2025-10-18,soccer,Nott'm Forest,Chelsea,0,3,0,football-datasets
+2025-10-18-Burnley-Leeds,2025-10-18,soccer,Burnley,Leeds,2,0,0,football-datasets
+2025-10-19-Tottenham-Aston Villa,2025-10-19,soccer,Tottenham,Aston Villa,1,2,0,football-datasets
+2025-10-19-Liverpool-Man United,2025-10-19,soccer,Liverpool,Man United,1,2,0,football-datasets
+2025-10-20-West Ham-Brentford,2025-10-20,soccer,West Ham,Brentford,0,2,0,football-datasets
+2025-10-24-Leeds-West Ham,2025-10-24,soccer,Leeds,West Ham,2,1,0,football-datasets
+2025-10-25-Brentford-Liverpool,2025-10-25,soccer,Brentford,Liverpool,3,2,0,football-datasets
+2025-10-25-Man United-Brighton,2025-10-25,soccer,Man United,Brighton,4,2,0,football-datasets
+2025-10-25-Chelsea-Sunderland,2025-10-25,soccer,Chelsea,Sunderland,1,2,0,football-datasets
+2025-10-25-Newcastle-Fulham,2025-10-25,soccer,Newcastle,Fulham,2,1,0,football-datasets
+2025-10-26-Arsenal-Crystal Palace,2025-10-26,soccer,Arsenal,Crystal Palace,1,0,0,football-datasets
+2025-10-26-Aston Villa-Man City,2025-10-26,soccer,Aston Villa,Man City,1,0,0,football-datasets
+2025-10-26-Bournemouth-Nott'm Forest,2025-10-26,soccer,Bournemouth,Nott'm Forest,2,0,0,football-datasets
+2025-10-26-Wolves-Burnley,2025-10-26,soccer,Wolves,Burnley,2,3,0,football-datasets
+2025-10-26-Everton-Tottenham,2025-10-26,soccer,Everton,Tottenham,0,3,0,football-datasets
+2025-11-01-Nott'm Forest-Man United,2025-11-01,soccer,Nott'm Forest,Man United,2,2,0,football-datasets
+2025-11-01-Tottenham-Chelsea,2025-11-01,soccer,Tottenham,Chelsea,0,1,0,football-datasets
+2025-11-01-Fulham-Wolves,2025-11-01,soccer,Fulham,Wolves,3,0,0,football-datasets
+2025-11-01-Liverpool-Aston Villa,2025-11-01,soccer,Liverpool,Aston Villa,2,0,0,football-datasets
+2025-11-01-Burnley-Arsenal,2025-11-01,soccer,Burnley,Arsenal,0,2,0,football-datasets
+2025-11-01-Crystal Palace-Brentford,2025-11-01,soccer,Crystal Palace,Brentford,2,0,0,football-datasets
+2025-11-01-Brighton-Leeds,2025-11-01,soccer,Brighton,Leeds,3,0,0,football-datasets
+2025-11-02-West Ham-Newcastle,2025-11-02,soccer,West Ham,Newcastle,3,1,0,football-datasets
+2025-11-02-Man City-Bournemouth,2025-11-02,soccer,Man City,Bournemouth,3,1,0,football-datasets
+2025-11-03-Sunderland-Everton,2025-11-03,soccer,Sunderland,Everton,1,1,0,football-datasets
+2025-11-08-Chelsea-Wolves,2025-11-08,soccer,Chelsea,Wolves,3,0,0,football-datasets
+2025-11-08-Tottenham-Man United,2025-11-08,soccer,Tottenham,Man United,2,2,0,football-datasets
+2025-11-08-Everton-Fulham,2025-11-08,soccer,Everton,Fulham,2,0,0,football-datasets
+2025-11-08-West Ham-Burnley,2025-11-08,soccer,West Ham,Burnley,3,2,0,football-datasets
+2025-11-08-Sunderland-Arsenal,2025-11-08,soccer,Sunderland,Arsenal,2,2,0,football-datasets
+2025-11-09-Aston Villa-Bournemouth,2025-11-09,soccer,Aston Villa,Bournemouth,4,0,0,football-datasets
+2025-11-09-Brentford-Newcastle,2025-11-09,soccer,Brentford,Newcastle,3,1,0,football-datasets
+2025-11-09-Crystal Palace-Brighton,2025-11-09,soccer,Crystal Palace,Brighton,0,0,0,football-datasets
+2025-11-09-Nott'm Forest-Leeds,2025-11-09,soccer,Nott'm Forest,Leeds,3,1,0,football-datasets
+2025-11-09-Man City-Liverpool,2025-11-09,soccer,Man City,Liverpool,3,0,0,football-datasets
+2025-11-22-Bournemouth-West Ham,2025-11-22,soccer,Bournemouth,West Ham,2,2,0,football-datasets
+2025-11-22-Wolves-Crystal Palace,2025-11-22,soccer,Wolves,Crystal Palace,0,2,0,football-datasets
+2025-11-22-Newcastle-Man City,2025-11-22,soccer,Newcastle,Man City,2,1,0,football-datasets
+2025-11-22-Liverpool-Nott'm Forest,2025-11-22,soccer,Liverpool,Nott'm Forest,0,3,0,football-datasets
+2025-11-22-Burnley-Chelsea,2025-11-22,soccer,Burnley,Chelsea,0,2,0,football-datasets
+2025-11-22-Brighton-Brentford,2025-11-22,soccer,Brighton,Brentford,2,1,0,football-datasets
+2025-11-22-Fulham-Sunderland,2025-11-22,soccer,Fulham,Sunderland,1,0,0,football-datasets
+2025-11-23-Leeds-Aston Villa,2025-11-23,soccer,Leeds,Aston Villa,1,2,0,football-datasets
+2025-11-23-Arsenal-Tottenham,2025-11-23,soccer,Arsenal,Tottenham,4,1,0,football-datasets
+2025-11-24-Man United-Everton,2025-11-24,soccer,Man United,Everton,0,1,0,football-datasets
+2025-11-29-Everton-Newcastle,2025-11-29,soccer,Everton,Newcastle,1,4,0,football-datasets
+2025-11-29-Brentford-Burnley,2025-11-29,soccer,Brentford,Burnley,3,1,0,football-datasets
+2025-11-29-Man City-Leeds,2025-11-29,soccer,Man City,Leeds,3,2,0,football-datasets
+2025-11-29-Sunderland-Bournemouth,2025-11-29,soccer,Sunderland,Bournemouth,3,2,0,football-datasets
+2025-11-29-Tottenham-Fulham,2025-11-29,soccer,Tottenham,Fulham,1,2,0,football-datasets
+2025-11-30-Chelsea-Arsenal,2025-11-30,soccer,Chelsea,Arsenal,1,1,0,football-datasets
+2025-11-30-West Ham-Liverpool,2025-11-30,soccer,West Ham,Liverpool,0,2,0,football-datasets
+2025-11-30-Nott'm Forest-Brighton,2025-11-30,soccer,Nott'm Forest,Brighton,0,2,0,football-datasets
+2025-11-30-Aston Villa-Wolves,2025-11-30,soccer,Aston Villa,Wolves,1,0,0,football-datasets
+2025-11-30-Crystal Palace-Man United,2025-11-30,soccer,Crystal Palace,Man United,1,2,0,football-datasets
+2025-12-02-Bournemouth-Everton,2025-12-02,soccer,Bournemouth,Everton,0,1,0,football-datasets
+2025-12-02-Fulham-Man City,2025-12-02,soccer,Fulham,Man City,4,5,0,football-datasets
+2025-12-02-Newcastle-Tottenham,2025-12-02,soccer,Newcastle,Tottenham,2,2,0,football-datasets
+2025-12-03-Arsenal-Brentford,2025-12-03,soccer,Arsenal,Brentford,2,0,0,football-datasets
+2025-12-03-Brighton-Aston Villa,2025-12-03,soccer,Brighton,Aston Villa,3,4,0,football-datasets
+2025-12-03-Burnley-Crystal Palace,2025-12-03,soccer,Burnley,Crystal Palace,0,1,0,football-datasets
+2025-12-03-Wolves-Nott'm Forest,2025-12-03,soccer,Wolves,Nott'm Forest,0,1,0,football-datasets
+2025-12-03-Leeds-Chelsea,2025-12-03,soccer,Leeds,Chelsea,3,1,0,football-datasets
+2025-12-03-Liverpool-Sunderland,2025-12-03,soccer,Liverpool,Sunderland,1,1,0,football-datasets
+2025-12-04-Man United-West Ham,2025-12-04,soccer,Man United,West Ham,1,1,0,football-datasets
+2025-12-06-Leeds-Liverpool,2025-12-06,soccer,Leeds,Liverpool,3,3,0,football-datasets
+2025-12-06-Tottenham-Brentford,2025-12-06,soccer,Tottenham,Brentford,2,0,0,football-datasets
+2025-12-06-Newcastle-Burnley,2025-12-06,soccer,Newcastle,Burnley,2,1,0,football-datasets
+2025-12-06-Man City-Sunderland,2025-12-06,soccer,Man City,Sunderland,3,0,0,football-datasets
+2025-12-06-Everton-Nott'm Forest,2025-12-06,soccer,Everton,Nott'm Forest,3,0,0,football-datasets
+2025-12-06-Bournemouth-Chelsea,2025-12-06,soccer,Bournemouth,Chelsea,0,0,0,football-datasets
+2025-12-06-Aston Villa-Arsenal,2025-12-06,soccer,Aston Villa,Arsenal,2,1,0,football-datasets
+2025-12-07-Brighton-West Ham,2025-12-07,soccer,Brighton,West Ham,1,1,0,football-datasets
+2025-12-07-Fulham-Crystal Palace,2025-12-07,soccer,Fulham,Crystal Palace,1,2,0,football-datasets
+2025-12-08-Wolves-Man United,2025-12-08,soccer,Wolves,Man United,1,4,0,football-datasets
+2025-12-13-Chelsea-Everton,2025-12-13,soccer,Chelsea,Everton,2,0,0,football-datasets
+2025-12-13-Liverpool-Brighton,2025-12-13,soccer,Liverpool,Brighton,2,0,0,football-datasets
+2025-12-13-Burnley-Fulham,2025-12-13,soccer,Burnley,Fulham,2,3,0,football-datasets
+2025-12-13-Arsenal-Wolves,2025-12-13,soccer,Arsenal,Wolves,2,1,0,football-datasets
+2025-12-14-Crystal Palace-Man City,2025-12-14,soccer,Crystal Palace,Man City,0,3,0,football-datasets
+2025-12-14-Nott'm Forest-Tottenham,2025-12-14,soccer,Nott'm Forest,Tottenham,3,0,0,football-datasets
+2025-12-14-Sunderland-Newcastle,2025-12-14,soccer,Sunderland,Newcastle,1,0,0,football-datasets
+2025-12-14-West Ham-Aston Villa,2025-12-14,soccer,West Ham,Aston Villa,2,3,0,football-datasets
+2025-12-14-Brentford-Leeds,2025-12-14,soccer,Brentford,Leeds,1,1,0,football-datasets
+2025-12-15-Man United-Bournemouth,2025-12-15,soccer,Man United,Bournemouth,4,4,0,football-datasets
+2025-12-20-Everton-Arsenal,2025-12-20,soccer,Everton,Arsenal,0,1,0,football-datasets
+2025-12-20-Leeds-Crystal Palace,2025-12-20,soccer,Leeds,Crystal Palace,4,1,0,football-datasets
+2025-12-20-Wolves-Brentford,2025-12-20,soccer,Wolves,Brentford,0,2,0,football-datasets
+2025-12-20-Tottenham-Liverpool,2025-12-20,soccer,Tottenham,Liverpool,1,2,0,football-datasets
+2025-12-20-Brighton-Sunderland,2025-12-20,soccer,Brighton,Sunderland,0,0,0,football-datasets
+2025-12-20-Man City-West Ham,2025-12-20,soccer,Man City,West Ham,3,0,0,football-datasets
+2025-12-20-Bournemouth-Burnley,2025-12-20,soccer,Bournemouth,Burnley,1,1,0,football-datasets
+2025-12-20-Newcastle-Chelsea,2025-12-20,soccer,Newcastle,Chelsea,2,2,0,football-datasets
+2025-12-21-Aston Villa-Man United,2025-12-21,soccer,Aston Villa,Man United,2,1,0,football-datasets
+2025-12-22-Fulham-Nott'm Forest,2025-12-22,soccer,Fulham,Nott'm Forest,1,0,0,football-datasets
+2025-12-26-Man United-Newcastle,2025-12-26,soccer,Man United,Newcastle,1,0,0,football-datasets
+2025-12-27-Chelsea-Aston Villa,2025-12-27,soccer,Chelsea,Aston Villa,1,2,0,football-datasets
+2025-12-27-West Ham-Fulham,2025-12-27,soccer,West Ham,Fulham,0,1,0,football-datasets
+2025-12-27-Liverpool-Wolves,2025-12-27,soccer,Liverpool,Wolves,2,1,0,football-datasets
+2025-12-27-Brentford-Bournemouth,2025-12-27,soccer,Brentford,Bournemouth,4,1,0,football-datasets
+2025-12-27-Arsenal-Brighton,2025-12-27,soccer,Arsenal,Brighton,2,1,0,football-datasets
+2025-12-27-Nott'm Forest-Man City,2025-12-27,soccer,Nott'm Forest,Man City,1,2,0,football-datasets
+2025-12-27-Burnley-Everton,2025-12-27,soccer,Burnley,Everton,0,0,0,football-datasets
+2025-12-28-Sunderland-Leeds,2025-12-28,soccer,Sunderland,Leeds,1,1,0,football-datasets
+2025-12-28-Crystal Palace-Tottenham,2025-12-28,soccer,Crystal Palace,Tottenham,0,1,0,football-datasets
+2025-12-30-Arsenal-Aston Villa,2025-12-30,soccer,Arsenal,Aston Villa,4,1,0,football-datasets
+2025-12-30-Man United-Wolves,2025-12-30,soccer,Man United,Wolves,1,1,0,football-datasets
+2025-12-30-West Ham-Brighton,2025-12-30,soccer,West Ham,Brighton,2,2,0,football-datasets
+2025-12-30-Chelsea-Bournemouth,2025-12-30,soccer,Chelsea,Bournemouth,2,2,0,football-datasets
+2025-12-30-Burnley-Newcastle,2025-12-30,soccer,Burnley,Newcastle,1,3,0,football-datasets
+2025-12-30-Nott'm Forest-Everton,2025-12-30,soccer,Nott'm Forest,Everton,0,2,0,football-datasets
+2026-01-01-Crystal Palace-Fulham,2026-01-01,soccer,Crystal Palace,Fulham,1,1,0,football-datasets
+2026-01-01-Liverpool-Leeds,2026-01-01,soccer,Liverpool,Leeds,0,0,0,football-datasets
+2026-01-01-Brentford-Tottenham,2026-01-01,soccer,Brentford,Tottenham,0,0,0,football-datasets
+2026-01-01-Sunderland-Man City,2026-01-01,soccer,Sunderland,Man City,0,0,0,football-datasets
+2026-01-03-Aston Villa-Nott'm Forest,2026-01-03,soccer,Aston Villa,Nott'm Forest,3,1,0,football-datasets
+2026-01-03-Brighton-Burnley,2026-01-03,soccer,Brighton,Burnley,2,0,0,football-datasets
+2026-01-03-Wolves-West Ham,2026-01-03,soccer,Wolves,West Ham,3,0,0,football-datasets
+2026-01-03-Bournemouth-Arsenal,2026-01-03,soccer,Bournemouth,Arsenal,2,3,0,football-datasets
+2026-01-04-Fulham-Liverpool,2026-01-04,soccer,Fulham,Liverpool,2,2,0,football-datasets
+2026-01-04-Leeds-Man United,2026-01-04,soccer,Leeds,Man United,1,1,0,football-datasets
+2026-01-04-Everton-Brentford,2026-01-04,soccer,Everton,Brentford,2,4,0,football-datasets
+2026-01-04-Newcastle-Crystal Palace,2026-01-04,soccer,Newcastle,Crystal Palace,2,0,0,football-datasets
+2026-01-04-Tottenham-Sunderland,2026-01-04,soccer,Tottenham,Sunderland,1,1,0,football-datasets
+2026-01-04-Man City-Chelsea,2026-01-04,soccer,Man City,Chelsea,1,1,0,football-datasets
+2026-01-06-West Ham-Nott'm Forest,2026-01-06,soccer,West Ham,Nott'm Forest,1,2,0,football-datasets
+2026-01-07-Bournemouth-Tottenham,2026-01-07,soccer,Bournemouth,Tottenham,3,2,0,football-datasets
+2026-01-07-Brentford-Sunderland,2026-01-07,soccer,Brentford,Sunderland,3,0,0,football-datasets
+2026-01-07-Crystal Palace-Aston Villa,2026-01-07,soccer,Crystal Palace,Aston Villa,0,0,0,football-datasets
+2026-01-07-Everton-Wolves,2026-01-07,soccer,Everton,Wolves,1,1,0,football-datasets
+2026-01-07-Fulham-Chelsea,2026-01-07,soccer,Fulham,Chelsea,2,1,0,football-datasets
+2026-01-07-Man City-Brighton,2026-01-07,soccer,Man City,Brighton,1,1,0,football-datasets
+2026-01-07-Burnley-Man United,2026-01-07,soccer,Burnley,Man United,2,2,0,football-datasets
+2026-01-07-Newcastle-Leeds,2026-01-07,soccer,Newcastle,Leeds,4,3,0,football-datasets
+2026-01-08-Arsenal-Liverpool,2026-01-08,soccer,Arsenal,Liverpool,0,0,0,football-datasets
+2026-01-17-Man United-Man City,2026-01-17,soccer,Man United,Man City,2,0,0,football-datasets
+2026-01-17-Chelsea-Brentford,2026-01-17,soccer,Chelsea,Brentford,2,0,0,football-datasets
+2026-01-17-Leeds-Fulham,2026-01-17,soccer,Leeds,Fulham,1,0,0,football-datasets
+2026-01-17-Liverpool-Burnley,2026-01-17,soccer,Liverpool,Burnley,1,1,0,football-datasets
+2026-01-17-Sunderland-Crystal Palace,2026-01-17,soccer,Sunderland,Crystal Palace,2,1,0,football-datasets
+2026-01-17-Tottenham-West Ham,2026-01-17,soccer,Tottenham,West Ham,1,2,0,football-datasets
+2026-01-17-Nott'm Forest-Arsenal,2026-01-17,soccer,Nott'm Forest,Arsenal,0,0,0,football-datasets
+2026-01-18-Aston Villa-Everton,2026-01-18,soccer,Aston Villa,Everton,0,1,0,football-datasets
+2026-01-18-Wolves-Newcastle,2026-01-18,soccer,Wolves,Newcastle,0,0,0,football-datasets
+2026-01-19-Brighton-Bournemouth,2026-01-19,soccer,Brighton,Bournemouth,1,1,0,football-datasets
+2026-01-24-West Ham-Sunderland,2026-01-24,soccer,West Ham,Sunderland,3,1,0,football-datasets
+2026-01-24-Burnley-Tottenham,2026-01-24,soccer,Burnley,Tottenham,2,2,0,football-datasets
+2026-01-24-Fulham-Brighton,2026-01-24,soccer,Fulham,Brighton,2,1,0,football-datasets
+2026-01-24-Man City-Wolves,2026-01-24,soccer,Man City,Wolves,2,0,0,football-datasets
+2026-01-24-Bournemouth-Liverpool,2026-01-24,soccer,Bournemouth,Liverpool,3,2,0,football-datasets
+2026-01-25-Newcastle-Aston Villa,2026-01-25,soccer,Newcastle,Aston Villa,0,2,0,football-datasets
+2026-01-25-Arsenal-Man United,2026-01-25,soccer,Arsenal,Man United,2,3,0,football-datasets
+2026-01-25-Crystal Palace-Chelsea,2026-01-25,soccer,Crystal Palace,Chelsea,1,3,0,football-datasets
+2026-01-25-Brentford-Nott'm Forest,2026-01-25,soccer,Brentford,Nott'm Forest,0,2,0,football-datasets
+2026-01-26-Everton-Leeds,2026-01-26,soccer,Everton,Leeds,1,1,0,football-datasets
+2026-01-31-Brighton-Everton,2026-01-31,soccer,Brighton,Everton,1,1,0,football-datasets
+2026-01-31-Leeds-Arsenal,2026-01-31,soccer,Leeds,Arsenal,0,4,0,football-datasets
+2026-01-31-Wolves-Bournemouth,2026-01-31,soccer,Wolves,Bournemouth,0,2,0,football-datasets
+2026-01-31-Chelsea-West Ham,2026-01-31,soccer,Chelsea,West Ham,3,2,0,football-datasets
+2026-01-31-Liverpool-Newcastle,2026-01-31,soccer,Liverpool,Newcastle,4,1,0,football-datasets
+2026-02-01-Nott'm Forest-Crystal Palace,2026-02-01,soccer,Nott'm Forest,Crystal Palace,1,1,0,football-datasets
+2026-02-01-Tottenham-Man City,2026-02-01,soccer,Tottenham,Man City,2,2,0,football-datasets
+2026-02-01-Man United-Fulham,2026-02-01,soccer,Man United,Fulham,3,2,0,football-datasets
+2026-02-01-Aston Villa-Brentford,2026-02-01,soccer,Aston Villa,Brentford,0,1,0,football-datasets
+2026-02-02-Sunderland-Burnley,2026-02-02,soccer,Sunderland,Burnley,3,0,0,football-datasets
+2026-02-06-Leeds-Nott'm Forest,2026-02-06,soccer,Leeds,Nott'm Forest,3,1,0,football-datasets
+2026-02-07-Newcastle-Brentford,2026-02-07,soccer,Newcastle,Brentford,2,3,0,football-datasets
+2026-02-07-Fulham-Everton,2026-02-07,soccer,Fulham,Everton,1,2,0,football-datasets
+2026-02-07-Burnley-West Ham,2026-02-07,soccer,Burnley,West Ham,0,2,0,football-datasets
+2026-02-07-Wolves-Chelsea,2026-02-07,soccer,Wolves,Chelsea,1,3,0,football-datasets
+2026-02-07-Arsenal-Sunderland,2026-02-07,soccer,Arsenal,Sunderland,3,0,0,football-datasets
+2026-02-07-Man United-Tottenham,2026-02-07,soccer,Man United,Tottenham,2,0,0,football-datasets
+2026-02-07-Bournemouth-Aston Villa,2026-02-07,soccer,Bournemouth,Aston Villa,1,1,0,football-datasets
+2026-02-08-Brighton-Crystal Palace,2026-02-08,soccer,Brighton,Crystal Palace,0,1,0,football-datasets
+2026-02-08-Liverpool-Man City,2026-02-08,soccer,Liverpool,Man City,1,2,0,football-datasets
+2026-02-10-Chelsea-Leeds,2026-02-10,soccer,Chelsea,Leeds,2,2,0,football-datasets
+2026-02-10-Everton-Bournemouth,2026-02-10,soccer,Everton,Bournemouth,1,2,0,football-datasets
+2026-02-10-Tottenham-Newcastle,2026-02-10,soccer,Tottenham,Newcastle,1,2,0,football-datasets
+2026-02-10-West Ham-Man United,2026-02-10,soccer,West Ham,Man United,1,1,0,football-datasets
+2026-02-11-Nott'm Forest-Wolves,2026-02-11,soccer,Nott'm Forest,Wolves,0,0,0,football-datasets
+2026-02-11-Sunderland-Liverpool,2026-02-11,soccer,Sunderland,Liverpool,0,1,0,football-datasets
+2026-02-11-Crystal Palace-Burnley,2026-02-11,soccer,Crystal Palace,Burnley,2,3,0,football-datasets
+2026-02-11-Aston Villa-Brighton,2026-02-11,soccer,Aston Villa,Brighton,1,0,0,football-datasets
+2026-02-11-Man City-Fulham,2026-02-11,soccer,Man City,Fulham,3,0,0,football-datasets
+2026-02-12-Brentford-Arsenal,2026-02-12,soccer,Brentford,Arsenal,1,1,0,football-datasets
+2026-02-18-Wolves-Arsenal,2026-02-18,soccer,Wolves,Arsenal,2,2,0,football-datasets
+2026-02-21-Aston Villa-Leeds,2026-02-21,soccer,Aston Villa,Leeds,1,1,0,football-datasets
+2026-02-21-Brentford-Brighton,2026-02-21,soccer,Brentford,Brighton,0,2,0,football-datasets
+2026-02-21-Chelsea-Burnley,2026-02-21,soccer,Chelsea,Burnley,1,1,0,football-datasets
+2026-02-21-West Ham-Bournemouth,2026-02-21,soccer,West Ham,Bournemouth,0,0,0,football-datasets
+2026-02-21-Man City-Newcastle,2026-02-21,soccer,Man City,Newcastle,2,1,0,football-datasets
+2026-02-22-Sunderland-Fulham,2026-02-22,soccer,Sunderland,Fulham,1,3,0,football-datasets
+2026-02-22-Crystal Palace-Wolves,2026-02-22,soccer,Crystal Palace,Wolves,1,0,0,football-datasets
+2026-02-22-Nott'm Forest-Liverpool,2026-02-22,soccer,Nott'm Forest,Liverpool,0,1,0,football-datasets
+2026-02-22-Tottenham-Arsenal,2026-02-22,soccer,Tottenham,Arsenal,1,4,0,football-datasets
+2026-02-23-Everton-Man United,2026-02-23,soccer,Everton,Man United,0,1,0,football-datasets
+2026-02-27-Wolves-Aston Villa,2026-02-27,soccer,Wolves,Aston Villa,2,0,0,football-datasets
+2026-02-28-Leeds-Man City,2026-02-28,soccer,Leeds,Man City,0,1,0,football-datasets
+2026-02-28-Newcastle-Everton,2026-02-28,soccer,Newcastle,Everton,2,3,0,football-datasets
+2026-02-28-Bournemouth-Sunderland,2026-02-28,soccer,Bournemouth,Sunderland,1,1,0,football-datasets
+2026-02-28-Burnley-Brentford,2026-02-28,soccer,Burnley,Brentford,3,4,0,football-datasets
+2026-02-28-Liverpool-West Ham,2026-02-28,soccer,Liverpool,West Ham,5,2,0,football-datasets
+2026-03-01-Brighton-Nott'm Forest,2026-03-01,soccer,Brighton,Nott'm Forest,2,1,0,football-datasets
+2026-03-01-Fulham-Tottenham,2026-03-01,soccer,Fulham,Tottenham,2,1,0,football-datasets
+2026-03-01-Man United-Crystal Palace,2026-03-01,soccer,Man United,Crystal Palace,2,1,0,football-datasets
+2026-03-01-Arsenal-Chelsea,2026-03-01,soccer,Arsenal,Chelsea,2,1,0,football-datasets
+2026-03-03-Bournemouth-Brentford,2026-03-03,soccer,Bournemouth,Brentford,0,0,0,football-datasets
+2026-03-03-Everton-Burnley,2026-03-03,soccer,Everton,Burnley,2,0,0,football-datasets
+2026-03-03-Leeds-Sunderland,2026-03-03,soccer,Leeds,Sunderland,0,1,0,football-datasets
+2026-03-03-Wolves-Liverpool,2026-03-03,soccer,Wolves,Liverpool,2,1,0,football-datasets
+2026-03-04-Newcastle-Man United,2026-03-04,soccer,Newcastle,Man United,2,1,0,football-datasets
+2026-03-04-Fulham-West Ham,2026-03-04,soccer,Fulham,West Ham,0,1,0,football-datasets
+2026-03-04-Man City-Nott'm Forest,2026-03-04,soccer,Man City,Nott'm Forest,2,2,0,football-datasets
+2026-03-04-Aston Villa-Chelsea,2026-03-04,soccer,Aston Villa,Chelsea,1,4,0,football-datasets
+2026-03-04-Brighton-Arsenal,2026-03-04,soccer,Brighton,Arsenal,0,1,0,football-datasets
+2026-03-05-Tottenham-Crystal Palace,2026-03-05,soccer,Tottenham,Crystal Palace,1,3,0,football-datasets
+2026-03-14-Burnley-Bournemouth,2026-03-14,soccer,Burnley,Bournemouth,0,0,0,football-datasets
+2026-03-14-Sunderland-Brighton,2026-03-14,soccer,Sunderland,Brighton,0,1,0,football-datasets
+2026-03-14-Arsenal-Everton,2026-03-14,soccer,Arsenal,Everton,2,0,0,football-datasets
+2026-03-14-Chelsea-Newcastle,2026-03-14,soccer,Chelsea,Newcastle,0,1,0,football-datasets
+2026-03-14-West Ham-Man City,2026-03-14,soccer,West Ham,Man City,1,1,0,football-datasets
+2026-03-15-Crystal Palace-Leeds,2026-03-15,soccer,Crystal Palace,Leeds,0,0,0,football-datasets
+2026-03-15-Man United-Aston Villa,2026-03-15,soccer,Man United,Aston Villa,3,1,0,football-datasets
+2026-03-15-Nott'm Forest-Fulham,2026-03-15,soccer,Nott'm Forest,Fulham,0,0,0,football-datasets
+2026-03-15-Liverpool-Tottenham,2026-03-15,soccer,Liverpool,Tottenham,1,1,0,football-datasets
+2026-03-16-Brentford-Wolves,2026-03-16,soccer,Brentford,Wolves,2,2,0,football-datasets
+2026-03-20-Bournemouth-Man United,2026-03-20,soccer,Bournemouth,Man United,2,2,0,football-datasets
+2026-03-21-Everton-Chelsea,2026-03-21,soccer,Everton,Chelsea,3,0,0,football-datasets
+2026-03-21-Leeds-Brentford,2026-03-21,soccer,Leeds,Brentford,0,0,0,football-datasets
+2026-03-21-Brighton-Liverpool,2026-03-21,soccer,Brighton,Liverpool,2,1,0,football-datasets
+2026-03-21-Fulham-Burnley,2026-03-21,soccer,Fulham,Burnley,3,1,0,football-datasets
+2026-03-22-Aston Villa-West Ham,2026-03-22,soccer,Aston Villa,West Ham,2,0,0,football-datasets
+2026-03-22-Tottenham-Nott'm Forest,2026-03-22,soccer,Tottenham,Nott'm Forest,0,3,0,football-datasets
+2026-03-22-Newcastle-Sunderland,2026-03-22,soccer,Newcastle,Sunderland,1,2,0,football-datasets
+2026-04-10-West Ham-Wolves,2026-04-10,soccer,West Ham,Wolves,4,0,0,football-datasets
+2026-04-11-Arsenal-Bournemouth,2026-04-11,soccer,Arsenal,Bournemouth,1,2,0,football-datasets
+2026-04-11-Brentford-Everton,2026-04-11,soccer,Brentford,Everton,2,2,0,football-datasets
+2026-04-11-Burnley-Brighton,2026-04-11,soccer,Burnley,Brighton,0,2,0,football-datasets
+2026-04-11-Liverpool-Fulham,2026-04-11,soccer,Liverpool,Fulham,2,0,0,football-datasets
+2026-04-12-Sunderland-Tottenham,2026-04-12,soccer,Sunderland,Tottenham,1,0,0,football-datasets
+2026-04-12-Crystal Palace-Newcastle,2026-04-12,soccer,Crystal Palace,Newcastle,2,1,0,football-datasets
+2026-04-12-Nott'm Forest-Aston Villa,2026-04-12,soccer,Nott'm Forest,Aston Villa,1,1,0,football-datasets
+2026-04-12-Chelsea-Man City,2026-04-12,soccer,Chelsea,Man City,0,3,0,football-datasets
+2026-04-13-Man United-Leeds,2026-04-13,soccer,Man United,Leeds,1,2,0,football-datasets
+2026-04-18-Tottenham-Brighton,2026-04-18,soccer,Tottenham,Brighton,2,2,0,football-datasets
+2026-04-18-Newcastle-Bournemouth,2026-04-18,soccer,Newcastle,Bournemouth,1,2,0,football-datasets
+2026-04-18-Chelsea-Man United,2026-04-18,soccer,Chelsea,Man United,0,1,0,football-datasets
+2026-04-18-Brentford-Fulham,2026-04-18,soccer,Brentford,Fulham,0,0,0,football-datasets
+2026-04-18-Leeds-Wolves,2026-04-18,soccer,Leeds,Wolves,3,0,0,football-datasets
+2026-04-19-Man City-Arsenal,2026-04-19,soccer,Man City,Arsenal,2,1,0,football-datasets
+2026-04-19-Nott'm Forest-Burnley,2026-04-19,soccer,Nott'm Forest,Burnley,4,1,0,football-datasets
+2026-04-19-Aston Villa-Sunderland,2026-04-19,soccer,Aston Villa,Sunderland,4,3,0,football-datasets
+2026-04-19-Everton-Liverpool,2026-04-19,soccer,Everton,Liverpool,1,2,0,football-datasets
+2026-04-20-Crystal Palace-West Ham,2026-04-20,soccer,Crystal Palace,West Ham,0,0,0,football-datasets
+2026-04-21-Brighton-Chelsea,2026-04-21,soccer,Brighton,Chelsea,3,0,0,football-datasets
+2026-04-22-Bournemouth-Leeds,2026-04-22,soccer,Bournemouth,Leeds,2,2,0,football-datasets
+2026-04-22-Burnley-Man City,2026-04-22,soccer,Burnley,Man City,0,1,0,football-datasets
+2026-04-24-Sunderland-Nott'm Forest,2026-04-24,soccer,Sunderland,Nott'm Forest,0,5,0,football-datasets
+2026-04-25-Arsenal-Newcastle,2026-04-25,soccer,Arsenal,Newcastle,1,0,0,football-datasets
+2026-04-25-Fulham-Aston Villa,2026-04-25,soccer,Fulham,Aston Villa,1,0,0,football-datasets
+2026-04-25-Liverpool-Crystal Palace,2026-04-25,soccer,Liverpool,Crystal Palace,3,1,0,football-datasets
+2026-04-25-West Ham-Everton,2026-04-25,soccer,West Ham,Everton,2,1,0,football-datasets
+2026-04-25-Wolves-Tottenham,2026-04-25,soccer,Wolves,Tottenham,0,1,0,football-datasets
+2026-04-27-Man United-Brentford,2026-04-27,soccer,Man United,Brentford,2,1,0,football-datasets
+2026-05-01-Leeds-Burnley,2026-05-01,soccer,Leeds,Burnley,3,1,0,football-datasets
+2026-05-02-Arsenal-Fulham,2026-05-02,soccer,Arsenal,Fulham,3,0,0,football-datasets
+2026-05-02-Wolves-Sunderland,2026-05-02,soccer,Wolves,Sunderland,1,1,0,football-datasets
+2026-05-02-Brentford-West Ham,2026-05-02,soccer,Brentford,West Ham,3,0,0,football-datasets
+2026-05-02-Newcastle-Brighton,2026-05-02,soccer,Newcastle,Brighton,3,1,0,football-datasets
+2026-05-03-Bournemouth-Crystal Palace,2026-05-03,soccer,Bournemouth,Crystal Palace,3,0,0,football-datasets
+2026-05-03-Man United-Liverpool,2026-05-03,soccer,Man United,Liverpool,3,2,0,football-datasets
+2026-05-03-Aston Villa-Tottenham,2026-05-03,soccer,Aston Villa,Tottenham,1,2,0,football-datasets
+2026-05-04-Chelsea-Nott'm Forest,2026-05-04,soccer,Chelsea,Nott'm Forest,1,3,0,football-datasets
+2026-05-04-Everton-Man City,2026-05-04,soccer,Everton,Man City,3,3,0,football-datasets
+2026-05-09-Liverpool-Chelsea,2026-05-09,soccer,Liverpool,Chelsea,1,1,0,football-datasets
+2026-05-09-Brighton-Wolves,2026-05-09,soccer,Brighton,Wolves,3,0,0,football-datasets
+2026-05-09-Fulham-Bournemouth,2026-05-09,soccer,Fulham,Bournemouth,0,1,0,football-datasets
+2026-05-09-Sunderland-Man United,2026-05-09,soccer,Sunderland,Man United,0,0,0,football-datasets
+2026-05-09-Man City-Brentford,2026-05-09,soccer,Man City,Brentford,3,0,0,football-datasets
+2026-05-10-Nott'm Forest-Newcastle,2026-05-10,soccer,Nott'm Forest,Newcastle,1,1,0,football-datasets
+2026-05-10-West Ham-Arsenal,2026-05-10,soccer,West Ham,Arsenal,0,1,0,football-datasets
+2026-05-10-Crystal Palace-Everton,2026-05-10,soccer,Crystal Palace,Everton,2,2,0,football-datasets
+2026-05-10-Burnley-Aston Villa,2026-05-10,soccer,Burnley,Aston Villa,2,2,0,football-datasets
+2026-05-11-Tottenham-Leeds,2026-05-11,soccer,Tottenham,Leeds,1,1,0,football-datasets
+2026-05-13-Man City-Crystal Palace,2026-05-13,soccer,Man City,Crystal Palace,3,0,0,football-datasets
+2026-05-15-Aston Villa-Liverpool,2026-05-15,soccer,Aston Villa,Liverpool,4,2,0,football-datasets
+2026-05-17-Man United-Nott'm Forest,2026-05-17,soccer,Man United,Nott'm Forest,3,2,0,football-datasets
+2026-05-17-Brentford-Crystal Palace,2026-05-17,soccer,Brentford,Crystal Palace,2,2,0,football-datasets
+2026-05-17-Everton-Sunderland,2026-05-17,soccer,Everton,Sunderland,1,3,0,football-datasets
+2026-05-17-Leeds-Brighton,2026-05-17,soccer,Leeds,Brighton,1,0,0,football-datasets
+2026-05-17-Wolves-Fulham,2026-05-17,soccer,Wolves,Fulham,1,1,0,football-datasets
+2026-05-17-Newcastle-West Ham,2026-05-17,soccer,Newcastle,West Ham,3,1,0,football-datasets
+2026-05-18-Arsenal-Burnley,2026-05-18,soccer,Arsenal,Burnley,1,0,0,football-datasets
+2026-05-19-Chelsea-Tottenham,2026-05-19,soccer,Chelsea,Tottenham,2,1,0,football-datasets
+2026-05-19-Bournemouth-Man City,2026-05-19,soccer,Bournemouth,Man City,1,1,0,football-datasets
+2026-05-24-Nott'm Forest-Bournemouth,2026-05-24,soccer,Nott'm Forest,Bournemouth,1,1,0,football-datasets
+2026-05-24-Man City-Aston Villa,2026-05-24,soccer,Man City,Aston Villa,1,2,0,football-datasets
+2026-05-24-Sunderland-Chelsea,2026-05-24,soccer,Sunderland,Chelsea,2,1,0,football-datasets
+2026-05-24-Liverpool-Brentford,2026-05-24,soccer,Liverpool,Brentford,1,1,0,football-datasets
+2026-05-24-Tottenham-Everton,2026-05-24,soccer,Tottenham,Everton,1,0,0,football-datasets
+2026-05-24-Crystal Palace-Arsenal,2026-05-24,soccer,Crystal Palace,Arsenal,1,2,0,football-datasets
+2026-05-24-Burnley-Wolves,2026-05-24,soccer,Burnley,Wolves,1,1,0,football-datasets
+2026-05-24-Brighton-Man United,2026-05-24,soccer,Brighton,Man United,0,3,0,football-datasets
+2026-05-24-Fulham-Newcastle,2026-05-24,soccer,Fulham,Newcastle,2,0,0,football-datasets
+2026-05-24-West Ham-Leeds,2026-05-24,soccer,West Ham,Leeds,3,0,0,football-datasets

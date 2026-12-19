@@ -1,0 +1,2 @@
+# v0.17 deployment preflight
+Run `python -m pytest -q` and `python deployment_preflight.py` from the extracted source root. The preflight checks the local HTTP health, dashboard, and six-sport status endpoints. It does not certify public hosting. GitHub repository listing returned zero accessible repositories and Render returned zero services during this run. Restore GitHub app access before publishing; use the existing free Render blueprint. No changes to frozen models, no new prospective forecasts, no bets. Roll back using v0.16.

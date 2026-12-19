@@ -1,0 +1,25 @@
+sport,event_id,selection,team,ticker,yes_ask,yes_bid,observed_utc,note
+nba,401937079,home_win,Atlanta Hawks,KXNBAGAME-26DEC08BOSATL-ATL,0.3500,0.3400,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401937079,away_win,Boston Celtics,KXNBAGAME-26DEC08BOSATL-BOS,0.6600,0.6500,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401937080,home_win,Memphis Grizzlies,KXNBAGAME-26DEC08SASMEM-MEM,0.2400,0.2300,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nba,401937080,away_win,San Antonio Spurs,KXNBAGAME-26DEC08SASMEM-SAS,0.7700,0.7600,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892889,home_win,Minnesota Wild,KXNHLGAME-26DEC08EDMMIN-MIN,0.6000,0.5900,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892889,away_win,Edmonton Oilers,KXNHLGAME-26DEC08EDMMIN-EDM,0.4100,0.4000,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892881,home_win,Montreal Canadiens,KXNHLGAME-26DEC08VGKMTL-MTL,0.4900,0.4800,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892881,away_win,Vegas Golden Knights,KXNHLGAME-26DEC08VGKMTL-VGK,0.5200,0.5100,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892882,home_win,Ottawa Senators,KXNHLGAME-26DEC08ANAOTT-OTT,0.6500,0.6300,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892882,away_win,Anaheim Ducks,KXNHLGAME-26DEC08ANAOTT-ANA,0.3700,0.3600,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892883,home_win,Florida Panthers,KXNHLGAME-26DEC08BOSFLA-FLA,0.5900,0.5800,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892883,away_win,Boston Bruins,KXNHLGAME-26DEC08BOSFLA-BOS,0.4300,0.4200,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892885,home_win,Carolina Hurricanes,KXNHLGAME-26DEC08NYRCAR-CAR,0.7600,0.7500,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892885,away_win,New York Rangers,KXNHLGAME-26DEC08NYRCAR-NYR,0.2500,0.2400,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892887,home_win,Winnipeg Jets,KXNHLGAME-26DEC08PHIWPG-WPG,0.5700,0.5600,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892887,away_win,Philadelphia Flyers,KXNHLGAME-26DEC08PHIWPG-PHI,0.4500,0.4400,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892884,home_win,Pittsburgh Penguins,KXNHLGAME-26DEC08CHIPIT-PIT,0.6600,0.6500,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892884,away_win,Chicago Blackhawks,KXNHLGAME-26DEC08CHIPIT-CHI,0.3500,0.3400,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892886,home_win,St. Louis Blues,KXNHLGAME-26DEC08COLSTL-STL,0.5000,0.4900,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892886,away_win,Colorado Avalanche,KXNHLGAME-26DEC08COLSTL-COL,0.5200,0.5100,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892888,home_win,Calgary Flames,KXNHLGAME-26DEC08NSHCGY-CGY,0.4300,0.4200,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892888,away_win,Nashville Predators,KXNHLGAME-26DEC08NSHCGY-NSH,0.5800,0.5700,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892890,home_win,San Jose Sharks,KXNHLGAME-26DEC08SEASJ-SJ,0.5500,0.5400,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only
+nhl,401892890,away_win,Seattle Kraken,KXNHLGAME-26DEC08SEASJ-SEA,0.4600,0.4500,2026-12-08T06:01:43.686788+00:00,Kalshi public YES ask; fees excluded; informational only

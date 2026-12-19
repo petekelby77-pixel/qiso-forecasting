@@ -1,0 +1,92 @@
+{
+  "observed_utc": "2026-11-29T13:15:06.756498+00:00",
+  "feeds": {
+    "nfl": {
+      "espn_scoreboard": "ok",
+      "the_odds_api": "skipped (THE_ODDS_API_KEY not set)",
+      "espn_injuries": "ok (800 players)"
+    },
+    "nba": {
+      "espn_scoreboard": "ok",
+      "the_odds_api": "skipped (THE_ODDS_API_KEY not set)",
+      "espn_injuries": "ok (112 players)"
+    },
+    "cfb": {
+      "espn_scoreboard": "ok",
+      "the_odds_api": "skipped (THE_ODDS_API_KEY not set)",
+      "espn_injuries": "ok (3 players)"
+    },
+    "cbb": {
+      "espn_scoreboard": "ok",
+      "the_odds_api": "skipped (THE_ODDS_API_KEY not set)",
+      "espn_injuries": "not published by ESPN for this league"
+    },
+    "nhl": {
+      "espn_scoreboard": "ok",
+      "the_odds_api": "skipped (THE_ODDS_API_KEY not set)",
+      "espn_injuries": "ok (125 players)"
+    },
+    "soccer": {
+      "espn_scoreboard": "ok",
+      "the_odds_api": "skipped (THE_ODDS_API_KEY not set)",
+      "espn_injuries": "not published by ESPN for this league"
+    }
+  },
+  "coverage": {
+    "nfl": {
+      "games": 11,
+      "pregame": 11,
+      "in_progress": 0,
+      "final": 0,
+      "with_moneyline": 11,
+      "with_spread": 11,
+      "with_total": 11
+    },
+    "nba": {
+      "games": 17,
+      "pregame": 17,
+      "in_progress": 0,
+      "final": 0,
+      "with_moneyline": 15,
+      "with_spread": 15,
+      "with_total": 15
+    },
+    "cfb": {
+      "games": 0,
+      "pregame": 0,
+      "in_progress": 0,
+      "final": 0,
+      "with_moneyline": 62,
+      "with_spread": 62,
+      "with_total": 62
+    },
+    "cbb": {
+      "games": 65,
+      "pregame": 65,
+      "in_progress": 0,
+      "final": 0,
+      "with_moneyline": 101,
+      "with_spread": 108,
+      "with_total": 108
+    },
+    "nhl": {
+      "games": 8,
+      "pregame": 8,
+      "in_progress": 0,
+      "final": 0,
+      "with_moneyline": 15,
+      "with_spread": 15,
+      "with_total": 15
+    },
+    "soccer": {
+      "games": 6,
+      "pregame": 5,
+      "in_progress": 1,
+      "final": 0,
+      "with_moneyline": 9,
+      "with_spread": 9,
+      "with_total": 9
+    }
+  },
+  "odds_rows_this_pull": 432
+}

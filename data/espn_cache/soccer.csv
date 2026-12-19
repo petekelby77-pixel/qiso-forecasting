@@ -1,0 +1,491 @@
+event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_site,home_name,away_name,source
+740646,2025-09-27,2025-09-27T19:00:00+00:00,soccer,367,380,1.0,1.0,False,Tottenham Hotspur,Wolverhampton Wanderers,espn
+740647,2025-09-27,2025-09-27T14:00:00+00:00,soccer,384,364,2.0,1.0,False,Crystal Palace,Liverpool,espn
+740648,2025-09-27,2025-09-27T14:00:00+00:00,soccer,363,331,1.0,3.0,False,Chelsea,Brighton & Hove Albion,espn
+740649,2025-09-27,2025-09-27T11:30:00+00:00,soccer,337,360,3.0,1.0,False,Brentford,Manchester United,espn
+740651,2025-09-27,2025-09-27T16:30:00+00:00,soccer,393,366,0.0,1.0,False,Nottingham Forest,Sunderland,espn
+740654,2025-09-27,2025-09-27T14:00:00+00:00,soccer,382,379,5.0,1.0,False,Manchester City,Burnley,espn
+740655,2025-09-27,2025-09-27T14:00:00+00:00,soccer,357,349,2.0,2.0,False,Leeds United,AFC Bournemouth,espn
+740650,2025-09-28,2025-09-28T13:00:00+00:00,soccer,362,370,3.0,1.0,False,Aston Villa,Fulham,espn
+740653,2025-09-28,2025-09-28T15:30:00+00:00,soccer,361,359,1.0,2.0,False,Newcastle United,Arsenal,espn
+740652,2025-09-29,2025-09-29T19:00:00+00:00,soccer,368,371,1.0,1.0,False,Everton,West Ham United,espn
+740658,2025-10-03,2025-10-03T19:00:00+00:00,soccer,349,370,3.0,1.0,False,AFC Bournemouth,Fulham,espn
+740656,2025-10-04,2025-10-04T14:00:00+00:00,soccer,359,371,2.0,0.0,False,Arsenal,West Ham United,espn
+740660,2025-10-04,2025-10-04T16:30:00+00:00,soccer,363,364,2.0,1.0,False,Chelsea,Liverpool,espn
+740662,2025-10-04,2025-10-04T11:30:00+00:00,soccer,357,367,1.0,2.0,False,Leeds United,Tottenham Hotspur,espn
+740663,2025-10-04,2025-10-04T14:00:00+00:00,soccer,360,366,2.0,0.0,False,Manchester United,Sunderland,espn
+740657,2025-10-05,2025-10-05T13:00:00+00:00,soccer,362,379,2.0,1.0,False,Aston Villa,Burnley,espn
+740659,2025-10-05,2025-10-05T15:30:00+00:00,soccer,337,382,0.0,1.0,False,Brentford,Manchester City,espn
+740661,2025-10-05,2025-10-05T13:00:00+00:00,soccer,368,384,2.0,1.0,False,Everton,Crystal Palace,espn
+740664,2025-10-05,2025-10-05T13:00:00+00:00,soccer,361,393,2.0,0.0,False,Newcastle United,Nottingham Forest,espn
+740665,2025-10-05,2025-10-05T13:00:00+00:00,soccer,380,331,1.0,1.0,False,Wolverhampton Wanderers,Brighton & Hove Albion,espn
+740666,2025-10-18,2025-10-18T14:00:00+00:00,soccer,331,361,2.0,1.0,False,Brighton & Hove Albion,Newcastle United,espn
+740667,2025-10-18,2025-10-18T14:00:00+00:00,soccer,379,357,2.0,0.0,False,Burnley,Leeds United,espn
+740668,2025-10-18,2025-10-18T14:00:00+00:00,soccer,384,349,3.0,3.0,False,Crystal Palace,AFC Bournemouth,espn
+740669,2025-10-18,2025-10-18T16:30:00+00:00,soccer,370,359,0.0,1.0,False,Fulham,Arsenal,espn
+740671,2025-10-18,2025-10-18T14:00:00+00:00,soccer,382,368,2.0,0.0,False,Manchester City,Everton,espn
+740672,2025-10-18,2025-10-18T11:30:00+00:00,soccer,393,363,0.0,3.0,False,Nottingham Forest,Chelsea,espn
+740673,2025-10-18,2025-10-18T14:00:00+00:00,soccer,366,380,2.0,0.0,False,Sunderland,Wolverhampton Wanderers,espn
+740670,2025-10-19,2025-10-19T15:30:00+00:00,soccer,364,360,1.0,2.0,False,Liverpool,Manchester United,espn
+740674,2025-10-19,2025-10-19T13:00:00+00:00,soccer,367,362,1.0,2.0,False,Tottenham Hotspur,Aston Villa,espn
+740675,2025-10-20,2025-10-20T19:00:00+00:00,soccer,371,337,0.0,2.0,False,West Ham United,Brentford,espn
+740682,2025-10-24,2025-10-24T19:00:00+00:00,soccer,357,371,2.0,1.0,False,Leeds United,West Ham United,espn
+740679,2025-10-25,2025-10-25T19:00:00+00:00,soccer,337,364,3.0,2.0,False,Brentford,Liverpool,espn
+740680,2025-10-25,2025-10-25T14:00:00+00:00,soccer,361,370,2.0,1.0,False,Newcastle United,Fulham,espn
+740683,2025-10-25,2025-10-25T16:30:00+00:00,soccer,360,331,4.0,2.0,False,Manchester United,Brighton & Hove Albion,espn
+740685,2025-10-25,2025-10-25T14:00:00+00:00,soccer,363,366,1.0,2.0,False,Chelsea,Sunderland,espn
+740676,2025-10-26,2025-10-26T14:00:00+00:00,soccer,359,384,1.0,0.0,False,Arsenal,Crystal Palace,espn
+740677,2025-10-26,2025-10-26T14:00:00+00:00,soccer,362,382,1.0,0.0,False,Aston Villa,Manchester City,espn
+740678,2025-10-26,2025-10-26T14:00:00+00:00,soccer,349,393,2.0,0.0,False,AFC Bournemouth,Nottingham Forest,espn
+740681,2025-10-26,2025-10-26T16:30:00+00:00,soccer,368,367,0.0,3.0,False,Everton,Tottenham Hotspur,espn
+740684,2025-10-26,2025-10-26T14:00:00+00:00,soccer,380,379,2.0,3.0,False,Wolverhampton Wanderers,Burnley,espn
+740686,2025-11-01,2025-11-01T15:00:00+00:00,soccer,331,357,3.0,0.0,False,Brighton & Hove Albion,Leeds United,espn
+740687,2025-11-01,2025-11-01T15:00:00+00:00,soccer,379,359,0.0,2.0,False,Burnley,Arsenal,espn
+740688,2025-11-01,2025-11-01T15:00:00+00:00,soccer,384,337,2.0,0.0,False,Crystal Palace,Brentford,espn
+740689,2025-11-01,2025-11-01T15:00:00+00:00,soccer,370,380,3.0,0.0,False,Fulham,Wolverhampton Wanderers,espn
+740690,2025-11-01,2025-11-01T17:30:00+00:00,soccer,367,363,0.0,1.0,False,Tottenham Hotspur,Chelsea,espn
+740692,2025-11-01,2025-11-01T15:00:00+00:00,soccer,393,360,2.0,2.0,False,Nottingham Forest,Manchester United,espn
+740694,2025-11-01,2025-11-01T20:00:00+00:00,soccer,364,362,2.0,0.0,False,Liverpool,Aston Villa,espn
+740691,2025-11-02,2025-11-02T16:30:00+00:00,soccer,382,349,3.0,1.0,False,Manchester City,AFC Bournemouth,espn
+740695,2025-11-02,2025-11-02T14:00:00+00:00,soccer,371,361,3.0,1.0,False,West Ham United,Newcastle United,espn
+740693,2025-11-03,2025-11-03T20:00:00+00:00,soccer,366,368,1.0,1.0,False,Sunderland,Everton,espn
+740696,2025-11-08,2025-11-08T15:00:00+00:00,soccer,371,379,3.0,2.0,False,West Ham United,Burnley,espn
+740699,2025-11-08,2025-11-08T20:00:00+00:00,soccer,363,380,3.0,0.0,False,Chelsea,Wolverhampton Wanderers,espn
+740701,2025-11-08,2025-11-08T15:00:00+00:00,soccer,368,370,2.0,0.0,False,Everton,Fulham,espn
+740704,2025-11-08,2025-11-08T17:30:00+00:00,soccer,366,359,2.0,2.0,False,Sunderland,Arsenal,espn
+740705,2025-11-08,2025-11-08T12:30:00+00:00,soccer,367,360,2.0,2.0,False,Tottenham Hotspur,Manchester United,espn
+740697,2025-11-09,2025-11-09T14:00:00+00:00,soccer,362,349,4.0,0.0,False,Aston Villa,AFC Bournemouth,espn
+740698,2025-11-09,2025-11-09T14:00:00+00:00,soccer,337,361,3.0,1.0,False,Brentford,Newcastle United,espn
+740700,2025-11-09,2025-11-09T14:00:00+00:00,soccer,384,331,0.0,0.0,False,Crystal Palace,Brighton & Hove Albion,espn
+740702,2025-11-09,2025-11-09T16:30:00+00:00,soccer,382,364,3.0,0.0,False,Manchester City,Liverpool,espn
+740703,2025-11-09,2025-11-09T14:00:00+00:00,soccer,393,357,3.0,1.0,False,Nottingham Forest,Leeds United,espn
+740706,2025-11-22,2025-11-22T15:00:00+00:00,soccer,331,337,2.0,1.0,False,Brighton & Hove Albion,Brentford,espn
+740707,2025-11-22,2025-11-22T12:30:00+00:00,soccer,379,363,0.0,2.0,False,Burnley,Chelsea,espn
+740708,2025-11-22,2025-11-22T15:00:00+00:00,soccer,370,366,1.0,0.0,False,Fulham,Sunderland,espn
+740710,2025-11-22,2025-11-22T15:00:00+00:00,soccer,364,393,0.0,3.0,False,Liverpool,Nottingham Forest,espn
+740712,2025-11-22,2025-11-22T17:30:00+00:00,soccer,361,382,2.0,1.0,False,Newcastle United,Manchester City,espn
+740713,2025-11-22,2025-11-22T15:00:00+00:00,soccer,380,384,0.0,2.0,False,Wolverhampton Wanderers,Crystal Palace,espn
+740715,2025-11-22,2025-11-22T15:00:00+00:00,soccer,349,371,2.0,2.0,False,AFC Bournemouth,West Ham United,espn
+740709,2025-11-23,2025-11-23T14:00:00+00:00,soccer,357,362,1.0,2.0,False,Leeds United,Aston Villa,espn
+740714,2025-11-23,2025-11-23T16:30:00+00:00,soccer,359,367,4.0,1.0,False,Arsenal,Tottenham Hotspur,espn
+740711,2025-11-24,2025-11-24T20:00:00+00:00,soccer,360,368,0.0,1.0,False,Manchester United,Everton,espn
+740717,2025-11-29,2025-11-29T15:00:00+00:00,soccer,382,357,3.0,2.0,False,Manchester City,Leeds United,espn
+740718,2025-11-29,2025-11-29T15:00:00+00:00,soccer,337,379,3.0,1.0,False,Brentford,Burnley,espn
+740720,2025-11-29,2025-11-29T20:00:00+00:00,soccer,367,370,1.0,2.0,False,Tottenham Hotspur,Fulham,espn
+740721,2025-11-29,2025-11-29T17:30:00+00:00,soccer,368,361,1.0,4.0,False,Everton,Newcastle United,espn
+740724,2025-11-29,2025-11-29T15:00:00+00:00,soccer,366,349,3.0,2.0,False,Sunderland,AFC Bournemouth,espn
+740716,2025-11-30,2025-11-30T14:05:00+00:00,soccer,362,380,1.0,0.0,False,Aston Villa,Wolverhampton Wanderers,espn
+740719,2025-11-30,2025-11-30T16:30:00+00:00,soccer,363,359,1.0,1.0,False,Chelsea,Arsenal,espn
+740722,2025-11-30,2025-11-30T14:05:00+00:00,soccer,371,364,0.0,2.0,False,West Ham United,Liverpool,espn
+740723,2025-11-30,2025-11-30T14:05:00+00:00,soccer,393,331,0.0,2.0,False,Nottingham Forest,Brighton & Hove Albion,espn
+740725,2025-11-30,2025-11-30T12:00:00+00:00,soccer,384,360,1.0,2.0,False,Crystal Palace,Manchester United,espn
+740729,2025-12-02,2025-12-02T20:15:00+00:00,soccer,361,367,2.0,2.0,False,Newcastle United,Tottenham Hotspur,espn
+740730,2025-12-02,2025-12-02T19:30:00+00:00,soccer,370,382,4.0,5.0,False,Fulham,Manchester City,espn
+740733,2025-12-02,2025-12-02T19:30:00+00:00,soccer,349,368,0.0,1.0,False,AFC Bournemouth,Everton,espn
+740726,2025-12-03,2025-12-03T19:30:00+00:00,soccer,379,384,0.0,1.0,False,Burnley,Crystal Palace,espn
+740727,2025-12-03,2025-12-03T19:30:00+00:00,soccer,331,362,3.0,4.0,False,Brighton & Hove Albion,Aston Villa,espn
+740728,2025-12-03,2025-12-03T19:30:00+00:00,soccer,380,393,0.0,1.0,False,Wolverhampton Wanderers,Nottingham Forest,espn
+740731,2025-12-03,2025-12-03T20:15:00+00:00,soccer,364,366,1.0,1.0,False,Liverpool,Sunderland,espn
+740732,2025-12-03,2025-12-03T20:15:00+00:00,soccer,357,363,3.0,1.0,False,Leeds United,Chelsea,espn
+740734,2025-12-03,2025-12-03T19:30:00+00:00,soccer,359,337,2.0,0.0,False,Arsenal,Brentford,espn
+740735,2025-12-04,2025-12-04T20:00:00+00:00,soccer,360,371,1.0,1.0,False,Manchester United,West Ham United,espn
+740736,2025-12-06,2025-12-06T15:00:00+00:00,soccer,382,366,3.0,0.0,False,Manchester City,Sunderland,espn
+740739,2025-12-06,2025-12-06T15:00:00+00:00,soccer,368,393,3.0,0.0,False,Everton,Nottingham Forest,espn
+740741,2025-12-06,2025-12-06T15:00:00+00:00,soccer,361,379,2.0,1.0,False,Newcastle United,Burnley,espn
+740742,2025-12-06,2025-12-06T17:30:00+00:00,soccer,357,364,3.0,3.0,False,Leeds United,Liverpool,espn
+740743,2025-12-06,2025-12-06T15:00:00+00:00,soccer,349,363,0.0,0.0,False,AFC Bournemouth,Chelsea,espn
+740744,2025-12-06,2025-12-06T15:00:00+00:00,soccer,367,337,2.0,0.0,False,Tottenham Hotspur,Brentford,espn
+740745,2025-12-06,2025-12-06T12:30:00+00:00,soccer,362,359,2.0,1.0,False,Aston Villa,Arsenal,espn
+740738,2025-12-07,2025-12-07T16:30:00+00:00,soccer,370,384,1.0,2.0,False,Fulham,Crystal Palace,espn
+740740,2025-12-07,2025-12-07T14:00:00+00:00,soccer,331,371,1.0,1.0,False,Brighton & Hove Albion,West Ham United,espn
+740737,2025-12-08,2025-12-08T20:00:00+00:00,soccer,380,360,1.0,4.0,False,Wolverhampton Wanderers,Manchester United,espn
+740746,2025-12-13,2025-12-13T20:00:00+00:00,soccer,359,380,2.0,1.0,False,Arsenal,Wolverhampton Wanderers,espn
+740750,2025-12-13,2025-12-13T15:00:00+00:00,soccer,363,368,2.0,0.0,False,Chelsea,Everton,espn
+740752,2025-12-13,2025-12-13T15:00:00+00:00,soccer,364,331,2.0,0.0,False,Liverpool,Brighton & Hove Albion,espn
+740754,2025-12-13,2025-12-13T17:30:00+00:00,soccer,379,370,2.0,3.0,False,Burnley,Fulham,espn
+740747,2025-12-14,2025-12-14T14:00:00+00:00,soccer,384,382,0.0,3.0,False,Crystal Palace,Manchester City,espn
+740748,2025-12-14,2025-12-14T14:00:00+00:00,soccer,371,362,2.0,3.0,False,West Ham United,Aston Villa,espn
+740749,2025-12-14,2025-12-14T14:00:00+00:00,soccer,366,361,1.0,0.0,False,Sunderland,Newcastle United,espn
+740753,2025-12-14,2025-12-14T16:30:00+00:00,soccer,337,357,1.0,1.0,False,Brentford,Leeds United,espn
+740755,2025-12-14,2025-12-14T14:00:00+00:00,soccer,393,367,3.0,0.0,False,Nottingham Forest,Tottenham Hotspur,espn
+740751,2025-12-15,2025-12-15T20:00:00+00:00,soccer,360,349,4.0,4.0,False,Manchester United,AFC Bournemouth,espn
+740756,2025-12-20,2025-12-20T15:00:00+00:00,soccer,331,366,0.0,0.0,False,Brighton & Hove Albion,Sunderland,espn
+740757,2025-12-20,2025-12-20T20:00:00+00:00,soccer,368,359,0.0,1.0,False,Everton,Arsenal,espn
+740759,2025-12-20,2025-12-20T20:00:00+00:00,soccer,357,384,4.0,1.0,False,Leeds United,Crystal Palace,espn
+740760,2025-12-20,2025-12-20T15:00:00+00:00,soccer,382,371,3.0,0.0,False,Manchester City,West Ham United,espn
+740761,2025-12-20,2025-12-20T15:00:00+00:00,soccer,380,337,0.0,2.0,False,Wolverhampton Wanderers,Brentford,espn
+740762,2025-12-20,2025-12-20T17:30:00+00:00,soccer,367,364,1.0,2.0,False,Tottenham Hotspur,Liverpool,espn
+740763,2025-12-20,2025-12-20T12:30:00+00:00,soccer,361,363,2.0,2.0,False,Newcastle United,Chelsea,espn
+740764,2025-12-20,2025-12-20T15:00:00+00:00,soccer,349,379,1.0,1.0,False,AFC Bournemouth,Burnley,espn
+740765,2025-12-21,2025-12-21T16:30:00+00:00,soccer,362,360,2.0,1.0,False,Aston Villa,Manchester United,espn
+740758,2025-12-22,2025-12-22T20:00:00+00:00,soccer,370,393,1.0,0.0,False,Fulham,Nottingham Forest,espn
+740769,2025-12-26,2025-12-26T20:00:00+00:00,soccer,360,361,1.0,0.0,False,Manchester United,Newcastle United,espn
+740766,2025-12-27,2025-12-27T17:30:00+00:00,soccer,363,362,1.0,2.0,False,Chelsea,Aston Villa,espn
+740768,2025-12-27,2025-12-27T15:00:00+00:00,soccer,371,370,0.0,1.0,False,West Ham United,Fulham,espn
+740770,2025-12-27,2025-12-27T12:30:00+00:00,soccer,393,382,1.0,2.0,False,Nottingham Forest,Manchester City,espn
+740772,2025-12-27,2025-12-27T15:00:00+00:00,soccer,359,331,2.0,1.0,False,Arsenal,Brighton & Hove Albion,espn
+740773,2025-12-27,2025-12-27T15:00:00+00:00,soccer,379,368,0.0,0.0,False,Burnley,Everton,espn
+740774,2025-12-27,2025-12-27T15:00:00+00:00,soccer,337,349,4.0,1.0,False,Brentford,AFC Bournemouth,espn
+740775,2025-12-27,2025-12-27T15:00:00+00:00,soccer,364,380,2.0,1.0,False,Liverpool,Wolverhampton Wanderers,espn
+740767,2025-12-28,2025-12-28T14:00:00+00:00,soccer,366,357,1.0,1.0,False,Sunderland,Leeds United,espn
+740771,2025-12-28,2025-12-28T16:30:00+00:00,soccer,384,367,0.0,1.0,False,Crystal Palace,Tottenham Hotspur,espn
+740776,2025-12-30,2025-12-30T20:15:00+00:00,soccer,359,362,4.0,1.0,False,Arsenal,Aston Villa,espn
+740778,2025-12-30,2025-12-30T19:30:00+00:00,soccer,379,361,1.0,3.0,False,Burnley,Newcastle United,espn
+740779,2025-12-30,2025-12-30T19:30:00+00:00,soccer,363,349,2.0,2.0,False,Chelsea,AFC Bournemouth,espn
+740782,2025-12-30,2025-12-30T20:15:00+00:00,soccer,360,380,1.0,1.0,False,Manchester United,Wolverhampton Wanderers,espn
+740783,2025-12-30,2025-12-30T19:30:00+00:00,soccer,393,368,0.0,2.0,False,Nottingham Forest,Everton,espn
+740785,2025-12-30,2025-12-30T19:30:00+00:00,soccer,371,331,2.0,2.0,False,West Ham United,Brighton & Hove Albion,espn
+740777,2026-01-01,2026-01-01T20:00:00+00:00,soccer,337,367,0.0,0.0,False,Brentford,Tottenham Hotspur,espn
+740780,2026-01-01,2026-01-01T17:30:00+00:00,soccer,384,370,1.0,1.0,False,Crystal Palace,Fulham,espn
+740781,2026-01-01,2026-01-01T17:30:00+00:00,soccer,364,357,0.0,0.0,False,Liverpool,Leeds United,espn
+740784,2026-01-01,2026-01-01T20:00:00+00:00,soccer,366,382,0.0,0.0,False,Sunderland,Manchester City,espn
+740787,2026-01-03,2026-01-03T15:00:00+00:00,soccer,380,371,3.0,0.0,False,Wolverhampton Wanderers,West Ham United,espn
+740788,2026-01-03,2026-01-03T17:30:00+00:00,soccer,349,359,2.0,3.0,False,AFC Bournemouth,Arsenal,espn
+740789,2026-01-03,2026-01-03T12:30:00+00:00,soccer,362,393,3.0,1.0,False,Aston Villa,Nottingham Forest,espn
+740795,2026-01-03,2026-01-03T15:00:00+00:00,soccer,331,379,2.0,0.0,False,Brighton & Hove Albion,Burnley,espn
+740786,2026-01-04,2026-01-04T15:00:00+00:00,soccer,367,366,1.0,1.0,False,Tottenham Hotspur,Sunderland,espn
+740790,2026-01-04,2026-01-04T15:15:00+00:00,soccer,370,364,2.0,2.0,False,Fulham,Liverpool,espn
+740791,2026-01-04,2026-01-04T12:30:00+00:00,soccer,357,360,1.0,1.0,False,Leeds United,Manchester United,espn
+740792,2026-01-04,2026-01-04T17:30:00+00:00,soccer,382,363,1.0,1.0,False,Manchester City,Chelsea,espn
+740793,2026-01-04,2026-01-04T15:00:00+00:00,soccer,361,384,2.0,0.0,False,Newcastle United,Crystal Palace,espn
+740794,2026-01-04,2026-01-04T15:00:00+00:00,soccer,368,337,2.0,4.0,False,Everton,Brentford,espn
+740801,2026-01-06,2026-01-06T20:00:00+00:00,soccer,371,393,1.0,2.0,False,West Ham United,Nottingham Forest,espn
+740797,2026-01-07,2026-01-07T19:30:00+00:00,soccer,349,367,3.0,2.0,False,AFC Bournemouth,Tottenham Hotspur,espn
+740798,2026-01-07,2026-01-07T19:30:00+00:00,soccer,337,366,3.0,0.0,False,Brentford,Sunderland,espn
+740799,2026-01-07,2026-01-07T20:15:00+00:00,soccer,379,360,2.0,2.0,False,Burnley,Manchester United,espn
+740800,2026-01-07,2026-01-07T19:30:00+00:00,soccer,368,380,1.0,1.0,False,Everton,Wolverhampton Wanderers,espn
+740802,2026-01-07,2026-01-07T19:30:00+00:00,soccer,370,363,2.0,1.0,False,Fulham,Chelsea,espn
+740803,2026-01-07,2026-01-07T19:30:00+00:00,soccer,382,331,1.0,1.0,False,Manchester City,Brighton & Hove Albion,espn
+740804,2026-01-07,2026-01-07T20:15:00+00:00,soccer,361,357,4.0,3.0,False,Newcastle United,Leeds United,espn
+740805,2026-01-07,2026-01-07T19:30:00+00:00,soccer,384,362,0.0,0.0,False,Crystal Palace,Aston Villa,espn
+740796,2026-01-08,2026-01-08T20:00:00+00:00,soccer,359,364,0.0,0.0,False,Arsenal,Liverpool,espn
+740808,2026-01-17,2026-01-17T15:00:00+00:00,soccer,363,337,2.0,0.0,False,Chelsea,Brentford,espn
+740809,2026-01-17,2026-01-17T15:00:00+00:00,soccer,357,370,1.0,0.0,False,Leeds United,Fulham,espn
+740810,2026-01-17,2026-01-17T15:00:00+00:00,soccer,364,379,1.0,1.0,False,Liverpool,Burnley,espn
+740811,2026-01-17,2026-01-17T12:30:00+00:00,soccer,360,382,2.0,0.0,False,Manchester United,Manchester City,espn
+740812,2026-01-17,2026-01-17T17:30:00+00:00,soccer,393,359,0.0,0.0,False,Nottingham Forest,Arsenal,espn
+740813,2026-01-17,2026-01-17T15:00:00+00:00,soccer,366,384,2.0,1.0,False,Sunderland,Crystal Palace,espn
+740814,2026-01-17,2026-01-17T15:00:00+00:00,soccer,367,371,1.0,2.0,False,Tottenham Hotspur,West Ham United,espn
+740806,2026-01-18,2026-01-18T16:30:00+00:00,soccer,362,368,0.0,1.0,False,Aston Villa,Everton,espn
+740815,2026-01-18,2026-01-18T14:00:00+00:00,soccer,380,361,0.0,0.0,False,Wolverhampton Wanderers,Newcastle United,espn
+740807,2026-01-19,2026-01-19T20:00:00+00:00,soccer,331,349,1.0,1.0,False,Brighton & Hove Albion,AFC Bournemouth,espn
+740817,2026-01-24,2026-01-24T17:30:00+00:00,soccer,349,364,3.0,2.0,False,AFC Bournemouth,Liverpool,espn
+740819,2026-01-24,2026-01-24T15:00:00+00:00,soccer,379,367,2.0,2.0,False,Burnley,Tottenham Hotspur,espn
+740822,2026-01-24,2026-01-24T15:00:00+00:00,soccer,370,331,2.0,1.0,False,Fulham,Brighton & Hove Albion,espn
+740823,2026-01-24,2026-01-24T15:00:00+00:00,soccer,382,380,2.0,0.0,False,Manchester City,Wolverhampton Wanderers,espn
+740825,2026-01-24,2026-01-24T12:30:00+00:00,soccer,371,366,3.0,1.0,False,West Ham United,Sunderland,espn
+740816,2026-01-25,2026-01-25T16:30:00+00:00,soccer,359,360,2.0,3.0,False,Arsenal,Manchester United,espn
+740818,2026-01-25,2026-01-25T14:00:00+00:00,soccer,337,393,0.0,2.0,False,Brentford,Nottingham Forest,espn
+740820,2026-01-25,2026-01-25T14:00:00+00:00,soccer,384,363,1.0,3.0,False,Crystal Palace,Chelsea,espn
+740824,2026-01-25,2026-01-25T14:00:00+00:00,soccer,361,362,0.0,2.0,False,Newcastle United,Aston Villa,espn
+740821,2026-01-26,2026-01-26T20:00:00+00:00,soccer,368,357,1.0,1.0,False,Everton,Leeds United,espn
+740827,2026-01-31,2026-01-31T15:00:00+00:00,soccer,380,349,0.0,2.0,False,Wolverhampton Wanderers,AFC Bournemouth,espn
+740829,2026-01-31,2026-01-31T15:00:00+00:00,soccer,357,359,0.0,4.0,False,Leeds United,Arsenal,espn
+740831,2026-01-31,2026-01-31T15:00:00+00:00,soccer,331,368,1.0,1.0,False,Brighton & Hove Albion,Everton,espn
+740834,2026-01-31,2026-01-31T20:00:00+00:00,soccer,364,361,4.0,1.0,False,Liverpool,Newcastle United,espn
+740835,2026-01-31,2026-01-31T17:30:00+00:00,soccer,363,371,3.0,2.0,False,Chelsea,West Ham United,espn
+740826,2026-02-01,2026-02-01T14:00:00+00:00,soccer,362,337,0.0,1.0,False,Aston Villa,Brentford,espn
+740828,2026-02-01,2026-02-01T16:30:00+00:00,soccer,367,382,2.0,2.0,False,Tottenham Hotspur,Manchester City,espn
+740832,2026-02-01,2026-02-01T14:00:00+00:00,soccer,393,384,1.0,1.0,False,Nottingham Forest,Crystal Palace,espn
+740833,2026-02-01,2026-02-01T14:00:00+00:00,soccer,360,370,3.0,2.0,False,Manchester United,Fulham,espn
+740830,2026-02-02,2026-02-02T20:00:00+00:00,soccer,366,379,3.0,0.0,False,Sunderland,Burnley,espn
+740841,2026-02-06,2026-02-06T20:00:00+00:00,soccer,357,393,3.0,1.0,False,Leeds United,Nottingham Forest,espn
+740836,2026-02-07,2026-02-07T15:00:00+00:00,soccer,359,366,3.0,0.0,False,Arsenal,Sunderland,espn
+740837,2026-02-07,2026-02-07T15:00:00+00:00,soccer,349,362,1.0,1.0,False,AFC Bournemouth,Aston Villa,espn
+740839,2026-02-07,2026-02-07T15:00:00+00:00,soccer,379,371,0.0,2.0,False,Burnley,West Ham United,espn
+740840,2026-02-07,2026-02-07T15:00:00+00:00,soccer,380,363,1.0,3.0,False,Wolverhampton Wanderers,Chelsea,espn
+740842,2026-02-07,2026-02-07T15:00:00+00:00,soccer,370,368,1.0,2.0,False,Fulham,Everton,espn
+740843,2026-02-07,2026-02-07T12:30:00+00:00,soccer,360,367,2.0,0.0,False,Manchester United,Tottenham Hotspur,espn
+740844,2026-02-07,2026-02-07T17:30:00+00:00,soccer,361,337,2.0,3.0,False,Newcastle United,Brentford,espn
+740838,2026-02-08,2026-02-08T14:00:00+00:00,soccer,331,384,0.0,1.0,False,Brighton & Hove Albion,Crystal Palace,espn
+740845,2026-02-08,2026-02-08T16:30:00+00:00,soccer,364,382,1.0,2.0,False,Liverpool,Manchester City,espn
+740848,2026-02-10,2026-02-10T19:30:00+00:00,soccer,363,357,2.0,2.0,False,Chelsea,Leeds United,espn
+740852,2026-02-10,2026-02-10T19:30:00+00:00,soccer,368,349,1.0,2.0,False,Everton,AFC Bournemouth,espn
+740854,2026-02-10,2026-02-10T19:30:00+00:00,soccer,367,361,1.0,2.0,False,Tottenham Hotspur,Newcastle United,espn
+740855,2026-02-10,2026-02-10T20:15:00+00:00,soccer,371,360,1.0,1.0,False,West Ham United,Manchester United,espn
+740846,2026-02-11,2026-02-11T19:30:00+00:00,soccer,362,331,1.0,0.0,False,Aston Villa,Brighton & Hove Albion,espn
+740849,2026-02-11,2026-02-11T19:30:00+00:00,soccer,382,370,3.0,0.0,False,Manchester City,Fulham,espn
+740850,2026-02-11,2026-02-11T19:30:00+00:00,soccer,393,380,0.0,0.0,False,Nottingham Forest,Wolverhampton Wanderers,espn
+740851,2026-02-11,2026-02-11T19:40:00+00:00,soccer,384,379,2.0,3.0,False,Crystal Palace,Burnley,espn
+740853,2026-02-11,2026-02-11T20:15:00+00:00,soccer,366,364,0.0,1.0,False,Sunderland,Liverpool,espn
+740847,2026-02-12,2026-02-12T20:00:00+00:00,soccer,337,359,1.0,1.0,False,Brentford,Arsenal,espn
+740901,2026-02-18,2026-02-18T20:00:00+00:00,soccer,380,359,2.0,2.0,False,Wolverhampton Wanderers,Arsenal,espn
+740857,2026-02-21,2026-02-21T20:00:00+00:00,soccer,382,361,2.0,1.0,False,Manchester City,Newcastle United,espn
+740858,2026-02-21,2026-02-21T15:00:00+00:00,soccer,337,331,0.0,2.0,False,Brentford,Brighton & Hove Albion,espn
+740861,2026-02-21,2026-02-21T17:30:00+00:00,soccer,371,349,0.0,0.0,False,West Ham United,AFC Bournemouth,espn
+740862,2026-02-21,2026-02-21T15:00:00+00:00,soccer,362,357,1.0,1.0,False,Aston Villa,Leeds United,espn
+740864,2026-02-21,2026-02-21T15:00:00+00:00,soccer,363,379,1.0,1.0,False,Chelsea,Burnley,espn
+740859,2026-02-22,2026-02-22T14:00:00+00:00,soccer,366,370,1.0,3.0,False,Sunderland,Fulham,espn
+740860,2026-02-22,2026-02-22T14:00:00+00:00,soccer,384,380,1.0,0.0,False,Crystal Palace,Wolverhampton Wanderers,espn
+740863,2026-02-22,2026-02-22T14:00:00+00:00,soccer,393,364,0.0,1.0,False,Nottingham Forest,Liverpool,espn
+740865,2026-02-22,2026-02-22T16:30:00+00:00,soccer,367,359,1.0,4.0,False,Tottenham Hotspur,Arsenal,espn
+740856,2026-02-23,2026-02-23T20:00:00+00:00,soccer,368,360,0.0,1.0,False,Everton,Manchester United,espn
+740868,2026-02-27,2026-02-27T20:00:00+00:00,soccer,380,362,2.0,0.0,False,Wolverhampton Wanderers,Aston Villa,espn
+740867,2026-02-28,2026-02-28T15:00:00+00:00,soccer,379,337,3.0,4.0,False,Burnley,Brentford,espn
+740869,2026-02-28,2026-02-28T17:30:00+00:00,soccer,357,382,0.0,1.0,False,Leeds United,Manchester City,espn
+740872,2026-02-28,2026-02-28T15:00:00+00:00,soccer,364,371,5.0,2.0,False,Liverpool,West Ham United,espn
+740873,2026-02-28,2026-02-28T12:30:00+00:00,soccer,349,366,1.0,1.0,False,AFC Bournemouth,Sunderland,espn
+740874,2026-02-28,2026-02-28T15:00:00+00:00,soccer,361,368,2.0,3.0,False,Newcastle United,Everton,espn
+740866,2026-03-01,2026-03-01T14:00:00+00:00,soccer,331,393,2.0,1.0,False,Brighton & Hove Albion,Nottingham Forest,espn
+740870,2026-03-01,2026-03-01T14:00:00+00:00,soccer,370,367,2.0,1.0,False,Fulham,Tottenham Hotspur,espn
+740871,2026-03-01,2026-03-01T16:30:00+00:00,soccer,359,363,2.0,1.0,False,Arsenal,Chelsea,espn
+740875,2026-03-01,2026-03-01T14:00:00+00:00,soccer,360,384,2.0,1.0,False,Manchester United,Crystal Palace,espn
+740877,2026-03-03,2026-03-03T19:30:00+00:00,soccer,349,337,0.0,0.0,False,AFC Bournemouth,Brentford,espn
+740879,2026-03-03,2026-03-03T19:30:00+00:00,soccer,368,379,2.0,0.0,False,Everton,Burnley,espn
+740881,2026-03-03,2026-03-03T19:30:00+00:00,soccer,357,366,0.0,1.0,False,Leeds United,Sunderland,espn
+740885,2026-03-03,2026-03-03T20:15:00+00:00,soccer,380,364,2.0,1.0,False,Wolverhampton Wanderers,Liverpool,espn
+740876,2026-03-04,2026-03-04T19:30:00+00:00,soccer,362,363,1.0,4.0,False,Aston Villa,Chelsea,espn
+740878,2026-03-04,2026-03-04T19:30:00+00:00,soccer,331,359,0.0,1.0,False,Brighton & Hove Albion,Arsenal,espn
+740880,2026-03-04,2026-03-04T19:30:00+00:00,soccer,370,371,0.0,1.0,False,Fulham,West Ham United,espn
+740882,2026-03-04,2026-03-04T19:30:00+00:00,soccer,382,393,2.0,2.0,False,Manchester City,Nottingham Forest,espn
+740883,2026-03-04,2026-03-04T20:15:00+00:00,soccer,361,360,2.0,1.0,False,Newcastle United,Manchester United,espn
+740884,2026-03-05,2026-03-05T20:00:00+00:00,soccer,367,384,1.0,3.0,False,Tottenham Hotspur,Crystal Palace,espn
+740886,2026-03-14,2026-03-14T17:30:00+00:00,soccer,359,368,2.0,0.0,False,Arsenal,Everton,espn
+740888,2026-03-14,2026-03-14T15:00:00+00:00,soccer,379,349,0.0,0.0,False,Burnley,AFC Bournemouth,espn
+740889,2026-03-14,2026-03-14T17:30:00+00:00,soccer,363,361,0.0,1.0,False,Chelsea,Newcastle United,espn
+740894,2026-03-14,2026-03-14T15:00:00+00:00,soccer,366,331,0.0,1.0,False,Sunderland,Brighton & Hove Albion,espn
+740895,2026-03-14,2026-03-14T20:00:00+00:00,soccer,371,382,1.0,1.0,False,West Ham United,Manchester City,espn
+740890,2026-03-15,2026-03-15T14:00:00+00:00,soccer,384,357,0.0,0.0,False,Crystal Palace,Leeds United,espn
+740891,2026-03-15,2026-03-15T16:30:00+00:00,soccer,364,367,1.0,1.0,False,Liverpool,Tottenham Hotspur,espn
+740892,2026-03-15,2026-03-15T14:00:00+00:00,soccer,360,362,3.0,1.0,False,Manchester United,Aston Villa,espn
+740893,2026-03-15,2026-03-15T14:00:00+00:00,soccer,393,370,0.0,0.0,False,Nottingham Forest,Fulham,espn
+740887,2026-03-16,2026-03-16T20:00:00+00:00,soccer,337,380,2.0,2.0,False,Brentford,Wolverhampton Wanderers,espn
+740897,2026-03-20,2026-03-20T20:00:00+00:00,soccer,349,360,2.0,2.0,False,AFC Bournemouth,Manchester United,espn
+740898,2026-03-21,2026-03-21T12:45:00+00:00,soccer,331,364,2.0,1.0,False,Brighton & Hove Albion,Liverpool,espn
+740899,2026-03-21,2026-03-21T17:30:00+00:00,soccer,368,363,3.0,0.0,False,Everton,Chelsea,espn
+740900,2026-03-21,2026-03-21T20:00:00+00:00,soccer,357,337,0.0,0.0,False,Leeds United,Brentford,espn
+740905,2026-03-21,2026-03-21T15:00:00+00:00,soccer,370,379,3.0,1.0,False,Fulham,Burnley,espn
+740896,2026-03-22,2026-03-22T14:15:00+00:00,soccer,362,371,2.0,0.0,False,Aston Villa,West Ham United,espn
+740903,2026-03-22,2026-03-22T12:00:00+00:00,soccer,361,366,1.0,2.0,False,Newcastle United,Sunderland,espn
+740904,2026-03-22,2026-03-22T14:15:00+00:00,soccer,367,393,0.0,3.0,False,Tottenham Hotspur,Nottingham Forest,espn
+740913,2026-04-10,2026-04-10T19:00:00+00:00,soccer,371,380,4.0,0.0,False,West Ham United,Wolverhampton Wanderers,espn
+740906,2026-04-11,2026-04-11T14:00:00+00:00,soccer,337,368,2.0,2.0,False,Brentford,Everton,espn
+740907,2026-04-11,2026-04-11T14:00:00+00:00,soccer,379,331,0.0,2.0,False,Burnley,Brighton & Hove Albion,espn
+740908,2026-04-11,2026-04-11T11:30:00+00:00,soccer,359,349,1.0,2.0,False,Arsenal,AFC Bournemouth,espn
+740911,2026-04-11,2026-04-11T16:30:00+00:00,soccer,364,370,2.0,0.0,False,Liverpool,Fulham,espn
+740909,2026-04-12,2026-04-12T15:30:00+00:00,soccer,363,382,0.0,3.0,False,Chelsea,Manchester City,espn
+740910,2026-04-12,2026-04-12T13:00:00+00:00,soccer,384,361,2.0,1.0,False,Crystal Palace,Newcastle United,espn
+740914,2026-04-12,2026-04-12T13:00:00+00:00,soccer,393,362,1.0,1.0,False,Nottingham Forest,Aston Villa,espn
+740915,2026-04-12,2026-04-12T13:00:00+00:00,soccer,366,367,1.0,0.0,False,Sunderland,Tottenham Hotspur,espn
+740912,2026-04-13,2026-04-13T19:00:00+00:00,soccer,360,357,1.0,2.0,False,Manchester United,Leeds United,espn
+740918,2026-04-18,2026-04-18T14:00:00+00:00,soccer,361,349,1.0,2.0,False,Newcastle United,AFC Bournemouth,espn
+740920,2026-04-18,2026-04-18T16:30:00+00:00,soccer,367,331,2.0,2.0,False,Tottenham Hotspur,Brighton & Hove Albion,espn
+740921,2026-04-18,2026-04-18T11:30:00+00:00,soccer,337,370,0.0,0.0,False,Brentford,Fulham,espn
+740922,2026-04-18,2026-04-18T19:00:00+00:00,soccer,363,360,0.0,1.0,False,Chelsea,Manchester United,espn
+740924,2026-04-18,2026-04-18T14:00:00+00:00,soccer,357,380,3.0,0.0,False,Leeds United,Wolverhampton Wanderers,espn
+740916,2026-04-19,2026-04-19T15:30:00+00:00,soccer,382,359,2.0,1.0,False,Manchester City,Arsenal,espn
+740917,2026-04-19,2026-04-19T13:00:00+00:00,soccer,393,379,4.0,1.0,False,Nottingham Forest,Burnley,espn
+740919,2026-04-19,2026-04-19T13:00:00+00:00,soccer,362,366,4.0,3.0,False,Aston Villa,Sunderland,espn
+740925,2026-04-19,2026-04-19T13:00:00+00:00,soccer,368,364,1.0,2.0,False,Everton,Liverpool,espn
+740923,2026-04-20,2026-04-20T19:00:00+00:00,soccer,384,371,0.0,0.0,False,Crystal Palace,West Ham United,espn
+740928,2026-04-21,2026-04-21T19:00:00+00:00,soccer,331,363,3.0,0.0,False,Brighton & Hove Albion,Chelsea,espn
+740926,2026-04-22,2026-04-22T19:00:00+00:00,soccer,349,357,2.0,2.0,False,AFC Bournemouth,Leeds United,espn
+740929,2026-04-22,2026-04-22T19:00:00+00:00,soccer,379,382,0.0,1.0,False,Burnley,Manchester City,espn
+740933,2026-04-24,2026-04-24T19:00:00+00:00,soccer,366,393,0.0,5.0,False,Sunderland,Nottingham Forest,espn
+740927,2026-04-25,2026-04-25T14:00:00+00:00,soccer,364,384,3.0,1.0,False,Liverpool,Crystal Palace,espn
+740930,2026-04-25,2026-04-25T14:00:00+00:00,soccer,371,368,2.0,1.0,False,West Ham United,Everton,espn
+740931,2026-04-25,2026-04-25T16:30:00+00:00,soccer,359,361,1.0,0.0,False,Arsenal,Newcastle United,espn
+740934,2026-04-25,2026-04-25T14:00:00+00:00,soccer,380,367,0.0,1.0,False,Wolverhampton Wanderers,Tottenham Hotspur,espn
+740935,2026-04-25,2026-04-25T11:30:00+00:00,soccer,370,362,1.0,0.0,False,Fulham,Aston Villa,espn
+740932,2026-04-27,2026-04-27T19:00:00+00:00,soccer,360,337,2.0,1.0,False,Manchester United,Brentford,espn
+740942,2026-05-01,2026-05-01T19:00:00+00:00,soccer,357,379,3.0,1.0,False,Leeds United,Burnley,espn
+740936,2026-05-02,2026-05-02T16:30:00+00:00,soccer,359,370,3.0,0.0,False,Arsenal,Fulham,espn
+740939,2026-05-02,2026-05-02T14:00:00+00:00,soccer,337,371,3.0,0.0,False,Brentford,West Ham United,espn
+740944,2026-05-02,2026-05-02T14:00:00+00:00,soccer,361,331,3.0,1.0,False,Newcastle United,Brighton & Hove Albion,espn
+740945,2026-05-02,2026-05-02T14:00:00+00:00,soccer,380,366,1.0,1.0,False,Wolverhampton Wanderers,Sunderland,espn
+740937,2026-05-03,2026-05-03T18:00:00+00:00,soccer,362,367,1.0,2.0,False,Aston Villa,Tottenham Hotspur,espn
+740938,2026-05-03,2026-05-03T13:00:00+00:00,soccer,349,384,3.0,0.0,False,AFC Bournemouth,Crystal Palace,espn
+740943,2026-05-03,2026-05-03T14:30:00+00:00,soccer,360,364,3.0,2.0,False,Manchester United,Liverpool,espn
+740940,2026-05-04,2026-05-04T14:00:00+00:00,soccer,363,393,1.0,3.0,False,Chelsea,Nottingham Forest,espn
+740941,2026-05-04,2026-05-04T19:00:00+00:00,soccer,368,382,3.0,3.0,False,Everton,Manchester City,espn
+740946,2026-05-09,2026-05-09T14:00:00+00:00,soccer,331,380,3.0,0.0,False,Brighton & Hove Albion,Wolverhampton Wanderers,espn
+740949,2026-05-09,2026-05-09T14:00:00+00:00,soccer,370,349,0.0,1.0,False,Fulham,AFC Bournemouth,espn
+740950,2026-05-09,2026-05-09T11:30:00+00:00,soccer,364,363,1.0,1.0,False,Liverpool,Chelsea,espn
+740951,2026-05-09,2026-05-09T16:30:00+00:00,soccer,382,337,3.0,0.0,False,Manchester City,Brentford,espn
+740953,2026-05-09,2026-05-09T14:00:00+00:00,soccer,366,360,0.0,0.0,False,Sunderland,Manchester United,espn
+740947,2026-05-10,2026-05-10T13:00:00+00:00,soccer,379,362,2.0,2.0,False,Burnley,Aston Villa,espn
+740948,2026-05-10,2026-05-10T13:00:00+00:00,soccer,384,368,2.0,2.0,False,Crystal Palace,Everton,espn
+740952,2026-05-10,2026-05-10T13:00:00+00:00,soccer,393,361,1.0,1.0,False,Nottingham Forest,Newcastle United,espn
+740955,2026-05-10,2026-05-10T15:30:00+00:00,soccer,371,359,0.0,1.0,False,West Ham United,Arsenal,espn
+740954,2026-05-11,2026-05-11T19:00:00+00:00,soccer,367,357,1.0,1.0,False,Tottenham Hotspur,Leeds United,espn
+740902,2026-05-13,2026-05-13T19:00:00+00:00,soccer,382,384,3.0,0.0,False,Manchester City,Crystal Palace,espn
+740957,2026-05-15,2026-05-15T19:00:00+00:00,soccer,362,364,4.0,2.0,False,Aston Villa,Liverpool,espn
+740959,2026-05-17,2026-05-17T14:00:00+00:00,soccer,337,384,2.0,2.0,False,Brentford,Crystal Palace,espn
+740961,2026-05-17,2026-05-17T14:00:00+00:00,soccer,368,366,1.0,3.0,False,Everton,Sunderland,espn
+740962,2026-05-17,2026-05-17T14:00:00+00:00,soccer,357,331,1.0,0.0,False,Leeds United,Brighton & Hove Albion,espn
+740963,2026-05-17,2026-05-17T11:30:00+00:00,soccer,360,393,3.0,2.0,False,Manchester United,Nottingham Forest,espn
+740964,2026-05-17,2026-05-17T16:30:00+00:00,soccer,361,371,3.0,1.0,False,Newcastle United,West Ham United,espn
+740965,2026-05-17,2026-05-17T14:00:00+00:00,soccer,380,370,1.0,1.0,False,Wolverhampton Wanderers,Fulham,espn
+740956,2026-05-18,2026-05-18T19:00:00+00:00,soccer,359,379,1.0,0.0,False,Arsenal,Burnley,espn
+740958,2026-05-19,2026-05-19T18:30:00+00:00,soccer,349,382,1.0,1.0,False,AFC Bournemouth,Manchester City,espn
+740960,2026-05-19,2026-05-19T19:15:00+00:00,soccer,363,367,2.0,1.0,False,Chelsea,Tottenham Hotspur,espn
+740966,2026-05-24,2026-05-24T15:00:00+00:00,soccer,331,360,0.0,3.0,False,Brighton & Hove Albion,Manchester United,espn
+740967,2026-05-24,2026-05-24T15:00:00+00:00,soccer,379,380,1.0,1.0,False,Burnley,Wolverhampton Wanderers,espn
+740968,2026-05-24,2026-05-24T15:00:00+00:00,soccer,384,359,1.0,2.0,False,Crystal Palace,Arsenal,espn
+740969,2026-05-24,2026-05-24T15:00:00+00:00,soccer,370,361,2.0,0.0,False,Fulham,Newcastle United,espn
+740970,2026-05-24,2026-05-24T15:00:00+00:00,soccer,382,362,1.0,2.0,False,Manchester City,Aston Villa,espn
+740971,2026-05-24,2026-05-24T15:00:00+00:00,soccer,371,357,3.0,0.0,False,West Ham United,Leeds United,espn
+740972,2026-05-24,2026-05-24T15:00:00+00:00,soccer,393,349,1.0,1.0,False,Nottingham Forest,AFC Bournemouth,espn
+740973,2026-05-24,2026-05-24T15:00:00+00:00,soccer,366,363,2.0,1.0,False,Sunderland,Chelsea,espn
+740974,2026-05-24,2026-05-24T15:00:00+00:00,soccer,367,368,1.0,0.0,False,Tottenham Hotspur,Everton,espn
+740975,2026-05-24,2026-05-24T15:00:00+00:00,soccer,364,337,1.0,1.0,False,Liverpool,Brentford,espn
+401879301,2026-08-21,2026-08-21T19:00:00+00:00,soccer,359,388,3.0,0.0,False,Arsenal,Coventry City,espn
+401879298,2026-08-22,2026-08-22T14:00:00+00:00,soccer,393,357,0.0,1.0,False,Nottingham Forest,Leeds United,espn
+401879299,2026-08-22,2026-08-22T14:00:00+00:00,soccer,373,366,2.0,1.0,False,Ipswich Town,Sunderland,espn
+401879300,2026-08-22,2026-08-22T14:00:00+00:00,soccer,368,384,2.0,0.0,False,Everton,Crystal Palace,espn
+401879321,2026-08-22,2026-08-22T16:30:00+00:00,soccer,337,367,3.0,0.0,False,Brentford,Tottenham Hotspur,espn
+401879322,2026-08-22,2026-08-22T11:30:00+00:00,soccer,306,360,2.0,0.0,False,Hull City,Manchester United,espn
+401879297,2026-08-23,2026-08-23T13:00:00+00:00,soccer,331,362,4.0,0.0,False,Brighton & Hove Albion,Aston Villa,espn
+401879319,2026-08-23,2026-08-23T15:30:00+00:00,soccer,361,364,2.0,2.0,False,Newcastle United,Liverpool,espn
+401879320,2026-08-23,2026-08-23T13:00:00+00:00,soccer,382,349,2.0,1.0,False,Manchester City,AFC Bournemouth,espn
+401879318,2026-08-24,2026-08-24T19:00:00+00:00,soccer,370,363,2.0,3.0,False,Fulham,Chelsea,espn
+401879294,2026-08-28,2026-08-28T19:00:00+00:00,soccer,384,382,1.0,4.0,False,Crystal Palace,Manchester City,espn
+401879296,2026-08-29,2026-08-29T14:00:00+00:00,soccer,349,368,1.0,1.0,False,AFC Bournemouth,Everton,espn
+401879312,2026-08-29,2026-08-29T16:30:00+00:00,soccer,367,361,0.0,2.0,False,Tottenham Hotspur,Newcastle United,espn
+401879314,2026-08-29,2026-08-29T11:30:00+00:00,soccer,364,393,2.0,2.0,False,Liverpool,Nottingham Forest,espn
+401879316,2026-08-29,2026-08-29T14:00:00+00:00,soccer,388,306,0.0,1.0,False,Coventry City,Hull City,espn
+401879293,2026-08-30,2026-08-30T15:30:00+00:00,soccer,360,373,5.0,2.0,False,Manchester United,Ipswich Town,espn
+401879313,2026-08-30,2026-08-30T13:00:00+00:00,soccer,366,370,1.0,0.0,False,Sunderland,Fulham,espn
+401879315,2026-08-30,2026-08-30T13:00:00+00:00,soccer,357,337,1.0,1.0,False,Leeds United,Brentford,espn
+401879317,2026-08-30,2026-08-30T13:00:00+00:00,soccer,363,331,4.0,3.0,False,Chelsea,Brighton & Hove Albion,espn
+401879295,2026-08-31,2026-08-31T19:00:00+00:00,soccer,362,359,0.0,1.0,False,Aston Villa,Arsenal,espn
+401879288,2026-09-04,2026-09-04T19:00:00+00:00,soccer,373,364,0.0,2.0,False,Ipswich Town,Liverpool,espn
+401878780,2026-09-05,2026-09-05T14:00:00+00:00,soccer,393,367,0.0,0.0,False,Nottingham Forest,Tottenham Hotspur,espn
+401878781,2026-09-05,2026-09-05T16:30:00+00:00,soccer,306,362,0.0,0.0,False,Hull City,Aston Villa,espn
+401879286,2026-09-05,2026-09-05T11:30:00+00:00,soccer,361,349,2.0,2.0,False,Newcastle United,AFC Bournemouth,espn
+401879287,2026-09-05,2026-09-05T14:00:00+00:00,soccer,382,388,1.0,0.0,False,Manchester City,Coventry City,espn
+401879289,2026-09-05,2026-09-05T14:00:00+00:00,soccer,370,384,2.0,3.0,False,Fulham,Crystal Palace,espn
+401879290,2026-09-05,2026-09-05T14:00:00+00:00,soccer,331,357,1.0,1.0,False,Brighton & Hove Albion,Leeds United,espn
+401879311,2026-09-05,2026-09-05T14:00:00+00:00,soccer,337,366,1.0,1.0,False,Brentford,Sunderland,espn
+401879291,2026-09-06,2026-09-06T13:00:00+00:00,soccer,368,360,2.0,2.0,False,Everton,Manchester United,espn
+401879292,2026-09-06,2026-09-06T15:30:00+00:00,soccer,359,363,2.0,1.0,False,Arsenal,Chelsea,espn
+401878779,2026-09-12,2026-09-12T19:00:00+00:00,soccer,366,359,0.0,2.0,False,Sunderland,Arsenal,espn
+401879277,2026-09-12,2026-09-12T16:30:00+00:00,soccer,367,368,0.0,0.0,False,Tottenham Hotspur,Everton,espn
+401879279,2026-09-12,2026-09-12T14:00:00+00:00,soccer,364,370,0.0,0.0,False,Liverpool,Fulham,espn
+401879281,2026-09-12,2026-09-12T14:00:00+00:00,soccer,384,373,2.0,3.0,False,Crystal Palace,Ipswich Town,espn
+401879283,2026-09-12,2026-09-12T14:00:00+00:00,soccer,363,306,2.0,2.0,False,Chelsea,Hull City,espn
+401879284,2026-09-12,2026-09-12T14:00:00+00:00,soccer,362,393,1.0,2.0,False,Aston Villa,Nottingham Forest,espn
+401879285,2026-09-12,2026-09-12T14:00:00+00:00,soccer,349,337,2.0,2.0,False,AFC Bournemouth,Brentford,espn
+401879278,2026-09-13,2026-09-13T15:30:00+00:00,soccer,360,382,0.0,1.0,False,Manchester United,Manchester City,espn
+401879282,2026-09-13,2026-09-13T13:00:00+00:00,soccer,388,331,0.0,5.0,False,Coventry City,Brighton & Hove Albion,espn
+401879280,2026-09-14,2026-09-14T19:00:00+00:00,soccer,357,361,4.0,1.0,False,Leeds United,Newcastle United,espn
+401879275,2026-09-18,2026-09-18T19:00:00+00:00,soccer,337,363,3.0,0.0,False,Brentford,Chelsea,espn
+401878778,2026-09-19,2026-09-19T14:00:00+00:00,soccer,368,373,1.0,0.0,False,Everton,Ipswich Town,espn
+401879269,2026-09-19,2026-09-19T11:30:00+00:00,soccer,367,362,2.0,3.0,False,Tottenham Hotspur,Aston Villa,espn
+401879270,2026-09-19,2026-09-19T16:30:00+00:00,soccer,393,388,0.0,1.0,False,Nottingham Forest,Coventry City,espn
+401879271,2026-09-19,2026-09-19T14:00:00+00:00,soccer,361,306,2.0,1.0,False,Newcastle United,Hull City,espn
+401879274,2026-09-19,2026-09-19T14:00:00+00:00,soccer,331,359,3.0,0.0,False,Brighton & Hove Albion,Arsenal,espn
+401878777,2026-09-20,2026-09-20T15:30:00+00:00,soccer,370,360,1.0,1.0,False,Fulham,Manchester United,espn
+401879272,2026-09-20,2026-09-20T13:00:00+00:00,soccer,382,366,5.0,3.0,False,Manchester City,Sunderland,espn
+401879273,2026-09-20,2026-09-20T13:00:00+00:00,soccer,357,384,0.0,0.0,False,Leeds United,Crystal Palace,espn
+401879276,2026-09-20,2026-09-20T13:00:00+00:00,soccer,349,364,0.0,1.0,False,AFC Bournemouth,Liverpool,espn
+401878772,2026-10-10,2026-10-10T14:00:00+00:00,soccer,366,331,0.0,2.0,False,Sunderland,Brighton & Hove Albion,espn
+401878773,2026-10-10,2026-10-10T16:30:00+00:00,soccer,360,367,1.0,1.0,False,Manchester United,Tottenham Hotspur,espn
+401878775,2026-10-10,2026-10-10T14:00:00+00:00,soccer,363,349,5.0,1.0,False,Chelsea,AFC Bournemouth,espn
+401878776,2026-10-10,2026-10-10T14:00:00+00:00,soccer,362,337,2.0,2.0,False,Aston Villa,Brentford,espn
+401879265,2026-10-10,2026-10-10T14:00:00+00:00,soccer,373,370,2.0,1.0,False,Ipswich Town,Fulham,espn
+401879268,2026-10-10,2026-10-10T11:30:00+00:00,soccer,359,357,2.0,1.0,False,Arsenal,Leeds United,espn
+401878774,2026-10-11,2026-10-11T13:00:00+00:00,soccer,306,368,2.0,2.0,False,Hull City,Everton,espn
+401879264,2026-10-11,2026-10-11T15:30:00+00:00,soccer,364,382,0.0,3.0,False,Liverpool,Manchester City,espn
+401879266,2026-10-11,2026-10-11T13:00:00+00:00,soccer,384,393,3.0,1.0,False,Crystal Palace,Nottingham Forest,espn
+401879267,2026-10-12,2026-10-12T19:00:00+00:00,soccer,388,361,4.0,1.0,False,Coventry City,Newcastle United,espn
+401878770,2026-10-17,2026-10-17T14:00:00+00:00,soccer,370,306,1.0,0.0,False,Fulham,Hull City,espn
+401878771,2026-10-17,2026-10-17T11:30:00+00:00,soccer,368,363,0.0,2.0,False,Everton,Chelsea,espn
+401879258,2026-10-17,2026-10-17T16:30:00+00:00,soccer,361,362,0.0,1.0,False,Newcastle United,Aston Villa,espn
+401879259,2026-10-17,2026-10-17T14:00:00+00:00,soccer,382,373,3.0,2.0,False,Manchester City,Ipswich Town,espn
+401879262,2026-10-17,2026-10-17T14:00:00+00:00,soccer,337,364,1.0,2.0,False,Brentford,Liverpool,espn
+401878769,2026-10-18,2026-10-18T15:30:00+00:00,soccer,393,359,0.0,1.0,False,Nottingham Forest,Arsenal,espn
+401879260,2026-10-18,2026-10-18T13:00:00+00:00,soccer,357,360,1.0,1.0,False,Leeds United,Manchester United,espn
+401879261,2026-10-18,2026-10-18T13:00:00+00:00,soccer,331,384,5.0,0.0,False,Brighton & Hove Albion,Crystal Palace,espn
+401879263,2026-10-18,2026-10-18T13:00:00+00:00,soccer,349,366,2.0,0.0,False,AFC Bournemouth,Sunderland,espn
+401879257,2026-10-19,2026-10-19T19:00:00+00:00,soccer,367,388,3.0,1.0,False,Tottenham Hotspur,Coventry City,espn
+401879253,2026-10-23,2026-10-23T19:00:00+00:00,soccer,373,393,1.0,1.0,False,Ipswich Town,Nottingham Forest,espn
+401878767,2026-10-24,2026-10-24T16:30:00+00:00,soccer,363,367,0.0,2.0,False,Chelsea,Tottenham Hotspur,espn
+401878768,2026-10-24,2026-10-24T14:00:00+00:00,soccer,359,368,2.0,0.0,False,Arsenal,Everton,espn
+401879255,2026-10-24,2026-10-24T14:00:00+00:00,soccer,388,370,0.0,1.0,False,Coventry City,Fulham,espn
+401879256,2026-10-24,2026-10-24T11:30:00+00:00,soccer,362,382,2.0,1.0,False,Aston Villa,Manchester City,espn
+401878764,2026-10-25,2026-10-25T16:30:00+00:00,soccer,366,357,0.0,0.0,False,Sunderland,Leeds United,espn
+401878765,2026-10-25,2026-10-25T14:00:00+00:00,soccer,364,331,2.0,0.0,False,Liverpool,Brighton & Hove Albion,espn
+401878766,2026-10-25,2026-10-25T14:00:00+00:00,soccer,306,337,1.0,1.0,False,Hull City,Brentford,espn
+401879252,2026-10-25,2026-10-25T14:00:00+00:00,soccer,360,349,0.0,3.0,False,Manchester United,AFC Bournemouth,espn
+401879254,2026-10-25,2026-10-25T14:00:00+00:00,soccer,384,361,0.0,2.0,False,Crystal Palace,Newcastle United,espn
+401878761,2026-10-31,2026-10-31T17:30:00+00:00,soccer,367,384,2.0,0.0,False,Tottenham Hotspur,Crystal Palace,espn
+401878763,2026-10-31,2026-10-31T15:00:00+00:00,soccer,306,373,2.0,2.0,False,Hull City,Ipswich Town,espn
+401879245,2026-10-31,2026-10-31T15:00:00+00:00,soccer,382,331,0.0,1.0,False,Manchester City,Brighton & Hove Albion,espn
+401879247,2026-10-31,2026-10-31T15:00:00+00:00,soccer,388,366,3.0,1.0,False,Coventry City,Sunderland,espn
+401879248,2026-10-31,2026-10-31T12:30:00+00:00,soccer,363,360,2.0,0.0,False,Chelsea,Manchester United,espn
+401879249,2026-10-31,2026-10-31T15:00:00+00:00,soccer,337,393,2.0,0.0,False,Brentford,Nottingham Forest,espn
+401879250,2026-10-31,2026-10-31T20:00:00+00:00,soccer,362,370,1.0,1.0,False,Aston Villa,Fulham,espn
+401879251,2026-10-31,2026-10-31T15:00:00+00:00,soccer,349,357,2.0,0.0,False,AFC Bournemouth,Leeds United,espn
+401879246,2026-11-01,2026-11-01T16:30:00+00:00,soccer,364,359,0.0,1.0,False,Liverpool,Arsenal,espn
+401878762,2026-11-02,2026-11-02T20:00:00+00:00,soccer,361,368,0.0,1.0,False,Newcastle United,Everton,espn
+401879242,2026-11-06,2026-11-06T20:00:00+00:00,soccer,368,388,3.0,1.0,False,Everton,Coventry City,espn
+401878757,2026-11-07,2026-11-07T17:30:00+00:00,soccer,393,382,3.0,1.0,False,Nottingham Forest,Manchester City,espn
+401878758,2026-11-07,2026-11-07T12:30:00+00:00,soccer,357,367,1.0,0.0,False,Leeds United,Tottenham Hotspur,espn
+401878760,2026-11-07,2026-11-07T15:00:00+00:00,soccer,359,306,1.0,0.0,False,Arsenal,Hull City,espn
+401879241,2026-11-07,2026-11-07T15:00:00+00:00,soccer,370,361,1.0,1.0,False,Fulham,Newcastle United,espn
+401878759,2026-11-08,2026-11-08T14:00:00+00:00,soccer,373,349,1.0,2.0,False,Ipswich Town,AFC Bournemouth,espn
+401879239,2026-11-08,2026-11-08T14:00:00+00:00,soccer,366,363,1.0,0.0,False,Sunderland,Chelsea,espn
+401879240,2026-11-08,2026-11-08T16:30:00+00:00,soccer,360,362,4.0,4.0,False,Manchester United,Aston Villa,espn
+401879243,2026-11-08,2026-11-08T14:00:00+00:00,soccer,384,364,1.0,3.0,False,Crystal Palace,Liverpool,espn
+401879244,2026-11-08,2026-11-08T14:00:00+00:00,soccer,331,337,2.0,0.0,False,Brighton & Hove Albion,Brentford,espn
+401878754,2026-11-21,2026-11-21T15:00:00+00:00,soccer,367,373,2.0,0.0,False,Tottenham Hotspur,Ipswich Town,espn
+401878756,2026-11-21,2026-11-21T15:00:00+00:00,soccer,362,366,0.0,0.0,False,Aston Villa,Sunderland,espn
+401879232,2026-11-21,2026-11-21T17:30:00+00:00,soccer,361,359,2.0,2.0,False,Newcastle United,Arsenal,espn
+401879233,2026-11-21,2026-11-21T12:30:00+00:00,soccer,382,370,1.0,1.0,False,Manchester City,Fulham,espn
+401879235,2026-11-21,2026-11-21T15:00:00+00:00,soccer,388,384,3.0,2.0,False,Coventry City,Crystal Palace,espn
+401879236,2026-11-21,2026-11-21T15:00:00+00:00,soccer,363,357,1.0,4.0,False,Chelsea,Leeds United,espn
+401879238,2026-11-21,2026-11-21T15:00:00+00:00,soccer,349,393,2.0,0.0,False,AFC Bournemouth,Nottingham Forest,espn
+401878755,2026-11-22,2026-11-22T16:30:00+00:00,soccer,364,360,4.0,0.0,False,Liverpool,Manchester United,espn
+401879234,2026-11-22,2026-11-22T14:00:00+00:00,soccer,306,331,2.0,0.0,False,Hull City,Brighton & Hove Albion,espn
+401879237,2026-11-23,2026-11-23T20:00:00+00:00,soccer,337,368,4.0,0.0,False,Brentford,Everton,espn
+401879225,2026-11-27,2026-11-27T20:00:00+00:00,soccer,393,363,3.0,2.0,False,Nottingham Forest,Chelsea,espn
+401878752,2026-11-28,2026-11-28T17:30:00+00:00,soccer,373,362,2.0,2.0,False,Ipswich Town,Aston Villa,espn
+401879226,2026-11-28,2026-11-28T15:00:00+00:00,soccer,360,337,0.0,4.0,False,Manchester United,Brentford,espn
+401879227,2026-11-28,2026-11-28T15:00:00+00:00,soccer,357,388,3.0,0.0,False,Leeds United,Coventry City,espn
+401878753,2026-11-29,2026-11-29T16:30:00+00:00,soccer,359,382,2.0,2.0,False,Arsenal,Manchester City,espn
+401879224,2026-11-29,2026-11-29T14:05:00+00:00,soccer,366,367,0.0,2.0,False,Sunderland,Tottenham Hotspur,espn
+401879228,2026-11-29,2026-11-29T14:05:00+00:00,soccer,370,349,1.0,2.0,False,Fulham,AFC Bournemouth,espn
+401879229,2026-11-29,2026-11-29T12:00:00+00:00,soccer,368,364,1.0,1.0,False,Everton,Liverpool,espn
+401879230,2026-11-29,2026-11-29T14:05:00+00:00,soccer,384,306,2.0,3.0,False,Crystal Palace,Hull City,espn
+401879231,2026-11-29,2026-11-29T14:05:00+00:00,soccer,331,361,0.0,1.0,False,Brighton & Hove Albion,Newcastle United,espn
+401879221,2026-12-01,2026-12-01T20:00:00+00:00,soccer,388,373,2.0,0.0,False,Coventry City,Ipswich Town,espn
+401878750,2026-12-02,2026-12-02T20:15:00+00:00,soccer,337,359,1.0,1.0,False,Brentford,Arsenal,espn
+401878751,2026-12-02,2026-12-02T20:15:00+00:00,soccer,362,368,2.0,1.0,False,Aston Villa,Everton,espn
+401879217,2026-12-02,2026-12-02T20:15:00+00:00,soccer,361,360,2.0,1.0,False,Newcastle United,Manchester United,espn
+401879218,2026-12-02,2026-12-02T19:30:00+00:00,soccer,382,357,2.0,0.0,False,Manchester City,Leeds United,espn
+401879219,2026-12-02,2026-12-02T19:30:00+00:00,soccer,364,366,2.0,1.0,False,Liverpool,Sunderland,espn
+401879220,2026-12-02,2026-12-02T19:30:00+00:00,soccer,306,393,1.0,1.0,False,Hull City,Nottingham Forest,espn
+401879222,2026-12-02,2026-12-02T19:30:00+00:00,soccer,363,384,2.0,1.0,False,Chelsea,Crystal Palace,espn
+401879223,2026-12-02,2026-12-02T20:15:00+00:00,soccer,349,331,0.0,0.0,False,AFC Bournemouth,Brighton & Hove Albion,espn
+401878749,2026-12-03,2026-12-03T20:00:00+00:00,soccer,367,370,1.0,1.0,False,Tottenham Hotspur,Fulham,espn
+401878747,2026-12-05,2026-12-05T17:30:00+00:00,soccer,393,331,0.0,0.0,False,Nottingham Forest,Brighton & Hove Albion,espn
+401879210,2026-12-05,2026-12-05T16:35:00+00:00,soccer,360,388,3.0,1.0,False,Manchester United,Coventry City,espn
+401879211,2026-12-05,2026-12-05T15:00:00+00:00,soccer,357,373,2.0,1.0,False,Leeds United,Ipswich Town,espn
+401879213,2026-12-05,2026-12-05T12:30:00+00:00,soccer,363,364,3.0,0.0,False,Chelsea,Liverpool,espn
+401879214,2026-12-05,2026-12-05T20:00:00+00:00,soccer,337,382,1.0,1.0,False,Brentford,Manchester City,espn
+401879215,2026-12-05,2026-12-05T15:00:00+00:00,soccer,362,384,3.0,3.0,False,Aston Villa,Crystal Palace,espn
+401879216,2026-12-05,2026-12-05T15:00:00+00:00,soccer,349,306,0.0,2.0,False,AFC Bournemouth,Hull City,espn
+401878748,2026-12-06,2026-12-06T14:00:00+00:00,soccer,361,366,0.0,1.0,False,Newcastle United,Sunderland,espn
+401879209,2026-12-06,2026-12-06T16:30:00+00:00,soccer,367,359,1.0,1.0,False,Tottenham Hotspur,Arsenal,espn
+401879212,2026-12-06,2026-12-06T14:00:00+00:00,soccer,368,370,2.0,2.0,False,Everton,Fulham,espn
+401878742,2026-12-12,2026-12-12T17:30:00+00:00,soccer,382,363,3,3,False,Manchester City,Chelsea,espn
+401878743,2026-12-12,2026-12-12T15:00:00+00:00,soccer,364,357,0,0,False,Liverpool,Leeds United,espn
+401878744,2026-12-12,2026-12-12T15:00:00+00:00,soccer,373,361,0,3,False,Ipswich Town,Newcastle United,espn
+401879206,2026-12-12,2026-12-12T15:00:00+00:00,soccer,370,337,0,2,False,Fulham,Brentford,espn
+401878741,2026-12-13,2026-12-13T14:00:00+00:00,soccer,366,393,2,2,False,Sunderland,Nottingham Forest,espn
+401878745,2026-12-13,2026-12-13T14:00:00+00:00,soccer,331,368,2,1,False,Brighton & Hove Albion,Everton,espn
+401878746,2026-12-13,2026-12-13T14:00:00+00:00,soccer,359,349,4,1,False,Arsenal,AFC Bournemouth,espn
+401879207,2026-12-13,2026-12-13T19:00:00+00:00,soccer,384,360,2,1,False,Crystal Palace,Manchester United,espn
+401879208,2026-12-13,2026-12-13T16:30:00+00:00,soccer,388,362,0,6,False,Coventry City,Aston Villa,espn
+401879205,2026-12-14,2026-12-14T20:00:00+00:00,soccer,306,367,2,0,False,Hull City,Tottenham Hotspur,espn
+401878740,2026-12-19,2026-12-19T15:00:00+00:00,soccer,349,388,,,False,AFC Bournemouth,Coventry City,espn
+401879199,2026-12-19,2026-12-19T15:00:00+00:00,soccer,382,306,,,False,Manchester City,Hull City,espn
+401879200,2026-12-19,2026-12-19T17:30:00+00:00,soccer,364,367,,,False,Liverpool,Tottenham Hotspur,espn
+401879201,2026-12-19,2026-12-19T15:00:00+00:00,soccer,357,370,,,False,Leeds United,Fulham,espn
+401879203,2026-12-19,2026-12-19T12:30:00+00:00,soccer,337,361,,,False,Brentford,Newcastle United,espn
+401878738,2026-12-20,2026-12-20T14:00:00+00:00,soccer,366,384,,,False,Sunderland,Crystal Palace,espn
+401878739,2026-12-20,2026-12-20T14:00:00+00:00,soccer,331,373,,,False,Brighton & Hove Albion,Ipswich Town,espn
+401879198,2026-12-20,2026-12-20T14:00:00+00:00,soccer,393,368,,,False,Nottingham Forest,Everton,espn
+401879204,2026-12-20,2026-12-20T16:30:00+00:00,soccer,359,360,,,False,Arsenal,Manchester United,espn
+401879202,2026-12-21,2026-12-21T20:00:00+00:00,soccer,363,362,,,False,Chelsea,Aston Villa,espn

@@ -1,0 +1,50 @@
+{
+  "captured": [],
+  "capture_errors": [],
+  "settled": 0,
+  "skipped": [],
+  "ledger": {
+    "CFB": {
+      "pending": 62,
+      "settled": 0,
+      "candidate": null,
+      "paired_candidate": null,
+      "paired_baseline": null
+    },
+    "NBA": {
+      "pending": 15,
+      "settled": 0,
+      "candidate": null,
+      "paired_candidate": null,
+      "paired_baseline": null
+    },
+    "NCAAB": {
+      "pending": 126,
+      "settled": 0,
+      "candidate": null,
+      "paired_candidate": null,
+      "paired_baseline": null
+    },
+    "NFL": {
+      "pending": 10,
+      "settled": 0,
+      "candidate": null,
+      "paired_candidate": null,
+      "paired_baseline": null
+    },
+    "NHL": {
+      "pending": 15,
+      "settled": 0,
+      "candidate": null,
+      "paired_candidate": null,
+      "paired_baseline": null
+    },
+    "soccer": {
+      "pending": 9,
+      "settled": 0,
+      "candidate": null,
+      "paired_candidate": null,
+      "paired_baseline": null
+    }
+  }
+}

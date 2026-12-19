@@ -1,0 +1,16 @@
+[
+  {
+    "sport": "nfl",
+    "date": "YYYY-MM-DD",
+    "home_team": "ESPN_HOME_TEAM_ID",
+    "away_team": "ESPN_AWAY_TEAM_ID",
+    "event_id": "ESPN_EVENT_ID",
+    "provider": "kalshi",
+    "contract_id": "MARKET_TICKER",
+    "side": "yes",
+    "selection": "home_win",
+    "settlement": "full_game_home_win_draw_loses",
+    "fee_per_contract": null,
+    "reviewed": false
+  }
+]

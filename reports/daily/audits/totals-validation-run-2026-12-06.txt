@@ -1,0 +1,7 @@
+nfl switch to v2 (MAE v2 11.065 vs v1 11.279; O/U hit v2 0.5086 vs v1 0.5)
+nba keep v1 (MAE v2 14.853 vs v1 15.989; O/U hit v2 0.4603 vs v1 0.5034)
+cfb switch to v2 (MAE v2 13.146 vs v1 14.507; O/U hit v2 0.4993 vs v1 0.4636)
+cbb switch to v2 (MAE v2 14.097 vs v1 15.324; O/U hit v2 0.5097 vs v1 0.5079)
+nhl keep v1 (MAE v2 1.884 vs v1 1.886; O/U hit v2 0.4821 vs v1 0.4947)
+soccer switch to v2 (MAE v2 1.308 vs v1 1.352; O/U hit v2 0.5172 vs v1 0.4914)
+/workspace/uploaded-system/reports/daily/audits/totals_validation.json

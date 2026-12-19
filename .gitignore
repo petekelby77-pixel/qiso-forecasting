@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+data/ledger/
+reports/public/
+data/live/
+config/sportsbook_snapshot.csv
+.env
+.env.*
+*.pem
+*.key
+outputs/share_cards/
+!data/ledger/prospective.db

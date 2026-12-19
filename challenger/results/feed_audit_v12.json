@@ -1,0 +1,42 @@
+{
+  "nfl": {
+    "status": "missing cache",
+    "live_verified": false
+  },
+  "nba": {
+    "rows": 294,
+    "completed": 248,
+    "upcoming_cached": 26,
+    "past_unresolved": 20,
+    "last_completed_start": "2026-11-23T01:30:00+00:00",
+    "live_verified": false
+  },
+  "nhl": {
+    "rows": 288,
+    "completed": 237,
+    "upcoming_cached": 30,
+    "past_unresolved": 21,
+    "last_completed_start": "2026-11-23T01:00:00+00:00",
+    "live_verified": false
+  },
+  "cbb": {
+    "rows": 1617,
+    "completed": 1242,
+    "upcoming_cached": 179,
+    "past_unresolved": 196,
+    "last_completed_start": "2026-11-23T21:30:00+00:00",
+    "live_verified": false
+  },
+  "cfb": {
+    "status": "missing cache",
+    "live_verified": false
+  },
+  "soccer": {
+    "rows": 120,
+    "completed": 110,
+    "upcoming_cached": 10,
+    "past_unresolved": 0,
+    "last_completed_start": "2026-11-23T20:00:00+00:00",
+    "live_verified": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version": "v2-market-shrink-2026-11-28",
+  "enabled": true,
+  "note": "Config flag for the tuned export. Originals (export_picks.py, picks-<date>.csv) are untouched; export_picks_v2.py reads the original picks CSV and writes picks-v2-<date>.csv. Set enabled=false (or env QISO_TUNING=off) to make v2 a pass-through copy of v1 probabilities.",
+  "shrink_w_logit": {"nfl": 0.05, "cfb": 0.10},
+  "shrink_basis": "w picked on tune+valid walk-forward log loss (NFL 2003-2022 n=5364, CFB FBS 2014-2025 n=2372); holdout (NFL 2023-26 n=1021, CFB 2026 n=698) scored once. See results/analysis.json",
+  "sports_without_backtest": "passthrough (probabilities not shrunk, labelled UNVALIDATED)",
+  "ats_policy": "pass",
+  "totals_policy": "pass",
+  "policy_basis": "model-vs-closing-line ATS edge>=3pts hit 51-53% (CI spans 50%) and totals edge>=4pts hit 47-52% out of sample, both NFL and CFB; no tier clears breakeven (52.4% at -110)",
+  "injury_policy": "if key_player_out is true, use w=0 (pure market); injury_flags that merely list players are shown (LISTED) but do not change w; no injury data -> UNCHECKED. The model itself is not injury-adjusted."
+}

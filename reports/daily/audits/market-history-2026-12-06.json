@@ -1,0 +1,6 @@
+{"sport": "nfl", "requested": 12, "with_total": 229, "rows": 229}
+{"sport": "nba", "requested": 48, "with_total": 815, "rows": 818}
+{"sport": "cfb", "requested": 81, "with_total": 1568, "rows": 1638}
+{"sport": "cbb", "requested": 448, "with_total": 2198, "rows": 2578}
+{"sport": "nhl", "requested": 61, "with_total": 924, "rows": 989}
+{"sport": "soccer", "requested": 26, "with_total": 240, "rows": 240}

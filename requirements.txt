@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+pyarrow
+pytest
+Pillow>=10.0.0

@@ -1,0 +1,52 @@
+{
+  "generated_at_utc": "2026-12-19T16:58:23.042244+00:00",
+  "policy": {
+    "sport": "soccer",
+    "status": "quarantined_paper_only",
+    "include_in_active_picks": false,
+    "decided_at": "2026-12-19",
+    "diagnosis": {
+      "settled_n": 38,
+      "actual_home_wins": 13,
+      "actual_draws": 15,
+      "actual_away_wins": 10,
+      "actual_draw_rate": 0.3947,
+      "predicted_draw_rate_baseline": 0.259,
+      "predicted_draw_rate_candidate": 0.247,
+      "baseline_3way_win_rate": 0.4211,
+      "candidate_3way_win_rate": 0.3947,
+      "baseline_2way_excluding_draws": 0.6957,
+      "draws_picked": 0
+    },
+    "reason": "3-way draw under-calibration (25.9% predicted vs 39.5% actual), 0 draw picks via argmax, and tiny sample (n=38).",
+    "re_enable_criteria": {
+      "min_settled_matches": 150,
+      "max_draw_calibration_gap": 0.05,
+      "beat_market_brier": true
+    }
+  },
+  "settled_n": 38,
+  "actual_outcomes": {
+    "home": 13,
+    "draw": 15,
+    "away": 10
+  },
+  "actual_draw_rate": 0.3947,
+  "predicted_draw_rate": {
+    "candidate": 0.2473,
+    "baseline": 0.2593
+  },
+  "picks_count": {
+    "baseline_home": 30,
+    "baseline_draw": 0,
+    "baseline_away": 8
+  },
+  "win_rate_3way": {
+    "candidate": 0.3947,
+    "baseline": 0.4211
+  },
+  "win_rate_2way_excluding_draws": {
+    "n": 23,
+    "baseline": 0.6957
+  }
+}

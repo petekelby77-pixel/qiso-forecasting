@@ -1,0 +1,36 @@
+{
+  "promotion": "not_authorized",
+  "timestamp_provenance": "locally asserted",
+  "sports": {
+    "CFB": {
+      "n": 0,
+      "status": "insufficient_data",
+      "settled_without_baseline": 0
+    },
+    "NBA": {
+      "n": 0,
+      "status": "insufficient_data",
+      "settled_without_baseline": 0
+    },
+    "NCAAB": {
+      "n": 0,
+      "status": "insufficient_data",
+      "settled_without_baseline": 0
+    },
+    "NFL": {
+      "n": 0,
+      "status": "insufficient_data",
+      "settled_without_baseline": 0
+    },
+    "NHL": {
+      "n": 0,
+      "status": "insufficient_data",
+      "settled_without_baseline": 0
+    },
+    "soccer": {
+      "n": 0,
+      "status": "insufficient_data",
+      "settled_without_baseline": 0
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "version": "QISO totals v3 (pace + off/def + rest + injury + extreme-line filter) 2026-12-19",
+  "generated_at_utc": "2026-12-19T16:58:22.704463+00:00",
+  "sports": {
+    "nfl": {
+      "v3_params": {
+        "eta": 0.04,
+        "lam": 0.01,
+        "pace_eta": 0.04,
+        "pace_w": 0.4,
+        "train_mae": 11.1376
+      },
+      "v3_rest_beta": [
+        0.3574,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "v3_residual_sd": 13.909,
+      "z_thresh": 0.5,
+      "use_v3": false,
+      "decision": "experimental_only (OOS selective O/U 47.6% (n=63) did not clear 52.38% breakeven)"
+    },
+    "nba": {
+      "v3_params": {
+        "eta": 0.04,
+        "lam": 0.01,
+        "pace_eta": 0.04,
+        "pace_w": 0.25,
+        "train_mae": 14.8836
+      },
+      "v3_rest_beta": [
+        -1.8312,
+        2.0965,
+        1.7345,
+        1.8876,
+        -0.0782
+      ],
+      "v3_residual_sd": 18.857,
+      "z_thresh": 1.5,
+      "use_v3": false,
+      "decision": "experimental_only (MAE 15.178 did not beat min(v2=15.078, v1=15.946); OOS selective O/U 42.9% (n=28) did not clear 52.38% breakeven)"
+    },
+    "cfb": {
+      "v3_params": {
+        "eta": 0.07,
+        "lam": 0.03,
+        "pace_eta": 0.04,
+        "pace_w": 0.25,
+        "train_mae": 13.2234
+      },
+      "v3_rest_beta": [
+        -0.0911,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "v3_residual_sd": 16.304,
+      "z_thresh": 0.75,
+      "use_v3": false,
+      "decision": "experimental_only (OOS selective O/U 51.4% (n=354) did not clear 52.38% breakeven)"
+    },
+    "cbb": {
+      "v3_params": {
+        "eta": 0.04,
+        "lam": 0.01,
+        "pace_eta": 0.04,
+        "pace_w": 0.4,
+        "train_mae": 13.8304
+      },
+      "v3_rest_beta": [
+        0.5623,
+        -1.8717,
+        -3.3432,
+        -0.1562,
+        -0.2208
+      ],
+      "v3_residual_sd": 17.418,
+      "z_thresh": 1.25,
+      "use_v3": false,
+      "decision": "experimental_only (MAE 13.882 did not beat min(v2=13.857, v1=15.210); OOS selective O/U 49.3% (n=302) did not clear 52.38% breakeven)"
+    },
+    "nhl": {
+      "v3_params": {
+        "eta": 0.02,
+        "lam": 0.03,
+        "pace_eta": 0.02,
+        "pace_w": 0.25,
+        "train_mae": 1.8223
+      },
+      "v3_rest_beta": [
+        0.1233,
+        -0.2315,
+        -0.138,
+        0.0437,
+        -0.1786
+      ],
+      "v3_residual_sd": 2.297,
+      "z_thresh": 1.25,
+      "use_v3": false,
+      "decision": "experimental_only (MAE 1.877 did not beat min(v2=1.867, v1=1.870); OOS selective O/U 50.7% (n=136) did not clear 52.38% breakeven)"
+    }
+  }
+}

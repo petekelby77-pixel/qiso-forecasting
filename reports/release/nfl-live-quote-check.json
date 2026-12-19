@@ -1,0 +1,477 @@
+{
+  "as_of": "2026-11-23",
+  "generated_at_utc": "2026-11-24T00:18:40.284530+00:00",
+  "sports": {
+    "nfl": {
+      "status": "validated",
+      "last_history_date": "2026-11-22",
+      "forecast_count": 16,
+      "training_games": 5578,
+      "test_games": 1860,
+      "test_first_date": "2020-01-12",
+      "test_last_date": "2026-11-22",
+      "accuracy": 0.6413978494623656,
+      "baseline_accuracy": 0.5360215053763441,
+      "brier_3way": 0.44782923087767146,
+      "log_loss": 0.6737304461172446,
+      "baseline_log_loss": 0.7124252177726195,
+      "spread_mae": 10.185297341827214,
+      "total_mae": 10.722797778781613,
+      "home_win_calibration": [
+        {
+          "count": 27,
+          "mean_probability": 0.16810131591965963,
+          "observed_frequency": 0.37037037037037035
+        },
+        {
+          "count": 175,
+          "mean_probability": 0.26543187889581477,
+          "observed_frequency": 0.2914285714285714
+        },
+        {
+          "count": 241,
+          "mean_probability": 0.35377970241240303,
+          "observed_frequency": 0.3817427385892116
+        },
+        {
+          "count": 364,
+          "mean_probability": 0.4549039562396642,
+          "observed_frequency": 0.4065934065934066
+        },
+        {
+          "count": 361,
+          "mean_probability": 0.552117275895837,
+          "observed_frequency": 0.5457063711911357
+        },
+        {
+          "count": 355,
+          "mean_probability": 0.6509425206627119,
+          "observed_frequency": 0.6507042253521127
+        },
+        {
+          "count": 243,
+          "mean_probability": 0.7449988823294453,
+          "observed_frequency": 0.7530864197530864
+        },
+        {
+          "count": 91,
+          "mean_probability": 0.8327576252776611,
+          "observed_frequency": 0.9010989010989011
+        },
+        {
+          "count": 3,
+          "mean_probability": 0.910952804986643,
+          "observed_frequency": 1.0
+        }
+      ]
+    }
+  },
+  "forecasts": [
+    {
+      "date": "2026-11-23",
+      "home_team": "WAS",
+      "away_team": "CIN",
+      "home_score": 22.43,
+      "away_score": 25.4,
+      "home_spread": 2.98,
+      "total": 47.83,
+      "p_home": 0.35943775100401604,
+      "p_draw": 0.02610441767068273,
+      "p_away": 0.6144578313253012,
+      "margin_80pct_interval": [
+        -19.0,
+        15.0
+      ],
+      "total_80pct_interval": [
+        32.0,
+        66.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_11_CIN_WAS"
+    },
+    {
+      "date": "2026-11-25",
+      "home_team": "LA",
+      "away_team": "GB",
+      "home_score": 25.36,
+      "away_score": 19.34,
+      "home_spread": -6.02,
+      "total": 44.7,
+      "p_home": 0.6572958500669344,
+      "p_draw": 0.03480589022757698,
+      "p_away": 0.3078982597054886,
+      "margin_80pct_interval": [
+        -10.0,
+        24.0
+      ],
+      "total_80pct_interval": [
+        29.0,
+        63.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_GB_LA"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "DET",
+      "away_team": "CHI",
+      "home_score": 25.56,
+      "away_score": 20.07,
+      "home_spread": -5.49,
+      "total": 45.64,
+      "p_home": 0.642570281124498,
+      "p_draw": 0.03547523427041499,
+      "p_away": 0.321954484605087,
+      "margin_80pct_interval": [
+        -11.0,
+        23.0
+      ],
+      "total_80pct_interval": [
+        30.0,
+        63.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_CHI_DET",
+      "start_utc": "2026-11-26T18:00:00+00:00",
+      "home_name": "Detroit Lions",
+      "away_name": "Chicago Bears"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "DAL",
+      "away_team": "PHI",
+      "home_score": 27.98,
+      "away_score": 21.42,
+      "home_spread": -6.56,
+      "total": 49.4,
+      "p_home": 0.678045515394913,
+      "p_draw": 0.030789825970548863,
+      "p_away": 0.29116465863453816,
+      "margin_80pct_interval": [
+        -10.0,
+        24.0
+      ],
+      "total_80pct_interval": [
+        34.0,
+        68.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_PHI_DAL"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "BUF",
+      "away_team": "KC",
+      "home_score": 27.08,
+      "away_score": 19.74,
+      "home_spread": -7.34,
+      "total": 46.82,
+      "p_home": 0.6981258366800536,
+      "p_draw": 0.040160642570281124,
+      "p_away": 0.2617135207496653,
+      "margin_80pct_interval": [
+        -9.0,
+        25.0
+      ],
+      "total_80pct_interval": [
+        31.0,
+        65.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_KC_BUF"
+    },
+    {
+      "date": "2026-11-27",
+      "home_team": "PIT",
+      "away_team": "DEN",
+      "home_score": 21.84,
+      "away_score": 22.56,
+      "home_spread": 0.72,
+      "total": 44.4,
+      "p_home": 0.4250334672021419,
+      "p_draw": 0.03815261044176707,
+      "p_away": 0.536813922356091,
+      "margin_80pct_interval": [
+        -17.0,
+        17.0
+      ],
+      "total_80pct_interval": [
+        29.0,
+        63.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_DEN_PIT"
+    },
+    {
+      "date": "2026-11-29",
+      "home_team": "IND",
+      "away_team": "NYG",
+      "home_score": 20.4,
+      "away_score": 21.83,
+      "home_spread": 1.43,
+      "total": 42.23,
+      "p_home": 0.4036144578313253,
+      "p_draw": 0.03346720214190094,
+      "p_away": 0.5629183400267738,
+      "margin_80pct_interval": [
+        -18.0,
+        16.0
+      ],
+      "total_80pct_interval": [
+        27.0,
+        60.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_NYG_IND"
+    },
+    {
+      "date": "2026-11-29",
+      "home_team": "HOU",
+      "away_team": "BAL",
+      "home_score": 28.13,
+      "away_score": 19.16,
+      "home_spread": -8.97,
+      "total": 47.29,
+      "p_home": 0.7543507362784472,
+      "p_draw": 0.025435073627844713,
+      "p_away": 0.22021419009370816,
+      "margin_80pct_interval": [
+        -7.0,
+        27.0
+      ],
+      "total_80pct_interval": [
+        32.0,
+        65.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_BAL_HOU"
+    },
+    {
+      "date": "2026-11-29",
+      "home_team": "JAX",
+      "away_team": "TEN",
+      "home_score": 32.83,
+      "away_score": 18.9,
+      "home_spread": -13.93,
+      "total": 51.73,
+      "p_home": 0.856760374832664,
+      "p_draw": 0.018741633199464525,
+      "p_away": 0.12449799196787148,
+      "margin_80pct_interval": [
+        -2.0,
+        31.0
+      ],
+      "total_80pct_interval": [
+        36.0,
+        70.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_TEN_JAX"
+    },
+    {
+      "date": "2026-11-29",
+      "home_team": "MIN",
+      "away_team": "ATL",
+      "home_score": 22.71,
+      "away_score": 17.4,
+      "home_spread": -5.31,
+      "total": 40.11,
+      "p_home": 0.6352074966532798,
+      "p_draw": 0.03547523427041499,
+      "p_away": 0.3293172690763052,
+      "margin_80pct_interval": [
+        -11.0,
+        23.0
+      ],
+      "total_80pct_interval": [
+        25.0,
+        58.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_ATL_MIN"
+    },
+    {
+      "date": "2026-11-29",
+      "home_team": "CIN",
+      "away_team": "NO",
+      "home_score": 30.49,
+      "away_score": 17.57,
+      "home_spread": -12.91,
+      "total": 48.06,
+      "p_home": 0.8346720214190094,
+      "p_draw": 0.024765729585006693,
+      "p_away": 0.14056224899598393,
+      "margin_80pct_interval": [
+        -3.0,
+        30.0
+      ],
+      "total_80pct_interval": [
+        33.0,
+        66.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_NO_CIN"
+    },
+    {
+      "date": "2026-11-29",
+      "home_team": "ARI",
+      "away_team": "WAS",
+      "home_score": 17.15,
+      "away_score": 24.06,
+      "home_spread": 6.91,
+      "total": 41.21,
+      "p_home": 0.25502008032128515,
+      "p_draw": 0.025435073627844713,
+      "p_away": 0.7195448460508701,
+      "margin_80pct_interval": [
+        -23.0,
+        11.0
+      ],
+      "total_80pct_interval": [
+        26.0,
+        59.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_WAS_ARI"
+    },
+    {
+      "date": "2026-11-29",
+      "home_team": "SF",
+      "away_team": "SEA",
+      "home_score": 24.12,
+      "away_score": 20.54,
+      "home_spread": -3.58,
+      "total": 44.66,
+      "p_home": 0.5803212851405622,
+      "p_draw": 0.030120481927710843,
+      "p_away": 0.3895582329317269,
+      "margin_80pct_interval": [
+        -13.0,
+        21.0
+      ],
+      "total_80pct_interval": [
+        29.0,
+        63.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_SEA_SF"
+    },
+    {
+      "date": "2026-11-29",
+      "home_team": "CLE",
+      "away_team": "LV",
+      "home_score": 25.6,
+      "away_score": 19.44,
+      "home_spread": -6.16,
+      "total": 45.03,
+      "p_home": 0.6633199464524766,
+      "p_draw": 0.03413654618473896,
+      "p_away": 0.30254350736278446,
+      "margin_80pct_interval": [
+        -10.0,
+        24.0
+      ],
+      "total_80pct_interval": [
+        29.0,
+        63.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_LV_CLE"
+    },
+    {
+      "date": "2026-11-29",
+      "home_team": "LAC",
+      "away_team": "NE",
+      "home_score": 20.07,
+      "away_score": 23.58,
+      "home_spread": 3.5,
+      "total": 43.65,
+      "p_home": 0.3467202141900937,
+      "p_draw": 0.02744310575635877,
+      "p_away": 0.6258366800535475,
+      "margin_80pct_interval": [
+        -20.0,
+        14.0
+      ],
+      "total_80pct_interval": [
+        28.0,
+        62.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_NE_LAC"
+    },
+    {
+      "date": "2026-11-29",
+      "home_team": "MIA",
+      "away_team": "NYJ",
+      "home_score": 24.34,
+      "away_score": 20.13,
+      "home_spread": -4.21,
+      "total": 44.47,
+      "p_home": 0.5943775100401606,
+      "p_draw": 0.03681392235609103,
+      "p_away": 0.3688085676037483,
+      "margin_80pct_interval": [
+        -12.0,
+        22.0
+      ],
+      "total_80pct_interval": [
+        29.0,
+        62.0
+      ],
+      "sport": "nfl",
+      "event_id": "2026_12_NYJ_MIA"
+    }
+  ],
+  "markets": [
+    {
+      "sport": "nfl",
+      "date": "2026-11-26",
+      "home_team": "DET",
+      "away_team": "CHI",
+      "event_id": "2026_12_CHI_DET",
+      "selection": "home_win_tie_half",
+      "settlement": "full_game_home_win_draw_pays_half",
+      "fee_per_contract": null,
+      "reviewed": true,
+      "provider": "polymarket",
+      "contract_id": "13152889115545113434345522041391583644545107719860108892712511346180649736150",
+      "ask": 0.44,
+      "ask_size": 4349.88,
+      "p_model": 0.6603078982597055,
+      "cost": null,
+      "raw_gap_pp": 22.030789825970547,
+      "edge_pp": null,
+      "research_flag": false,
+      "screen_reason": "Fees have not been verified",
+      "status": "quoted",
+      "observed_utc": "2026-11-24T00:18:46.336882+00:00",
+      "start_utc": "2026-11-26T18:00:00+00:00"
+    },
+    {
+      "sport": "nfl",
+      "date": "2026-11-26",
+      "home_team": "DET",
+      "away_team": "CHI",
+      "event_id": "2026_12_CHI_DET",
+      "selection": "home_win_tie_half",
+      "settlement": "full_game_home_win_draw_pays_half",
+      "fee_per_contract": null,
+      "reviewed": true,
+      "provider": "kalshi",
+      "contract_id": "KXNFLGAME-26NOV26CHIDET-DET",
+      "side": "yes",
+      "ask": 0.45,
+      "ask_size": 525998.37,
+      "p_model": 0.6603078982597055,
+      "cost": null,
+      "raw_gap_pp": 21.030789825970547,
+      "edge_pp": null,
+      "research_flag": false,
+      "screen_reason": "Fees have not been verified",
+      "status": "quoted",
+      "observed_utc": "2026-11-24T00:18:51.098873+00:00",
+      "start_utc": "2026-11-26T18:00:00+00:00"
+    }
+  ]
+}

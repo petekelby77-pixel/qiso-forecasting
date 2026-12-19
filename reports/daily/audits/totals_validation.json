@@ -1,0 +1,464 @@
+{
+  "nfl": {
+    "sport": "nfl",
+    "test_games": 116,
+    "test_first_date": "2026-10-08",
+    "test_last_date": "2026-12-03",
+    "params": {
+      "eta": 0.04,
+      "lam": 0.0,
+      "mu_rate": 0.03,
+      "train_mae": 11.00242819709862
+    },
+    "rest_beta": [
+      0.159,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "residual_sd": 13.949,
+    "old": {
+      "mae": 11.279,
+      "bias": -0.891,
+      "pred_sd": 1.794,
+      "corr_actual": -0.0365,
+      "ou_vs_market": {
+        "n": 116,
+        "hit_rate": 0.5
+      },
+      "mae_same_games": 11.279
+    },
+    "new": {
+      "mae": 11.065,
+      "bias": 0.475,
+      "pred_sd": 3.012,
+      "corr_actual": 0.2415,
+      "ou_vs_market": {
+        "n": 116,
+        "hit_rate": 0.5086
+      },
+      "mae_same_games": 11.065
+    },
+    "market": {
+      "games_with_line": 116,
+      "mae": 10.345,
+      "pred_sd": 5.022
+    },
+    "new_tiers": {
+      "A": {
+        "n": 33,
+        "hit_rate": 0.3939
+      },
+      "B": {
+        "n": 37,
+        "hit_rate": 0.5946
+      },
+      "C": {
+        "n": 46,
+        "hit_rate": 0.5217
+      }
+    },
+    "old_tiers": {
+      "A": {
+        "n": 52,
+        "hit_rate": 0.4423
+      },
+      "B": {
+        "n": 27,
+        "hit_rate": 0.4815
+      },
+      "C": {
+        "n": 37,
+        "hit_rate": 0.5946
+      }
+    },
+    "use_v2": true,
+    "decision": "switch to v2 (MAE v2 11.065 vs v1 11.279; O/U hit v2 0.5086 vs v1 0.5)"
+  },
+  "nba": {
+    "sport": "nba",
+    "test_games": 448,
+    "test_first_date": "2026-04-28",
+    "test_last_date": "2026-12-05",
+    "params": {
+      "eta": 0.04,
+      "lam": 0.0,
+      "mu_rate": 0.01,
+      "train_mae": 14.985428694775127
+    },
+    "rest_beta": [
+      -2.125,
+      2.081,
+      2.21,
+      1.404,
+      0.511
+    ],
+    "residual_sd": 18.92,
+    "old": {
+      "mae": 15.989,
+      "bias": 5.055,
+      "pred_sd": 3.322,
+      "corr_actual": 0.1169,
+      "ou_vs_market": {
+        "n": 441,
+        "hit_rate": 0.5034
+      },
+      "mae_same_games": 15.951
+    },
+    "new": {
+      "mae": 14.853,
+      "bias": 0.143,
+      "pred_sd": 6.933,
+      "corr_actual": 0.2665,
+      "ou_vs_market": {
+        "n": 441,
+        "hit_rate": 0.4603
+      },
+      "mae_same_games": 14.841
+    },
+    "market": {
+      "games_with_line": 441,
+      "mae": 14.26,
+      "pred_sd": 8.138
+    },
+    "new_tiers": {
+      "A": {
+        "n": 101,
+        "hit_rate": 0.505
+      },
+      "B": {
+        "n": 134,
+        "hit_rate": 0.4701
+      },
+      "C": {
+        "n": 206,
+        "hit_rate": 0.432
+      }
+    },
+    "old_tiers": {
+      "A": {
+        "n": 240,
+        "hit_rate": 0.5417
+      },
+      "B": {
+        "n": 112,
+        "hit_rate": 0.4732
+      },
+      "C": {
+        "n": 89,
+        "hit_rate": 0.4382
+      }
+    },
+    "use_v2": false,
+    "decision": "keep v1 (MAE v2 14.853 vs v1 15.989; O/U hit v2 0.4603 vs v1 0.5034)"
+  },
+  "cfb": {
+    "sport": "cfb",
+    "test_games": 704,
+    "test_first_date": "2026-10-22",
+    "test_last_date": "2026-12-05",
+    "params": {
+      "eta": 0.07,
+      "lam": 0.03,
+      "mu_rate": 0.01,
+      "train_mae": 13.193807590556853
+    },
+    "rest_beta": [
+      0.008,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "residual_sd": 16.295,
+    "old": {
+      "mae": 14.507,
+      "bias": 1.352,
+      "pred_sd": 2.421,
+      "corr_actual": -0.0108,
+      "ou_vs_market": {
+        "n": 701,
+        "hit_rate": 0.4636
+      },
+      "mae_same_games": 14.48
+    },
+    "new": {
+      "mae": 13.146,
+      "bias": -0.589,
+      "pred_sd": 5.344,
+      "corr_actual": 0.3899,
+      "ou_vs_market": {
+        "n": 701,
+        "hit_rate": 0.4993
+      },
+      "mae_same_games": 13.115
+    },
+    "market": {
+      "games_with_line": 701,
+      "mae": 12.67,
+      "pred_sd": 7.015
+    },
+    "new_tiers": {
+      "A": {
+        "n": 96,
+        "hit_rate": 0.4583
+      },
+      "B": {
+        "n": 215,
+        "hit_rate": 0.5116
+      },
+      "C": {
+        "n": 390,
+        "hit_rate": 0.5026
+      }
+    },
+    "old_tiers": {
+      "A": {
+        "n": 360,
+        "hit_rate": 0.4528
+      },
+      "B": {
+        "n": 176,
+        "hit_rate": 0.5057
+      },
+      "C": {
+        "n": 165,
+        "hit_rate": 0.4424
+      }
+    },
+    "use_v2": true,
+    "decision": "switch to v2 (MAE v2 13.146 vs v1 14.507; O/U hit v2 0.4993 vs v1 0.4636)"
+  },
+  "cbb": {
+    "sport": "cbb",
+    "test_games": 2083,
+    "test_first_date": "2026-03-14",
+    "test_last_date": "2026-12-05",
+    "params": {
+      "eta": 0.07,
+      "lam": 0.0,
+      "mu_rate": 0.01,
+      "train_mae": 13.83741870059242
+    },
+    "rest_beta": [
+      0.395,
+      -1.403,
+      -3.293,
+      -0.622,
+      0.257
+    ],
+    "residual_sd": 17.389,
+    "old": {
+      "mae": 15.324,
+      "bias": 0.999,
+      "pred_sd": 2.797,
+      "corr_actual": 0.0575,
+      "ou_vs_market": {
+        "n": 1703,
+        "hit_rate": 0.5079
+      },
+      "mae_same_games": 14.975
+    },
+    "new": {
+      "mae": 14.097,
+      "bias": 0.145,
+      "pred_sd": 7.503,
+      "corr_actual": 0.3722,
+      "ou_vs_market": {
+        "n": 1703,
+        "hit_rate": 0.5097
+      },
+      "mae_same_games": 13.695
+    },
+    "market": {
+      "games_with_line": 1703,
+      "mae": 12.93,
+      "pred_sd": 9.4
+    },
+    "new_tiers": {
+      "A": {
+        "n": 488,
+        "hit_rate": 0.4918
+      },
+      "B": {
+        "n": 561,
+        "hit_rate": 0.4795
+      },
+      "C": {
+        "n": 654,
+        "hit_rate": 0.5489
+      }
+    },
+    "old_tiers": {
+      "A": {
+        "n": 1011,
+        "hit_rate": 0.5124
+      },
+      "B": {
+        "n": 329,
+        "hit_rate": 0.5106
+      },
+      "C": {
+        "n": 363,
+        "hit_rate": 0.4931
+      }
+    },
+    "use_v2": true,
+    "decision": "switch to v2 (MAE v2 14.097 vs v1 15.324; O/U hit v2 0.5097 vs v1 0.5079)"
+  },
+  "nhl": {
+    "sport": "nhl",
+    "test_games": 504,
+    "test_first_date": "2026-09-24",
+    "test_last_date": "2026-12-05",
+    "params": {
+      "eta": 0.02,
+      "lam": 0.01,
+      "mu_rate": 0.01,
+      "train_mae": 1.825791559826524
+    },
+    "rest_beta": [
+      0.022,
+      -0.161,
+      -0.047,
+      0.065,
+      -0.125
+    ],
+    "residual_sd": 2.292,
+    "old": {
+      "mae": 1.886,
+      "bias": -0.094,
+      "pred_sd": 0.142,
+      "corr_actual": 0.0629,
+      "ou_vs_market": {
+        "n": 475,
+        "hit_rate": 0.4947
+      },
+      "mae_same_games": 1.89
+    },
+    "new": {
+      "mae": 1.884,
+      "bias": -0.118,
+      "pred_sd": 0.367,
+      "corr_actual": 0.0888,
+      "ou_vs_market": {
+        "n": 475,
+        "hit_rate": 0.4821
+      },
+      "mae_same_games": 1.891
+    },
+    "market": {
+      "games_with_line": 475,
+      "mae": 1.871,
+      "pred_sd": 0.463
+    },
+    "new_tiers": {
+      "A": {
+        "n": 40,
+        "hit_rate": 0.45
+      },
+      "B": {
+        "n": 159,
+        "hit_rate": 0.522
+      },
+      "C": {
+        "n": 276,
+        "hit_rate": 0.4638
+      }
+    },
+    "old_tiers": {
+      "A": {
+        "n": 84,
+        "hit_rate": 0.4881
+      },
+      "B": {
+        "n": 168,
+        "hit_rate": 0.494
+      },
+      "C": {
+        "n": 223,
+        "hit_rate": 0.4978
+      }
+    },
+    "use_v2": false,
+    "decision": "keep v1 (MAE v2 1.884 vs v1 1.886; O/U hit v2 0.4821 vs v1 0.4947)"
+  },
+  "soccer": {
+    "sport": "soccer",
+    "test_games": 116,
+    "test_first_date": "2026-09-05",
+    "test_last_date": "2026-12-05",
+    "params": {
+      "eta": 0.01,
+      "lam": 0.03,
+      "mu_rate": 0.01,
+      "train_mae": 1.276840437298016
+    },
+    "rest_beta": [
+      -0.065,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "residual_sd": 1.594,
+    "old": {
+      "mae": 1.352,
+      "bias": 0.06,
+      "pred_sd": 0.145,
+      "corr_actual": -0.1727,
+      "ou_vs_market": {
+        "n": 116,
+        "hit_rate": 0.4914
+      },
+      "mae_same_games": 1.352
+    },
+    "new": {
+      "mae": 1.308,
+      "bias": -0.009,
+      "pred_sd": 0.079,
+      "corr_actual": 0.0647,
+      "ou_vs_market": {
+        "n": 116,
+        "hit_rate": 0.5172
+      },
+      "mae_same_games": 1.308
+    },
+    "market": {
+      "games_with_line": 116,
+      "mae": 1.345,
+      "pred_sd": 0.44
+    },
+    "new_tiers": {
+      "A": {
+        "n": 30,
+        "hit_rate": 0.6667
+      },
+      "B": {
+        "n": 14,
+        "hit_rate": 0.5
+      },
+      "C": {
+        "n": 72,
+        "hit_rate": 0.4583
+      }
+    },
+    "old_tiers": {
+      "A": {
+        "n": 35,
+        "hit_rate": 0.5714
+      },
+      "B": {
+        "n": 42,
+        "hit_rate": 0.4286
+      },
+      "C": {
+        "n": 39,
+        "hit_rate": 0.4872
+      }
+    },
+    "use_v2": true,
+    "decision": "switch to v2 (MAE v2 1.308 vs v1 1.352; O/U hit v2 0.5172 vs v1 0.4914)"
+  }
+}

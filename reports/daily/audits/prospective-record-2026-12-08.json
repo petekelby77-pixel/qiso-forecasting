@@ -1,0 +1,128 @@
+{
+  "report": "/workspace/uploaded-system/reports/daily/2026-12-08_2026-12-08T173836.471193Z.json",
+  "generated_at_utc": "2026-12-08T17:38:36.471193+00:00",
+  "recorded": 57,
+  "already_recorded": 68,
+  "rejected": [],
+  "no_candidate": 0,
+  "by_sport": {
+    "NCAAB": 54,
+    "NHL": 3
+  },
+  "ledger": {
+    "CFB": {
+      "pending": 1,
+      "settled": 80,
+      "candidate": {
+        "n": 80,
+        "brier": 0.38982351102595125,
+        "log_loss": 0.5744146268333781
+      },
+      "paired_candidate": {
+        "n": 80,
+        "brier": 0.38982351102595125,
+        "log_loss": 0.5744146268333781
+      },
+      "paired_baseline": {
+        "n": 80,
+        "brier": 0.3713608342469078,
+        "log_loss": 0.5505303915349227
+      }
+    },
+    "NBA": {
+      "pending": 2,
+      "settled": 59,
+      "candidate": {
+        "n": 59,
+        "brier": 0.4839240509155786,
+        "log_loss": 0.6792622062454343
+      },
+      "paired_candidate": {
+        "n": 59,
+        "brier": 0.4839240509155786,
+        "log_loss": 0.6792622062454343
+      },
+      "paired_baseline": {
+        "n": 59,
+        "brier": 0.5041916126344603,
+        "log_loss": 0.7064906523428053
+      }
+    },
+    "NCAAB": {
+      "pending": 121,
+      "settled": 498,
+      "candidate": {
+        "n": 498,
+        "brier": 0.37216404306768636,
+        "log_loss": 0.5466540893717428
+      },
+      "paired_candidate": {
+        "n": 498,
+        "brier": 0.37216404306768636,
+        "log_loss": 0.5466540893717428
+      },
+      "paired_baseline": {
+        "n": 498,
+        "brier": 0.3420829578445977,
+        "log_loss": 0.5049224175647958
+      }
+    },
+    "NFL": {
+      "pending": 0,
+      "settled": 25,
+      "candidate": {
+        "n": 25,
+        "brier": 0.43663842254202223,
+        "log_loss": 0.6255027338515462
+      },
+      "paired_candidate": {
+        "n": 25,
+        "brier": 0.43663842254202223,
+        "log_loss": 0.6255027338515462
+      },
+      "paired_baseline": {
+        "n": 25,
+        "brier": 0.49370689487342995,
+        "log_loss": 0.7346427855572089
+      }
+    },
+    "NHL": {
+      "pending": 13,
+      "settled": 71,
+      "candidate": {
+        "n": 71,
+        "brier": 0.41073810533952043,
+        "log_loss": 0.5997845777491451
+      },
+      "paired_candidate": {
+        "n": 71,
+        "brier": 0.41073810533952043,
+        "log_loss": 0.5997845777491451
+      },
+      "paired_baseline": {
+        "n": 71,
+        "brier": 0.43891589454081736,
+        "log_loss": 0.6300935134586207
+      }
+    },
+    "soccer": {
+      "pending": 1,
+      "settled": 28,
+      "candidate": {
+        "n": 28,
+        "brier": 0.6755426993971697,
+        "log_loss": 1.1172815912317564
+      },
+      "paired_candidate": {
+        "n": 28,
+        "brier": 0.6755426993971697,
+        "log_loss": 1.1172815912317564
+      },
+      "paired_baseline": {
+        "n": 28,
+        "brier": 0.6921855795394688,
+        "log_loss": 1.1427485420851393
+      }
+    }
+  }
+}

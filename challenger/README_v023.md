@@ -1,0 +1,2 @@
+# v0.23 — chronological replay correction
+Normalize observation timestamps to UTC before sorting scoreboard snapshots. Previously offset-bearing timestamps could be sorted lexically, causing later observations to settle before earlier ones. Regression test uses synthetic snapshots with differing offsets. Frozen forecast algorithms and archive manifest unchanged. Local HTTP preflight passed; public deployment and live feeds remain unverified. No new prospective forecasts. Run `python -m pytest -q` and `python deployment_preflight.py`.

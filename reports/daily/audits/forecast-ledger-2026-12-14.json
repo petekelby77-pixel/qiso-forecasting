@@ -1,0 +1,49 @@
+{
+  "eligible": 1258,
+  "rejected": 0,
+  "settled": 1156,
+  "sports": {
+    "nfl": {
+      "n": 39,
+      "accuracy": 0.6666666666666666,
+      "log_loss": 0.6880318070039326,
+      "multiclass_brier": 0.4571620100025304,
+      "mean_top_confidence": 0.6650841233839281
+    },
+    "cfb": {
+      "n": 87,
+      "accuracy": 0.7241379310344828,
+      "log_loss": 0.5571183828964715,
+      "multiclass_brier": 0.37729817045117664,
+      "mean_top_confidence": 0.6832307622586831
+    },
+    "cbb": {
+      "n": 787,
+      "accuracy": 0.7712833545108005,
+      "log_loss": 0.46443488817944123,
+      "multiclass_brier": 0.31225203596802126,
+      "mean_top_confidence": 0.7884885979180071
+    },
+    "nhl": {
+      "n": 116,
+      "accuracy": 0.6206896551724138,
+      "log_loss": 0.6399350753179437,
+      "multiclass_brier": 0.4483873283467176,
+      "mean_top_confidence": 0.5605853339820738
+    },
+    "soccer": {
+      "n": 38,
+      "accuracy": 0.42105263157894735,
+      "log_loss": 1.1015662963548032,
+      "multiclass_brier": 0.6675682675881401,
+      "mean_top_confidence": 0.4539882107389589
+    },
+    "nba": {
+      "n": 89,
+      "accuracy": 0.651685393258427,
+      "log_loss": 0.7110370879981655,
+      "multiclass_brier": 0.507411385673036,
+      "mean_top_confidence": 0.660678418135955
+    }
+  }
+}

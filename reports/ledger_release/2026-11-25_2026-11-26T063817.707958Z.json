@@ -1,0 +1,661 @@
+{
+  "as_of": "2026-11-25",
+  "generated_at_utc": "2026-11-26T06:38:17.707958+00:00",
+  "sports": {
+    "cbb": {
+      "status": "validated",
+      "last_history_date": "2026-11-23",
+      "forecast_count": 13,
+      "training_games": 893,
+      "test_games": 349,
+      "test_first_date": "2026-11-17",
+      "test_last_date": "2026-11-23",
+      "accuracy": 0.7478510028653295,
+      "baseline_accuracy": 0.6934097421203438,
+      "brier_3way": 0.34021148832031667,
+      "log_loss": 0.5037706278332059,
+      "baseline_log_loss": 0.6685057232168121,
+      "spread_mae": 13.430462650438125,
+      "total_mae": 14.116576352095594,
+      "home_win_calibration": [
+        {
+          "count": 1,
+          "mean_probability": 0.0966183574879227,
+          "observed_frequency": 1.0
+        },
+        {
+          "count": 7,
+          "mean_probability": 0.16494133885438234,
+          "observed_frequency": 0.2857142857142857
+        },
+        {
+          "count": 12,
+          "mean_probability": 0.24557165861513694,
+          "observed_frequency": 0.25
+        },
+        {
+          "count": 43,
+          "mean_probability": 0.3530502190765083,
+          "observed_frequency": 0.4186046511627907
+        },
+        {
+          "count": 38,
+          "mean_probability": 0.4417747266717518,
+          "observed_frequency": 0.4473684210526316
+        },
+        {
+          "count": 29,
+          "mean_probability": 0.5463934699317009,
+          "observed_frequency": 0.6206896551724138
+        },
+        {
+          "count": 40,
+          "mean_probability": 0.6580917874396135,
+          "observed_frequency": 0.675
+        },
+        {
+          "count": 41,
+          "mean_probability": 0.7439613526570048,
+          "observed_frequency": 0.8048780487804879
+        },
+        {
+          "count": 43,
+          "mean_probability": 0.8474328727109314,
+          "observed_frequency": 0.7674418604651163
+        },
+        {
+          "count": 95,
+          "mean_probability": 0.9680905161454358,
+          "observed_frequency": 0.9473684210526315
+        }
+      ]
+    },
+    "nba": {
+      "status": "validated",
+      "last_history_date": "2026-11-22",
+      "forecast_count": 0,
+      "training_games": 183,
+      "test_games": 65,
+      "test_first_date": "2026-11-14",
+      "test_last_date": "2026-11-22",
+      "accuracy": 0.7384615384615385,
+      "baseline_accuracy": 0.5076923076923077,
+      "brier_3way": 0.46059328195434057,
+      "log_loss": 0.6705712039843678,
+      "baseline_log_loss": 0.6989737451914437,
+      "spread_mae": 11.043598530339231,
+      "total_mae": 18.52222228537297,
+      "home_win_calibration": [
+        {
+          "count": 1,
+          "mean_probability": 0.18478260869565216,
+          "observed_frequency": 0.0
+        },
+        {
+          "count": 7,
+          "mean_probability": 0.2531055900621118,
+          "observed_frequency": 0.2857142857142857
+        },
+        {
+          "count": 2,
+          "mean_probability": 0.375,
+          "observed_frequency": 0.0
+        },
+        {
+          "count": 9,
+          "mean_probability": 0.4323671497584541,
+          "observed_frequency": 0.0
+        },
+        {
+          "count": 10,
+          "mean_probability": 0.5260869565217391,
+          "observed_frequency": 0.8
+        },
+        {
+          "count": 10,
+          "mean_probability": 0.6521739130434783,
+          "observed_frequency": 0.6
+        },
+        {
+          "count": 6,
+          "mean_probability": 0.7554347826086957,
+          "observed_frequency": 0.6666666666666666
+        },
+        {
+          "count": 13,
+          "mean_probability": 0.8277591973244147,
+          "observed_frequency": 0.6153846153846154
+        },
+        {
+          "count": 7,
+          "mean_probability": 0.9161490683229813,
+          "observed_frequency": 0.7142857142857143
+        }
+      ]
+    },
+    "nhl": {
+      "status": "validated",
+      "last_history_date": "2026-11-22",
+      "forecast_count": 0,
+      "training_games": 171,
+      "test_games": 66,
+      "test_first_date": "2026-11-14",
+      "test_last_date": "2026-11-22",
+      "accuracy": 0.5303030303030303,
+      "baseline_accuracy": 0.42424242424242425,
+      "brier_3way": 0.5003123698458976,
+      "log_loss": 0.6938909436288103,
+      "baseline_log_loss": 0.7058641800400117,
+      "spread_mae": 2.2512299703714334,
+      "total_mae": 2.097016921209905,
+      "home_win_calibration": [
+        {
+          "count": 1,
+          "mean_probability": 0.2857142857142857,
+          "observed_frequency": 1.0
+        },
+        {
+          "count": 21,
+          "mean_probability": 0.36734693877551017,
+          "observed_frequency": 0.3333333333333333
+        },
+        {
+          "count": 39,
+          "mean_probability": 0.45473574045002624,
+          "observed_frequency": 0.48717948717948717
+        },
+        {
+          "count": 5,
+          "mean_probability": 0.5530612244897959,
+          "observed_frequency": 0.2
+        }
+      ]
+    },
+    "nfl": {
+      "status": "validated",
+      "last_history_date": "2026-11-22",
+      "forecast_count": 1,
+      "training_games": 5578,
+      "test_games": 1860,
+      "test_first_date": "2020-01-12",
+      "test_last_date": "2026-11-22",
+      "accuracy": 0.6413978494623656,
+      "baseline_accuracy": 0.5360215053763441,
+      "brier_3way": 0.4478292308776714,
+      "log_loss": 0.6737304461172446,
+      "baseline_log_loss": 0.7124252177726195,
+      "spread_mae": 10.185297341827214,
+      "total_mae": 10.722797778781613,
+      "home_win_calibration": [
+        {
+          "count": 27,
+          "mean_probability": 0.16810131591965963,
+          "observed_frequency": 0.37037037037037035
+        },
+        {
+          "count": 175,
+          "mean_probability": 0.26543187889581477,
+          "observed_frequency": 0.2914285714285714
+        },
+        {
+          "count": 241,
+          "mean_probability": 0.35377970241240303,
+          "observed_frequency": 0.3817427385892116
+        },
+        {
+          "count": 364,
+          "mean_probability": 0.4549039562396642,
+          "observed_frequency": 0.4065934065934066
+        },
+        {
+          "count": 361,
+          "mean_probability": 0.5521172758958369,
+          "observed_frequency": 0.5457063711911357
+        },
+        {
+          "count": 355,
+          "mean_probability": 0.6509425206627119,
+          "observed_frequency": 0.6507042253521127
+        },
+        {
+          "count": 243,
+          "mean_probability": 0.7449988823294454,
+          "observed_frequency": 0.7530864197530864
+        },
+        {
+          "count": 91,
+          "mean_probability": 0.832757625277661,
+          "observed_frequency": 0.9010989010989011
+        },
+        {
+          "count": 3,
+          "mean_probability": 0.910952804986643,
+          "observed_frequency": 1.0
+        }
+      ]
+    }
+  },
+  "forecasts": [
+    {
+      "date": "2026-11-26",
+      "home_team": "127",
+      "away_team": "8",
+      "home_score": 80.21,
+      "away_score": 73.95,
+      "home_spread": -6.26,
+      "total": 154.16,
+      "p_home": 0.5353356890459364,
+      "p_draw": 0.0,
+      "p_away": 0.46466431095406363,
+      "margin_80pct_interval": [
+        -17.0,
+        28.0
+      ],
+      "total_80pct_interval": [
+        132.0,
+        178.0
+      ],
+      "score_probability_conflict": false,
+      "sport": "cbb",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "401925757",
+      "start_utc": "2026-11-26T21:30:00+00:00",
+      "home_name": "Michigan State Spartans",
+      "away_name": "Arkansas Razorbacks"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "9",
+      "away_team": "2579",
+      "home_score": 80.14,
+      "away_score": 77.14,
+      "home_spread": -3.01,
+      "total": 157.28,
+      "p_home": 0.46996466431095407,
+      "p_draw": 0.0,
+      "p_away": 0.5300353356890459,
+      "margin_80pct_interval": [
+        -21.0,
+        25.0
+      ],
+      "total_80pct_interval": [
+        135.0,
+        181.0
+      ],
+      "score_probability_conflict": true,
+      "sport": "cbb",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "401921674",
+      "start_utc": "2026-11-26T19:00:00+00:00",
+      "home_name": "Arizona State Sun Devils",
+      "away_name": "South Carolina Gamecocks"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "30",
+      "away_team": "328",
+      "home_score": 80.63,
+      "away_score": 76.73,
+      "home_spread": -3.89,
+      "total": 157.36,
+      "p_home": 0.4840989399293286,
+      "p_draw": 0.0,
+      "p_away": 0.5159010600706714,
+      "margin_80pct_interval": [
+        -20.0,
+        25.0
+      ],
+      "total_80pct_interval": [
+        136.0,
+        182.0
+      ],
+      "score_probability_conflict": true,
+      "sport": "cbb",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "401921673",
+      "start_utc": "2026-11-26T21:30:00+00:00",
+      "home_name": "USC Trojans",
+      "away_name": "Utah State Aggies"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "99",
+      "away_team": "2567",
+      "home_score": 78.0,
+      "away_score": 77.08,
+      "home_spread": -0.91,
+      "total": 155.08,
+      "p_home": 0.43109540636042404,
+      "p_draw": 0.0,
+      "p_away": 0.568904593639576,
+      "margin_80pct_interval": [
+        -23.0,
+        23.0
+      ],
+      "total_80pct_interval": [
+        133.0,
+        179.0
+      ],
+      "score_probability_conflict": true,
+      "sport": "cbb",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "401918972",
+      "start_utc": "2026-11-27T00:00:00+00:00",
+      "home_name": "LSU Tigers",
+      "away_name": "SMU Mustangs"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "26",
+      "away_team": "2608",
+      "home_score": 79.32,
+      "away_score": 75.22,
+      "home_spread": -4.1,
+      "total": 154.54,
+      "p_home": 0.48586572438162545,
+      "p_draw": 0.0,
+      "p_away": 0.5141342756183745,
+      "margin_80pct_interval": [
+        -19.0,
+        26.0
+      ],
+      "total_80pct_interval": [
+        133.0,
+        178.0
+      ],
+      "score_probability_conflict": true,
+      "sport": "cbb",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "401917547",
+      "start_utc": "2026-11-26T22:00:00+00:00",
+      "home_name": "UCLA Bruins",
+      "away_name": "Saint Mary's Gaels"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "221",
+      "away_team": "305",
+      "home_score": 83.1,
+      "away_score": 74.62,
+      "home_spread": -8.48,
+      "total": 157.72,
+      "p_home": 0.607773851590106,
+      "p_draw": 0.0,
+      "p_away": 0.392226148409894,
+      "margin_80pct_interval": [
+        -15.0,
+        30.0
+      ],
+      "total_80pct_interval": [
+        135.0,
+        181.0
+      ],
+      "score_probability_conflict": false,
+      "sport": "cbb",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "401909506",
+      "start_utc": "2026-11-27T00:00:00+00:00",
+      "home_name": "Pittsburgh Panthers",
+      "away_name": "DePaul Blue Demons"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "2636",
+      "away_team": "349",
+      "home_score": 84.59,
+      "away_score": 66.37,
+      "home_spread": -18.22,
+      "total": 150.96,
+      "p_home": 0.842756183745583,
+      "p_draw": 0.0,
+      "p_away": 0.15724381625441697,
+      "margin_80pct_interval": [
+        -5.0,
+        40.0
+      ],
+      "total_80pct_interval": [
+        129.0,
+        174.0
+      ],
+      "score_probability_conflict": false,
+      "sport": "cbb",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "401912231",
+      "start_utc": "2026-11-26T17:00:00+00:00",
+      "home_name": "UTSA Roadrunners",
+      "away_name": "Army Black Knights"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "302",
+      "away_team": "55",
+      "home_score": 78.58,
+      "away_score": 76.55,
+      "home_spread": -2.03,
+      "total": 155.13,
+      "p_home": 0.4540636042402827,
+      "p_draw": 0.0,
+      "p_away": 0.5459363957597173,
+      "margin_80pct_interval": [
+        -22.0,
+        24.0
+      ],
+      "total_80pct_interval": [
+        133.0,
+        178.0
+      ],
+      "score_probability_conflict": true,
+      "sport": "cbb",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "401911523",
+      "start_utc": "2026-11-27T01:00:00+00:00",
+      "home_name": "UC Davis Aggies",
+      "away_name": "Jacksonville State Gamecocks"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "251",
+      "away_team": "46",
+      "home_score": 80.29,
+      "away_score": 75.15,
+      "home_spread": -5.14,
+      "total": 155.44,
+      "p_home": 0.5070671378091873,
+      "p_draw": 0.0,
+      "p_away": 0.4929328621908127,
+      "margin_80pct_interval": [
+        -18.0,
+        27.0
+      ],
+      "total_80pct_interval": [
+        134.0,
+        179.0
+      ],
+      "score_probability_conflict": false,
+      "sport": "cbb",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "401906869",
+      "start_utc": "2026-11-26T19:30:00+00:00",
+      "home_name": "Texas Longhorns",
+      "away_name": "Georgetown Hoyas"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "2509",
+      "away_team": "201",
+      "home_score": 82.22,
+      "away_score": 75.9,
+      "home_spread": -6.31,
+      "total": 158.12,
+      "p_home": 0.5371024734982333,
+      "p_draw": 0.0,
+      "p_away": 0.4628975265017668,
+      "margin_80pct_interval": [
+        -17.0,
+        28.0
+      ],
+      "total_80pct_interval": [
+        136.0,
+        182.0
+      ],
+      "score_probability_conflict": false,
+      "sport": "cbb",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "401906807",
+      "start_utc": "2026-11-26T17:00:00+00:00",
+      "home_name": "Purdue Boilermakers",
+      "away_name": "Oklahoma Sooners"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "2132",
+      "away_team": "61",
+      "home_score": 78.17,
+      "away_score": 78.03,
+      "home_spread": -0.14,
+      "total": 156.19,
+      "p_home": 0.41519434628975266,
+      "p_draw": 0.0,
+      "p_away": 0.5848056537102474,
+      "margin_80pct_interval": [
+        -24.0,
+        22.0
+      ],
+      "total_80pct_interval": [
+        134.0,
+        180.0
+      ],
+      "score_probability_conflict": true,
+      "sport": "cbb",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "401929281",
+      "start_utc": "2026-11-26T16:00:00+00:00",
+      "home_name": "Cincinnati Bearcats",
+      "away_name": "Georgia Bulldogs"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "2437",
+      "away_team": "279",
+      "home_score": 68.71,
+      "away_score": 83.92,
+      "home_spread": 15.21,
+      "total": 152.63,
+      "p_home": 0.13957597173144876,
+      "p_draw": 0.0,
+      "p_away": 0.8604240282685512,
+      "margin_80pct_interval": [
+        -39.0,
+        6.0
+      ],
+      "total_80pct_interval": [
+        131.0,
+        177.0
+      ],
+      "score_probability_conflict": false,
+      "sport": "cbb",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "401917546",
+      "start_utc": "2026-11-27T03:30:00+00:00",
+      "home_name": "Omaha Mavericks",
+      "away_name": "Pacific Tigers"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "2116",
+      "away_team": "103",
+      "home_score": 73.54,
+      "away_score": 80.44,
+      "home_spread": 6.91,
+      "total": 153.98,
+      "p_home": 0.22438162544169613,
+      "p_draw": 0.0,
+      "p_away": 0.7756183745583038,
+      "margin_80pct_interval": [
+        -31.0,
+        15.0
+      ],
+      "total_80pct_interval": [
+        132.0,
+        177.0
+      ],
+      "score_probability_conflict": false,
+      "sport": "cbb",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "401929282",
+      "start_utc": "2026-11-26T18:30:00+00:00",
+      "home_name": "UCF Knights",
+      "away_name": "Boston College Eagles"
+    },
+    {
+      "date": "2026-11-26",
+      "home_team": "DET",
+      "away_team": "CHI",
+      "home_score": 25.56,
+      "away_score": 20.07,
+      "home_spread": -5.49,
+      "total": 45.64,
+      "p_home": 0.642570281124498,
+      "p_draw": 0.03547523427041499,
+      "p_away": 0.321954484605087,
+      "margin_80pct_interval": [
+        -11.0,
+        23.0
+      ],
+      "total_80pct_interval": [
+        30.0,
+        63.0
+      ],
+      "score_probability_conflict": false,
+      "sport": "nfl",
+      "advanced_inputs_verified": false,
+      "input_status": "Cached score/form/Elo/rest only; advanced metrics and availability unverified",
+      "fixture_status": "cached; schedule not reverified",
+      "pregame_verified": false,
+      "event_id": "2026_12_CHI_DET",
+      "start_utc": "2026-11-26T18:00:00+00:00",
+      "home_name": "Detroit Lions",
+      "away_name": "Chicago Bears"
+    }
+  ],
+  "markets": []
+}

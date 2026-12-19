@@ -1,0 +1,13 @@
+{
+  "rows": 63,
+  "sports": [
+    "nfl"
+  ],
+  "seasons": {
+    "nfl": [
+      1999
+    ]
+  },
+  "multi_season_evaluation": false,
+  "caveat": "Season metrics are prequential, with models trained on earlier games; first season is excluded. No live odds or verified profitability."
+}

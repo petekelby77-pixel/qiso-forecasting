@@ -1,0 +1,11 @@
+{
+  "source": "nflverse",
+  "origin": "/workspace/scratch/ae0507df10ed/QISO_v9/data/nflverse_games_core.csv",
+  "sha256": "f7b658369c9597988375c524901fd51c0deba47504f0643a90c845336fad34bb",
+  "retrieved_utc": "2026-11-24T00:01:06.612394+00:00",
+  "rows": 7422,
+  "first_date": "1999-09-12",
+  "last_date": "2026-11-22",
+  "draws_excluded": true,
+  "notes": "Verify source license, completeness, and season boundaries before external distribution."
+}

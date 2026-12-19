@@ -1,0 +1,458 @@
+event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_site,home_name,away_name,source
+401878103,2026-09-24,2026-09-25T01:00:00+00:00,nhl,22,6,1.0,2.0,False,Vancouver Canucks,Edmonton Oilers,espn
+401879332,2026-09-24,2026-09-25T01:40:00+00:00,nhl,124292,3,4.0,3.0,False,Seattle Kraken,Calgary Flames,espn
+401879363,2026-09-24,2026-09-24T23:00:00+00:00,nhl,15,1,2.0,0.0,False,Philadelphia Flyers,Boston Bruins,espn
+401879367,2026-09-24,2026-09-25T02:00:00+00:00,nhl,37,129764,5.0,4.0,False,Vegas Golden Knights,Utah Mammoth,espn
+401879370,2026-09-24,2026-09-25T02:00:00+00:00,nhl,18,25,10.0,0.0,False,San Jose Sharks,Anaheim Ducks,espn
+401879452,2026-09-24,2026-09-24T23:00:00+00:00,nhl,5,2,3.0,2.0,False,Detroit Red Wings,Buffalo Sabres,espn
+401879455,2026-09-24,2026-09-24T23:00:00+00:00,nhl,29,16,4.0,0.0,False,Columbus Blue Jackets,Pittsburgh Penguins,espn
+401879646,2026-09-24,2026-09-24T23:00:00+00:00,nhl,13,11,4.0,3.0,False,New York Rangers,New Jersey Devils,espn
+401879934,2026-09-24,2026-09-24T23:00:00+00:00,nhl,7,27,6.0,5.0,True,Carolina Hurricanes,Nashville Predators,espn
+401881133,2026-09-24,2026-09-24T23:00:00+00:00,nhl,20,26,3.0,5.0,False,Tampa Bay Lightning,Florida Panthers,espn
+401886260,2026-09-24,2026-09-25T00:00:00+00:00,nhl,19,4,1.0,0.0,False,St. Louis Blues,Chicago Blackhawks,espn
+401878108,2026-09-25,2026-09-26T00:30:00+00:00,nhl,17,28,5.0,2.0,False,Colorado Avalanche,Winnipeg Jets,espn
+401879360,2026-09-25,2026-09-25T23:00:00+00:00,nhl,23,1,3.0,2.0,False,Washington Capitals,Boston Bruins,espn
+401879649,2026-09-25,2026-09-25T23:30:00+00:00,nhl,12,13,1.0,6.0,False,New York Islanders,New York Rangers,espn
+401886430,2026-09-25,2026-09-26T00:00:00+00:00,nhl,30,9,1.0,2.0,False,Minnesota Wild,Dallas Stars,espn
+401878104,2026-09-26,2026-09-27T01:00:00+00:00,nhl,6,3,4.0,1.0,False,Edmonton Oilers,Calgary Flames,espn
+401879361,2026-09-26,2026-09-26T21:00:00+00:00,nhl,15,23,1.0,5.0,False,Philadelphia Flyers,Washington Capitals,espn
+401879365,2026-09-26,2026-09-26T21:00:00+00:00,nhl,129764,17,2.0,0.0,False,Utah Mammoth,Colorado Avalanche,espn
+401879371,2026-09-26,2026-09-26T20:00:00+00:00,nhl,8,25,6.0,2.0,False,Los Angeles Kings,Anaheim Ducks,espn
+401879414,2026-09-26,2026-09-27T02:00:00+00:00,nhl,37,18,2.0,4.0,False,Vegas Golden Knights,San Jose Sharks,espn
+401879453,2026-09-26,2026-09-26T23:00:00+00:00,nhl,5,29,2.0,4.0,False,Detroit Red Wings,Columbus Blue Jackets,espn
+401879457,2026-09-26,2026-09-26T19:00:00+00:00,nhl,2,16,1.0,3.0,False,Buffalo Sabres,Pittsburgh Penguins,espn
+401879647,2026-09-26,2026-09-26T23:30:00+00:00,nhl,12,11,1.0,4.0,False,New York Islanders,New Jersey Devils,espn
+401879651,2026-09-26,2026-09-26T23:00:00+00:00,nhl,14,10,4.0,3.0,False,Ottawa Senators,Montreal Canadiens,espn
+401879653,2026-09-26,2026-09-26T23:00:00+00:00,nhl,22,124292,4.0,3.0,False,Vancouver Canucks,Seattle Kraken,espn
+401879935,2026-09-26,2026-09-26T19:00:00+00:00,nhl,27,7,0.0,6.0,False,Nashville Predators,Carolina Hurricanes,espn
+401881134,2026-09-26,2026-09-26T22:00:00+00:00,nhl,26,20,2.0,3.0,False,Florida Panthers,Tampa Bay Lightning,espn
+401881724,2026-09-26,2026-09-26T23:00:00+00:00,nhl,10,14,4.0,2.0,False,Montreal Canadiens,Ottawa Senators,espn
+401886261,2026-09-26,2026-09-26T23:00:00+00:00,nhl,4,19,3.0,2.0,False,Chicago Blackhawks,St. Louis Blues,espn
+401891773,2026-09-29,2026-09-29T21:00:00+00:00,nhl,7,26,0.0,1.0,False,Carolina Hurricanes,Florida Panthers,espn
+401891774,2026-09-29,2026-09-30T00:00:00+00:00,nhl,1,13,3.0,0.0,False,Boston Bruins,New York Rangers,espn
+401891775,2026-09-29,2026-09-30T02:45:00+00:00,nhl,37,4,5.0,2.0,False,Vegas Golden Knights,Chicago Blackhawks,espn
+401891804,2026-09-29,2026-09-30T02:00:00+00:00,nhl,6,22,5.0,6.0,False,Edmonton Oilers,Vancouver Canucks,espn
+401891827,2026-09-29,2026-09-29T23:00:00+00:00,nhl,21,10,2.0,3.0,False,Toronto Maple Leafs,Montreal Canadiens,espn
+401891780,2026-09-30,2026-10-01T02:00:00+00:00,nhl,17,8,8.0,4.0,False,Colorado Avalanche,Los Angeles Kings,espn
+401891821,2026-09-30,2026-09-30T23:30:00+00:00,nhl,15,16,0.0,7.0,False,Philadelphia Flyers,Pittsburgh Penguins,espn
+401892431,2026-09-30,2026-09-30T23:30:00+00:00,nhl,21,12,2.0,1.0,False,Toronto Maple Leafs,New York Islanders,espn
+401891777,2026-10-01,2026-10-02T01:00:00+00:00,nhl,3,124292,1.0,6.0,False,Calgary Flames,Seattle Kraken,espn
+401891781,2026-10-01,2026-10-01T23:00:00+00:00,nhl,29,2,6.0,3.0,False,Columbus Blue Jackets,Buffalo Sabres,espn
+401891816,2026-10-01,2026-10-02T00:00:00+00:00,nhl,27,30,1.0,3.0,False,Nashville Predators,Minnesota Wild,espn
+401891817,2026-10-01,2026-10-01T23:00:00+00:00,nhl,11,15,3.0,2.0,False,New Jersey Devils,Philadelphia Flyers,espn
+401891819,2026-10-01,2026-10-01T23:00:00+00:00,nhl,13,20,5.0,1.0,False,New York Rangers,Tampa Bay Lightning,espn
+401891823,2026-10-01,2026-10-02T02:00:00+00:00,nhl,18,26,4.0,3.0,False,San Jose Sharks,Florida Panthers,espn
+401891828,2026-10-01,2026-10-02T01:30:00+00:00,nhl,129764,4,6.0,0.0,False,Utah Mammoth,Chicago Blackhawks,espn
+401891829,2026-10-01,2026-10-02T02:00:00+00:00,nhl,22,6,7.0,9.0,False,Vancouver Canucks,Edmonton Oilers,espn
+401891782,2026-10-02,2026-10-03T01:00:00+00:00,nhl,9,19,0.0,4.0,False,Dallas Stars,St. Louis Blues,espn
+401891803,2026-10-02,2026-10-02T22:30:00+00:00,nhl,5,13,0.0,2.0,False,Detroit Red Wings,New York Rangers,espn
+401891831,2026-10-02,2026-10-03T00:00:00+00:00,nhl,28,1,3.0,4.0,False,Winnipeg Jets,Boston Bruins,espn
+401892432,2026-10-02,2026-10-02T23:00:00+00:00,nhl,7,23,2.0,5.0,False,Carolina Hurricanes,Washington Capitals,espn
+401892433,2026-10-02,2026-10-03T02:00:00+00:00,nhl,37,25,3.0,4.0,False,Vegas Golden Knights,Anaheim Ducks,espn
+401891776,2026-10-03,2026-10-03T23:00:00+00:00,nhl,2,4,4.0,3.0,False,Buffalo Sabres,Chicago Blackhawks,espn
+401891814,2026-10-03,2026-10-04T00:00:00+00:00,nhl,30,1,4.0,1.0,False,Minnesota Wild,Boston Bruins,espn
+401891818,2026-10-03,2026-10-03T23:30:00+00:00,nhl,12,11,6.0,0.0,False,New York Islanders,New Jersey Devils,espn
+401891822,2026-10-03,2026-10-03T23:00:00+00:00,nhl,16,10,6.0,5.0,False,Pittsburgh Penguins,Montreal Canadiens,espn
+401891826,2026-10-03,2026-10-03T23:00:00+00:00,nhl,20,23,3.0,1.0,False,Tampa Bay Lightning,Washington Capitals,espn
+401892434,2026-10-03,2026-10-03T23:00:00+00:00,nhl,21,14,2.0,3.0,False,Toronto Maple Leafs,Ottawa Senators,espn
+401892435,2026-10-03,2026-10-03T23:00:00+00:00,nhl,15,7,2.0,3.0,False,Philadelphia Flyers,Carolina Hurricanes,espn
+401892436,2026-10-03,2026-10-03T23:00:00+00:00,nhl,29,129764,1.0,4.0,False,Columbus Blue Jackets,Utah Mammoth,espn
+401892437,2026-10-03,2026-10-03T23:00:00+00:00,nhl,6,124292,3.0,1.0,False,Edmonton Oilers,Seattle Kraken,espn
+401892438,2026-10-03,2026-10-04T00:00:00+00:00,nhl,27,9,2.0,1.0,False,Nashville Predators,Dallas Stars,espn
+401892439,2026-10-03,2026-10-04T01:00:00+00:00,nhl,17,19,6.0,1.0,False,Colorado Avalanche,St. Louis Blues,espn
+401892440,2026-10-03,2026-10-04T02:00:00+00:00,nhl,22,3,4.0,1.0,False,Vancouver Canucks,Calgary Flames,espn
+401892441,2026-10-03,2026-10-04T02:00:00+00:00,nhl,18,8,5.0,4.0,False,San Jose Sharks,Los Angeles Kings,espn
+401891778,2026-10-04,2026-10-05T00:00:00+00:00,nhl,25,26,3.0,2.0,False,Anaheim Ducks,Florida Panthers,espn
+401891824,2026-10-04,2026-10-05T00:00:00+00:00,nhl,124292,3,6.0,1.0,False,Seattle Kraken,Calgary Flames,espn
+401892442,2026-10-04,2026-10-04T17:00:00+00:00,nhl,5,28,2.0,3.0,False,Detroit Red Wings,Winnipeg Jets,espn
+401892443,2026-10-04,2026-10-04T22:00:00+00:00,nhl,13,129764,4.0,2.0,False,New York Rangers,Utah Mammoth,espn
+401892444,2026-10-04,2026-10-05T01:00:00+00:00,nhl,22,37,2.0,3.0,False,Vancouver Canucks,Vegas Golden Knights,espn
+401892445,2026-10-05,2026-10-05T23:00:00+00:00,nhl,20,15,4.0,1.0,False,Tampa Bay Lightning,Philadelphia Flyers,espn
+401892446,2026-10-05,2026-10-05T23:30:00+00:00,nhl,1,14,1.0,4.0,False,Boston Bruins,Ottawa Senators,espn
+401892447,2026-10-05,2026-10-05T23:30:00+00:00,nhl,16,28,2.0,3.0,False,Pittsburgh Penguins,Winnipeg Jets,espn
+401892448,2026-10-05,2026-10-06T00:00:00+00:00,nhl,9,18,5.0,0.0,False,Dallas Stars,San Jose Sharks,espn
+401891779,2026-10-06,2026-10-07T00:00:00+00:00,nhl,4,19,4.0,2.0,False,Chicago Blackhawks,St. Louis Blues,espn
+401891806,2026-10-06,2026-10-07T02:20:00+00:00,nhl,8,26,1.0,2.0,False,Los Angeles Kings,Florida Panthers,espn
+401891815,2026-10-06,2026-10-06T23:00:00+00:00,nhl,10,7,4.0,6.0,False,Montreal Canadiens,Carolina Hurricanes,espn
+401892449,2026-10-06,2026-10-06T23:00:00+00:00,nhl,21,27,5.0,4.0,False,Toronto Maple Leafs,Nashville Predators,espn
+401892450,2026-10-06,2026-10-06T23:00:00+00:00,nhl,5,14,5.0,3.0,False,Detroit Red Wings,Ottawa Senators,espn
+401892451,2026-10-06,2026-10-06T23:00:00+00:00,nhl,11,129764,3.0,5.0,False,New Jersey Devils,Utah Mammoth,espn
+401892452,2026-10-06,2026-10-06T23:30:00+00:00,nhl,13,12,5.0,2.0,False,New York Rangers,New York Islanders,espn
+401892453,2026-10-06,2026-10-06T23:00:00+00:00,nhl,2,30,3.0,2.0,False,Buffalo Sabres,Minnesota Wild,espn
+401892454,2026-10-06,2026-10-07T01:40:00+00:00,nhl,124292,37,2.0,6.0,False,Seattle Kraken,Vegas Golden Knights,espn
+401891830,2026-10-07,2026-10-07T23:30:00+00:00,nhl,23,16,5.0,3.0,False,Washington Capitals,Pittsburgh Penguins,espn
+401892455,2026-10-07,2026-10-07T23:30:00+00:00,nhl,28,17,3.0,2.0,False,Winnipeg Jets,Colorado Avalanche,espn
+401892456,2026-10-07,2026-10-08T02:00:00+00:00,nhl,25,6,2.0,5.0,False,Anaheim Ducks,Edmonton Oilers,espn
+401891820,2026-10-08,2026-10-08T23:00:00+00:00,nhl,14,15,2.0,1.0,False,Ottawa Senators,Philadelphia Flyers,espn
+401891825,2026-10-08,2026-10-09T00:00:00+00:00,nhl,19,18,2.0,3.0,False,St. Louis Blues,San Jose Sharks,espn
+401892457,2026-10-08,2026-10-08T23:00:00+00:00,nhl,1,129764,6.0,1.0,False,Boston Bruins,Utah Mammoth,espn
+401892458,2026-10-08,2026-10-08T23:00:00+00:00,nhl,2,9,0.0,4.0,False,Buffalo Sabres,Dallas Stars,espn
+401892459,2026-10-08,2026-10-08T23:00:00+00:00,nhl,10,27,2.0,5.0,False,Montreal Canadiens,Nashville Predators,espn
+401892460,2026-10-08,2026-10-08T23:00:00+00:00,nhl,20,30,3.0,2.0,False,Tampa Bay Lightning,Minnesota Wild,espn
+401892461,2026-10-08,2026-10-08T23:00:00+00:00,nhl,7,22,7.0,2.0,False,Carolina Hurricanes,Vancouver Canucks,espn
+401892462,2026-10-08,2026-10-08T23:30:00+00:00,nhl,12,4,4.0,1.0,False,New York Islanders,Chicago Blackhawks,espn
+401892463,2026-10-08,2026-10-09T01:00:00+00:00,nhl,3,17,3.0,7.0,False,Calgary Flames,Colorado Avalanche,espn
+401892464,2026-10-08,2026-10-09T02:00:00+00:00,nhl,37,21,4.0,3.0,False,Vegas Golden Knights,Toronto Maple Leafs,espn
+401892465,2026-10-09,2026-10-09T23:00:00+00:00,nhl,5,124292,3.0,6.0,False,Detroit Red Wings,Seattle Kraken,espn
+401892466,2026-10-09,2026-10-09T23:00:00+00:00,nhl,23,13,3.0,1.0,False,Washington Capitals,New York Rangers,espn
+401892467,2026-10-09,2026-10-09T23:00:00+00:00,nhl,29,16,3.0,2.0,False,Columbus Blue Jackets,Pittsburgh Penguins,espn
+401892468,2026-10-09,2026-10-10T00:00:00+00:00,nhl,28,25,1.0,5.0,False,Winnipeg Jets,Anaheim Ducks,espn
+401891805,2026-10-10,2026-10-10T22:00:00+00:00,nhl,26,30,1.0,4.0,False,Florida Panthers,Minnesota Wild,espn
+401892469,2026-10-10,2026-10-10T17:00:00+00:00,nhl,1,15,5.0,1.0,False,Boston Bruins,Philadelphia Flyers,espn
+401892470,2026-10-10,2026-10-10T19:30:00+00:00,nhl,11,22,4.0,1.0,False,New Jersey Devils,Vancouver Canucks,espn
+401892471,2026-10-10,2026-10-10T20:00:00+00:00,nhl,18,6,1.0,3.0,False,San Jose Sharks,Edmonton Oilers,espn
+401892472,2026-10-10,2026-10-10T23:00:00+00:00,nhl,2,129764,1.0,4.0,False,Buffalo Sabres,Utah Mammoth,espn
+401892473,2026-10-10,2026-10-10T23:00:00+00:00,nhl,10,5,1.0,0.0,False,Montreal Canadiens,Detroit Red Wings,espn
+401892474,2026-10-10,2026-10-10T23:00:00+00:00,nhl,14,27,3.0,2.0,False,Ottawa Senators,Nashville Predators,espn
+401892475,2026-10-10,2026-10-10T23:00:00+00:00,nhl,16,9,2.0,1.0,False,Pittsburgh Penguins,Dallas Stars,espn
+401892476,2026-10-10,2026-10-10T23:00:00+00:00,nhl,4,7,2.0,5.0,False,Chicago Blackhawks,Carolina Hurricanes,espn
+401892477,2026-10-10,2026-10-10T23:00:00+00:00,nhl,19,29,5.0,3.0,False,St. Louis Blues,Columbus Blue Jackets,espn
+401892478,2026-10-10,2026-10-10T23:00:00+00:00,nhl,17,21,3.0,6.0,False,Colorado Avalanche,Toronto Maple Leafs,espn
+401892479,2026-10-10,2026-10-10T23:30:00+00:00,nhl,12,20,3.0,5.0,False,New York Islanders,Tampa Bay Lightning,espn
+401892480,2026-10-10,2026-10-11T02:00:00+00:00,nhl,3,25,2.0,4.0,False,Calgary Flames,Anaheim Ducks,espn
+401892481,2026-10-10,2026-10-11T02:00:00+00:00,nhl,37,8,2.0,1.0,False,Vegas Golden Knights,Los Angeles Kings,espn
+401892482,2026-10-11,2026-10-11T21:00:00+00:00,nhl,23,124292,3.0,5.0,False,Washington Capitals,Seattle Kraken,espn
+401892483,2026-10-11,2026-10-11T22:00:00+00:00,nhl,13,22,6.0,2.0,False,New York Rangers,Vancouver Canucks,espn
+401892484,2026-10-11,2026-10-11T23:00:00+00:00,nhl,15,7,1.0,4.0,False,Philadelphia Flyers,Carolina Hurricanes,espn
+401892485,2026-10-12,2026-10-12T17:00:00+00:00,nhl,2,26,5.0,3.0,False,Buffalo Sabres,Florida Panthers,espn
+401892486,2026-10-12,2026-10-12T23:00:00+00:00,nhl,11,14,1.0,4.0,False,New Jersey Devils,Ottawa Senators,espn
+401892487,2026-10-12,2026-10-13T00:00:00+00:00,nhl,30,37,4.0,2.0,False,Minnesota Wild,Vegas Golden Knights,espn
+401892488,2026-10-13,2026-10-13T22:00:00+00:00,nhl,5,11,4.0,5.0,False,Detroit Red Wings,New Jersey Devils,espn
+401892489,2026-10-13,2026-10-13T22:15:00+00:00,nhl,29,26,3.0,7.0,False,Columbus Blue Jackets,Florida Panthers,espn
+401892490,2026-10-13,2026-10-13T22:30:00+00:00,nhl,10,2,4.0,3.0,False,Montreal Canadiens,Buffalo Sabres,espn
+401892491,2026-10-13,2026-10-13T22:45:00+00:00,nhl,7,23,4.0,2.0,False,Carolina Hurricanes,Washington Capitals,espn
+401892492,2026-10-13,2026-10-13T23:00:00+00:00,nhl,15,124292,2.0,3.0,False,Philadelphia Flyers,Seattle Kraken,espn
+401892493,2026-10-13,2026-10-13T23:15:00+00:00,nhl,13,20,4.0,1.0,False,New York Rangers,Tampa Bay Lightning,espn
+401892494,2026-10-13,2026-10-13T23:30:00+00:00,nhl,14,19,2.0,7.0,False,Ottawa Senators,St. Louis Blues,espn
+401892495,2026-10-13,2026-10-13T23:45:00+00:00,nhl,12,22,3.0,2.0,False,New York Islanders,Vancouver Canucks,espn
+401892496,2026-10-13,2026-10-14T00:00:00+00:00,nhl,4,16,5.0,3.0,False,Chicago Blackhawks,Pittsburgh Penguins,espn
+401892497,2026-10-13,2026-10-14T00:15:00+00:00,nhl,28,30,5.0,2.0,False,Winnipeg Jets,Minnesota Wild,espn
+401892498,2026-10-13,2026-10-14T00:45:00+00:00,nhl,9,17,2.0,3.0,False,Dallas Stars,Colorado Avalanche,espn
+401892499,2026-10-13,2026-10-14T00:45:00+00:00,nhl,27,37,2.0,5.0,False,Nashville Predators,Vegas Golden Knights,espn
+401892500,2026-10-13,2026-10-14T01:00:00+00:00,nhl,129764,21,5.0,4.0,False,Utah Mammoth,Toronto Maple Leafs,espn
+401892501,2026-10-13,2026-10-14T01:45:00+00:00,nhl,25,3,2.0,4.0,False,Anaheim Ducks,Calgary Flames,espn
+401892502,2026-10-13,2026-10-14T02:30:00+00:00,nhl,8,6,1.0,4.0,False,Los Angeles Kings,Edmonton Oilers,espn
+401892503,2026-10-13,2026-10-14T03:15:00+00:00,nhl,18,1,3.0,6.0,False,San Jose Sharks,Boston Bruins,espn
+401892504,2026-10-14,2026-10-14T23:30:00+00:00,nhl,23,10,5.0,4.0,False,Washington Capitals,Montreal Canadiens,espn
+401892505,2026-10-14,2026-10-15T00:30:00+00:00,nhl,17,9,2.0,3.0,False,Colorado Avalanche,Dallas Stars,espn
+401892506,2026-10-15,2026-10-15T23:00:00+00:00,nhl,21,2,4.0,5.0,False,Toronto Maple Leafs,Buffalo Sabres,espn
+401892507,2026-10-15,2026-10-15T23:00:00+00:00,nhl,14,12,2.0,1.0,False,Ottawa Senators,New York Islanders,espn
+401892508,2026-10-15,2026-10-15T23:30:00+00:00,nhl,5,15,2.0,1.0,False,Detroit Red Wings,Philadelphia Flyers,espn
+401892509,2026-10-15,2026-10-15T23:00:00+00:00,nhl,20,124292,4.0,3.0,False,Tampa Bay Lightning,Seattle Kraken,espn
+401892510,2026-10-15,2026-10-15T23:00:00+00:00,nhl,26,22,3.0,2.0,False,Florida Panthers,Vancouver Canucks,espn
+401892511,2026-10-15,2026-10-15T23:00:00+00:00,nhl,11,13,7.0,1.0,False,New Jersey Devils,New York Rangers,espn
+401892512,2026-10-15,2026-10-16T00:00:00+00:00,nhl,4,28,4.0,3.0,False,Chicago Blackhawks,Winnipeg Jets,espn
+401892513,2026-10-15,2026-10-16T00:00:00+00:00,nhl,27,18,2.0,3.0,False,Nashville Predators,San Jose Sharks,espn
+401892514,2026-10-15,2026-10-16T00:00:00+00:00,nhl,30,19,5.0,4.0,False,Minnesota Wild,St. Louis Blues,espn
+401892515,2026-10-15,2026-10-16T01:00:00+00:00,nhl,6,129764,2.0,4.0,False,Edmonton Oilers,Utah Mammoth,espn
+401892516,2026-10-15,2026-10-16T02:00:00+00:00,nhl,37,3,6.0,2.0,False,Vegas Golden Knights,Calgary Flames,espn
+401892517,2026-10-16,2026-10-17T01:00:00+00:00,nhl,17,16,5.0,2.0,False,Colorado Avalanche,Pittsburgh Penguins,espn
+401892518,2026-10-16,2026-10-17T02:00:00+00:00,nhl,25,1,2.0,4.0,False,Anaheim Ducks,Boston Bruins,espn
+401892519,2026-10-17,2026-10-17T17:00:00+00:00,nhl,23,11,4.0,2.0,False,Washington Capitals,New Jersey Devils,espn
+401892520,2026-10-17,2026-10-17T19:30:00+00:00,nhl,28,7,2.0,3.0,False,Winnipeg Jets,Carolina Hurricanes,espn
+401892521,2026-10-17,2026-10-17T20:00:00+00:00,nhl,20,22,4.0,2.0,False,Tampa Bay Lightning,Vancouver Canucks,espn
+401892522,2026-10-17,2026-10-17T22:00:00+00:00,nhl,26,124292,8.0,3.0,False,Florida Panthers,Seattle Kraken,espn
+401892523,2026-10-17,2026-10-17T23:00:00+00:00,nhl,21,12,1.0,4.0,False,Toronto Maple Leafs,New York Islanders,espn
+401892524,2026-10-17,2026-10-17T23:00:00+00:00,nhl,10,2,4.0,3.0,False,Montreal Canadiens,Buffalo Sabres,espn
+401892525,2026-10-17,2026-10-17T23:00:00+00:00,nhl,5,18,4.0,3.0,False,Detroit Red Wings,San Jose Sharks,espn
+401892526,2026-10-17,2026-10-17T23:00:00+00:00,nhl,15,14,3.0,1.0,False,Philadelphia Flyers,Ottawa Senators,espn
+401892527,2026-10-17,2026-10-17T23:00:00+00:00,nhl,29,13,1.0,0.0,False,Columbus Blue Jackets,New York Rangers,espn
+401892528,2026-10-17,2026-10-17T23:00:00+00:00,nhl,4,9,0.0,4.0,False,Chicago Blackhawks,Dallas Stars,espn
+401892529,2026-10-17,2026-10-18T00:00:00+00:00,nhl,27,19,5.0,2.0,False,Nashville Predators,St. Louis Blues,espn
+401892530,2026-10-17,2026-10-18T01:00:00+00:00,nhl,8,1,1.0,4.0,False,Los Angeles Kings,Boston Bruins,espn
+401892531,2026-10-17,2026-10-18T02:00:00+00:00,nhl,129764,6,2.0,6.0,False,Utah Mammoth,Edmonton Oilers,espn
+401892532,2026-10-17,2026-10-18T02:00:00+00:00,nhl,37,16,6.0,2.0,False,Vegas Golden Knights,Pittsburgh Penguins,espn
+401892533,2026-10-18,2026-10-18T22:00:00+00:00,nhl,30,29,2.0,1.0,False,Minnesota Wild,Columbus Blue Jackets,espn
+401892534,2026-10-18,2026-10-19T00:00:00+00:00,nhl,3,7,3.0,2.0,False,Calgary Flames,Carolina Hurricanes,espn
+401892535,2026-10-19,2026-10-19T23:00:00+00:00,nhl,13,25,5.0,2.0,False,New York Rangers,Anaheim Ducks,espn
+401892536,2026-10-19,2026-10-19T23:00:00+00:00,nhl,15,17,3.0,2.0,False,Philadelphia Flyers,Colorado Avalanche,espn
+401892537,2026-10-19,2026-10-19T23:30:00+00:00,nhl,21,18,3.0,1.0,False,Toronto Maple Leafs,San Jose Sharks,espn
+401892538,2026-10-19,2026-10-20T01:00:00+00:00,nhl,129764,16,5.0,4.0,False,Utah Mammoth,Pittsburgh Penguins,espn
+401892539,2026-10-20,2026-10-20T23:00:00+00:00,nhl,10,18,3.0,4.0,False,Montreal Canadiens,San Jose Sharks,espn
+401892540,2026-10-20,2026-10-20T23:00:00+00:00,nhl,11,17,4.0,3.0,False,New Jersey Devils,Colorado Avalanche,espn
+401892541,2026-10-20,2026-10-20T23:00:00+00:00,nhl,12,25,3.0,2.0,False,New York Islanders,Anaheim Ducks,espn
+401892542,2026-10-20,2026-10-20T23:00:00+00:00,nhl,23,8,2.0,5.0,False,Washington Capitals,Los Angeles Kings,espn
+401892543,2026-10-20,2026-10-20T23:00:00+00:00,nhl,29,21,2.0,6.0,False,Columbus Blue Jackets,Toronto Maple Leafs,espn
+401892544,2026-10-20,2026-10-21T00:00:00+00:00,nhl,19,28,2.0,1.0,False,St. Louis Blues,Winnipeg Jets,espn
+401892545,2026-10-20,2026-10-21T00:00:00+00:00,nhl,9,1,3.0,2.0,False,Dallas Stars,Boston Bruins,espn
+401892546,2026-10-20,2026-10-21T01:00:00+00:00,nhl,6,30,4.0,3.0,False,Edmonton Oilers,Minnesota Wild,espn
+401892547,2026-10-20,2026-10-21T01:40:00+00:00,nhl,124292,5,4.0,3.0,False,Seattle Kraken,Detroit Red Wings,espn
+401892548,2026-10-20,2026-10-21T02:00:00+00:00,nhl,22,7,3.0,6.0,False,Vancouver Canucks,Carolina Hurricanes,espn
+401892549,2026-10-20,2026-10-21T02:45:00+00:00,nhl,37,20,2.0,6.0,False,Vegas Golden Knights,Tampa Bay Lightning,espn
+401892550,2026-10-21,2026-10-21T23:30:00+00:00,nhl,2,15,1.0,3.0,False,Buffalo Sabres,Philadelphia Flyers,espn
+401892551,2026-10-21,2026-10-21T23:30:00+00:00,nhl,14,26,5.0,1.0,False,Ottawa Senators,Florida Panthers,espn
+401892552,2026-10-22,2026-10-22T23:00:00+00:00,nhl,1,27,6.0,0.0,False,Boston Bruins,Nashville Predators,espn
+401892553,2026-10-22,2026-10-22T23:00:00+00:00,nhl,21,13,5.0,4.0,False,Toronto Maple Leafs,New York Rangers,espn
+401892554,2026-10-22,2026-10-22T23:00:00+00:00,nhl,14,18,2.0,6.0,False,Ottawa Senators,San Jose Sharks,espn
+401892555,2026-10-22,2026-10-22T23:00:00+00:00,nhl,11,25,4.0,1.0,False,New Jersey Devils,Anaheim Ducks,espn
+401892556,2026-10-22,2026-10-22T23:00:00+00:00,nhl,16,26,4.0,0.0,False,Pittsburgh Penguins,Florida Panthers,espn
+401892557,2026-10-22,2026-10-22T23:30:00+00:00,nhl,12,8,2.0,3.0,False,New York Islanders,Los Angeles Kings,espn
+401892558,2026-10-22,2026-10-23T00:00:00+00:00,nhl,19,37,6.0,2.0,False,St. Louis Blues,Vegas Golden Knights,espn
+401892559,2026-10-22,2026-10-23T00:00:00+00:00,nhl,9,28,3.0,2.0,False,Dallas Stars,Winnipeg Jets,espn
+401892560,2026-10-22,2026-10-23T01:00:00+00:00,nhl,3,30,2.0,1.0,False,Calgary Flames,Minnesota Wild,espn
+401892561,2026-10-22,2026-10-23T01:00:00+00:00,nhl,6,7,6.0,5.0,False,Edmonton Oilers,Carolina Hurricanes,espn
+401892562,2026-10-22,2026-10-23T02:00:00+00:00,nhl,124292,129764,5.0,3.0,False,Seattle Kraken,Utah Mammoth,espn
+401892563,2026-10-22,2026-10-23T02:00:00+00:00,nhl,22,5,2.0,5.0,False,Vancouver Canucks,Detroit Red Wings,espn
+401892564,2026-10-23,2026-10-24T00:00:00+00:00,nhl,4,10,1.0,4.0,False,Chicago Blackhawks,Montreal Canadiens,espn
+401892565,2026-10-23,2026-10-24T01:00:00+00:00,nhl,17,20,6.0,3.0,False,Colorado Avalanche,Tampa Bay Lightning,espn
+401892566,2026-10-24,2026-10-24T17:00:00+00:00,nhl,15,25,4.0,5.0,False,Philadelphia Flyers,Anaheim Ducks,espn
+401892567,2026-10-24,2026-10-24T19:30:00+00:00,nhl,11,8,3.0,1.0,False,New Jersey Devils,Los Angeles Kings,espn
+401892568,2026-10-24,2026-10-24T23:00:00+00:00,nhl,1,18,6.0,4.0,False,Boston Bruins,San Jose Sharks,espn
+401892569,2026-10-24,2026-10-24T23:00:00+00:00,nhl,14,13,7.0,4.0,False,Ottawa Senators,New York Rangers,espn
+401892570,2026-10-24,2026-10-24T23:00:00+00:00,nhl,16,27,3.0,2.0,False,Pittsburgh Penguins,Nashville Predators,espn
+401892571,2026-10-24,2026-10-24T23:00:00+00:00,nhl,23,2,4.0,3.0,False,Washington Capitals,Buffalo Sabres,espn
+401892572,2026-10-24,2026-10-24T23:00:00+00:00,nhl,29,37,2.0,1.0,False,Columbus Blue Jackets,Vegas Golden Knights,espn
+401892573,2026-10-24,2026-10-24T23:00:00+00:00,nhl,19,7,0.0,4.0,False,St. Louis Blues,Carolina Hurricanes,espn
+401892574,2026-10-24,2026-10-24T23:00:00+00:00,nhl,6,21,2.0,7.0,False,Edmonton Oilers,Toronto Maple Leafs,espn
+401892575,2026-10-24,2026-10-25T01:00:00+00:00,nhl,129764,20,5.0,4.0,False,Utah Mammoth,Tampa Bay Lightning,espn
+401892576,2026-10-24,2026-10-25T02:00:00+00:00,nhl,3,5,4.0,1.0,False,Calgary Flames,Detroit Red Wings,espn
+401892577,2026-10-24,2026-10-25T02:00:00+00:00,nhl,124292,30,1.0,5.0,False,Seattle Kraken,Minnesota Wild,espn
+401891807,2026-10-25,2026-10-25T23:00:00+00:00,nhl,28,10,1.0,2.0,False,Winnipeg Jets,Montreal Canadiens,espn
+401892578,2026-10-25,2026-10-25T19:00:00+00:00,nhl,4,26,2.0,3.0,False,Chicago Blackhawks,Florida Panthers,espn
+401892579,2026-10-25,2026-10-25T22:00:00+00:00,nhl,9,12,6.0,3.0,False,Dallas Stars,New York Islanders,espn
+401892580,2026-10-25,2026-10-26T00:00:00+00:00,nhl,27,17,6.0,2.0,False,Nashville Predators,Colorado Avalanche,espn
+401892581,2026-10-25,2026-10-26T02:00:00+00:00,nhl,22,30,2.0,4.0,False,Vancouver Canucks,Minnesota Wild,espn
+401892582,2026-10-26,2026-10-26T23:00:00+00:00,nhl,13,8,3.0,6.0,False,New York Rangers,Los Angeles Kings,espn
+401892583,2026-10-26,2026-10-27T00:30:00+00:00,nhl,3,21,5.0,2.0,False,Calgary Flames,Toronto Maple Leafs,espn
+401892584,2026-10-26,2026-10-27T01:30:00+00:00,nhl,6,5,3.0,4.0,False,Edmonton Oilers,Detroit Red Wings,espn
+401892585,2026-10-27,2026-10-27T23:00:00+00:00,nhl,15,29,3.0,4.0,False,Philadelphia Flyers,Columbus Blue Jackets,espn
+401892586,2026-10-27,2026-10-28T00:00:00+00:00,nhl,7,1,2.0,1.0,False,Carolina Hurricanes,Boston Bruins,espn
+401892587,2026-10-27,2026-10-28T00:00:00+00:00,nhl,4,8,2.0,1.0,False,Chicago Blackhawks,Los Angeles Kings,espn
+401892588,2026-10-27,2026-10-28T00:00:00+00:00,nhl,19,10,0.0,2.0,False,St. Louis Blues,Montreal Canadiens,espn
+401892589,2026-10-27,2026-10-28T00:00:00+00:00,nhl,27,12,3.0,4.0,False,Nashville Predators,New York Islanders,espn
+401892590,2026-10-27,2026-10-28T00:00:00+00:00,nhl,9,11,1.0,5.0,False,Dallas Stars,New Jersey Devils,espn
+401892591,2026-10-27,2026-10-28T00:00:00+00:00,nhl,28,26,1.0,5.0,False,Winnipeg Jets,Florida Panthers,espn
+401892592,2026-10-27,2026-10-28T01:00:00+00:00,nhl,129764,30,1.0,3.0,False,Utah Mammoth,Minnesota Wild,espn
+401892593,2026-10-27,2026-10-28T02:00:00+00:00,nhl,37,14,4.0,1.0,False,Vegas Golden Knights,Ottawa Senators,espn
+401892594,2026-10-27,2026-10-28T02:00:00+00:00,nhl,25,22,5.0,6.0,False,Anaheim Ducks,Vancouver Canucks,espn
+401892595,2026-10-27,2026-10-28T02:30:00+00:00,nhl,18,2,0.0,2.0,False,San Jose Sharks,Buffalo Sabres,espn
+401892596,2026-10-28,2026-10-28T23:30:00+00:00,nhl,23,15,5.0,2.0,False,Washington Capitals,Philadelphia Flyers,espn
+401892597,2026-10-28,2026-10-29T00:30:00+00:00,nhl,6,3,4.0,0.0,False,Edmonton Oilers,Calgary Flames,espn
+401892598,2026-10-28,2026-10-29T01:00:00+00:00,nhl,17,11,5.0,2.0,False,Colorado Avalanche,New Jersey Devils,espn
+401892599,2026-10-28,2026-10-29T02:00:00+00:00,nhl,124292,21,5.0,4.0,False,Seattle Kraken,Toronto Maple Leafs,espn
+401892600,2026-10-29,2026-10-29T23:30:00+00:00,nhl,5,4,4.0,1.0,False,Detroit Red Wings,Chicago Blackhawks,espn
+401892601,2026-10-29,2026-10-29T23:00:00+00:00,nhl,20,28,6.0,4.0,False,Tampa Bay Lightning,Winnipeg Jets,espn
+401892602,2026-10-29,2026-10-29T23:00:00+00:00,nhl,16,129764,3.0,4.0,False,Pittsburgh Penguins,Utah Mammoth,espn
+401892603,2026-10-29,2026-10-29T23:00:00+00:00,nhl,7,29,3.0,2.0,False,Carolina Hurricanes,Columbus Blue Jackets,espn
+401892604,2026-10-29,2026-10-30T00:00:00+00:00,nhl,19,1,4.0,1.0,False,St. Louis Blues,Boston Bruins,espn
+401892605,2026-10-29,2026-10-30T00:00:00+00:00,nhl,27,23,3.0,4.0,False,Nashville Predators,Washington Capitals,espn
+401892606,2026-10-29,2026-10-30T00:00:00+00:00,nhl,9,10,2.0,5.0,False,Dallas Stars,Montreal Canadiens,espn
+401892607,2026-10-29,2026-10-30T00:00:00+00:00,nhl,30,12,3.0,4.0,False,Minnesota Wild,New York Islanders,espn
+401892608,2026-10-29,2026-10-30T02:00:00+00:00,nhl,25,2,6.0,7.0,False,Anaheim Ducks,Buffalo Sabres,espn
+401892609,2026-10-29,2026-10-30T02:00:00+00:00,nhl,8,14,6.0,5.0,False,Los Angeles Kings,Ottawa Senators,espn
+401892610,2026-10-29,2026-10-30T02:00:00+00:00,nhl,18,22,3.0,2.0,False,San Jose Sharks,Vancouver Canucks,espn
+401892611,2026-10-30,2026-10-30T22:00:00+00:00,nhl,37,11,2.0,5.0,False,Vegas Golden Knights,New Jersey Devils,espn
+401892612,2026-10-30,2026-10-30T23:00:00+00:00,nhl,26,28,5.0,2.0,False,Florida Panthers,Winnipeg Jets,espn
+401892613,2026-10-30,2026-10-31T00:00:00+00:00,nhl,3,124292,6.0,2.0,False,Calgary Flames,Seattle Kraken,espn
+401892614,2026-10-31,2026-10-31T17:00:00+00:00,nhl,1,4,5.0,4.0,False,Boston Bruins,Chicago Blackhawks,espn
+401892615,2026-10-31,2026-10-31T17:00:00+00:00,nhl,5,19,4.0,5.0,False,Detroit Red Wings,St. Louis Blues,espn
+401892616,2026-10-31,2026-10-31T18:00:00+00:00,nhl,27,20,5.0,4.0,False,Nashville Predators,Tampa Bay Lightning,espn
+401892617,2026-10-31,2026-10-31T18:00:00+00:00,nhl,12,6,0.0,4.0,False,New York Islanders,Edmonton Oilers,espn
+401892618,2026-10-31,2026-10-31T20:00:00+00:00,nhl,8,2,2.0,3.0,False,Los Angeles Kings,Buffalo Sabres,espn
+401892619,2026-10-31,2026-10-31T20:00:00+00:00,nhl,18,14,1.0,5.0,False,San Jose Sharks,Ottawa Senators,espn
+401892620,2026-10-31,2026-10-31T23:00:00+00:00,nhl,10,16,5.0,4.0,False,Montreal Canadiens,Pittsburgh Penguins,espn
+401892621,2026-10-31,2026-10-31T23:00:00+00:00,nhl,22,21,2.0,4.0,False,Vancouver Canucks,Toronto Maple Leafs,espn
+401892622,2026-10-31,2026-11-01T00:00:00+00:00,nhl,9,29,3.0,1.0,False,Dallas Stars,Columbus Blue Jackets,espn
+401892623,2026-10-31,2026-11-01T02:00:00+00:00,nhl,17,3,5.0,2.0,False,Colorado Avalanche,Calgary Flames,espn
+401892624,2026-11-01,2026-11-01T18:00:00+00:00,nhl,7,28,7.0,0.0,False,Carolina Hurricanes,Winnipeg Jets,espn
+401892625,2026-11-01,2026-11-01T20:30:00+00:00,nhl,23,30,1.0,5.0,False,Washington Capitals,Minnesota Wild,espn
+401892626,2026-11-01,2026-11-01T21:00:00+00:00,nhl,15,129764,6.0,3.0,False,Philadelphia Flyers,Utah Mammoth,espn
+401892627,2026-11-01,2026-11-01T23:00:00+00:00,nhl,13,6,1.0,4.0,False,New York Rangers,Edmonton Oilers,espn
+401892628,2026-11-01,2026-11-02T01:00:00+00:00,nhl,25,14,6.0,3.0,False,Anaheim Ducks,Ottawa Senators,espn
+401892629,2026-11-02,2026-11-03T00:00:00+00:00,nhl,1,37,3.0,2.0,False,Boston Bruins,Vegas Golden Knights,espn
+401892630,2026-11-02,2026-11-03T00:00:00+00:00,nhl,26,5,3.0,5.0,False,Florida Panthers,Detroit Red Wings,espn
+401892631,2026-11-02,2026-11-03T01:00:00+00:00,nhl,4,17,2.0,5.0,False,Chicago Blackhawks,Colorado Avalanche,espn
+401892632,2026-11-02,2026-11-03T02:00:00+00:00,nhl,18,3,1.0,2.0,False,San Jose Sharks,Calgary Flames,espn
+401892633,2026-11-03,2026-11-04T00:00:00+00:00,nhl,21,129764,2.0,3.0,False,Toronto Maple Leafs,Utah Mammoth,espn
+401892634,2026-11-03,2026-11-04T00:00:00+00:00,nhl,10,28,4.0,5.0,False,Montreal Canadiens,Winnipeg Jets,espn
+401892635,2026-11-03,2026-11-04T00:00:00+00:00,nhl,20,5,4.0,2.0,False,Tampa Bay Lightning,Detroit Red Wings,espn
+401892636,2026-11-03,2026-11-04T00:30:00+00:00,nhl,11,6,4.0,3.0,False,New Jersey Devils,Edmonton Oilers,espn
+401892637,2026-11-03,2026-11-04T00:00:00+00:00,nhl,13,19,3.0,1.0,False,New York Rangers,St. Louis Blues,espn
+401892638,2026-11-03,2026-11-04T00:00:00+00:00,nhl,15,30,2.0,4.0,False,Philadelphia Flyers,Minnesota Wild,espn
+401892639,2026-11-03,2026-11-04T00:00:00+00:00,nhl,16,37,2.0,3.0,False,Pittsburgh Penguins,Vegas Golden Knights,espn
+401892640,2026-11-03,2026-11-04T00:00:00+00:00,nhl,23,9,5.0,6.0,False,Washington Capitals,Dallas Stars,espn
+401892641,2026-11-03,2026-11-04T00:00:00+00:00,nhl,29,17,7.0,2.0,False,Columbus Blue Jackets,Colorado Avalanche,espn
+401892642,2026-11-03,2026-11-04T01:00:00+00:00,nhl,27,7,4.0,1.0,False,Nashville Predators,Carolina Hurricanes,espn
+401892643,2026-11-03,2026-11-04T02:00:00+00:00,nhl,22,25,4.0,5.0,False,Vancouver Canucks,Anaheim Ducks,espn
+401892644,2026-11-04,2026-11-05T00:30:00+00:00,nhl,2,14,1.0,2.0,False,Buffalo Sabres,Ottawa Senators,espn
+401892645,2026-11-04,2026-11-05T00:30:00+00:00,nhl,26,4,5.0,3.0,False,Florida Panthers,Chicago Blackhawks,espn
+401892646,2026-11-04,2026-11-05T03:00:00+00:00,nhl,8,18,7.0,2.0,False,Los Angeles Kings,San Jose Sharks,espn
+401892647,2026-11-04,2026-11-05T03:00:00+00:00,nhl,124292,3,2.0,1.0,False,Seattle Kraken,Calgary Flames,espn
+401892648,2026-11-05,2026-11-06T00:00:00+00:00,nhl,10,129764,5.0,4.0,False,Montreal Canadiens,Utah Mammoth,espn
+401892649,2026-11-05,2026-11-06T00:00:00+00:00,nhl,5,37,1.0,2.0,False,Detroit Red Wings,Vegas Golden Knights,espn
+401892650,2026-11-05,2026-11-06T00:00:00+00:00,nhl,20,4,4.0,1.0,False,Tampa Bay Lightning,Chicago Blackhawks,espn
+401892651,2026-11-05,2026-11-06T00:00:00+00:00,nhl,11,19,5.0,4.0,False,New Jersey Devils,St. Louis Blues,espn
+401892652,2026-11-05,2026-11-06T00:00:00+00:00,nhl,12,7,3.0,5.0,False,New York Islanders,Carolina Hurricanes,espn
+401892653,2026-11-05,2026-11-06T00:00:00+00:00,nhl,13,15,3.0,2.0,False,New York Rangers,Philadelphia Flyers,espn
+401892654,2026-11-05,2026-11-06T00:00:00+00:00,nhl,16,1,2.0,6.0,False,Pittsburgh Penguins,Boston Bruins,espn
+401892655,2026-11-05,2026-11-06T00:00:00+00:00,nhl,29,9,2.0,1.0,False,Columbus Blue Jackets,Dallas Stars,espn
+401892656,2026-11-05,2026-11-06T00:00:00+00:00,nhl,28,22,6.0,2.0,False,Winnipeg Jets,Vancouver Canucks,espn
+401892657,2026-11-05,2026-11-06T01:00:00+00:00,nhl,6,25,4.0,5.0,False,Edmonton Oilers,Anaheim Ducks,espn
+401892658,2026-11-05,2026-11-06T02:30:00+00:00,nhl,17,27,2.0,3.0,False,Colorado Avalanche,Nashville Predators,espn
+401892659,2026-11-06,2026-11-07T00:00:00+00:00,nhl,2,29,5.0,2.0,False,Buffalo Sabres,Columbus Blue Jackets,espn
+401892660,2026-11-06,2026-11-07T01:00:00+00:00,nhl,30,18,4.0,1.0,False,Minnesota Wild,San Jose Sharks,espn
+401892661,2026-11-06,2026-11-07T01:00:00+00:00,nhl,3,25,3.0,5.0,False,Calgary Flames,Anaheim Ducks,espn
+401892662,2026-11-07,2026-11-07T17:30:00+00:00,nhl,23,26,4.0,3.0,False,Washington Capitals,Florida Panthers,espn
+401892663,2026-11-07,2026-11-07T18:00:00+00:00,nhl,27,19,3.0,1.0,False,Nashville Predators,St. Louis Blues,espn
+401892664,2026-11-07,2026-11-07T22:00:00+00:00,nhl,124292,13,3.0,4.0,False,Seattle Kraken,New York Rangers,espn
+401892665,2026-11-07,2026-11-08T00:00:00+00:00,nhl,21,10,2.0,4.0,False,Toronto Maple Leafs,Montreal Canadiens,espn
+401892666,2026-11-07,2026-11-08T00:00:00+00:00,nhl,14,129764,4.0,2.0,False,Ottawa Senators,Utah Mammoth,espn
+401892667,2026-11-07,2026-11-08T00:00:00+00:00,nhl,12,11,4.0,5.0,False,New York Islanders,New Jersey Devils,espn
+401892668,2026-11-07,2026-11-08T01:00:00+00:00,nhl,7,4,9.0,2.0,False,Carolina Hurricanes,Chicago Blackhawks,espn
+401892669,2026-11-07,2026-11-08T01:00:00+00:00,nhl,9,18,4.0,3.0,False,Dallas Stars,San Jose Sharks,espn
+401892670,2026-11-07,2026-11-08T01:00:00+00:00,nhl,30,20,3.0,4.0,False,Minnesota Wild,Tampa Bay Lightning,espn
+401892671,2026-11-07,2026-11-08T02:00:00+00:00,nhl,17,5,4.0,0.0,False,Colorado Avalanche,Detroit Red Wings,espn
+401892672,2026-11-07,2026-11-08T02:00:00+00:00,nhl,8,16,2.0,5.0,False,Los Angeles Kings,Pittsburgh Penguins,espn
+401892673,2026-11-07,2026-11-08T03:00:00+00:00,nhl,6,22,4.0,2.0,False,Edmonton Oilers,Vancouver Canucks,espn
+401892674,2026-11-08,2026-11-08T18:00:00+00:00,nhl,1,26,4.0,1.0,False,Boston Bruins,Florida Panthers,espn
+401892675,2026-11-08,2026-11-08T20:30:00+00:00,nhl,2,37,1.0,4.0,False,Buffalo Sabres,Vegas Golden Knights,espn
+401892676,2026-11-08,2026-11-09T00:00:00+00:00,nhl,21,11,0.0,4.0,False,Toronto Maple Leafs,New Jersey Devils,espn
+401892677,2026-11-08,2026-11-08T23:00:00+00:00,nhl,28,20,4.0,3.0,False,Winnipeg Jets,Tampa Bay Lightning,espn
+401892678,2026-11-08,2026-11-09T00:00:00+00:00,nhl,3,15,4.0,3.0,False,Calgary Flames,Philadelphia Flyers,espn
+401892679,2026-11-08,2026-11-09T01:00:00+00:00,nhl,25,16,5.0,2.0,False,Anaheim Ducks,Pittsburgh Penguins,espn
+401892680,2026-11-09,2026-11-10T01:00:00+00:00,nhl,6,13,3.0,1.0,False,Edmonton Oilers,New York Rangers,espn
+401892681,2026-11-09,2026-11-10T02:30:00+00:00,nhl,22,15,1.0,3.0,False,Vancouver Canucks,Philadelphia Flyers,espn
+401892682,2026-11-09,2026-11-10T03:00:00+00:00,nhl,18,12,3.0,2.0,False,San Jose Sharks,New York Islanders,espn
+401892683,2026-11-10,2026-11-11T00:00:00+00:00,nhl,21,17,3.0,6.0,False,Toronto Maple Leafs,Colorado Avalanche,espn
+401892684,2026-11-10,2026-11-11T00:00:00+00:00,nhl,10,30,1.0,2.0,False,Montreal Canadiens,Minnesota Wild,espn
+401892685,2026-11-10,2026-11-11T00:00:00+00:00,nhl,14,23,2.0,3.0,False,Ottawa Senators,Washington Capitals,espn
+401892686,2026-11-10,2026-11-11T00:30:00+00:00,nhl,29,26,1.0,4.0,False,Columbus Blue Jackets,Florida Panthers,espn
+401892687,2026-11-10,2026-11-11T01:00:00+00:00,nhl,19,5,3.0,2.0,False,St. Louis Blues,Detroit Red Wings,espn
+401892688,2026-11-10,2026-11-11T00:00:00+00:00,nhl,28,11,4.0,2.0,False,Winnipeg Jets,New Jersey Devils,espn
+401892689,2026-11-10,2026-11-11T03:00:00+00:00,nhl,8,27,0.0,3.0,False,Los Angeles Kings,Nashville Predators,espn
+401892690,2026-11-11,2026-11-12T00:00:00+00:00,nhl,2,20,3.0,8.0,False,Buffalo Sabres,Tampa Bay Lightning,espn
+401892691,2026-11-11,2026-11-12T00:30:00+00:00,nhl,3,13,1.0,3.0,False,Calgary Flames,New York Rangers,espn
+401892692,2026-11-11,2026-11-12T02:00:00+00:00,nhl,6,15,3.0,2.0,False,Edmonton Oilers,Philadelphia Flyers,espn
+401892693,2026-11-11,2026-11-12T02:30:00+00:00,nhl,37,129764,5.0,3.0,False,Vegas Golden Knights,Utah Mammoth,espn
+401892694,2026-11-11,2026-11-12T03:00:00+00:00,nhl,25,27,2.0,4.0,False,Anaheim Ducks,Nashville Predators,espn
+401892695,2026-11-11,2026-11-12T03:00:00+00:00,nhl,18,16,2.0,3.0,False,San Jose Sharks,Pittsburgh Penguins,espn
+401891808,2026-11-12,2026-11-12T17:00:00+00:00,nhl,124292,7,1.0,4.0,True,Seattle Kraken,Carolina Hurricanes,espn
+401892696,2026-11-12,2026-11-13T00:00:00+00:00,nhl,1,10,2.0,5.0,False,Boston Bruins,Montreal Canadiens,espn
+401892697,2026-11-12,2026-11-13T00:00:00+00:00,nhl,21,30,2.0,5.0,False,Toronto Maple Leafs,Minnesota Wild,espn
+401892698,2026-11-12,2026-11-13T00:00:00+00:00,nhl,14,17,4.0,3.0,False,Ottawa Senators,Colorado Avalanche,espn
+401892699,2026-11-12,2026-11-13T00:30:00+00:00,nhl,26,5,5.0,4.0,False,Florida Panthers,Detroit Red Wings,espn
+401892700,2026-11-12,2026-11-13T00:00:00+00:00,nhl,11,23,5.0,2.0,False,New Jersey Devils,Washington Capitals,espn
+401892701,2026-11-12,2026-11-13T00:00:00+00:00,nhl,29,20,1.0,3.0,False,Columbus Blue Jackets,Tampa Bay Lightning,espn
+401892702,2026-11-12,2026-11-13T01:00:00+00:00,nhl,4,2,3.0,2.0,False,Chicago Blackhawks,Buffalo Sabres,espn
+401892703,2026-11-12,2026-11-13T01:00:00+00:00,nhl,9,28,3.0,8.0,False,Dallas Stars,Winnipeg Jets,espn
+401892704,2026-11-12,2026-11-13T02:00:00+00:00,nhl,129764,19,0.0,1.0,False,Utah Mammoth,St. Louis Blues,espn
+401892705,2026-11-12,2026-11-13T03:00:00+00:00,nhl,8,12,2.0,5.0,False,Los Angeles Kings,New York Islanders,espn
+401892706,2026-11-13,2026-11-14T02:00:00+00:00,nhl,22,13,1.0,5.0,False,Vancouver Canucks,New York Rangers,espn
+401892707,2026-11-13,2026-11-14T03:00:00+00:00,nhl,37,27,2.0,3.0,False,Vegas Golden Knights,Nashville Predators,espn
+401891809,2026-11-14,2026-11-14T18:00:00+00:00,nhl,7,124292,5.0,1.0,True,Carolina Hurricanes,Seattle Kraken,espn
+401892708,2026-11-14,2026-11-14T20:30:00+00:00,nhl,4,28,4.0,5.0,False,Chicago Blackhawks,Winnipeg Jets,espn
+401892709,2026-11-14,2026-11-15T00:00:00+00:00,nhl,1,30,2.0,6.0,False,Boston Bruins,Minnesota Wild,espn
+401892710,2026-11-14,2026-11-15T00:00:00+00:00,nhl,21,6,0.0,1.0,False,Toronto Maple Leafs,Edmonton Oilers,espn
+401892711,2026-11-14,2026-11-15T00:00:00+00:00,nhl,10,17,1.0,4.0,False,Montreal Canadiens,Colorado Avalanche,espn
+401892712,2026-11-14,2026-11-15T00:00:00+00:00,nhl,20,5,0.0,2.0,False,Tampa Bay Lightning,Detroit Red Wings,espn
+401892713,2026-11-14,2026-11-15T00:00:00+00:00,nhl,16,14,1.0,4.0,False,Pittsburgh Penguins,Ottawa Senators,espn
+401892714,2026-11-14,2026-11-15T00:00:00+00:00,nhl,23,11,4.0,7.0,False,Washington Capitals,New Jersey Devils,espn
+401892715,2026-11-14,2026-11-15T00:00:00+00:00,nhl,29,15,3.0,4.0,False,Columbus Blue Jackets,Philadelphia Flyers,espn
+401892716,2026-11-14,2026-11-15T00:00:00+00:00,nhl,19,26,1.0,4.0,False,St. Louis Blues,Florida Panthers,espn
+401892717,2026-11-14,2026-11-15T01:00:00+00:00,nhl,9,2,2.0,0.0,False,Dallas Stars,Buffalo Sabres,espn
+401892718,2026-11-14,2026-11-15T02:00:00+00:00,nhl,129764,18,5.0,6.0,False,Utah Mammoth,San Jose Sharks,espn
+401892719,2026-11-14,2026-11-15T03:00:00+00:00,nhl,25,12,2.0,6.0,False,Anaheim Ducks,New York Islanders,espn
+401892720,2026-11-14,2026-11-15T03:00:00+00:00,nhl,8,3,2.0,3.0,False,Los Angeles Kings,Calgary Flames,espn
+401892721,2026-11-15,2026-11-16T00:30:00+00:00,nhl,15,6,2.0,5.0,False,Philadelphia Flyers,Edmonton Oilers,espn
+401892722,2026-11-15,2026-11-16T01:00:00+00:00,nhl,9,26,2.0,1.0,False,Dallas Stars,Florida Panthers,espn
+401892723,2026-11-15,2026-11-16T01:00:00+00:00,nhl,25,3,6.0,1.0,False,Anaheim Ducks,Calgary Flames,espn
+401892724,2026-11-15,2026-11-16T02:00:00+00:00,nhl,37,22,3.0,6.0,False,Vegas Golden Knights,Vancouver Canucks,espn
+401892725,2026-11-15,2026-11-16T02:00:00+00:00,nhl,18,27,4.0,2.0,False,San Jose Sharks,Nashville Predators,espn
+401892726,2026-11-16,2026-11-17T00:30:00+00:00,nhl,13,10,3.0,1.0,False,New York Rangers,Montreal Canadiens,espn
+401892727,2026-11-16,2026-11-17T02:30:00+00:00,nhl,129764,22,2.0,3.0,False,Utah Mammoth,Vancouver Canucks,espn
+401892728,2026-11-17,2026-11-18T00:00:00+00:00,nhl,1,8,0.0,3.0,False,Boston Bruins,Los Angeles Kings,espn
+401892729,2026-11-17,2026-11-18T00:30:00+00:00,nhl,20,23,5.0,2.0,False,Tampa Bay Lightning,Washington Capitals,espn
+401892730,2026-11-17,2026-11-18T00:00:00+00:00,nhl,26,6,2.0,5.0,False,Florida Panthers,Edmonton Oilers,espn
+401892731,2026-11-17,2026-11-18T00:00:00+00:00,nhl,12,29,5.0,1.0,False,New York Islanders,Columbus Blue Jackets,espn
+401892732,2026-11-17,2026-11-18T00:00:00+00:00,nhl,15,2,4.0,3.0,False,Philadelphia Flyers,Buffalo Sabres,espn
+401892733,2026-11-17,2026-11-18T00:30:00+00:00,nhl,4,21,6.0,3.0,False,Chicago Blackhawks,Toronto Maple Leafs,espn
+401892734,2026-11-17,2026-11-18T01:00:00+00:00,nhl,19,25,8.0,6.0,False,St. Louis Blues,Anaheim Ducks,espn
+401892735,2026-11-17,2026-11-18T01:00:00+00:00,nhl,30,27,7.0,3.0,False,Minnesota Wild,Nashville Predators,espn
+401892736,2026-11-17,2026-11-18T00:00:00+00:00,nhl,28,14,1.0,2.0,False,Winnipeg Jets,Ottawa Senators,espn
+401892737,2026-11-17,2026-11-18T03:00:00+00:00,nhl,37,9,3.0,4.0,False,Vegas Golden Knights,Dallas Stars,espn
+401892738,2026-11-17,2026-11-18T03:00:00+00:00,nhl,18,3,2.0,5.0,False,San Jose Sharks,Calgary Flames,espn
+401892739,2026-11-18,2026-11-19T00:30:00+00:00,nhl,5,1,1.0,4.0,False,Detroit Red Wings,Boston Bruins,espn
+401892740,2026-11-18,2026-11-19T00:30:00+00:00,nhl,11,10,2.0,3.0,False,New Jersey Devils,Montreal Canadiens,espn
+401892741,2026-11-18,2026-11-19T03:00:00+00:00,nhl,129764,17,4.0,1.0,False,Utah Mammoth,Colorado Avalanche,espn
+401892742,2026-11-19,2026-11-20T00:00:00+00:00,nhl,21,8,3.0,4.0,False,Toronto Maple Leafs,Los Angeles Kings,espn
+401892743,2026-11-19,2026-11-20T00:00:00+00:00,nhl,14,15,5.0,6.0,False,Ottawa Senators,Philadelphia Flyers,espn
+401892744,2026-11-19,2026-11-20T00:30:00+00:00,nhl,20,6,3.0,1.0,False,Tampa Bay Lightning,Edmonton Oilers,espn
+401892745,2026-11-19,2026-11-20T00:00:00+00:00,nhl,16,19,2.0,5.0,False,Pittsburgh Penguins,St. Louis Blues,espn
+401892746,2026-11-19,2026-11-20T00:00:00+00:00,nhl,23,2,3.0,6.0,False,Washington Capitals,Buffalo Sabres,espn
+401892747,2026-11-19,2026-11-20T00:00:00+00:00,nhl,7,10,1.0,2.0,False,Carolina Hurricanes,Montreal Canadiens,espn
+401892748,2026-11-19,2026-11-20T01:00:00+00:00,nhl,4,29,2.0,4.0,False,Chicago Blackhawks,Columbus Blue Jackets,espn
+401892749,2026-11-19,2026-11-20T00:00:00+00:00,nhl,28,12,4.0,3.0,False,Winnipeg Jets,New York Islanders,espn
+401892750,2026-11-19,2026-11-20T01:00:00+00:00,nhl,3,30,1.0,4.0,False,Calgary Flames,Minnesota Wild,espn
+401892751,2026-11-19,2026-11-20T02:00:00+00:00,nhl,17,25,4.0,0.0,False,Colorado Avalanche,Anaheim Ducks,espn
+401892752,2026-11-19,2026-11-20T02:40:00+00:00,nhl,124292,22,5.0,1.0,False,Seattle Kraken,Vancouver Canucks,espn
+401892753,2026-11-19,2026-11-20T03:00:00+00:00,nhl,37,9,3.0,4.0,False,Vegas Golden Knights,Dallas Stars,espn
+401892754,2026-11-21,2026-11-21T18:00:00+00:00,nhl,7,6,7.0,4.0,False,Carolina Hurricanes,Edmonton Oilers,espn
+401892755,2026-11-21,2026-11-21T20:30:00+00:00,nhl,3,4,3.0,4.0,False,Calgary Flames,Chicago Blackhawks,espn
+401892756,2026-11-21,2026-11-21T23:00:00+00:00,nhl,26,2,4.0,3.0,False,Florida Panthers,Buffalo Sabres,espn
+401892757,2026-11-21,2026-11-21T23:00:00+00:00,nhl,27,16,4.0,3.0,False,Nashville Predators,Pittsburgh Penguins,espn
+401892758,2026-11-21,2026-11-22T00:00:00+00:00,nhl,1,23,7.0,5.0,False,Boston Bruins,Washington Capitals,espn
+401892759,2026-11-21,2026-11-22T00:00:00+00:00,nhl,21,29,3.0,4.0,False,Toronto Maple Leafs,Columbus Blue Jackets,espn
+401892760,2026-11-21,2026-11-22T00:00:00+00:00,nhl,10,15,3.0,4.0,False,Montreal Canadiens,Philadelphia Flyers,espn
+401892761,2026-11-21,2026-11-22T00:00:00+00:00,nhl,14,8,4.0,2.0,False,Ottawa Senators,Los Angeles Kings,espn
+401892762,2026-11-21,2026-11-22T00:00:00+00:00,nhl,5,12,2.0,3.0,False,Detroit Red Wings,New York Islanders,espn
+401892763,2026-11-21,2026-11-22T00:00:00+00:00,nhl,19,11,9.0,6.0,False,St. Louis Blues,New Jersey Devils,espn
+401892764,2026-11-21,2026-11-22T00:00:00+00:00,nhl,28,37,4.0,5.0,False,Winnipeg Jets,Vegas Golden Knights,espn
+401892765,2026-11-21,2026-11-22T02:00:00+00:00,nhl,129764,25,3.0,2.0,False,Utah Mammoth,Anaheim Ducks,espn
+401892766,2026-11-21,2026-11-22T03:00:00+00:00,nhl,22,30,4.0,3.0,False,Vancouver Canucks,Minnesota Wild,espn
+401892767,2026-11-21,2026-11-22T03:00:00+00:00,nhl,18,124292,4.0,3.0,False,San Jose Sharks,Seattle Kraken,espn
+401892768,2026-11-22,2026-11-22T17:30:00+00:00,nhl,13,7,2.0,5.0,False,New York Rangers,Carolina Hurricanes,espn
+401892769,2026-11-22,2026-11-22T22:00:00+00:00,nhl,20,2,2.0,6.0,False,Tampa Bay Lightning,Buffalo Sabres,espn
+401892770,2026-11-22,2026-11-23T00:00:00+00:00,nhl,19,6,5.0,4.0,False,St. Louis Blues,Edmonton Oilers,espn
+401892771,2026-11-22,2026-11-23T00:00:00+00:00,nhl,9,16,1.0,0.0,False,Dallas Stars,Pittsburgh Penguins,espn
+401892772,2026-11-22,2026-11-23T01:00:00+00:00,nhl,22,4,3.0,6.0,False,Vancouver Canucks,Chicago Blackhawks,espn
+401892774,2026-11-23,2026-11-24T00:30:00+00:00,nhl,10,8,,,False,Montreal Canadiens,Los Angeles Kings,espn
+401892775,2026-11-23,2026-11-24T00:30:00+00:00,nhl,14,3,,,False,Ottawa Senators,Calgary Flames,espn
+401892776,2026-11-23,2026-11-24T00:30:00+00:00,nhl,12,21,,,False,New York Islanders,Toronto Maple Leafs,espn
+401892777,2026-11-23,2026-11-24T00:30:00+00:00,nhl,28,129764,,,False,Winnipeg Jets,Utah Mammoth,espn
+401892778,2026-11-23,2026-11-24T02:40:00+00:00,nhl,124292,25,,,False,Seattle Kraken,Anaheim Ducks,espn
+401892779,2026-11-23,2026-11-24T03:00:00+00:00,nhl,18,30,,,False,San Jose Sharks,Minnesota Wild,espn
+401892780,2026-11-24,2026-11-25T01:00:00+00:00,nhl,6,37,,,False,Edmonton Oilers,Vegas Golden Knights,espn
+401892781,2026-11-25,2026-11-26T00:00:00+00:00,nhl,1,28,,,False,Boston Bruins,Winnipeg Jets,espn
+401892782,2026-11-25,2026-11-26T00:00:00+00:00,nhl,2,13,,,False,Buffalo Sabres,New York Rangers,espn
+401892783,2026-11-25,2026-11-26T00:00:00+00:00,nhl,20,7,,,False,Tampa Bay Lightning,Carolina Hurricanes,espn
+401892784,2026-11-25,2026-11-26T00:00:00+00:00,nhl,26,14,,,False,Florida Panthers,Ottawa Senators,espn
+401892785,2026-11-25,2026-11-26T00:00:00+00:00,nhl,12,19,,,False,New York Islanders,St. Louis Blues,espn
+401892786,2026-11-25,2026-11-26T00:00:00+00:00,nhl,16,3,,,False,Pittsburgh Penguins,Calgary Flames,espn
+401892787,2026-11-25,2026-11-26T00:00:00+00:00,nhl,23,15,,,False,Washington Capitals,Philadelphia Flyers,espn
+401892788,2026-11-25,2026-11-26T00:00:00+00:00,nhl,29,11,,,False,Columbus Blue Jackets,New Jersey Devils,espn
+401892789,2026-11-25,2026-11-26T00:30:00+00:00,nhl,5,22,,,False,Detroit Red Wings,Vancouver Canucks,espn
+401892790,2026-11-25,2026-11-26T01:00:00+00:00,nhl,9,27,,,False,Dallas Stars,Nashville Predators,espn
+401892791,2026-11-25,2026-11-26T01:00:00+00:00,nhl,30,129764,,,False,Minnesota Wild,Utah Mammoth,espn
+401892792,2026-11-25,2026-11-26T02:30:00+00:00,nhl,17,10,,,False,Colorado Avalanche,Montreal Canadiens,espn
+401892793,2026-11-25,2026-11-26T03:00:00+00:00,nhl,25,18,,,False,Anaheim Ducks,San Jose Sharks,espn
+401892794,2026-11-25,2026-11-26T02:40:00+00:00,nhl,124292,4,,,False,Seattle Kraken,Chicago Blackhawks,espn
+401892795,2026-11-27,2026-11-27T18:00:00+00:00,nhl,1,21,,,False,Boston Bruins,Toronto Maple Leafs,espn
+401892796,2026-11-27,2026-11-27T18:00:00+00:00,nhl,11,3,,,False,New Jersey Devils,Calgary Flames,espn
+401892797,2026-11-27,2026-11-27T18:00:00+00:00,nhl,27,129764,,,False,Nashville Predators,Utah Mammoth,espn
+401892798,2026-11-27,2026-11-27T19:00:00+00:00,nhl,19,9,,,False,St. Louis Blues,Dallas Stars,espn
+401892799,2026-11-27,2026-11-27T20:00:00+00:00,nhl,20,14,,,False,Tampa Bay Lightning,Ottawa Senators,espn
+401892800,2026-11-27,2026-11-27T20:00:00+00:00,nhl,15,22,,,False,Philadelphia Flyers,Vancouver Canucks,espn
+401892801,2026-11-27,2026-11-27T20:00:00+00:00,nhl,23,26,,,False,Washington Capitals,Florida Panthers,espn
+401892802,2026-11-27,2026-11-27T20:00:00+00:00,nhl,29,5,,,False,Columbus Blue Jackets,Detroit Red Wings,espn
+401892803,2026-11-27,2026-11-27T21:00:00+00:00,nhl,30,17,,,False,Minnesota Wild,Colorado Avalanche,espn
+401892804,2026-11-27,2026-11-27T21:00:00+00:00,nhl,25,8,,,False,Anaheim Ducks,Los Angeles Kings,espn
+401892805,2026-11-27,2026-11-27T21:00:00+00:00,nhl,18,37,,,False,San Jose Sharks,Vegas Golden Knights,espn
+401892806,2026-11-27,2026-11-27T22:30:00+00:00,nhl,4,13,,,False,Chicago Blackhawks,New York Rangers,espn
+401892807,2026-11-27,2026-11-28T00:30:00+00:00,nhl,12,28,,,False,New York Islanders,Winnipeg Jets,espn
+401892808,2026-11-27,2026-11-28T01:00:00+00:00,nhl,2,16,,,False,Buffalo Sabres,Pittsburgh Penguins,espn
+401892809,2026-11-27,2026-11-28T01:00:00+00:00,nhl,6,124292,,,False,Edmonton Oilers,Seattle Kraken,espn
+401892810,2026-11-28,2026-11-28T21:00:00+00:00,nhl,37,10,,,False,Vegas Golden Knights,Montreal Canadiens,espn
+401892811,2026-11-28,2026-11-28T23:00:00+00:00,nhl,26,20,,,False,Florida Panthers,Tampa Bay Lightning,espn
+401892812,2026-11-28,2026-11-29T00:00:00+00:00,nhl,5,27,,,False,Detroit Red Wings,Nashville Predators,espn
+401892813,2026-11-28,2026-11-29T00:00:00+00:00,nhl,11,28,,,False,New Jersey Devils,Winnipeg Jets,espn
+401892814,2026-11-28,2026-11-29T00:00:00+00:00,nhl,13,3,,,False,New York Rangers,Calgary Flames,espn
+401892815,2026-11-28,2026-11-29T00:00:00+00:00,nhl,16,21,,,False,Pittsburgh Penguins,Toronto Maple Leafs,espn
+401892816,2026-11-28,2026-11-29T00:00:00+00:00,nhl,7,14,,,False,Carolina Hurricanes,Ottawa Senators,espn
+401892817,2026-11-28,2026-11-29T00:00:00+00:00,nhl,19,23,,,False,St. Louis Blues,Washington Capitals,espn
+401892818,2026-11-28,2026-11-29T00:30:00+00:00,nhl,15,12,,,False,Philadelphia Flyers,New York Islanders,espn
+401892819,2026-11-28,2026-11-29T01:00:00+00:00,nhl,9,129764,,,False,Dallas Stars,Utah Mammoth,espn
+401892820,2026-11-28,2026-11-29T02:00:00+00:00,nhl,17,18,,,False,Colorado Avalanche,San Jose Sharks,espn
+401892821,2026-11-28,2026-11-29T02:00:00+00:00,nhl,8,25,,,False,Los Angeles Kings,Anaheim Ducks,espn
+401892822,2026-11-28,2026-11-29T03:00:00+00:00,nhl,124292,6,,,False,Seattle Kraken,Edmonton Oilers,espn
+401892823,2026-11-29,2026-11-29T19:00:00+00:00,nhl,4,30,,,False,Chicago Blackhawks,Minnesota Wild,espn
+401892824,2026-11-29,2026-11-29T22:00:00+00:00,nhl,1,22,,,False,Boston Bruins,Vancouver Canucks,espn

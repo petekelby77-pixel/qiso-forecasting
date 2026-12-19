@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: qiso-forecasting
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python web_service.py
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: QISO_LEDGER_PATH
+        value: data/ledger/prospective.db

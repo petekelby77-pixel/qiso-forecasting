@@ -1,0 +1,18 @@
+{
+  "n_train": 920,
+  "n_test": 936,
+  "cutoff": "2023-10-15",
+  "raw": {
+    "brier": 0.22310452135038353,
+    "log_loss": 0.6367671118295972,
+    "bias": -0.014919282115825373
+  },
+  "calibrated": {
+    "brier": 0.2232918556976933,
+    "log_loss": 0.6374226873416461,
+    "bias": 0.022540828558724635
+  },
+  "intercept": -0.13072126016984092,
+  "slope": 0.8496222214108671,
+  "limitations": "Retrospective experiment on archived predictions; original forecast provenance and market edge not independently verified."
+}
