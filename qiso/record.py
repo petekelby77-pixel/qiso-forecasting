@@ -199,7 +199,7 @@ RECORD_JS = r'''<script id="rcr-record-js">
 (function(){
   var R = window.RCR_RECORD || [];
   var tb = document.getElementById('rec-rows'); if (!tb) return;
-  var sport = 'all', kind = 'all', q = '', shown = 150, expanded = false;
+  var sport = 'all', kind = 'all', q = '', shown = 150, expanded = false, edge3 = false;
   function esc(s){ return String(s === null || s === undefined ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function clvTxt(r){
     if (r.clv === null || r.clv === undefined || !r.clv_state) return '<span class="clv-b none">No close</span>';
@@ -210,6 +210,7 @@ RECORD_JS = r'''<script id="rcr-record-js">
     return '<span class="clv-b ' + cls + '">' + lab + txt + '</span>';
   }
   function match(r){
+    if (edge3 && !(r.edge !== null && r.edge !== undefined && r.edge >= 3)) return false;
     if (sport !== 'all' && r.sport !== sport) return false;
     if (kind === 'win' && r.result !== 'win') return false;
     if (kind === 'loss' && r.result !== 'loss') return false;
@@ -240,6 +241,7 @@ RECORD_JS = r'''<script id="rcr-record-js">
     document.getElementById('rec-count').textContent = 'Showing ' + lim + ' of ' + F.length + ' settled picks \u00b7 ' + w + '\u2013' + l + (w + l ? ' (' + (100 * w / (w + l)).toFixed(1) + '%)' : '');
     document.getElementById('rec-more').style.display = lim < F.length ? '' : 'none';
   }
+  window.rcrRecordSetEdge3 = function(v){ edge3 = !!v; expanded = false; render(); };
   document.querySelectorAll('.rec-pill[data-sport]').forEach(function(b){ b.addEventListener('click', function(){
     sport = b.dataset.sport; document.querySelectorAll('.rec-pill[data-sport]').forEach(function(x){ x.classList.toggle('on', x === b); }); expanded = false; render(); }); });
   document.querySelectorAll('.rec-pill[data-kind]').forEach(function(b){ b.addEventListener('click', function(){
@@ -327,9 +329,17 @@ def render_record_page() -> str:
 <p class="rec-note">Newest first, grouped by settlement date with each day's real W\u2013L. Source: committed verified CLV summary (data/clv_summary.json). Research &amp; tracking only.</p></section>'''
 
     from qiso.recap_card import RECAP_CSS, recap_bar_html, recap_script
+    edge_html, edge_css, edge_js = '', '', ''
+    try:
+        from qiso import edge_filter as EF
+        EF.add_record_edges(rows)
+        edge_html = EF.record_panel_html(EF.filtered_stats(rows))
+        edge_css, edge_js = EF.EDGE_CSS, EF.RECORD_EDGE_JS
+    except Exception:
+        pass
     body = (f'<div class="rec-head"><div><div class="rec-kicker">QISO &middot; Live Settled Results</div><h1>Live Win-Loss Tracker</h1></div>'
             f'<div class="rec-note">Verified settled picks {span} &middot; Research &amp; tracking only</div></div>'
-            + recap_bar_html('record') + kpis + lens + sports_html + log)
+            + recap_bar_html('record') + edge_html + kpis + lens + sports_html + log)
     recap_data = {
         'overall_record': _rec(o),
         'overall_pct': _pct(o['pct']),
@@ -343,4 +353,4 @@ def render_record_page() -> str:
         'sports': [{'sport': s['sport'], 'rec': _rec(s['all']), 'pct': _pct(s['all']['pct'])} for s in st['sports'][:6]],
     }
     js = '<script>window.RCR_RECORD = ' + _json(rows) + ';</script>' + RECORD_JS + recap_script(recap_data)
-    return T._shell('Live Win-Loss Tracker', '/record', body, extra_css=RECORD_CSS + RECAP_CSS, extra_js=js)
+    return T._shell('Live Win-Loss Tracker', '/record', body, extra_css=RECORD_CSS + RECAP_CSS + edge_css, extra_js=js + edge_js)

@@ -483,6 +483,13 @@ class Handler(BaseHTTPRequestHandler):
                         body = doc.encode('utf-8')
                     except Exception:
                         pass
+                    try:
+                        # NB-34: +3% no-vig edge-only filter toggle on /daily.
+                        from qiso.edge_filter import inject_daily_edge_filter
+                        doc = inject_daily_edge_filter(doc)
+                        body = doc.encode('utf-8')
+                    except Exception:
+                        pass
             except Exception:
                 pass
             if target != board:
