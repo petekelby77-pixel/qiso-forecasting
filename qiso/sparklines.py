@@ -50,6 +50,8 @@ def _history_from_picks(pd):
                 hs = float(r['market_home_spread'])
             except Exception:
                 continue
+            if hs != hs:  # no posted spread
+                continue
             eid = str(r['event_id']).split('.')[0]
             rows.append({'event_id': eid, 'market': 'spread', 'selection': 'home', 'line': hs, 'observed_utc': day + 'T12:00'})
             rows.append({'event_id': eid, 'market': 'spread', 'selection': 'away', 'line': -hs, 'observed_utc': day + 'T12:00'})
@@ -68,6 +70,8 @@ def _snapshots(hist, event_id: str, pick_home: bool) -> List[Dict[str, Any]]:
         try:
             line = float(r['line'])
         except Exception:
+            continue
+        if line != line:
             continue
         t = str(r['observed_utc'])
         # collapse duplicate pulls within the same minute
