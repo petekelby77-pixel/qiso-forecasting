@@ -18,6 +18,7 @@ from typing import Any, Dict, List
 import pandas as pd
 
 from qiso.spread_display import SPREAD_CSS, spread_row_html
+from qiso.branding import logo_html, theme_css
 
 ROOT = Path(__file__).resolve().parent
 PICKS_DIR = ROOT / 'reports/daily/picks'
@@ -57,6 +58,42 @@ def _clean_injury(raw: Any) -> str:
     return html.escape(f"{parts[0]} · +{len(parts) - 1} more")
 
 
+_LINE_FIELDS = ('market_ml_home', 'market_ml_away', 'market_home_spread', 'market_total')
+UNLINED_BADGE = 'Unlined / Non-D1'
+
+
+def _has_number(val: Any) -> bool:
+    if val is None:
+        return False
+    try:
+        if pd.isna(val):
+            return False
+    except (TypeError, ValueError):
+        pass
+    try:
+        f = float(val)
+    except (TypeError, ValueError):
+        return False
+    return f == f and f not in (float('inf'), float('-inf'))
+
+
+def is_unlined(r: Dict[str, Any]) -> bool:
+    """True when a game has no sportsbook line at all (no moneyline, spread, or total).
+
+    These are typically non-D1 / NAIA / D3 exhibitions (e.g. Montreat @ Elon, St. Joseph's
+    Brooklyn @ Yale, La Sierra @ Cal State Northridge) whose 99-100% raw model probabilities
+    are not market-tested, so they are kept out of the /daily top cards.
+    """
+    return not any(_has_number(r.get(k)) for k in _LINE_FIELDS)
+
+
+def _rank(r: Dict[str, Any]) -> float:
+    try:
+        return float(r.get('pick_weight') or r.get('pick_prob') or 0)
+    except (TypeError, ValueError):
+        return 0.0
+
+
 def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) -> Path:
     if picks_csv is None:
         csvs = sorted(PICKS_DIR.glob('picks-2026-*.csv'))
@@ -72,7 +109,10 @@ def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) 
 
     upcoming = [r for r in rows if str(r.get('game_state', 'pre')).lower() not in ('post', 'final') and r.get('sport_status', 'active') == 'active']
     finished = [r for r in rows if str(r.get('game_state', 'pre')).lower() in ('post', 'final')]
-    top_picks = sorted(upcoming, key=lambda r: float(r.get('pick_weight') or r.get('pick_prob') or 0), reverse=True)[:4]
+    # Top cards: only real lined games; unlined / non-D1 exhibitions stay accessible lower on the page.
+    lined_upcoming = [r for r in upcoming if not is_unlined(r)]
+    unlined_upcoming = sorted([r for r in upcoming if is_unlined(r)], key=_rank, reverse=True)
+    top_picks = sorted(lined_upcoming, key=_rank, reverse=True)[:4]
 
     top_cards = []
     for r in top_picks:
@@ -108,10 +148,13 @@ def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) 
         )
         stake = r.get('suggested_stake')
         stake_cell = f"${float(stake):.0f}" if stake and not pd.isna(stake) and float(stake) > 0 else '—'
+        unlined_badge = (
+            f' <span class="badge unlined">{UNLINED_BADGE}</span>' if is_unlined(r) else ''
+        )
         return (
-            f'<tr data-league="{html.escape(lg_key)}" data-top="{is_top}">'
+            f'<tr data-league="{html.escape(lg_key)}" data-top="{is_top}" data-unlined="{"1" if unlined_badge else "0"}">'
             f'<td><strong>{html.escape(lg_key)}</strong></td>'
-            f'<td>{html.escape(str(r.get("away","")))} @ {html.escape(str(r.get("home","")))}</td>'
+            f'<td>{html.escape(str(r.get("away","")))} @ {html.escape(str(r.get("home","")))}{unlined_badge}</td>'
             f'<td><strong>{html.escape(str(r.get("pick","—")))}</strong></td>'
             f'<td><span class="{cls}">{lbl}</span></td>'
             f'<td class="spread-cell">{spread_row_html(r, tag="span", css="spread-row spread-row-table")}</td>'
@@ -121,6 +164,21 @@ def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) 
             f'<td class="muted">{_clean_injury(r.get("injury_flags"))}</td>'
             f'</tr>'
         )
+
+    unlined_items = ''.join(
+        f'<li><strong>{html.escape(str(r.get("sport", "")).upper())}</strong> '
+        f'{html.escape(str(r.get("away", "")))} @ {html.escape(str(r.get("home", "")))} — '
+        f'Pick: {html.escape(str(r.get("pick", "—")))} ({_fmt(float(r.get("pick_prob", 0) or 0) * 100, "%", 0)}) '
+        f'<span class="badge unlined">{UNLINED_BADGE}</span></li>'
+        for r in unlined_upcoming
+    )
+    unlined_section = (
+        f'<details class="unlined-section" id="unlined-games">'
+        f'<summary>Unlined / Non-D1 games ({len(unlined_upcoming)}) — no sportsbook line; kept out of Top Picks</summary>'
+        f'<p class="muted">These games have no sportsbook moneyline, spread, or total posted (often non-D1, NAIA, or D3 exhibitions). '
+        f'They are listed here and marked in the Upcoming Games table for reference only.</p>'
+        f'<ul class="unlined-list">{unlined_items}</ul></details>'
+    ) if unlined_upcoming else ''
 
     up_rows = ''.join(_row_html(r) for r in upcoming) or '<tr><td colspan="9" class="muted">No upcoming active games.</td></tr>'
     fin_rows = ''.join(_row_html(r) for r in finished)
@@ -169,6 +227,12 @@ th{{background:#0e192b;color:var(--gold)}}
 .muted{{color:var(--muted);font-size:.9rem}}
 .spread-row-card{{display:block}}
 {SPREAD_CSS}
+{theme_css()}
+.badge.unlined{{background:#3f3f46;color:#e4e4e7;margin-left:6px}}
+details.unlined-section{{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:14px 18px;margin:20px 0}}
+details.unlined-section summary{{cursor:pointer;font-weight:700;color:var(--gold)}}
+.unlined-list{{margin:10px 0 0 0;padding-left:20px}}
+.unlined-list li{{margin:4px 0}}
 </style></head><body>
 <nav class="topbar">
   <div class="brand"><strong>R · Rock City Read</strong> <span>QISO</span></div>
@@ -179,6 +243,7 @@ th{{background:#0e192b;color:var(--gold)}}
   </div>
 </nav>
 <main>
+{logo_html()}
 <h1>Today's Top Picks</h1>
 <p class="muted">Slate date: {html.escape(as_of)} · {len(upcoming)} upcoming active games</p>
 <div class="top-grid">{''.join(top_cards) or '<div class="top-card">No active picks posted yet.</div>'}</div>
@@ -193,6 +258,8 @@ th{{background:#0e192b;color:var(--gold)}}
   <thead><tr><th>League</th><th>Matchup</th><th>Pick</th><th>Confidence</th><th>Spread</th><th>Total Call</th><th>DK/Kalshi Split</th><th>Stake</th><th>Injuries</th></tr></thead>
   <tbody>{up_rows}</tbody>
 </table></div>
+
+{unlined_section}
 
 {('<h2>Finished Games</h2><div class="table-wrap"><table><thead><tr><th>League</th><th>Matchup</th><th>Pick</th><th>Confidence</th><th>Spread</th><th>Total Call</th><th>DK/Kalshi Split</th><th>Stake</th><th>Injuries</th></tr></thead><tbody>' + fin_rows + '</tbody></table></div>') if fin_rows else ''}
 </main>

@@ -232,9 +232,11 @@ button,.btn{{background:var(--gold);color:#0b1220;border:none;padding:12px 20px;
 details{{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:14px 18px;margin-top:24px}}
 summary{{cursor:pointer;font-weight:700;color:var(--gold)}}
 pre{{overflow:auto;background:#080e1a;padding:12px;border-radius:10px;font-size:.85rem}}
+{_logo_css()}
 </style></head><body>
 {_shared_nav('home')}
 <main>
+{_logo_html()}
 {alert_banner}
 <section class="first-screen" id="first-screen" aria-label="Four-Line First Screen">
   <ol class="four-lines">
@@ -350,6 +352,27 @@ def _spread_subrow_html(fs):
         return ''
 
 
+def _logo_html():
+    try:
+        from qiso.branding import logo_html
+        return logo_html()
+    except Exception:
+        return ''
+
+
+def _logo_css():
+    try:
+        from qiso.branding import theme_css
+        return theme_css()
+    except Exception:
+        return ''
+
+
+STATIC_DIR = ROOT / 'static'
+_STATIC_TYPES = {'.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png',
+                 '.webp': 'image/webp', '.svg': 'image/svg+xml', '.ico': 'image/x-icon'}
+
+
 def latest_daily():
     """Newest generated daily research report (HTML), or None when none exists."""
     try:
@@ -391,6 +414,17 @@ class Handler(BaseHTTPRequestHandler):
         parsed = urlparse(self.path)
         path = parsed.path
         qs = parse_qs(parsed.query)
+
+        if path.startswith('/static/'):
+            name = path[len('/static/'):]
+            target = (STATIC_DIR / name).resolve()
+            ctype = _STATIC_TYPES.get(target.suffix.lower())
+            if ('/' in name or '\\' in name or not name or name.startswith('.') or ctype is None
+                    or target.parent != STATIC_DIR.resolve() or not target.is_file()):
+                self.send_error(404)
+                return
+            self._send(target.read_bytes(), ctype)
+            return
 
         if path in ('/daily', '/daily/report'):
             board = DAILY / 'live_board.html'

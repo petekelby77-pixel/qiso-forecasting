@@ -35,6 +35,22 @@ def _table(headers, rows, empty_msg, table_id=''):
     return f'<div class="table"><table{tid}><thead><tr>{th}</tr></thead><tbody>' + ''.join(trs) + '</tbody></table></div>'
 
 
+def _theme_css():
+    try:
+        from qiso.branding import theme_css
+        return theme_css()
+    except Exception:
+        return ''
+
+
+def _logo_html():
+    try:
+        from qiso.branding import logo_html
+        return logo_html()
+    except Exception:
+        return ''
+
+
 def render_daily_html(result):
     metrics = [
         [
@@ -106,6 +122,7 @@ table{{border-collapse:collapse;width:100%;white-space:nowrap}}
 th,td{{text-align:left;padding:.65em .85em;border-bottom:1px solid #1e293b}}
 th{{background:#0e192b;color:var(--gold)}}
 .muted{{color:var(--muted)}}
+{_theme_css()}
 </style></head><body>
 <nav class="topbar">
   <div class="brand"><strong>R · Rock City Read</strong> <span>QISO</span></div>
@@ -116,6 +133,7 @@ th{{background:#0e192b;color:var(--gold)}}
   </div>
 </nav>
 <main>
+{_logo_html()}
 <h1>QISO Full Model Report</h1>
 <div class="summary">
   <strong>Plain-English Summary:</strong> Report for {escape(str(result.get('as_of', '')))} covering <strong>{n_fx} projected games</strong>. All numbers are rounded cleanly; non-soccer leagues hide the 0% draw column.
