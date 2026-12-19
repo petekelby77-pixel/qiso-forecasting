@@ -384,6 +384,34 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(503, 'Bet log unavailable')
             return
 
+        if path == '/api/line-shop':
+            # Multi-book line-shopping scan (qiso/line_shopper.py). Cached for 5 minutes so
+            # repeated requests do not hammer the public odds feeds.
+            try:
+                import time as _time
+                from datetime import date as _date
+                from qiso import line_shopper as _ls
+                day_s = (qs.get('date') or [None])[0]
+                day = _date.fromisoformat(day_s) if day_s else None
+                gap = float((qs.get('gap') or ['0.015'])[0])
+                min_edge = float((qs.get('min_edge') or ['0.015'])[0])
+                key = (day_s, gap, min_edge)
+                cache = getattr(self.server, '_line_shop_cache', None)
+                if cache is None:
+                    cache = self.server._line_shop_cache = {}
+                hit = cache.get(key)
+                if hit and _time.time() - hit[0] < 300:
+                    out = hit[1]
+                else:
+                    out = _ls.scan(day, cfg=_ls.ShopConfig(gap_threshold=gap, min_edge=min_edge))
+                    out = {k: v for k, v in out.items() if k != 'rows'} if (qs.get('full') or ['0'])[0] != '1' else out
+                    cache[key] = (_time.time(), out)
+                self._send(json.dumps(out).encode(), 'application/json')
+            except Exception as exc:
+                self._send(json.dumps({'error': 'line-shop scan unavailable', 'detail': f'{type(exc).__name__}: {exc}'}).encode(),
+                           'application/json', 503)
+            return
+
         if path == '/api/live':
             self._send(json.dumps(live_json()).encode(), 'application/json')
             return
