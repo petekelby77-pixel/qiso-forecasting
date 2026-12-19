@@ -6,7 +6,7 @@ from challenger.ledger_cli import verify
 def build(root, destination):
     root=Path(root); manifest=root/'challenger/results/prospective_freeze.json'
     m=verify(root,manifest)
-    names={'web_service.py','render.yaml','challenger/ledger_cli.py','challenger/prospective_ledger.py','challenger/freeze.py','challenger/results/prospective_freeze.json'}
+    names={'web_service.py','render.yaml','challenger/ledger_cli.py','challenger/prospective_ledger.py','challenger/ledger_db.py','challenger/freeze.py','challenger/results/prospective_freeze.json'}
     names.update('challenger/'+n for n in m['code_sha256'])
     names.update('challenger/results/'+v['source'] for v in m['sports'].values())
     # Frozen CSVs are required by integrity checks; retain them, not unrelated caches.

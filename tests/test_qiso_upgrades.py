@@ -361,3 +361,168 @@ def test_prediction_loop_and_http_endpoints(tmp_path):
             assert json.load(resp)['valid'] is True
     finally:
         server.shutdown(); server.server_close(); t.join()
+
+
+def test_first_screen_prioritizes_marquee_over_non_d1_cbb_mismatch():
+    from voice_commands import build_first_screen_data, select_best_pick
+    slate = [
+        {
+            'sport': 'cbb',
+            'start_pt': '2026-12-19 11:00 PST',
+            'away': 'Great Lakes Christian Crusaders',
+            'home': 'Western Michigan Broncos',
+            'pick': 'Western Michigan Broncos',
+            'pick_prob': 0.9994,
+            'market_ml_home': float('nan'),
+            'market_ml_away': float('nan'),
+            'sport_status': 'active',
+        },
+        {
+            'sport': 'nfl',
+            'start_pt': '2026-12-19 17:20 PST',
+            'away': 'Chicago Bears',
+            'home': 'Buffalo Bills',
+            'pick': 'Buffalo Bills',
+            'pick_prob': 0.6827,
+            'market_ml_home': -160.0,
+            'market_ml_away': 135.0,
+            'model_minus_novig': 0.0915,
+            'sport_status': 'active',
+        },
+        {
+            'sport': 'nba',
+            'start_pt': '2026-12-19 18:00 PST',
+            'away': 'Los Angeles Lakers',
+            'home': 'Denver Nuggets',
+            'pick': 'Denver Nuggets',
+            'pick_prob': 0.72,
+            'market_ml_home': -203.0,
+            'market_ml_away': 168.0,
+            'sport_status': 'active',
+        },
+    ]
+    best = select_best_pick(slate, today_iso='2026-12-19')
+    assert best is not None
+    assert best['sport'] == 'nfl'
+    assert best['pick'] == 'Buffalo Bills'
+
+    fs = build_first_screen_data(picks=slate, check_server=False)
+    assert 'Buffalo Bills' in fs['lines'][2]
+    assert 'Great Lakes Christian' not in fs['lines'][2]
+    assert fs['best_pick_reason_word_count'] <= 10
+
+
+def test_first_screen_fallback_when_no_marquee_games_exist():
+    from voice_commands import build_first_screen_data, select_best_pick
+    non_marquee_slate = [
+        {
+            'sport': 'cbb',
+            'start_pt': '2026-12-19 11:00 PST',
+            'away': 'Great Lakes Christian Crusaders',
+            'home': 'Western Michigan Broncos',
+            'pick': 'Western Michigan Broncos',
+            'pick_prob': 0.95,
+            'market_ml_home': float('nan'),
+            'market_ml_away': float('nan'),
+            'sport_status': 'active',
+        },
+        {
+            'sport': 'cbb',
+            'start_pt': '2026-12-19 13:00 PST',
+            'away': 'Piedmont Lions',
+            'home': 'Charleston Southern Buccaneers',
+            'pick': 'Charleston Southern Buccaneers',
+            'pick_prob': 0.88,
+            'market_ml_home': float('nan'),
+            'market_ml_away': float('nan'),
+            'sport_status': 'active',
+        },
+    ]
+    best = select_best_pick(non_marquee_slate, today_iso='2026-12-19')
+    assert best is not None
+    assert best['pick'] == 'Western Michigan Broncos'
+    fs = build_first_screen_data(picks=non_marquee_slate, check_server=False)
+    assert 'Western Michigan Broncos' in fs['lines'][2]
+    assert fs['best_pick_reason_word_count'] <= 10
+
+
+def test_first_screen_filters_extreme_blowout_moneyline():
+    from voice_commands import select_best_pick
+    slate = [
+        {
+            'sport': 'nfl',
+            'start_pt': '2026-12-19 14:00 PST',
+            'away': 'Weak Team',
+            'home': 'Super Team',
+            'pick': 'Super Team',
+            'pick_prob': 0.95,
+            'market_ml_home': -1500.0,
+            'market_ml_away': 900.0,
+            'sport_status': 'active',
+        },
+        {
+            'sport': 'cfb',
+            'start_pt': '2026-12-19 16:30 PST',
+            'away': 'Texas Tech Red Raiders',
+            'home': 'Miami Hurricanes',
+            'pick': 'Miami Hurricanes',
+            'pick_prob': 0.65,
+            'market_ml_home': -278.0,
+            'market_ml_away': 225.0,
+            'sport_status': 'active',
+        },
+    ]
+    best = select_best_pick(slate, today_iso='2026-12-19')
+    assert best is not None
+    assert best['pick'] == 'Miami Hurricanes'
+
+
+def test_ledger_db_dual_backend_and_migration_parity(tmp_path):
+    from qiso.ledger_db import (
+        backend_name,
+        is_postgres_url,
+        open_ledger_connection,
+        translate_qmarks_to_pg,
+    )
+    from challenger.prospective_ledger import Ledger
+    from migrate_ledger_to_postgres import migrate_sqlite_to_postgres
+    from web_service import MANIFEST, ledger_status
+
+    assert is_postgres_url('postgresql://user:secret@host/db') is True
+    assert is_postgres_url('postgres://user:secret@host/db') is True
+    assert is_postgres_url('data/ledger/prospective.db') is False
+    assert backend_name('postgresql://u:p@h/db') == 'postgres'
+    assert backend_name('') == 'sqlite'
+    assert translate_qmarks_to_pg("SELECT * FROM t WHERE a=? AND b='what?' AND c=?") == "SELECT * FROM t WHERE a=%s AND b='what?' AND c=%s"
+
+    # Build a synthetic source SQLite ledger and verify idempotent migration + parity
+    src_path = tmp_path / 'src.db'
+    dst_path = tmp_path / 'dst.db'
+    ledger = Ledger(src_path, MANIFEST)
+    ledger.record('NBA', 'evt-1', '2026-11-28T01:00:00Z', '2026-11-28T02:00:00Z', [0.6, 0.0, 0.4], [0.5, 0.0, 0.5])
+    ledger.settle('NBA', 'evt-1', '2026-11-28T04:00:00Z', 0)
+    ledger.record('NFL', 'evt-2', '2026-11-28T01:00:00Z', '2026-11-28T03:00:00Z', [0.7, 0.0, 0.3], [0.6, 0.0, 0.4])
+    ledger.db.close()
+
+    # Run migration twice against target connection to prove idempotency + exact row-count parity
+    target_conn = open_ledger_connection(path=dst_path, read_only=False, init_schema=True)
+    try:
+        res1 = migrate_sqlite_to_postgres(sqlite_path=src_path, target_conn=target_conn)
+        assert res1['parity_ok'] is True
+        assert res1['source_counts'] == {'forecasts': 2, 'settlements': 1}
+        assert res1['target_counts'] == {'forecasts': 2, 'settlements': 1}
+        assert res1['inserted_counts'] == {'forecasts': 2, 'settlements': 1}
+
+        res2 = migrate_sqlite_to_postgres(sqlite_path=src_path, target_conn=target_conn)
+        assert res2['parity_ok'] is True
+        assert res2['inserted_counts'] == {'forecasts': 0, 'settlements': 0}
+        assert res2['target_counts'] == {'forecasts': 2, 'settlements': 1}
+    finally:
+        target_conn.close()
+
+    st = ledger_status(dst_path, MANIFEST)
+    assert st['state'] == 'available'
+    assert st['backend'] == 'sqlite'
+    assert st['persistent'] is False
+    assert st['sports']['NBA']['settled'] == 1
+    assert st['sports']['NFL']['pending'] == 1

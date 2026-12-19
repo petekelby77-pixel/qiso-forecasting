@@ -19,6 +19,7 @@ plus optional structured payload. Supports:
 from __future__ import annotations
 
 import json
+import math
 import re
 from datetime import datetime
 from pathlib import Path
@@ -32,6 +33,7 @@ from line_move_alerts import DEFAULT_ALERTS_PATH, active_alerts, dismiss_alert
 from morning_brief import build_morning_brief, sanitize_spoken_text
 from parlay_builder import build_parlay
 from prediction_loop import PredictionLoop
+from challenger.ledger_db import backend_name
 from qiso_watchdog import DEFAULT_EVENTS, DEFAULT_PORT, default_health_check, read_watchdog_stats
 from season_archive import DEFAULT_ARCHIVE_DIR, compare_seasons, list_archives, view_archive
 from share_card import DEFAULT_CARDS_DIR, generate_share_card
@@ -49,6 +51,148 @@ def _load_latest_picks(picks_dir: Path = ROOT / 'reports/daily/picks') -> List[D
         return df.to_dict('records')
     except Exception:
         return []
+
+
+
+MARQUEE_LEAGUE_PRIORITY = {
+    'nfl': 0,
+    'cfb': 1,
+    'nba': 2,
+    'nhl': 3,
+}
+
+_D1_CHRISTIAN_EXCEPTIONS = (
+    'abilene christian',
+    'houston christian',
+    'texas christian',
+)
+
+_NON_D1_TOKENS = (
+    'great lakes christian',
+    'bible',
+    'seminary',
+    'nazarene',
+    'wesleyan',
+    'lutheran',
+    'mennonite',
+    'northwest indian',
+    'montreat',
+    'la sierra',
+    'virginia lynchburg',
+    "st. joseph's brooklyn",
+    'piedmont',
+    'non-d1',
+    'naia',
+    'division ii',
+    'division iii',
+    'exhibition',
+    'baptist bible',
+    'christian college',
+    'christian university',
+)
+
+
+def _safe_float(val: Any) -> Optional[float]:
+    if val is None:
+        return None
+    try:
+        f = float(val)
+        return f if math.isfinite(f) else None
+    except (TypeError, ValueError):
+        return None
+
+
+def _is_non_d1_or_mismatch(row: Dict[str, Any]) -> bool:
+    """Return True for non-D1/NAIA/D2/D3 exhibitions, missing-market CBB, or extreme <= -1000 ML blowouts."""
+    sport = str(row.get('sport') or row.get('league') or '').strip().lower()
+    away = str(row.get('away') or '').strip().lower()
+    home = str(row.get('home') or '').strip().lower()
+    pick = str(row.get('pick') or '').strip().lower()
+    combined = f"{away} {home} {pick}"
+
+    for tok in _NON_D1_TOKENS:
+        if tok in combined:
+            return True
+
+    if 'christian' in combined:
+        if not any(exc in combined for exc in _D1_CHRISTIAN_EXCEPTIONS):
+            return True
+
+    # Extreme blowout moneyline filter (<= -1000 ML on either side)
+    ml_home = _safe_float(row.get('market_ml_home'))
+    ml_away = _safe_float(row.get('market_ml_away'))
+    for ml in (ml_home, ml_away):
+        if ml is not None and ml <= -1000:
+            return True
+
+    # For CBB, require valid market odds (moneyline or spread) to filter out unlined non-D1 exhibitions
+    if sport == 'cbb':
+        spread = _safe_float(row.get('market_home_spread'))
+        if ml_home is None and ml_away is None and spread is None:
+            return True
+
+    return False
+
+
+def _pick_composite_score(row: Dict[str, Any]) -> float:
+    base = _safe_float(row.get('pick_weight'))
+    if base is None:
+        base = _safe_float(row.get('pick_prob'))
+    if base is None:
+        base = 0.0
+    edge = _safe_float(row.get('model_minus_novig'))
+    if edge is None:
+        edge = _safe_float(row.get('model_minus_market'))
+    edge_bonus = max(0.0, edge) * 0.5 if edge is not None else 0.0
+    return base + edge_bonus
+
+
+def select_best_pick(
+    rows: List[Dict[str, Any]],
+    today_iso: Optional[str] = None,
+) -> Optional[Dict[str, Any]]:
+    """Select the single best pick for Line 3, prioritizing marquee leagues over non-D1/CBB mismatches.
+
+    Priority order:
+      1. Marquee pro/CFP leagues (NFL > CFB > NBA > NHL) excluding non-D1/extreme <= -1000 ML blowouts
+      2. Major D1 CBB games with valid market odds and no extreme <= -1000 ML blowouts
+      3. Fallback to best available active pick ONLY when no marquee or clean D1 games exist
+    """
+    active = [r for r in rows if str(r.get('sport_status', 'active') or 'active').lower() == 'active']
+    if not active:
+        return None
+
+    today_str = today_iso or datetime.now(PT).strftime('%Y-%m-%d')
+
+    def _prefer_today(pool: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        dated = [r for r in pool if str(r.get('start_pt') or '').strip()[:10] >= today_str]
+        return dated if dated else pool
+
+    marquee = [
+        r for r in active
+        if str(r.get('sport') or r.get('league') or '').strip().lower() in MARQUEE_LEAGUE_PRIORITY
+        and not _is_non_d1_or_mismatch(r)
+    ]
+    if marquee:
+        pool = _prefer_today(marquee)
+        return max(
+            pool,
+            key=lambda r: (
+                -MARQUEE_LEAGUE_PRIORITY[str(r.get('sport') or r.get('league') or '').strip().lower()],
+                _pick_composite_score(r),
+            ),
+        )
+
+    major_d1_cbb = [
+        r for r in active
+        if str(r.get('sport') or r.get('league') or '').strip().lower() == 'cbb'
+        and not _is_non_d1_or_mismatch(r)
+    ]
+    if major_d1_cbb:
+        pool = _prefer_today(major_d1_cbb)
+        return max(pool, key=_pick_composite_score)
+
+    return max(active, key=_pick_composite_score)
 
 
 def build_first_screen_data(
@@ -82,11 +226,18 @@ def build_first_screen_data(
         line2 = "Overnight lines stayed calm with no major DraftKings versus Kalshi splits."
 
     # Line 3: Single best pick with reason STRICTLY <= 10 words
-    if active_rows:
-        best = max(active_rows, key=lambda r: float(r.get('pick_weight') or r.get('pick_prob') or 0))
+    best = select_best_pick(active_rows)
+    if best is not None:
         game_lbl = f"{best.get('away', '')} at {best.get('home', '')}".strip()
         pick_lbl = str(best.get('pick', 'TBD'))
-        reason = "Strongest model rating and positive market edge today."
+        sport_lbl = str(best.get('sport') or best.get('league') or '').strip().upper()
+        edge = _safe_float(best.get('model_minus_novig'))
+        if sport_lbl in ('NFL', 'CFB', 'NBA', 'NHL') and edge is not None and edge > 0:
+            reason = f"Top {sport_lbl} rating with positive market edge today."
+        elif sport_lbl in ('NFL', 'CFB', 'NBA', 'NHL'):
+            reason = f"Top {sport_lbl} model rating on today's marquee slate."
+        else:
+            reason = "Strongest model rating and positive market edge today."
         # Enforce <= 10 words strictly
         reason_words = reason.split()[:10]
         reason = " ".join(reason_words)
@@ -120,11 +271,12 @@ def build_first_screen_data(
         'lines': lines,
         'best_pick_reason': reason,
         'best_pick_reason_word_count': len(reason.split()),
+        'db_backend': backend_name(),
         'spoken_text': sanitize_spoken_text(" ".join(lines)),
     }
 
 
-def route_voice_command(
+def _legacy_route_voice_command(
     command: str,
     context: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:

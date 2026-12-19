@@ -10,6 +10,7 @@ from urllib.parse import parse_qs, urlparse
 from challenger.freeze import digest
 from challenger.ledger_cli import verify
 from challenger.prospective_ledger import Ledger
+from challenger.ledger_db import backend_name, get_database_url, is_postgres_url, open_ledger_connection
 
 try:
     from drift_detector import DEFAULT_DRIFT_PATH, run_from_ledger
@@ -49,20 +50,38 @@ LIVE = Path(os.environ.get('QISO_LIVE_DIR', str(ROOT / 'data/live')))
 _LOOP_SESSIONS = {}
 
 
-def ledger_status(path, manifest):
-    if not path:
-        return {'state': 'not_configured', 'sports': {}}
+def ledger_status(path, manifest, database_url=None):
+    use_pg = is_postgres_url(database_url)
+    if not use_pg and not path:
+        return {'state': 'not_configured', 'backend': 'sqlite', 'persistent': False, 'sports': {}}
     try:
-        db = sqlite3.connect(Path(path).resolve().as_uri() + '?mode=ro', uri=True, timeout=2)
+        db = open_ledger_connection(
+            path=None if use_pg else path,
+            database_url=database_url if use_pg else None,
+            read_only=True,
+            init_schema=False,
+            timeout=3,
+        )
         try:
             ledger = Ledger.__new__(Ledger)
             ledger.db = db
             ledger.version = digest(manifest)
-            return {'state': 'available', 'sports': ledger.report(), 'timestamp_provenance': 'locally asserted'}
+            return {
+                'state': 'available',
+                'backend': db.backend,
+                'persistent': db.backend == 'postgres',
+                'sports': ledger.report(),
+                'timestamp_provenance': 'locally asserted',
+            }
         finally:
             db.close()
-    except (sqlite3.Error, ValueError, TypeError, KeyError):
-        return {'state': 'unavailable', 'sports': {}}
+    except Exception:
+        return {
+            'state': 'unavailable',
+            'backend': 'postgres' if use_pg else 'sqlite',
+            'persistent': use_pg,
+            'sports': {},
+        }
 
 
 def market_status(path):
@@ -107,7 +126,7 @@ def status():
             for k, v in m['sports'].items()
         },
         'market_status': market_status(os.environ.get('QMI_LEDGER_PATH')),
-        'prospective_status': ledger_status(os.environ.get('QISO_LEDGER_PATH'), MANIFEST),
+        'prospective_status': ledger_status(os.environ.get('QISO_LEDGER_PATH'), MANIFEST, database_url=get_database_url()),
     }
 
 
@@ -486,5 +505,21 @@ class Handler(BaseHTTPRequestHandler):
         self.send_error(404)
 
 
+def _auto_migrate_postgres_on_startup():
+    """If DATABASE_URL is configured and Postgres tables are empty, seed idempotently from SQLite."""
+    db_url = get_database_url()
+    if not db_url:
+        return None
+    sqlite_path = Path(os.environ.get('QISO_LEDGER_PATH') or (ROOT / 'data/ledger/prospective.db'))
+    if not sqlite_path.is_file():
+        return None
+    try:
+        from migrate_ledger_to_postgres import migrate_sqlite_to_postgres
+        return migrate_sqlite_to_postgres(sqlite_path=sqlite_path, database_url=db_url, only_if_empty=True)
+    except Exception:
+        return None
+
+
 if __name__ == '__main__':
+    _auto_migrate_postgres_on_startup()
     ThreadingHTTPServer(('0.0.0.0', int(os.environ.get('PORT', '8000'))), Handler).serve_forever()
