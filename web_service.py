@@ -362,7 +362,29 @@ class Handler(BaseHTTPRequestHandler):
             if target is None:
                 self.send_error(404, 'No daily report generated yet')
                 return
-            self._send(target.read_bytes(), 'text/html; charset=utf-8')
+            body = target.read_bytes()
+            # CLV badges on every pick (qiso/clv_badges.py); falls back to the plain page on any error.
+            try:
+                from qiso.clv_badges import inject_daily_clv, inject_report_clv
+                doc = body.decode('utf-8')
+                doc = inject_daily_clv(doc) if target == board else inject_report_clv(doc)
+                body = doc.encode('utf-8')
+            except Exception:
+                pass
+            self._send(body, 'text/html; charset=utf-8')
+            return
+
+        if path == '/api/clv':
+            try:
+                from qiso.clv_badges import get_dashboard_clv_summary
+                try:
+                    limit = int((qs.get('limit') or ['20'])[0])
+                except ValueError:
+                    limit = 20
+                data = get_dashboard_clv_summary(recent_limit=max(1, min(limit, 500)))
+                self._send(json.dumps(data).encode(), 'application/json')
+            except Exception:
+                self.send_error(503, 'CLV summary unavailable')
             return
 
         if path == '/api/confidence-map':
@@ -479,7 +501,17 @@ class Handler(BaseHTTPRequestHandler):
             self.send_error(503, 'Archive verification failed')
             return
 
-        body = (page(s) if path == '/' else json.dumps({'ok': True} if path == '/healthz' else s)).encode()
+        if path == '/':
+            doc = page(s)
+            # CLV Tracker section below the 4-line first screen (the 4 lines themselves are untouched).
+            try:
+                from qiso.clv_badges import inject_home_clv
+                doc = inject_home_clv(doc)
+            except Exception:
+                pass
+            self._send(doc.encode(), 'text/html; charset=utf-8')
+            return
+        body = json.dumps({'ok': True} if path == '/healthz' else s).encode()
         self._send(body, 'text/html; charset=utf-8' if path == '/' else 'application/json')
 
     def do_POST(self):
