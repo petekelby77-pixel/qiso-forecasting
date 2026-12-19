@@ -404,3 +404,87 @@ def test_custom_calibration_and_missing_file(tmp_path):
     assert ls.load_calibration(path) == custom
     # shipped config round-trips through the loader
     assert ls.load_calibration(ls.CALIBRATION_PATH)['version'] == 1
+
+
+# ---------------------------------------------------------------- zero-signal alert gate
+def _gate_game(sport):
+    return ls.Game(sport, 'G1', '2026-12-20T01:00Z', 'Home Team', 'Away Team',
+                   ['Home Team', 'Home'], ['Away Team', 'Away'], 'HOM', 'AWY')
+
+
+def _gate_quotes(market, line_home):
+    """Two books quoting the same market; DraftKings gives the cheap price on the home/over side."""
+    sides = ('home', 'away') if market == 'spread' else ('over', 'under')
+    out = []
+    for book, a, b in (('draftkings', 0.44, 0.58), ('pinnacle', 0.50, 0.54)):
+        for side, raw, ln in ((sides[0], a, line_home), (sides[1], b, -line_home if market == 'spread' else line_home)):
+            out.append(ls.Quote(book, 'x', 'G1', market, side, ln, raw, f'{int(round(raw * 100))}c', raw / 1.02))
+    return out
+
+
+def _gate_model(sport):
+    return {(sport, 'G1'): {'sport': sport, 'p_home': 0.60, 'p_away': 0.40, 'home_spread': -3.0,
+                            'margin_80pct_interval': [-20.0, 20.0], 'total': 45.0,
+                            'total_80pct_interval': [30.0, 60.0]}}
+
+
+def _gate_rows(sport, market):
+    g = ls.Game(sport, 'G1', '2026-12-20T01:00Z', 'Home Team', 'Away Team', ['Home Team'], ['Away Team'], 'HOM', 'AWY')
+    quotes = _gate_quotes(market, -3.0 if market == 'spread' else 45.0)
+    for q in quotes:
+        object.__setattr__(q, 'sport', sport)
+    res = ls.analyze([g], quotes, _gate_model(sport))
+    return res
+
+
+@pytest.mark.parametrize('sport', ['cbb', 'cfb', 'nfl', 'nba', 'nhl'])
+@pytest.mark.parametrize('market', ['spread', 'total'])
+def test_zero_signal_spreads_and_totals_are_muted(sport, market):
+    res = _gate_rows(sport, market)
+    assert res['rows']
+    zero_signal = not (sport == 'nhl' and market == 'spread')
+    for r in res['rows']:
+        assert r['gap_pts'] >= 0 and r['books']            # quote/gap math still visible
+        if zero_signal:
+            assert r['actionable'] is False
+            assert r['muted'] is True and r['muted_reason'] == 'no_calibrated_signal'
+            assert 'alert' not in r
+        else:
+            assert r['muted'] is False and r['muted_reason'] is None
+    if zero_signal:
+        assert res['actionable'] == [] and res['alerts'] == []
+    else:
+        # NHL spreads keep their calibrated signal and can still alert
+        assert any(r['actionable'] for r in res['rows'])
+        assert res['alerts']
+
+
+@pytest.mark.parametrize('sport', ['cbb', 'cfb', 'nfl', 'nba', 'nhl'])
+def test_moneylines_stay_active_under_gate(sport):
+    g = ls.Game(sport, 'G1', '2026-12-20T01:00Z', 'Home Team', 'Away Team', ['Home Team'], ['Away Team'], 'HOM', 'AWY')
+    quotes = _gate_quotes('spread', -3.0)
+    ml = []
+    for q in quotes:
+        ml.append(ls.Quote(q.book, sport, 'G1', 'moneyline', q.side, None, q.raw, q.price_label, q.fair))
+    res = ls.analyze([g], ml, _gate_model(sport))
+    home = [r for r in res['rows'] if r['side'] == 'home'][0]
+    assert home['muted'] is False
+    assert home['actionable'] is True and 'alert' in home
+
+
+def test_gate_is_data_driven_from_calibration():
+    cal = ls.load_calibration()
+    for sport in ('cbb', 'cfb', 'nfl', 'nba'):
+        assert ls.zero_signal_muted(cal, sport, 'spread') is True
+        assert ls.zero_signal_muted(cal, sport, 'total') is True
+    assert ls.zero_signal_muted(cal, 'nhl', 'total') is True
+    assert ls.zero_signal_muted(cal, 'nhl', 'spread') is False
+    assert ls.zero_signal_muted(cal, 'soccer', 'spread') is True   # default slope 0
+    for sport in ('cbb', 'nhl', 'soccer'):
+        assert ls.zero_signal_muted(cal, sport, 'moneyline') is False
+    # a future re-fit that finds signal (slope > 0) re-enables the market
+    refit = json.loads(json.dumps(cal))
+    refit['markets']['spread']['sports']['cbb']['slope'] = 0.05
+    assert ls.zero_signal_muted(refit, 'cbb', 'spread') is False
+    # no calibration loaded -> legacy behaviour, nothing muted
+    assert ls.zero_signal_muted(None, 'cbb', 'spread') is False

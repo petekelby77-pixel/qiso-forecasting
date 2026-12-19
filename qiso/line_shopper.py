@@ -831,6 +831,29 @@ def calibrated_prob(cal: dict, sport: Optional[str], market: str, disagreement: 
     return _sigmoid(intercept + slope * float(disagreement))
 
 
+def zero_signal_muted(cal: Optional[dict], sport: Optional[str], market: str) -> bool:
+    """Zero-signal alert gate.
+
+    Spread/total markets whose calibrated slope is <= 0 carry no demonstrated signal on the settled
+    picks, so a flat 50% model probability would only flag cheap prices, not a QISO edge. Those markets
+    are muted (never actionable, never alerted). Moneylines are never muted here. Driven by
+    config/line_shop_calibration.json, so a re-fit that finds real signal (slope > 0) re-enables a market.
+    With no calibration loaded the legacy behaviour is kept (nothing muted).
+    """
+    if market not in ('spread', 'total') or not cal:
+        return False
+    mk = (cal.get('markets') or {}).get(market)
+    if not mk:
+        return False
+    prm = (mk.get('sports') or {}).get(str(sport or '').lower()) or mk.get('default')
+    if not prm:
+        return False
+    try:
+        return float(prm.get('slope', 0.0)) <= 0.0
+    except (TypeError, ValueError):
+        return False
+
+
 def _fit_logistic_slope(d: List[float], y: List[int], iters: int = 100) -> Tuple[float, float]:
     """MLE slope (no intercept) of logistic(y ~ slope * d) by Newton-Raphson; returns (slope, std_err)."""
     b = 0.0
@@ -980,7 +1003,8 @@ def mark_main_lines(rows: List[dict]) -> None:
             r['main_line'] = main is not None and home_line(r) == main
 
 
-def analyze(games: List[Game], quotes: List[Quote], models: Dict[Tuple[str, str], dict], cfg: ShopConfig = ShopConfig()) -> Dict[str, Any]:
+def analyze(games: List[Game], quotes: List[Quote], models: Dict[Tuple[str, str], dict], cfg: ShopConfig = ShopConfig(),
+            calibration: Any = 'auto') -> Dict[str, Any]:
     gmap = {(g.sport, g.event_id): g for g in games}
     groups: Dict[tuple, Dict[str, Quote]] = {}
     books_by_game: Dict[Tuple[str, str], set] = {}
@@ -993,6 +1017,7 @@ def analyze(games: List[Game], quotes: List[Quote], models: Dict[Tuple[str, str]
         cur = groups.setdefault(key, {})
         if q.book not in cur or q.raw < cur[q.book].raw:  # best price per book for alternate lines
             cur[q.book] = q
+    cal = load_calibration() if calibration == 'auto' else calibration
     rows = []
     for key in sorted(groups, key=lambda k: tuple(str(x) for x in k)):
         sport, eid, market, side, ln = key
@@ -1013,11 +1038,17 @@ def analyze(games: List[Game], quotes: List[Quote], models: Dict[Tuple[str, str]
         shop = worst.raw - best.raw if n >= 2 else 0.0
         misprice = n >= 2 and gap >= cfg.gap_threshold - 1e-12
         confirmed = misprice or (n >= 2 and shop >= cfg.shop_threshold - 1e-12)
-        mp, msrc = model_prob(models.get((sport, eid)), market, side, ln)
+        mp, msrc = model_prob(models.get((sport, eid)), market, side, ln, calibration=cal)
         edge = None if mp is None else mp - best.raw
         clears = edge is not None and edge >= cfg.min_edge - 1e-12
         actionable = n >= 2 and clears and confirmed
-        if n < 2:
+        muted = zero_signal_muted(cal, sport, market)
+        if muted:
+            actionable = False
+        if muted:
+            why = ('muted: no calibrated signal for this spread/total market (settled picks show no edge), '
+                   'quotes and cross-book gap kept for reference')
+        elif n < 2:
             why = 'only one book quotes this side/line'
         elif mp is None:
             why = msrc
@@ -1045,6 +1076,7 @@ def analyze(games: List[Game], quotes: List[Quote], models: Dict[Tuple[str, str]
             'edge_after_vig_pts': None if edge is None else round(edge * 100, 2),
             'model_clears_vig': clears,
             'actionable': actionable, 'reason': why,
+            'muted': muted, 'muted_reason': 'no_calibrated_signal' if muted else None,
         }
         if actionable:
             r['alert'] = build_alert(r)
