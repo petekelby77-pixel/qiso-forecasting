@@ -396,6 +396,13 @@ def live_json():
 
 class Handler(BaseHTTPRequestHandler):
     def _send(self, body, ctype, code=200):
+        # NB-32: official Rock City Read Open Graph / Twitter link-preview tags on every HTML page.
+        if isinstance(body, (bytes, bytearray)) and 'html' in str(ctype).lower() and code == 200:
+            try:
+                from qiso.link_preview import apply_link_preview
+                body = apply_link_preview(bytes(body).decode('utf-8'), urlparse(self.path).path).encode('utf-8')
+            except Exception:
+                pass
         self.send_response(code)
         self.send_header('Content-Type', ctype)
         self.send_header('Content-Length', str(len(body)))

@@ -483,6 +483,11 @@ def sharp_panel_html(picks_dir: Path = PICKS_DIR) -> str:
                      '<div class="table-wrap sharp-table"><table><thead><tr><th>League</th><th>Game</th><th>Pick</th>'
                      '<th>Model win prob</th><th>Model minus market</th></tr></thead>'
                      f'<tbody>{rows}</tbody></table></div>')
+    try:  # NB-32 Sharp Handicapper Picks panel (tracked external picks + personal log)
+        from qiso.handicappers import handicapper_panel_html
+        parts.append(handicapper_panel_html(picks_dir=picks_dir))
+    except Exception:
+        pass
     parts.append('</section>')
     return ''.join(parts)
 

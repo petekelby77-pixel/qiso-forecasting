@@ -628,6 +628,7 @@ HISTORY_JS = r'''<script id="qiso-history-js">
 
 
 def render_history_page() -> str:
+    from qiso import signals as _sig
     rows = lab_records()
     sports = sorted({r['sport'] for r in rows if r['sport']})
     opts = ''.join(f'<option value="{html.escape(s)}">{html.escape(s)}</option>' for s in sports)
@@ -645,8 +646,10 @@ def render_history_page() -> str:
 <section class="tp-panel"><div class="tp-table-wrap"><table class="tp-table"><thead><tr><th>Date</th><th>League</th><th>Matchup</th><th>Pick</th><th>Taken → Close</th><th>CLV</th><th>Result</th><th>Journal Note</th></tr></thead>
 <tbody id="h-rows"></tbody></table></div>
 <p><button class="jn" id="h-more" type="button" style="width:auto;cursor:pointer">Show more</button></p>
-<p class="tp-note">Taken → Close shows the recorded line at pick time and the verified closing line (moneyline as no-vig probability, spread/total in points). <a href="/bankroll">Bankroll</a> · <a href="/lab">Model Lab</a></p></section>'''
-    js = '<script>window.QISO_RECORDS = ' + _json(rows) + ';</script><script>' + COMMON_JS + '</script>' + HISTORY_JS
+<p class="tp-note">Taken → Close shows the recorded line at pick time and the verified closing line (moneyline as no-vig probability, spread/total in points). <a href="/bankroll">Bankroll</a> · <a href="/lab">Model Lab</a></p></section>''' + _sig.history_journal_html()
+    from qiso.versus import settled_winners
+    js = ('<script>window.QISO_RECORDS = ' + _json(rows) + ';</script><script>' + COMMON_JS + '</script>' + HISTORY_JS
+          + '<script>window.RCR_VS_SETTLED = ' + _json(settled_winners()) + ';</script>' + _sig.history_signals_js())
     return _shell('Pick History', '/history', body, extra_js=js)
 
 

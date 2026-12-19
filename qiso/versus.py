@@ -390,7 +390,7 @@ VERSUS_JS = r'''<script id="rcr-versus-js">
     var a = load().slice().sort(function(x, y){ return String(y.ts).localeCompare(String(x.ts)); });
     var tb = document.getElementById('vs-log');
     document.getElementById('vs-log-count').textContent = a.length + ' logged';
-    if (!a.length) { tb.innerHTML = '<tr><td colspan="7" class="vs-note">No picks logged yet. Use AGREE or FADE on a game above.</td></tr>'; return; }
+    if (!a.length) { tb.innerHTML = '<tr><td colspan="8" class="vs-note">No picks logged yet. Use AGREE or FADE on a game above.</td></tr>'; return; }
     tb.innerHTML = a.map(function(p){
       var g = grade(p), k = esc(key(p));
       var res = g.you ? g.you.toUpperCase() : 'PENDING';
@@ -400,7 +400,7 @@ VERSUS_JS = r'''<script id="rcr-versus-js">
         '<td><span class="vs-pill ' + p.choice + '">' + (p.choice === 'agree' ? 'AGREE' : 'FADE') + '</span></td>' +
         '<td><span class="res-' + (g.you || 'push') + '">' + res + '</span>' + (g.src === 'auto' ? '<span class="vs-auto">auto-graded from QISO settled result</span>' : (g.src === 'manual' ? '<span class="vs-auto">manual</span>' : '')) +
         '<span class="vs-res">' + btns + '</span></td>' +
-        '<td><button type="button" class="vs-del" data-del="' + k + '" aria-label="Delete">\u2715</button></td></tr>';
+        '<td class="vs-sig-cell"></td><td><button type="button" class="vs-del" data-del="' + k + '" aria-label="Delete">\u2715</button></td></tr>';
     }).join('');
   }
   function renderAll(){ renderBoard(); renderGames(); renderLog(); }
@@ -444,6 +444,7 @@ def _json(obj: Any) -> str:
 
 def render_versus_page() -> str:
     from qiso import tools_pages as T
+    from qiso import signals as _sig
     lg = lined_games()
     q = qiso_ledger_record()
     games = lg['games']
@@ -464,10 +465,11 @@ def render_versus_page() -> str:
 <div class="vs-games" id="vs-games"></div></section>
 <section class="tp-panel"><h2 style="margin-top:0">Head-to-Head Pick Log</h2>
 <div class="vs-tools"><span class="vs-note" id="vs-log-count"></span><button type="button" id="vs-csv">EXPORT CSV</button><a class="vs-note" href="/history">QISO settled history &rarr;</a></div>
-<div class="tp-table-wrap"><table class="tp-table"><thead><tr><th>Date</th><th>Matchup</th><th>Your Pick</th><th>QISO Pick</th><th>Agree/Fade</th><th>Result (Win / Loss / Push)</th><th></th></tr></thead>
+<div class="tp-table-wrap"><table class="tp-table"><thead><tr><th>Date</th><th>Matchup</th><th>Your Pick</th><th>QISO Pick</th><th>Agree/Fade</th><th>Result (Win / Loss / Push)</th><th>Signals</th><th></th></tr></thead>
 <tbody id="vs-log"></tbody></table></div>
-<p class="vs-note">Results auto-grade from QISO's real settled winner picks once a game settles; use WIN / LOSS / PUSH to grade or override manually. Research &amp; tracking only.</p></section>'''
-    js = ('<script>window.RCR_VS_GAMES = ' + _json(games) + '; window.RCR_VS_SETTLED = ' + _json(settled_winners()) + ';</script>' + VERSUS_JS)
+<p class="vs-note">Tap signal chips on a game card or in the log to tag why you picked it (Edge Size, Line Move, Injury Flag, Sharp Split, High Win %, CLV Value, Model Confidence, External Pick).</p>
+<p class="vs-note">Results auto-grade from QISO's real settled winner picks once a game settles; use WIN / LOSS / PUSH to grade or override manually. Research &amp; tracking only.</p></section>''' + _sig.versus_perf_html()
+    js = ('<script>window.RCR_VS_GAMES = ' + _json(games) + '; window.RCR_VS_SETTLED = ' + _json(settled_winners()) + ';</script>' + VERSUS_JS + _sig.versus_signals_js())
     doc = T._shell('Human vs Model', '/versus', body, extra_css=VERSUS_CSS, extra_js=js)
     # compact quick link back to the hub sidebar tools
     return doc
