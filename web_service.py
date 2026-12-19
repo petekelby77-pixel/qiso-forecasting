@@ -135,6 +135,7 @@ def _shared_nav(active: str = 'home') -> str:
         ('home', '/', 'Home'),
         ('daily', '/daily', "Today's Picks"),
         ('report', '/daily/report', 'Full Model Report'),
+        ('versus', '/versus', 'Human vs Model'),
     ]
     links = []
     for key, href, label in items:
@@ -466,8 +467,26 @@ class Handler(BaseHTTPRequestHandler):
                         body = doc.encode('utf-8')
                     except Exception:
                         pass
+                    try:
+                        from qiso.versus import collapse_daily_details
+                        doc = collapse_daily_details(doc)
+                        body = doc.encode('utf-8')
+                    except Exception:
+                        pass
             except Exception:
                 pass
+            if target != board:
+                try:
+                    from qiso.versus import inject_report_nav
+                    doc = inject_report_nav(body.decode('utf-8'))
+                    try:
+                        from qiso.branding import apply_hud
+                        doc = apply_hud(doc)
+                    except Exception:
+                        pass
+                    body = doc.encode('utf-8')
+                except Exception:
+                    pass
             self._send(body, 'text/html; charset=utf-8')
             return
 
@@ -596,11 +615,12 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(503, 'Simulator unavailable')
             return
 
-        if path in ('/bankroll', '/lab', '/history'):
+        if path in ('/bankroll', '/lab', '/history', '/versus'):
             try:
                 from qiso import tools_pages
                 doc = {'/bankroll': tools_pages.render_bankroll_page, '/lab': tools_pages.render_lab_page,
-                       '/history': tools_pages.render_history_page}[path]()
+                       '/history': tools_pages.render_history_page,
+                       '/versus': tools_pages.render_versus_page}[path]()
                 self._send(doc.encode('utf-8'), 'text/html; charset=utf-8')
             except Exception:
                 self.send_error(503, 'Tool page unavailable')
@@ -649,6 +669,11 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 from qiso.tools_pages import inject_brief_tabs
                 doc = inject_brief_tabs(doc)
+            except Exception:
+                pass
+            try:
+                from qiso.versus import tighten_home
+                doc = tighten_home(doc)
             except Exception:
                 pass
             self._send(doc.encode(), 'text/html; charset=utf-8')

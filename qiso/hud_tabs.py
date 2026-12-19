@@ -215,6 +215,21 @@ TABS_JS = r'''<script id="qiso-tabs-js">
   if (['CFB','CBB','NFL','NBA','NHL','EPL','ALL','SHARP'].indexOf(want) >= 0) sport = want;
   day = defaultDay();
   window.filterRows();
+  // NB-30: arriving from a homepage sport folder (/daily?sport=CFB ...) lands straight on that sport's games.
+  if (want && want !== 'ALL' && sport === want) {
+    var scrollToFolder = function(){
+      var target = document.getElementById('qiso-tabs') || document.getElementById('upcoming-table');
+      var h = null, hs = document.querySelectorAll('h2');
+      for (var i = 0; i < hs.length; i++) { if (hs[i].textContent.trim() === 'Upcoming Games') { h = hs[i]; break; } }
+      target = h || target;
+      if (!target) return;
+      var reduce = false;
+      try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+      target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    };
+    if (document.readyState === 'complete') setTimeout(scrollToFolder, 150);
+    else window.addEventListener('load', function(){ setTimeout(scrollToFolder, 150); });
+  }
 })();
 </script>'''
 
@@ -322,6 +337,7 @@ def home_sport_buttons_html() -> str:
         '<a class="tool-tab" href="/bankroll"><span class="tool-icon" aria-hidden="true">' + X.ICON_BANKROLL + '</span><span>Bankroll</span></a>'
         '<a class="tool-tab" href="/lab"><span class="tool-icon" aria-hidden="true">' + X.ICON_LAB + '</span><span>Model Lab</span></a>'
         '<a class="tool-tab" href="/history"><span class="tool-icon" aria-hidden="true">' + X.ICON_HISTORY + '</span><span>History</span></a>'
+        '<a class="tool-tab" href="/versus"><span class="tool-icon" aria-hidden="true">' + X.ICON_VERSUS + '</span><span>Human vs Model</span></a>'
     )
     return ('<nav class="home-sports" id="home-sports" aria-label="Sport folders">'
             '<div class="home-sports-title">Games &middot; Sport Folders</div>'

@@ -315,3 +315,11 @@ BOOK_TRACK_JS = r'''<script id="qiso-book-track-js">
   window.addEventListener('storage', function(e){ if (e.key === KEY) sync(); });
 })();
 </script>'''
+
+# NB-30: Human vs Model sidebar icon — human head (gold) vs QISO microchip (cyan), split by a gold "VS" bolt.
+ICON_VERSUS = _icon(
+    '<circle cx="8" cy="9" r="4" stroke="#ffe08a"/><path d="M2.5 25c0-5 2.5-8 5.5-8s5.5 3 5.5 8" stroke="#ffe08a"/>'
+    '<rect x="19" y="7" width="10" height="10" rx="1.5" stroke="#7de8ff"/><rect x="22" y="10" width="4" height="4" fill="#00ff88" stroke="none"/>'
+    '<path d="M21 7V4M24 7V4M27 7V4M21 17v3M24 17v3M27 17v3M19 10h-2.5M19 14h-2.5M29 10h2M29 14h2" stroke="#7de8ff" stroke-width="1.4"/>'
+    '<path d="M16.5 3l-2 12h3l-2 13" stroke="#f0b849" stroke-width="1.6"/>'
+)

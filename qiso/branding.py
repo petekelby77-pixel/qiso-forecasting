@@ -390,10 +390,10 @@ main{max-width:1360px !important}
 .logo-frame{width:min(1240px,96vw);gap:18px}
 .site-logo{max-width:720px !important;width:min(720px,86vw) !important;flex:0 0 auto;
 clip-path:none !important;-webkit-mask-image:none !important;mask-image:none !important;
-padding:10px;box-sizing:border-box;
+padding:1px;box-sizing:border-box;/* NB-30: razor-thin 1px hairline frame */
 background:linear-gradient(135deg,rgba(255,224,138,.9),rgba(56,189,248,.55) 35%,rgba(200,128,58,.8) 70%,rgba(255,224,138,.9)) !important;
 filter:drop-shadow(0 0 22px rgba(240,184,73,.30)) drop-shadow(0 0 40px rgba(56,189,248,.20)) !important}
-.logo-laser{max-width:none !important;flex:1 1 0;height:3px !important}
+.logo-laser{max-width:none !important;flex:1 1 0;height:1px !important}
 .logo-laser.left{box-shadow:0 0 12px rgba(34,229,104,.9),0 0 30px rgba(34,229,104,.45) !important}
 .logo-laser.right{box-shadow:0 0 12px rgba(255,59,59,.9),0 0 30px rgba(255,59,59,.45) !important}
 .site-logo-wrap::before{width:min(1200px,98%) !important}
@@ -408,7 +408,7 @@ filter:drop-shadow(0 0 22px rgba(240,184,73,.30)) drop-shadow(0 0 40px rgba(56,1
 .table-wrap td:nth-child(3),.table td:nth-child(3){min-width:150px}
 .table-wrap td:nth-child(6),.table td:nth-child(6){min-width:120px}
 @media (max-width:900px){.logo-laser{display:none}.logo-frame{gap:0}}
-@media (max-width:640px){.site-logo{width:92vw !important;padding:6px}.brand strong{font-size:.86rem !important;letter-spacing:.08em !important}}
+@media (max-width:640px){.site-logo{width:92vw !important;padding:1px}.brand strong{font-size:.86rem !important;letter-spacing:.08em !important}}
 
 /* ===== v2b: brand box = POWERED BY QISO badge look ===== */
 .brand{border:2px solid transparent !important;padding:8px 26px 8px 24px !important;

@@ -208,7 +208,13 @@ def battery_html(info: Optional[Dict[str, Any]], clv_status: str) -> str:
     if not info:
         return ''
     e = info['edge_pts']
-    cells = max(0, min(10, int(round(e)))) if e > 0 else 0  # only positive edges light cells; <= 0 -> all empty  # 1 cell per 1.0 pt of model-vs-market edge, capped at 10
+    if e > 0:
+        cells = max(0, min(10, int(round(e))))  # 1 green cell per 1.0 pt of positive edge, capped at 10
+    elif e < 0:
+        import math
+        cells = max(1, min(10, int(math.ceil(abs(e) - 1e-9))))  # NB-30: negative edges light glowing red cells (-0.5 -> 1, -2.0 -> 2, -15.1 -> 10)
+    else:
+        cells = 0  # 1 cell per 1.0 pt of model-vs-market edge, capped at 10
     tone = 'pos' if e > 0 else ('neg' if e < 0 else 'flat')
     seg = ''.join(f'<i class="{"on" if i < cells else ""}"></i>' for i in range(10))
     pending = 'Pending close' if clv_status == 'pending' else 'CLV tracked'
@@ -254,7 +260,7 @@ def inject_edge_meters(doc: str) -> str:
 def _shell(title: str, active: str, body: str, extra_css: str = '', extra_js: str = '') -> str:
     from qiso.branding import logo_html, theme_css, apply_hud
     nav = [('Home', '/'), ("Today's Picks", '/daily'), ('QISO Simulator', '/simulator'), ('Bankroll', '/bankroll'),
-           ('Model Lab', '/lab'), ('History', '/history'), ('Full Model Report', '/daily/report')]
+           ('Model Lab', '/lab'), ('History', '/history'), ('Human vs Model', '/versus'), ('Full Model Report', '/daily/report')]
     links = ''.join(f'<a class="nav-link{" active" if href == active else ""}" href="{href}">{html.escape(lbl)}</a>' for lbl, href in nav)
     doc = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -762,3 +768,9 @@ def inject_brief_tabs(doc: str) -> str:
     if '</body>' in doc:
         return doc.replace('</body>', BRIEF_JS + '</body>', 1)
     return doc + BRIEF_JS
+
+
+def render_versus_page() -> str:
+    """NB-30 Human vs Model page (/versus)."""
+    from qiso.versus import render_versus_page as _r
+    return _r()
