@@ -573,6 +573,32 @@ def get_dashboard_clv_summary(
 
 
 # --------------------------------------------------------------------------- HTML rendering
+def _clv_bar_html(o: Dict[str, Any]) -> str:
+    """Segmented neon bar: beat close (green) vs matched (cyan) vs missed close (red)."""
+    try:
+        beat, match, miss = int(o.get('beat', 0) or 0), int(o.get('matched_close', 0) or 0), int(o.get('missed', 0) or 0)
+    except (TypeError, ValueError):
+        return ''
+    tot = beat + match + miss
+    if tot <= 0:
+        return ''
+    pb, pm, px = (100.0 * v / tot for v in (beat, match, miss))
+    return (
+        '<div class="clv-bar-wrap" aria-label="Beat, matched and missed close breakdown">'
+        '<div class="clv-bar" role="img" '
+        f'aria-label="Beat close {pb:.1f}%, matched {pm:.1f}%, missed close {px:.1f}%">'
+        f'<span class="seg-beat" style="width:{pb:.2f}%"></span>'
+        f'<span class="seg-match" style="width:{pm:.2f}%"></span>'
+        f'<span class="seg-miss" style="width:{px:.2f}%"></span>'
+        '</div>'
+        '<div class="clv-bar-legend">'
+        f'<span class="lg-beat"><i></i>Beat close {beat:,} ({pb:.1f}%)</span>'
+        f'<span class="lg-match"><i></i>Matched {match:,} ({pm:.1f}%)</span>'
+        f'<span class="lg-miss"><i></i>Missed close {miss:,} ({px:.1f}%)</span>'
+        '</div></div>'
+    )
+
+
 def render_clv_section(summary: Optional[Dict[str, Any]] = None, recent_limit: int = 12) -> str:
     try:
         s = summary or get_dashboard_clv_summary(recent_limit=recent_limit)
@@ -587,8 +613,10 @@ def render_clv_section(summary: Optional[Dict[str, Any]] = None, recent_limit: i
         (f"{o.get('missed', 0)}", 'Missed close'),
         (f"{o.get('n', 0):,}", 'Settled picks with a verified close'),
     ]
-    stat_html = ''.join(f'<div class="clv-stat"><div class="n">{escape(v)}</div><div class="l">{escape(l)}</div></div>'
-                        for v, l in stats)
+    kinds = ['rate', 'beat', 'match', 'miss', 'total']
+    stat_html = ''.join(f'<div class="clv-stat {k}"><div class="n">{escape(v)}</div><div class="l">{escape(l)}</div></div>'
+                        for k, (v, l) in zip(kinds, stats))
+    bar_html = _clv_bar_html(o)
     grp_labels = {
         'ledger_winner_moneyline': 'Ledger winner picks (Kalshi, prob pts)',
         'daily_winner_spread': 'Daily winner picks — spread (DraftKings, pts)',
@@ -624,6 +652,7 @@ def render_clv_section(summary: Optional[Dict[str, Any]] = None, recent_limit: i
         '<p class="clv-meta" style="color:var(--muted,#cbd5e1)">Green = beat the closing line, red = missed it, slate = matched it. '
         'Picks whose game has not closed yet show “CLV: pending close”.</p>'
         f'<div class="clv-stats">{stat_html}</div>'
+        f'{bar_html}'
         f'{locked_html}'
         '<h3>Recent settled picks</h3>'
         f'<ul class="clv-list">{recent_html}</ul>'

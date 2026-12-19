@@ -446,6 +446,26 @@ class Handler(BaseHTTPRequestHandler):
                 from qiso.branding import apply_branding
                 doc = apply_branding(doc)
                 body = doc.encode('utf-8')
+                # NB-29 sport folder tabs + day sub-tabs on /daily.
+                if target == board:
+                    try:
+                        from qiso.hud_tabs import apply_daily_tabs
+                        doc = apply_daily_tabs(doc)
+                        body = doc.encode('utf-8')
+                    except Exception:
+                        pass
+                    try:
+                        from qiso.tools_pages import inject_edge_meters
+                        doc = inject_edge_meters(doc)
+                        body = doc.encode('utf-8')
+                    except Exception:
+                        pass
+                    try:
+                        from qiso.sparklines import inject_sparklines
+                        doc = inject_sparklines(doc)
+                        body = doc.encode('utf-8')
+                    except Exception:
+                        pass
             except Exception:
                 pass
             self._send(body, 'text/html; charset=utf-8')
@@ -568,6 +588,24 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(json.dumps(meta).encode(), 'application/json')
             return
 
+        if path == '/simulator':
+            try:
+                from qiso.simulator import render_simulator_page
+                self._send(render_simulator_page().encode('utf-8'), 'text/html; charset=utf-8')
+            except Exception:
+                self.send_error(503, 'Simulator unavailable')
+            return
+
+        if path in ('/bankroll', '/lab', '/history'):
+            try:
+                from qiso import tools_pages
+                doc = {'/bankroll': tools_pages.render_bankroll_page, '/lab': tools_pages.render_lab_page,
+                       '/history': tools_pages.render_history_page}[path]()
+                self._send(doc.encode('utf-8'), 'text/html; charset=utf-8')
+            except Exception:
+                self.send_error(503, 'Tool page unavailable')
+            return
+
         if path not in ('/', '/healthz', '/api/status'):
             self.send_error(404)
             return
@@ -584,6 +622,33 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 from qiso.clv_badges import inject_home_clv
                 doc = inject_home_clv(doc)
+                try:
+                    from qiso.tools_pages import inject_close_compare
+                    doc = inject_close_compare(doc)
+                except Exception:
+                    pass
+            except Exception:
+                pass
+            # NB-29 futuristic HUD pass (fonts, HUD bar, laser-framed logo) on the homepage.
+            try:
+                from qiso.branding import apply_hud
+                doc = apply_hud(doc)
+            except Exception:
+                pass
+            # NB-29 homepage sport folder buttons linking to /daily?sport=...
+            try:
+                from qiso.hud_tabs import inject_home_sports
+                doc = inject_home_sports(doc)
+            except Exception:
+                pass
+            try:
+                from qiso.tools_pages import inject_streak
+                doc = inject_streak(doc)
+            except Exception:
+                pass
+            try:
+                from qiso.tools_pages import inject_brief_tabs
+                doc = inject_brief_tabs(doc)
             except Exception:
                 pass
             self._send(doc.encode(), 'text/html; charset=utf-8')
