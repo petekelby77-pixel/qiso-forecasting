@@ -440,6 +440,13 @@ class Handler(BaseHTTPRequestHandler):
                 doc = inject_daily_clv(doc) if target == board else inject_report_clv(doc)
                 body = doc.encode('utf-8')
             except Exception:
+                doc = body.decode('utf-8', 'replace')
+            # RCR logo + carbon-fiber theme on stored report pages generated before the redesign.
+            try:
+                from qiso.branding import apply_branding
+                doc = apply_branding(doc)
+                body = doc.encode('utf-8')
+            except Exception:
                 pass
             self._send(body, 'text/html; charset=utf-8')
             return

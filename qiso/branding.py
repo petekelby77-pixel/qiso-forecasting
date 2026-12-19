@@ -99,3 +99,14 @@ def logo_html() -> str:
 
 def theme_css() -> str:
     return LOGO_CSS + THEME_CSS
+
+
+def apply_branding(doc: str) -> str:
+    """Serve-time fallback: add the RCR theme CSS and hero logo to a stored page that lacks them
+    (e.g. a previously generated /daily/report file). No-op when the page already has them."""
+    if '--rcr-gold' not in doc:
+        css = '<style id="rcr-theme">' + theme_css() + '</style>'
+        doc = doc.replace('</head>', css + '</head>', 1) if '</head>' in doc else css + doc
+    if 'id="site-logo"' not in doc and '<main>' in doc:
+        doc = doc.replace('<main>', '<main>\n' + logo_html(), 1)
+    return doc
