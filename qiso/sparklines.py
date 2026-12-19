@@ -25,11 +25,35 @@ def _latest_picks():
 def _history():
     try:
         import pandas as pd
-        if not ODDS_HISTORY.is_file():
-            return None
-        return pd.read_csv(ODDS_HISTORY, dtype={'event_id': str})
+        if ODDS_HISTORY.is_file():
+            return pd.read_csv(ODDS_HISTORY, dtype={'event_id': str})
+        return _history_from_picks(pd)
     except Exception:
         return None
+
+
+
+def _history_from_picks(pd):
+    """Fallback when data/live/odds_history.csv is not deployed: real market spreads recorded in the
+    committed daily picks files (one snapshot per slate file). Home spread -> picked side line."""
+    rows = []
+    for f in sorted(PICKS_DIR.glob('picks-v2-*.csv')):
+        day = f.stem.replace('picks-v2-', '')
+        try:
+            x = pd.read_csv(f, dtype={'event_id': str})
+        except Exception:
+            continue
+        if 'market_home_spread' not in x.columns:
+            continue
+        for _, r in x.iterrows():
+            try:
+                hs = float(r['market_home_spread'])
+            except Exception:
+                continue
+            eid = str(r['event_id']).split('.')[0]
+            rows.append({'event_id': eid, 'market': 'spread', 'selection': 'home', 'line': hs, 'observed_utc': day + 'T12:00'})
+            rows.append({'event_id': eid, 'market': 'spread', 'selection': 'away', 'line': -hs, 'observed_utc': day + 'T12:00'})
+    return pd.DataFrame(rows, columns=['event_id', 'market', 'selection', 'line', 'observed_utc']) if rows else None
 
 
 def _snapshots(hist, event_id: str, pick_home: bool) -> List[Dict[str, Any]]:

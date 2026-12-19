@@ -51,6 +51,20 @@ def ledger_picks() -> List[Dict[str, Any]]:
             'p': r.get('model_prob_picked'), 'price': price,
             'clv': r.get('clv_prob_points') if r.get('status') == 'matched' else None,
         })
+    if not out:
+        # Fallback for deployments without logs/clv_historical_estimate.json (gitignored):
+        # the committed verified CLV summary's ledger records (pick-time Kalshi price not stored there).
+        for c in clv_records():
+            if c.get('src') != 'ledger':
+                continue
+            res = str(c.get('result') or '').lower()
+            if res not in ('win', 'loss'):
+                continue
+            out.append({
+                'id': str(c.get('id')), 'sport': _sport(c.get('sport')), 'date': c.get('date'),
+                'start': c.get('date') or '', 'game': c.get('game'), 'pick': c.get('pick'), 'result': res,
+                'p': None, 'price': None, 'clv': c.get('clv'),
+            })
     out.sort(key=lambda x: (str(x['start']), x['id']))
     return out
 
@@ -427,7 +441,7 @@ def render_bankroll_page() -> str:
         o = {}
     w = sum(1 for r in L if r['result'] == 'win')
     body = f'''<h1>Bankroll &middot; Equity Curve</h1>
-<p class="muted">Real historical curve from QISO's {len(L)} settled prospective-ledger picks (Nov 28 – Dec 18, 2026). Research / tracking only; not betting advice.</p>
+<p class="muted">Real historical curve from QISO's {len(L)} settled prospective-ledger picks{(' (' + str(min(str(r['date']) for r in L)) + ' – ' + str(max(str(r['date']) for r in L)) + ')') if L else ''}. Research / tracking only; not betting advice.</p>
 <section class="tp-panel"><div class="tp-controls">
 <label>Starting bankroll ($)<input id="bk-start" type="number" min="0" step="50" value="1000"></label>
 <label>Unit size ($)<input id="bk-unit" type="number" min="0" step="1" value="10"></label>
