@@ -1,0 +1,297 @@
+{
+  "generated_at": "2026-12-19T17:19:45+00:00",
+  "source": "data/ledger/prospective.db (forecasts joined to settlements; pick = higher model probability)",
+  "note": "Win rate is how often the model picked the winner, not profit against the spread. For tracking and entertainment only, not betting advice.",
+  "tier_rules": {
+    "quiet": "quarantined or settled win rate < 50%",
+    "aggressive": "settled win rate >= 70% with >= 75 settled games",
+    "standard": "settled win rate >= 62%",
+    "selective": "settled win rate between 50% and 62%"
+  },
+  "speak_up_rule": "lowest model-probability cutoff (0.55..0.75 step 0.05) where settled picks at or above it met the tier target win rate (aggressive 70%, standard 65%, selective 70%; min 10 picks); otherwise the best cutoff",
+  "edge_note": "edge_pct = model probability minus market implied probability, in percentage points. Aggressive leagues require no edge: in settled CBB/CFB, picks where the model disagreed with the market won less often.",
+  "aliases": {
+    "nfl": "NFL",
+    "football": "NFL",
+    "nba": "NBA",
+    "basketball": "NBA",
+    "cfb": "CFB",
+    "ncaaf": "CFB",
+    "college football": "CFB",
+    "college_football": "CFB",
+    "cbb": "CBB",
+    "ncaab": "CBB",
+    "ncaamb": "CBB",
+    "college basketball": "CBB",
+    "college_basketball": "CBB",
+    "nhl": "NHL",
+    "hockey": "NHL",
+    "soccer": "SOCCER",
+    "epl": "SOCCER",
+    "eng.1": "SOCCER",
+    "premier league": "SOCCER",
+    "premier_league": "SOCCER",
+    "mls": "SOCCER"
+  },
+  "leagues": {
+    "NFL": {
+      "league": "NFL",
+      "settled_wins": 28,
+      "settled_losses": 13,
+      "settled_n": 41,
+      "empirical_win_rate": 0.6829,
+      "tier": "standard",
+      "min_model_prob": 0.55,
+      "min_edge_pct": 2.0,
+      "max_daily_picks": 4,
+      "max_daily_alerts": 3,
+      "stake_multiplier": 0.6,
+      "paper_only": false,
+      "threshold_curve": {
+        "0.55": {
+          "n": 35,
+          "win_rate": 0.6857
+        },
+        "0.60": {
+          "n": 25,
+          "win_rate": 0.76
+        },
+        "0.65": {
+          "n": 18,
+          "win_rate": 0.8333
+        },
+        "0.70": {
+          "n": 12,
+          "win_rate": 0.8333
+        },
+        "0.75": {
+          "n": 8,
+          "win_rate": 0.875
+        }
+      },
+      "daily_picks_csv_record": {
+        "winner": {
+          "won": 29,
+          "lost": 10,
+          "push": 0
+        },
+        "over_under": {
+          "won": 19,
+          "lost": 20,
+          "push": 0
+        }
+      },
+      "plain_english_rule": "NFL speaks up normally: it went 28-13 (68.3%) over 41 settled games, so QISO surfaces a pick only when the model gives it at least 55% to win, at most 4 picks and 3 alerts a day."
+    },
+    "NBA": {
+      "league": "NBA",
+      "settled_wins": 76,
+      "settled_losses": 41,
+      "settled_n": 117,
+      "empirical_win_rate": 0.6496,
+      "tier": "standard",
+      "min_model_prob": 0.65,
+      "min_edge_pct": 2.0,
+      "max_daily_picks": 4,
+      "max_daily_alerts": 3,
+      "stake_multiplier": 0.6,
+      "paper_only": false,
+      "threshold_curve": {
+        "0.55": {
+          "n": 89,
+          "win_rate": 0.6404
+        },
+        "0.60": {
+          "n": 70,
+          "win_rate": 0.5714
+        },
+        "0.65": {
+          "n": 53,
+          "win_rate": 0.6792
+        },
+        "0.70": {
+          "n": 36,
+          "win_rate": 0.6944
+        },
+        "0.75": {
+          "n": 21,
+          "win_rate": 0.6667
+        }
+      },
+      "daily_picks_csv_record": {
+        "winner": {
+          "won": 52,
+          "lost": 37,
+          "push": 0
+        },
+        "over_under": {
+          "won": 39,
+          "lost": 50,
+          "push": 0
+        }
+      },
+      "plain_english_rule": "NBA speaks up normally: it went 76-41 (65.0%) over 117 settled games, so QISO surfaces a pick only when the model gives it at least 65% to win, at most 4 picks and 3 alerts a day."
+    },
+    "CFB": {
+      "league": "CFB",
+      "settled_wins": 65,
+      "settled_losses": 24,
+      "settled_n": 89,
+      "empirical_win_rate": 0.7303,
+      "tier": "aggressive",
+      "min_model_prob": 0.55,
+      "min_edge_pct": null,
+      "max_daily_picks": 8,
+      "max_daily_alerts": 6,
+      "stake_multiplier": 1.0,
+      "paper_only": false,
+      "threshold_curve": {
+        "0.55": {
+          "n": 74,
+          "win_rate": 0.7838
+        },
+        "0.60": {
+          "n": 57,
+          "win_rate": 0.7719
+        },
+        "0.65": {
+          "n": 38,
+          "win_rate": 0.8158
+        },
+        "0.70": {
+          "n": 25,
+          "win_rate": 0.84
+        },
+        "0.75": {
+          "n": 12,
+          "win_rate": 0.9167
+        }
+      },
+      "daily_picks_csv_record": {
+        "winner": {
+          "won": 18,
+          "lost": 9,
+          "push": 0
+        },
+        "over_under": {
+          "won": 13,
+          "lost": 14,
+          "push": 0
+        }
+      },
+      "plain_english_rule": "College football speaks up often: it went 65-24 (73.0%) over 89 settled games, so QISO surfaces a pick only when the model gives it at least 55% to win, at most 8 picks and 6 alerts a day."
+    },
+    "CBB": {
+      "league": "CBB",
+      "settled_wins": 690,
+      "settled_losses": 216,
+      "settled_n": 906,
+      "empirical_win_rate": 0.7616,
+      "tier": "aggressive",
+      "min_model_prob": 0.55,
+      "min_edge_pct": null,
+      "max_daily_picks": 8,
+      "max_daily_alerts": 6,
+      "stake_multiplier": 1.0,
+      "paper_only": false,
+      "threshold_curve": {
+        "0.55": {
+          "n": 867,
+          "win_rate": 0.767
+        },
+        "0.60": {
+          "n": 822,
+          "win_rate": 0.7847
+        },
+        "0.65": {
+          "n": 751,
+          "win_rate": 0.8043
+        },
+        "0.70": {
+          "n": 670,
+          "win_rate": 0.8284
+        },
+        "0.75": {
+          "n": 571,
+          "win_rate": 0.8651
+        }
+      },
+      "plain_english_rule": "College basketball speaks up often: it went 690-216 (76.2%) over 906 settled games, so QISO surfaces a pick only when the model gives it at least 55% to win, at most 8 picks and 6 alerts a day."
+    },
+    "NHL": {
+      "league": "NHL",
+      "settled_wins": 84,
+      "settled_losses": 59,
+      "settled_n": 143,
+      "empirical_win_rate": 0.5874,
+      "tier": "selective",
+      "min_model_prob": 0.6,
+      "min_edge_pct": 3.0,
+      "max_daily_picks": 2,
+      "max_daily_alerts": 1,
+      "stake_multiplier": 0.35,
+      "paper_only": false,
+      "threshold_curve": {
+        "0.55": {
+          "n": 105,
+          "win_rate": 0.619
+        },
+        "0.60": {
+          "n": 79,
+          "win_rate": 0.7089
+        },
+        "0.65": {
+          "n": 43,
+          "win_rate": 0.7442
+        },
+        "0.70": {
+          "n": 27,
+          "win_rate": 0.7407
+        },
+        "0.75": {
+          "n": 14,
+          "win_rate": 0.7143
+        }
+      },
+      "plain_english_rule": "NHL only speaks up selectively: it went 84-59 (58.7%) over 143 settled games, so QISO surfaces a pick only when the model gives it at least 60% to win, at most 2 picks and 1 alert a day."
+    },
+    "SOCCER": {
+      "league": "SOCCER",
+      "settled_wins": 15,
+      "settled_losses": 23,
+      "settled_n": 38,
+      "empirical_win_rate": 0.3947,
+      "tier": "quiet",
+      "min_model_prob": null,
+      "min_edge_pct": null,
+      "max_daily_picks": 0,
+      "max_daily_alerts": 0,
+      "stake_multiplier": 0.0,
+      "paper_only": true,
+      "threshold_curve": {
+        "0.55": {
+          "n": 28,
+          "win_rate": 0.4643
+        },
+        "0.60": {
+          "n": 22,
+          "win_rate": 0.5
+        },
+        "0.65": {
+          "n": 17,
+          "win_rate": 0.5294
+        },
+        "0.70": {
+          "n": 13,
+          "win_rate": 0.6154
+        },
+        "0.75": {
+          "n": 8,
+          "win_rate": 0.625
+        }
+      },
+      "soccer_policy_status": "quarantined_paper_only",
+      "plain_english_rule": "Soccer/EPL stays quiet: it went 15-23 (39.5%) over 38 settled games and is paper-only, so QISO logs its picks but does not surface them or send alerts."
+    }
+  }
+}

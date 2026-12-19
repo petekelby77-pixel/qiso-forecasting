@@ -346,6 +346,14 @@ class Handler(BaseHTTPRequestHandler):
             self._send(target.read_bytes(), 'text/html; charset=utf-8')
             return
 
+        if path == '/api/confidence-map':
+            try:
+                from qiso.confidence_map import load_confidence_map
+                self._send(json.dumps(load_confidence_map()).encode(), 'application/json')
+            except Exception:
+                self.send_error(503, 'Confidence map unavailable')
+            return
+
         if path == '/api/live':
             self._send(json.dumps(live_json()).encode(), 'application/json')
             return
