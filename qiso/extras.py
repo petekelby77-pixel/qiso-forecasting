@@ -40,6 +40,21 @@ background:linear-gradient(180deg,rgba(10,16,24,.96),rgba(4,8,14,.98));border:1.
 box-shadow:0 0 12px rgba(0,212,255,.7),0 0 28px rgba(0,212,255,.3),inset 0 0 12px rgba(0,212,255,.15);
 clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
 #slip-pill b{min-width:22px;text-align:center;padding:1px 6px;color:#0a0c10;background:linear-gradient(180deg,#fff1c2,#ffb800);box-shadow:0 0 8px rgba(255,184,0,.8)}
+/* NB-31 follow-up: no floating bottom-right pill. Parlay Slip lives in the homepage QISO TOOLS sidebar
+   and, on subpages, as a compact button in the top navbar. */
+#slip-pill{display:none !important}
+button.tool-tab.slip-rail-tab{width:100%;cursor:pointer;margin-top:14px;font:inherit}
+button.tool-tab.slip-rail-tab .slip-rail-count{font-family:'JetBrains Mono',ui-monospace,monospace !important;font-style:normal !important;font-size:.8rem !important;
+background:none !important;-webkit-text-fill-color:#ffe08a !important;color:#ffe08a !important;filter:none !important;text-shadow:0 0 8px rgba(255,184,0,.8)}
+button.nav-slip-btn{cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;white-space:nowrap;
+font-family:'Orbitron',system-ui,sans-serif;font-weight:700;font-size:.7rem;letter-spacing:.12em;color:#ffe08a;
+background:linear-gradient(180deg,rgba(10,16,24,.96),rgba(4,8,14,.98));border:1px solid rgba(255,184,0,.85);
+clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);
+box-shadow:0 0 8px rgba(255,184,0,.35),inset 0 0 10px rgba(255,184,0,.08)}
+button.nav-slip-btn:hover{box-shadow:0 0 14px rgba(255,184,0,.8)}
+button.nav-slip-btn .slip-rail-count{font-family:'JetBrains Mono',ui-monospace,monospace;color:#fff1c2}
+html[data-theme="light"] button.nav-slip-btn{background:#fff;color:#7a5200}
+html[data-theme="light"] button.tool-tab.slip-rail-tab .slip-rail-count{color:#7a5200 !important;-webkit-text-fill-color:#7a5200 !important}
 #slip-drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,94vw);z-index:95;transform:translateX(105%);transition:transform .25s cubic-bezier(.22,1,.36,1);
 padding:20px 18px;overflow-y:auto;color:#f1f5f9;
 background:repeating-linear-gradient(27deg,rgba(255,255,255,.06) 0 1px,transparent 1px 3px,rgba(0,0,0,.5) 3px 4px,transparent 4px 7px),linear-gradient(160deg,#12161c,#07090c);
@@ -98,23 +113,50 @@ GLOBAL_JS = r'''<script id="qiso-global-extras-js">
   var actx = null;
   function sfxOn(){ return get('qiso_sfx', 'off') === 'on'; }
   function tone(freq, dur, type, gain, delay){ if (!sfxOn()) return; try {
-      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      unlockAudio();
+      if (!actx) return;
       var t0 = actx.currentTime + (delay || 0), o = actx.createOscillator(), g = actx.createGain();
       o.type = type || 'square'; o.frequency.setValueAtTime(freq, t0); o.frequency.exponentialRampToValueAtTime(freq * 1.6, t0 + dur);
       g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(gain || 0.05, t0 + 0.008); g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
       o.connect(g); g.connect(actx.destination); o.start(t0); o.stop(t0 + dur + 0.02); } catch (e) {} }
-  function click(){ tone(1400, 0.06, 'square', 0.035); }
-  function chime(){ tone(880, 0.18, 'sine', 0.06); tone(1320, 0.22, 'sine', 0.05, 0.09); tone(1760, 0.3, 'sine', 0.04, 0.18); }
+  function unlockAudio(){ try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      if (actx.state === 'suspended' && actx.resume) { var pr = actx.resume(); if (pr && pr.catch) pr.catch(function(){}); }
+    } catch (e) {} }
+  function click(){ tone(1400, 0.09, 'square', 0.18); }
+  function chime(){ tone(880, 0.18, 'sine', 0.20); tone(1320, 0.22, 'sine', 0.18, 0.09); tone(1760, 0.3, 'sine', 0.16, 0.18); }
   function syncSfx(){ var b = document.getElementById('sfx-toggle'); if (b) { b.textContent = sfxOn() ? 'SFX: ON' : 'SFX: OFF'; b.setAttribute('aria-pressed', sfxOn() ? 'true' : 'false'); } }
   syncSfx();
-  document.addEventListener('click', function(e){
-    var t = e.target.closest ? e.target.closest('#sfx-toggle, #theme-toggle, .tool-tab, .home-sport-btn, .sport-tab, .day-tab, .top-card, .nav-link, .slip-add, #slip-pill, .sim-run') : null;
-    if (!t) return;
-    if (t.id === 'sfx-toggle') { set('qiso_sfx', sfxOn() ? 'off' : 'on'); syncSfx(); click(); return; }
-    if (t.id === 'theme-toggle') { var n = document.documentElement.getAttribute('data-theme') === 'light' ? 'carbon' : 'light'; set('qiso_theme', n); applyTheme(n); click(); return; }
+  var SFX_SEL = '#sfx-toggle, #theme-toggle, .tool-tab, .home-sport-btn, .sport-tab, .day-tab, .top-card, .nav-link, .slip-add, .nav-slip-btn, .sim-run, .brief-tab, .rec-pill, .jn';
+  var lastPointerSound = 0;
+  function playFor(t){
     if (t.matches('.sport-tab[data-sport="SHARP"], a[href="/daily?sport=SHARP"]')) chime(); else click();
+  }
+  /* NB-31: play on pointerdown so link taps sound before the browser navigates away. */
+  document.addEventListener('pointerdown', function(e){
+    unlockAudio();
+    var t = e.target.closest ? e.target.closest(SFX_SEL) : null;
+    if (!t) return;
+    if (t.id === 'sfx-toggle') { if (!sfxOn()) { set('qiso_sfx', 'on'); syncSfx(); chime(); } else { click(); set('qiso_sfx', 'off'); syncSfx(); } lastPointerSound = Date.now(); t.__sfxHandled = true; return; }
+    lastPointerSound = Date.now();
+    if (t.id === 'theme-toggle') { click(); return; }
+    playFor(t);
+  }, true);
+  document.addEventListener('click', function(e){
+    var t = e.target.closest ? e.target.closest(SFX_SEL) : null;
+    if (!t) return;
+    var recent = Date.now() - lastPointerSound < 800;
+    if (t.id === 'sfx-toggle') {
+      if (t.__sfxHandled) { t.__sfxHandled = false; return; }
+      /* keyboard activation (no pointerdown) */
+      if (!sfxOn()) { set('qiso_sfx', 'on'); syncSfx(); unlockAudio(); chime(); } else { set('qiso_sfx', 'off'); syncSfx(); }
+      return;
+    }
+    if (t.id === 'theme-toggle') { var n = document.documentElement.getAttribute('data-theme') === 'light' ? 'carbon' : 'light'; set('qiso_theme', n); applyTheme(n); if (!recent) click(); return; }
+    if (!recent) { unlockAudio(); playFor(t); }
   }, true);
 
+  var SLIP_ICON = '<svg class="tool-svg" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" fill="none" stroke="#7de8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 5px rgba(0,212,255,.9))"><path d="M6 8h20l-2 18H8z" stroke="#ffe08a"/><path d="M11 8V6a5 5 0 0 1 10 0v2" stroke="#ffe08a"/><path d="M11 15h10M11 20h7" stroke="#00ff88"/></svg>';
   var SKEY = 'qiso_parlay_slip_v1';
   function legs(){ try { return JSON.parse(get(SKEY, '[]')) || []; } catch (e) { return []; } }
   function saveLegs(a){ set(SKEY, JSON.stringify(a)); }
@@ -166,20 +208,32 @@ GLOBAL_JS = r'''<script id="qiso-global-extras-js">
       var card = b.closest('.top-card'), leg = card ? legFromCard(card) : legFromRow(b.closest('tr'));
       var on = leg && ids.indexOf(leg.id) >= 0; b.classList.toggle('on', !!on); b.textContent = on ? '✓ In Slip' : '+ Slip';
     });
-    var p = document.getElementById('slip-count'); if (p) p.textContent = String(legs().length);
+    var p = document.getElementById('slip-count'); if (p) p.textContent = '(' + legs().length + ')';
   }
   function ensureUI(){
-    if (document.getElementById('slip-pill')) return;
-    var pill = document.createElement('button'); pill.type = 'button'; pill.id = 'slip-pill';
-    pill.innerHTML = 'PARLAY SLIP <b id="slip-count">0</b>';
+    if (document.getElementById('slip-drawer')) return;
+    var opener = document.createElement('button'); opener.type = 'button';
+    var rail = document.getElementById('home-tools');
+    var navLinks = document.querySelector('.topbar .nav-links') || document.querySelector('.nav-links');
+    if (rail) {
+      opener.className = 'tool-tab slip-rail-tab'; opener.id = 'slip-rail-tab';
+      opener.innerHTML = '<span class="tool-icon" aria-hidden="true">' + SLIP_ICON + '</span><span>Parlay Slip <b class="slip-rail-count" id="slip-count">(0)</b></span>';
+    } else {
+      opener.className = 'nav-slip-btn'; opener.id = 'slip-nav-btn';
+      opener.innerHTML = 'PARLAY SLIP <b class="slip-rail-count" id="slip-count">(0)</b>';
+    }
+    opener.setAttribute('aria-controls', 'slip-drawer'); opener.title = 'Open Parlay Slip';
     var dr = document.createElement('aside'); dr.id = 'slip-drawer'; dr.setAttribute('aria-label', 'Parlay builder research slip');
     dr.innerHTML = '<h2>Parlay Builder · Research Slip</h2><p style="color:#a9c7d6;font-size:.82rem">Saved in this browser. Combined odds use the posted sportsbook moneyline when QISO has one for the pick, otherwise QISO fair odds from the pick win probability. Research / tracking only; not betting advice.</p>' +
       '<div id="slip-legs"></div><div class="slip-stats"><div><b id="slip-odds">—</b><span>Combined American odds</span></div><div><b id="slip-prob">—</b><span>QISO combined win %</span></div>' +
       '<div><b id="slip-payout">—</b><span>Hypothetical payout</span></div><div><b id="slip-profit">—</b><span>Hypothetical profit</span></div></div>' +
       '<label style="font-size:.8rem">Stake ($)<input id="slip-stake" type="number" min="0" step="1" value="10"></label>' +
       '<div class="slip-actions"><button type="button" id="slip-clear">Clear slip</button><button type="button" id="slip-close">Close</button></div>';
-    document.body.appendChild(pill); document.body.appendChild(dr);
-    pill.addEventListener('click', function(){ dr.classList.toggle('open'); });
+    document.body.appendChild(dr);
+    if (rail) { var rx = document.getElementById('rail-extras'); if (rx) rail.insertBefore(opener, rx); else rail.appendChild(opener); }
+    else if (navLinks) navLinks.appendChild(opener);
+    else document.body.appendChild(opener);
+    opener.addEventListener('click', function(){ dr.classList.toggle('open'); try { document.dispatchEvent(new CustomEvent('rcr-slip-open')); } catch (e) {} });
     dr.querySelector('#slip-close').addEventListener('click', function(){ dr.classList.remove('open'); });
     dr.querySelector('#slip-clear').addEventListener('click', function(){ saveLegs([]); syncButtons(); renderSlip(); });
     dr.querySelector('#slip-stake').addEventListener('input', renderSlip);
@@ -310,12 +364,13 @@ BOOK_TRACK_JS = r'''<script id="qiso-book-track-js">
     if (u) { var t2 = get(); delete t2[u.getAttribute('data-untrack')]; set(t2); sync(); }
   }, true);
   function init(){ addButtons(); var n = 0, iv = setInterval(function(){ addButtons(); if (++n > 8) clearInterval(iv); }, 700);
-    var pill = document.getElementById('slip-pill'); if (pill) pill.addEventListener('click', function(){ setTimeout(renderDrawer, 0); }); }
+    document.addEventListener('rcr-slip-open', function(){ setTimeout(renderDrawer, 0); }); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ setTimeout(init, 50); }); else setTimeout(init, 50);
   window.addEventListener('storage', function(e){ if (e.key === KEY) sync(); });
 })();
 </script>'''
 
+# NB-31: Parlay Slip sidebar icon placeholder (set in JS)
 # NB-30: Human vs Model sidebar icon — human head (gold) vs QISO microchip (cyan), split by a gold "VS" bolt.
 ICON_VERSUS = _icon(
     '<circle cx="8" cy="9" r="4" stroke="#ffe08a"/><path d="M2.5 25c0-5 2.5-8 5.5-8s5.5 3 5.5 8" stroke="#ffe08a"/>'

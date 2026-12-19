@@ -94,3 +94,13 @@ def test_home_sport_folders_cyan_css():
     assert 'id="rcr-nb31-css"' in home
     assert '#home-sports .home-sport-btn' in home
     assert home.count('class="home-sport-btn"') == 6
+
+
+def test_parlay_slip_not_floating_and_sfx_resume():
+    for p in PAGES:
+        _, doc = _get(p)
+        assert '#slip-pill{display:none !important}' in doc, p
+        assert 'slip-rail-tab' in doc and 'nav-slip-btn' in doc, p
+        assert "actx.state === 'suspended'" in doc, p
+        assert "addEventListener('pointerdown'" in doc, p
+        assert 'renderDrawer is not defined' not in doc
