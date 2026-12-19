@@ -192,6 +192,7 @@ def page(s):
     summary_json = html.escape(json.dumps(s['prospective_status'], indent=2))
     market_json = html.escape(json.dumps(s.get('market_status', {}), indent=2))
     spoken_js = json.dumps(fs['spoken_text'])
+    spread_subrow = _spread_subrow_html(fs)
 
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -227,6 +228,7 @@ button,.btn{{background:var(--gold);color:#0b1220;border:none;padding:12px 20px;
 .muted{{color:var(--muted);font-size:.92rem;margin:4px 0}}
 .pill{{display:inline-block;padding:6px 12px;border-radius:999px;font-size:.88rem;font-weight:700;margin-right:8px}}
 .pill.ok{{background:#064e3b;color:#a7f3d0}} .pill.warn{{background:#78350f;color:#fde68a}}
+{_spread_css()}
 details{{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:14px 18px;margin-top:24px}}
 summary{{cursor:pointer;font-weight:700;color:var(--gold)}}
 pre{{overflow:auto;background:#080e1a;padding:12px;border-radius:10px;font-size:.85rem}}
@@ -238,7 +240,7 @@ pre{{overflow:auto;background:#080e1a;padding:12px;border-radius:10px;font-size:
   <ol class="four-lines">
     <li id="line-1">{html.escape(lines[0])}</li>
     <li id="line-2">{html.escape(lines[1])}</li>
-    <li id="line-3">{html.escape(lines[2])}</li>
+    <li id="line-3">{html.escape(lines[2])}{spread_subrow}</li>
     <li id="line-4">{html.escape(lines[3])}</li>
   </ol>
   <div class="btn-row">
@@ -312,6 +314,40 @@ async function dismissAlerts() {{
   const b = document.getElementById('alert-banner'); if (b) b.remove();
 }}
 </script></body></html>'''
+
+
+def _spread_json(r):
+    """Structured spread fields for a live pick JSON row."""
+    try:
+        from qiso.spread_display import spread_fields
+        f = spread_fields(r)
+        return {k: f[k] for k in ('market_spread', 'pick_spread', 'pick_spread_label',
+                                 'spread_signal_status', 'spread_signal_label')}
+    except Exception:
+        return {'market_spread': None, 'pick_spread': None, 'pick_spread_label': '—',
+                'spread_signal_status': 'market_only', 'spread_signal_label': 'Market line'}
+
+
+def _spread_css():
+    try:
+        from qiso.spread_display import SPREAD_CSS
+        return SPREAD_CSS
+    except Exception:
+        return ''
+
+
+def _spread_subrow_html(fs):
+    """Spread sub-row inside Line 3 of the four-line screen (lines list stays exactly 4 strings)."""
+    try:
+        from qiso.spread_display import spread_badge_html
+        sp = fs.get('spread')
+        if not isinstance(sp, dict) or not fs.get('best_pick'):
+            return ''
+        label = sp.get('pick_spread_label') or '—'
+        return ('<div class="spread-subrow" id="line-3-spread"><span class="spread-key">Spread:</span> '
+                f'<strong class="spread-pick">{html.escape(str(label))}</strong> {spread_badge_html(sp)}</div>')
+    except Exception:
+        return ''
 
 
 def latest_daily():
@@ -565,6 +601,7 @@ class Handler(BaseHTTPRequestHandler):
                             'market_prob': r.get('market_novig_pick'),
                             'odds': r.get('market_ml_home') if r.get('pick') == r.get('home') else r.get('market_ml_away'),
                             'reason': 'model edge on recent form and ratings',
+                            **_spread_json(r),
                         }
                         for r in _load_latest_picks()
                     ]

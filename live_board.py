@@ -17,6 +17,8 @@ from typing import Any, Dict, List
 
 import pandas as pd
 
+from qiso.spread_display import SPREAD_CSS, spread_row_html
+
 ROOT = Path(__file__).resolve().parent
 PICKS_DIR = ROOT / 'reports/daily/picks'
 OUT_HTML = ROOT / 'reports/daily/live_board.html'
@@ -84,7 +86,8 @@ def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) 
             f'<div class="top-card">'
             f'<div class="row-between"><strong>{html.escape(str(r.get("sport","")).upper())}</strong><span class="{cls}">{lbl}</span></div>'
             f'<div class="matchup">{html.escape(str(r.get("away","")))} @ {html.escape(str(r.get("home","")))}</div>'
-            f'<div class="pick-call">Pick: <strong>{html.escape(str(r.get("pick","—")))}</strong> ({_fmt(float(r.get("pick_prob",0))*100, "%", 0)})</div>'
+            f'<div class="pick-call">Pick: <strong>{html.escape(str(r.get("pick","—")))}</strong> ({_fmt(float(r.get("pick_prob",0))*100, "%", 0)})'
+            f'{spread_row_html(r, tag="span", css="spread-row spread-row-card")}</div>'
             f'<div class="muted">{stake_txt} {split_tag}</div>'
             f'</div>'
         )
@@ -111,6 +114,7 @@ def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) 
             f'<td>{html.escape(str(r.get("away","")))} @ {html.escape(str(r.get("home","")))}</td>'
             f'<td><strong>{html.escape(str(r.get("pick","—")))}</strong></td>'
             f'<td><span class="{cls}">{lbl}</span></td>'
+            f'<td class="spread-cell">{spread_row_html(r, tag="span", css="spread-row spread-row-table")}</td>'
             f'<td>{ou_cell}</td>'
             f'<td>{split_cell}</td>'
             f'<td>{stake_cell}</td>'
@@ -118,7 +122,7 @@ def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) 
             f'</tr>'
         )
 
-    up_rows = ''.join(_row_html(r) for r in upcoming) or '<tr><td colspan="8" class="muted">No upcoming active games.</td></tr>'
+    up_rows = ''.join(_row_html(r) for r in upcoming) or '<tr><td colspan="9" class="muted">No upcoming active games.</td></tr>'
     fin_rows = ''.join(_row_html(r) for r in finished)
 
     counts = {}
@@ -163,6 +167,8 @@ table{{border-collapse:collapse;width:100%}}
 th,td{{padding:12px 14px;text-align:left;border-bottom:1px solid #1e293b}}
 th{{background:#0e192b;color:var(--gold)}}
 .muted{{color:var(--muted);font-size:.9rem}}
+.spread-row-card{{display:block}}
+{SPREAD_CSS}
 </style></head><body>
 <nav class="topbar">
   <div class="brand"><strong>R · Rock City Read</strong> <span>QISO</span></div>
@@ -184,11 +190,11 @@ th{{background:#0e192b;color:var(--gold)}}
   <button class="pill" id="top-toggle" onclick="toggleTop(this)">Top Picks Only</button>
 </div>
 <div class="table-wrap"><table id="upcoming-table">
-  <thead><tr><th>League</th><th>Matchup</th><th>Pick</th><th>Confidence</th><th>Total Call</th><th>DK/Kalshi Split</th><th>Stake</th><th>Injuries</th></tr></thead>
+  <thead><tr><th>League</th><th>Matchup</th><th>Pick</th><th>Confidence</th><th>Spread</th><th>Total Call</th><th>DK/Kalshi Split</th><th>Stake</th><th>Injuries</th></tr></thead>
   <tbody>{up_rows}</tbody>
 </table></div>
 
-{('<h2>Finished Games</h2><div class="table-wrap"><table><thead><tr><th>League</th><th>Matchup</th><th>Pick</th><th>Confidence</th><th>Total Call</th><th>DK/Kalshi Split</th><th>Stake</th><th>Injuries</th></tr></thead><tbody>' + fin_rows + '</tbody></table></div>') if fin_rows else ''}
+{('<h2>Finished Games</h2><div class="table-wrap"><table><thead><tr><th>League</th><th>Matchup</th><th>Pick</th><th>Confidence</th><th>Spread</th><th>Total Call</th><th>DK/Kalshi Split</th><th>Stake</th><th>Injuries</th></tr></thead><tbody>' + fin_rows + '</tbody></table></div>') if fin_rows else ''}
 </main>
 <script>
 let activeLeague = 'ALL';

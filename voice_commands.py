@@ -267,8 +267,30 @@ def build_first_screen_data(
     line4 = ("Action needed: " + ", ".join(needs) + ".") if needs else "All clear — server healthy, nothing needed from you."
 
     lines = [line1, line2, line3, line4]
+    # Spread alongside the Line 3 pick (structured; the 4 line strings themselves are unchanged).
+    try:
+        from qiso.spread_display import spread_fields
+        spread = spread_fields(best) if best is not None else {
+            'market_spread': None, 'market_home_spread': None, 'model_home_spread': None, 'pick_side': None,
+            'pick_spread': None, 'pick_spread_label': '—', 'spread_signal_status': 'market_only',
+            'spread_signal_label': 'Market line',
+        }
+    except Exception:
+        spread = {'market_spread': None, 'pick_spread_label': '—', 'spread_signal_status': 'market_only',
+                  'spread_signal_label': 'Market line'}
     return {
         'lines': lines,
+        'best_pick': None if best is None else {
+            'sport': str(best.get('sport') or best.get('league') or ''),
+            'away': str(best.get('away', '')), 'home': str(best.get('home', '')),
+            'pick': str(best.get('pick', '')),
+            'market_ml_home': _safe_float(best.get('market_ml_home')),
+            'market_ml_away': _safe_float(best.get('market_ml_away')),
+        },
+        'spread': spread,
+        'market_spread': spread.get('market_spread'),
+        'pick_spread_label': spread.get('pick_spread_label'),
+        'spread_signal_status': spread.get('spread_signal_status'),
         'best_pick_reason': reason,
         'best_pick_reason_word_count': len(reason.split()),
         'db_backend': backend_name(),
