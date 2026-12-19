@@ -419,6 +419,17 @@ def _legacy_route_voice_command(
         )
         return {'intent': 'yesterday_results', 'spoken_text': msg, 'data': y}
 
+    # 10b. Talking bet log (fact-only rule feedback), also reachable under "my record"
+    try:
+        from qiso.bet_log import bet_log_voice_response, bet_log_record_summary, is_bet_log_command
+    except Exception:  # pragma: no cover - optional module
+        bet_log_voice_response = bet_log_record_summary = is_bet_log_command = None
+    _bl_path = Path(ctx.get('bet_log_path', ROOT / 'logs/bet_log_feedback.jsonl'))
+    if bet_log_voice_response is not None and is_bet_log_command(low):
+        res = bet_log_voice_response(q, limit=int(ctx.get('bet_log_limit', 5)), log_path=_bl_path)
+        res['canonical_command'] = 'my record'
+        return res
+
     # 11. Record / bankroll
     if any(k in low for k in ('record', 'bankroll')):
         rec = ctx.get('season') or {'wins': 170, 'losses': 140, 'high_wins': 30, 'high_losses': 4, 'bankroll': 1000.0}
@@ -429,7 +440,16 @@ def _legacy_route_voice_command(
             f"with high-confidence picks at {rec.get('high_wins', 0)} and {rec.get('high_losses', 0)}. "
             f"Bankroll is set to ${rec.get('bankroll', 1000.0):,.0f} with a 5 percent max bet cap."
         )
-        return {'intent': 'record_bankroll', 'spoken_text': msg, 'data': rec}
+        data = dict(rec)
+        if bet_log_record_summary is not None:
+            try:
+                bl_txt = bet_log_record_summary(limit=3, log_path=_bl_path)
+            except Exception:
+                bl_txt = ''
+            if bl_txt:
+                msg = f"{msg} {bl_txt}"
+                data['bet_log_summary'] = bl_txt
+        return {'intent': 'record_bankroll', 'spoken_text': msg, 'data': data}
 
     # 12. Picks by sport or top picks
     if 'pick' in low:
@@ -457,3 +477,512 @@ def _legacy_route_voice_command(
         'spoken_text': "Try asking for today's NFL picks, yesterday's results, your season record, overnight splits, line alerts, model drift, or server status.",
         'data': None,
     }
+
+
+# ---------------------------------------------------------------------------
+# Five core voice commands
+#
+# The whole public voice menu is exactly five commands. Every older phrase is
+# still accepted and folded into one of them, and every response keeps its
+# original "intent" so older callers and tests keep working.
+# ---------------------------------------------------------------------------
+
+CORE_COMMANDS = ("show picks", "lock it", "what moved", "my record", "health")
+
+CORE_COMMAND_DESCRIPTIONS = {
+    "show picks": "Hear today's top picks, the morning brief, a matchup, a share card, or a parlay.",
+    "lock it": "Lock in the pick you just heard, or say skip it to pass on it.",
+    "what moved": "Hear line moves, alerts, book splits, line-shopping gaps, injuries, and weather.",
+    "my record": "Hear your season record, high-confidence record, closing line value, bankroll, archives, and bet log.",
+    "health": "Check that the server, watchdog, database, and forecasts are all okay.",
+}
+
+
+def list_core_commands() -> List[Dict[str, str]]:
+    """Return the 5 core commands, each with a one-line plain-English description."""
+    return [{"command": c, "description": CORE_COMMAND_DESCRIPTIONS[c]} for c in CORE_COMMANDS]
+
+
+def help_spoken_text() -> str:
+    parts = [f"Say {c} to {CORE_COMMAND_DESCRIPTIONS[c][0].lower() + CORE_COMMAND_DESCRIPTIONS[c][1:]}" for c in CORE_COMMANDS]
+    return "There are five commands. " + " ".join(parts)
+
+
+def _has(low: str, *phrases: str) -> bool:
+    return any(re.search(r'(?<![a-z])' + re.escape(p) + r'(?![a-z])', low) for p in phrases)
+
+
+_LOCK_WORDS = ('lock', 'lock it', 'lock in', 'lock it in', 'take it', 'confirm', 'skip', 'skip it', 'pass', 'pass on it')
+
+
+def classify_command(command: str) -> Optional[str]:
+    """Map any spoken phrase to one of the 5 core commands, or None if unknown."""
+    low = (command or '').strip().lower().rstrip('.!?')
+    if not low:
+        return None
+    words = re.findall(r"[a-z']+", low)
+
+    # lock it (short lock/skip phrases only, so "what picks should I lock" stays a picks query)
+    if low in _LOCK_WORDS or (len(words) <= 4 and words and words[0] in ('lock', 'skip', 'pass', 'confirm')
+                              and not _has(low, 'record', 'log')):
+        return "lock it"
+    if _has(low, 'take it'):
+        return "lock it"
+
+    # what moved
+    if _has(low, 'moved', 'move', 'moves', 'alert', 'alerts', 'split', 'splits', 'shop', 'shopping',
+            'injur', 'injuries', 'injury', 'injured', 'weather', 'wind', 'rain', 'snow', 'misprice', 'misprices'):
+        return "what moved"
+
+    # my record
+    if _has(low, 'record', 'how am i doing', 'how did we do', 'yesterday', "yesterday's", 'clv',
+            'closing line', 'closing line value', 'bankroll', 'archive', 'archives', 'season',
+            'bet log', 'log', 'rules followed', 'rules broken', 'rule followed', 'rule broken',
+            'follow the rules', 'follow rules', 'break the rules', 'broke the rules', 'results', 'wins'):
+        return "my record"
+
+    # health
+    if _has(low, 'health', 'healthy', 'status', 'drift', 'server', 'watchdog', 'doctor', 'system',
+            'is it up', 'database', 'uptime'):
+        return "health"
+
+    # show picks
+    if _has(low, 'pick', 'picks', 'brief', 'best bet', 'best', 'share card', 'card', 'parlay',
+            'first screen', 'four line', 'four lines', '4 line', '4 lines', 'slate', 'games',
+            'today', "today's", 'matchup', 'recommend', 'play', 'plays') or ' vs ' in f' {low} ' or ' versus ' in low:
+        return "show picks"
+    return None
+
+
+def _spoken_clean(text: Any) -> str:
+    return sanitize_spoken_text(str(text or '')).strip()
+
+
+def _read_jsonl(path: Path) -> List[Dict[str, Any]]:
+    rows: List[Dict[str, Any]] = []
+    if not Path(path).exists():
+        return rows
+    try:
+        for line in Path(path).read_text(encoding='utf-8').splitlines():
+            line = line.strip()
+            if line:
+                try:
+                    rows.append(json.loads(line))
+                except Exception:
+                    pass
+    except Exception:
+        pass
+    return rows
+
+
+def _apply_confidence_map(rows: List[Dict[str, Any]], ctx: Dict[str, Any]) -> Tuple[List[Dict[str, Any]], Optional[Dict[str, Any]]]:
+    """Respect the league confidence map when qiso/confidence_map.py is present."""
+    if ctx.get('use_confidence_map', True) is False:
+        return rows, None
+    try:
+        from qiso import confidence_map as cm  # optional module from a parallel upgrade
+    except Exception:
+        return rows, None
+    try:
+        cmap = ctx.get('confidence_map')
+        if cmap is None and hasattr(cm, 'load_confidence_map'):
+            cmap = cm.load_confidence_map()
+        adapted = []
+        for r in rows:
+            a = dict(r)
+            if a.get('model_prob') is None and _safe_float(a.get('pick_prob')) is not None:
+                a['model_prob'] = _safe_float(a.get('pick_prob'))
+            adapted.append(a)
+        if hasattr(cm, 'filter_picks_by_confidence_map'):
+            res = cm.filter_picks_by_confidence_map(adapted, cmap)
+            surfaced = []
+            for sr in res.get('surfaced', []):
+                sr = dict(sr)
+                surfaced.append(sr)
+            return [_strip_adapter(x, rows) for x in surfaced], {'quieted': len(res.get('quieted', [])),
+                                                   'counts': res.get('counts')}
+        if hasattr(cm, 'should_surface_pick'):
+            kept = [r for r in rows if cm.should_surface_pick(r, cmap)[0]]
+            return kept, {'quieted': len(rows) - len(kept)}
+    except Exception:
+        return rows, None
+    return rows, None
+
+
+def _strip_adapter(row: Dict[str, Any], original: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """Return the original pick row (plus the map's reason) so callers see unchanged columns."""
+    for o in original:
+        if all(row.get(k) == o.get(k) for k in ('event_id', 'pick', 'away', 'home') if k in o):
+            out = dict(o)
+            if 'confidence_map_reason' in row:
+                out['confidence_map_reason'] = row['confidence_map_reason']
+            return out
+    return row
+
+
+def _num(v: Any) -> Optional[float]:
+    return _safe_float(v)
+
+
+# ---- show picks -------------------------------------------------------------
+
+_TEAM_STOP = {'show', 'picks', 'pick', 'today', "today's", 'todays', 'brief', 'morning', 'daily', 'best', 'bet',
+              'share', 'card', 'make', 'parlay', 'first', 'screen', 'four', 'lines', 'line', 'the', 'for',
+              'what', 'are', 'top', 'please', 'tell', 'give', 'matchup', 'about', 'game', 'versus', 'with',
+              'nfl', 'nba', 'nhl', 'cfb', 'cbb', 'college', 'football', 'basketball', 'build', 'and'}
+
+
+def _matchup_rows(low: str, picks: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    toks = [t for t in re.findall(r"[a-z']+", low) if len(t) >= 4 and t not in _TEAM_STOP]
+    if not toks:
+        return []
+    scored = []
+    for i, r in enumerate(picks):
+        hay = f"{r.get('away', '')} {r.get('home', '')} {r.get('pick', '')}".lower()
+        hits = sum(1 for t in toks if t in hay)
+        if hits:
+            scored.append((-hits, _is_non_d1_or_mismatch(r), i, r))
+    scored.sort(key=lambda t: t[:3])
+    return [t[3] for t in scored]
+
+
+def _handle_show_picks(q: str, low: str, ctx: Dict[str, Any], picks: List[Dict[str, Any]]) -> Dict[str, Any]:
+    sport_named = _has(low, 'nfl', 'nba', 'nhl', 'cfb', 'cbb', 'college football', 'college basketball', 'soccer', 'epl')
+    pool = picks
+    if True:
+        clean = [r for r in picks if not _is_non_d1_or_mismatch(r)]
+        pool = clean if clean else picks
+    sub_ctx = dict(ctx)
+    sub_ctx['picks'] = pool
+    legacy_q = 'morning brief' if low.strip(' .!?') in ('brief', 'the brief') else q
+    legacy = _legacy_route_voice_command(legacy_q, sub_ctx)
+    if legacy.get('intent') in ('morning_brief', 'share_card', 'parlay', 'first_screen'):
+        return legacy
+
+    loop: Optional[PredictionLoop] = ctx.get('loop')
+    matches = _matchup_rows(low, picks)
+    if matches and not _has(low, 'top picks', 'best bet', 'all picks') and (not sport_named or _has(low, 'show picks') or ' vs ' in f' {low} ' or ' versus ' in low):
+        if loop is not None and not _has(low, 'pick', 'picks'):
+            res = loop.handle_utterance(q)
+            return {'intent': 'prediction_loop', 'spoken_text': _spoken_clean(res.get('spoken_text')), 'data': res}
+        m = matches[0]
+        line = m.get('line_display') or m.get('odds_display') or ''
+        at = f" at {line}" if line else ""
+        return {'intent': 'matchup_lookup',
+                'spoken_text': f"{m.get('away', '')} at {m.get('home', '')}: the pick is {m.get('pick', 'TBD')}{at}.",
+                'data': matches}
+
+    if legacy.get('intent') == 'picks':
+        rows = legacy.get('data') or []
+        if isinstance(rows, list) and rows:
+            kept, info = _apply_confidence_map(rows, ctx)
+            if info is not None:
+                legacy['confidence_map'] = info
+                if not kept:
+                    legacy['data'] = []
+                    legacy['spoken_text'] = ("Today's picks do not clear their league confidence bar, "
+                                             "so QISO is staying quiet on them.")
+                    return legacy
+                if len(kept) != len(rows):
+                    desc = ", ".join(f"{r.get('pick', 'TBD')} in {r.get('away', '')} at {r.get('home', '')}" for r in kept)
+                    legacy['data'] = kept
+                    legacy['spoken_text'] = f"Here are your picks that clear the league confidence bar: {desc}."
+        return legacy
+
+    if legacy.get('intent') == 'prediction_loop':
+        return legacy
+
+    # Bare "show picks" / "picks" fallback: top active picks.
+    legacy = _legacy_route_voice_command('top picks', sub_ctx)
+    rows = legacy.get('data') or []
+    if isinstance(rows, list) and rows:
+        kept, info = _apply_confidence_map(rows, ctx)
+        if info is not None:
+            legacy['confidence_map'] = info
+            legacy['data'] = kept
+    return legacy
+
+
+# ---- lock it ----------------------------------------------------------------
+
+def _handle_lock(q: str, low: str, ctx: Dict[str, Any], picks: List[Dict[str, Any]]) -> Dict[str, Any]:
+    from prediction_loop import DEFAULT_LOCKED_PATH
+    locked_path = Path(ctx.get('locked_path', DEFAULT_LOCKED_PATH))
+    is_skip = bool(re.search(r'\b(skip|pass)\b', low))
+    loop: Optional[PredictionLoop] = ctx.get('loop')
+    if loop is None:
+        loop = ctx.get('_voice_loop')
+        if loop is None or Path(loop.locked_path) != locked_path:
+            loop = PredictionLoop(slate=list(picks), locked_path=locked_path)
+            ctx['_voice_loop'] = loop
+
+    if loop.current_pick is None:
+        named = _matchup_rows(low, picks)
+        if named:
+            loop.current_pick = named[0]
+        elif ctx.get('current_pick') is not None:
+            loop.current_pick = ctx.get('current_pick')
+        elif not is_skip:
+            active = [r for r in picks if r.get('sport_status', 'active') == 'active']
+            best = select_best_pick(active) if active else None
+            if best is None:
+                return {'intent': 'lock', 'spoken_text': "There is no current pick to lock right now.", 'data': None}
+            loop.current_pick = best
+        else:
+            return {'intent': 'skip', 'spoken_text': "There is no current pick to skip right now.", 'data': None}
+
+    res = loop.handle_utterance('skip' if is_skip else 'lock')
+    return {'intent': 'prediction_loop', 'spoken_text': _spoken_clean(res.get('spoken_text')), 'data': res}
+
+
+# ---- what moved -------------------------------------------------------------
+
+def _shop_summary(ctx: Dict[str, Any]) -> Tuple[str, Any]:
+    if 'line_shop' in ctx:
+        data = ctx['line_shop']
+    else:
+        p = Path(ctx.get('line_shop_path', ROOT / 'logs/line_shop_alerts.json'))
+        if not p.exists():
+            return "", None
+        try:
+            data = json.loads(p.read_text(encoding='utf-8'))
+        except Exception:
+            return "", None
+    if not isinstance(data, dict):
+        return "", data
+    alerts = data.get('alerts') or []
+    n_mis = int(data.get('misprice_count') or len(data.get('misprices') or []))
+    if alerts:
+        first = alerts[0]
+        txt = first if isinstance(first, str) else json.dumps(first)
+        return _spoken_clean(f"Line shopping found {len(alerts)} actionable edge{'s' if len(alerts) != 1 else ''}. {txt}"), data
+    if n_mis:
+        return f"Line shopping found {n_mis} price gap{'s' if n_mis != 1 else ''} between books, but none cleared the edge after vig.", data
+    return "Line shopping found no actionable gaps between books.", data
+
+
+def _weather_summary(ctx: Dict[str, Any]) -> Tuple[str, List[Dict[str, Any]]]:
+    rows = ctx.get('weather') if ctx.get('weather') is not None else _read_jsonl(Path(ctx.get('weather_log', ROOT / 'logs/weather_adjustments.jsonl')))
+    rows = list(rows or [])
+    changed = [r for r in rows if abs(_num(r.get('adjustment', r.get('delta', r.get('weather_adjustment', 0)))) or 0) > 0]
+    if not rows:
+        return "No weather shifts are logged.", rows
+    if not changed:
+        return "Weather is logged, with no totals moved by weather.", rows
+    bits = []
+    for r in changed[:3]:
+        g = r.get('game') or r.get('home_team') or 'a game'
+        d = _num(r.get('adjustment', r.get('delta', r.get('weather_adjustment', 0)))) or 0
+        bits.append(f"{g} moved {d:+.1f} points")
+    return "Weather shifts: " + ", ".join(bits) + ".", changed
+
+
+def _injury_summary(ctx: Dict[str, Any]) -> Tuple[str, Dict[str, Any]]:
+    p = Path(ctx.get('injuries_path', ROOT / 'data/live/injuries_merged.json'))
+    if not p.exists():
+        return "No injury report is loaded.", {}
+    try:
+        d = json.loads(p.read_text(encoding='utf-8'))
+    except Exception:
+        return "The injury report could not be read.", {}
+    recs = d.get('records', []) if isinstance(d, dict) else list(d)
+    out_like = [r for r in recs if str(r.get('status', '')).upper() in ('OUT', 'DOUBTFUL', 'INJURED RESERVE', 'IR')]
+    key = [r for r in out_like if r.get('key_position')]
+    msg = f"The injury report lists {len(recs)} players, with {len(out_like)} ruled out or doubtful"
+    msg += f", including {len(key)} in key positions." if key else "."
+    return msg, {'total': len(recs), 'out_or_doubtful': len(out_like), 'key_out': len(key)}
+
+
+def _handle_moved(q: str, low: str, ctx: Dict[str, Any], picks: List[Dict[str, Any]]) -> Dict[str, Any]:
+    alerts_path = Path(ctx.get('alerts_path', DEFAULT_ALERTS_PATH))
+    if 'dismiss' in low and 'alert' in low:
+        return _legacy_route_voice_command(q, ctx)
+    if _has(low, 'shop', 'shopping', 'misprice', 'misprices'):
+        txt, data = _shop_summary(ctx)
+        return {'intent': 'line_shop', 'spoken_text': txt or "No line-shopping scan has been saved yet.", 'data': data}
+    if _has(low, 'weather', 'wind', 'rain', 'snow'):
+        txt, data = _weather_summary(ctx)
+        return {'intent': 'weather', 'spoken_text': txt, 'data': data}
+    if _has(low, 'injur', 'injury', 'injuries', 'injured'):
+        txt, data = _injury_summary(ctx)
+        return {'intent': 'injuries', 'spoken_text': txt, 'data': data}
+    if _has(low, 'alert', 'alerts'):
+        return _legacy_route_voice_command('any alerts', ctx)
+    if _has(low, 'split', 'splits', 'overnight', 'moved overnight'):
+        return _legacy_route_voice_command('what moved overnight splits', ctx)
+
+    # General "what moved": combine alerts, splits, shopping, weather, injuries.
+    acts = active_alerts(alerts_path)
+    parts: List[str] = []
+    if acts:
+        parts.append(" ".join(a.get('spoken_summary', '') for a in acts[:3]))
+    else:
+        parts.append("No active line-move alerts against your locked picks.")
+    flagged = [r for r in picks if r.get('dk_kalshi_split_flagged')]
+    if flagged:
+        desc = ", ".join(f"{r.get('away', '')} at {r.get('home', '')} by {float(r.get('dk_kalshi_max_gap_pts', 0) or 0):.1f} points" for r in flagged[:3])
+        parts.append(f"DraftKings versus Kalshi splits: {desc}.")
+    else:
+        parts.append("No DraftKings versus Kalshi splits of two points or more.")
+    shop_txt, shop_data = _shop_summary(ctx)
+    if shop_txt:
+        parts.append(shop_txt)
+    w_txt, w_data = _weather_summary(ctx)
+    if w_data:
+        parts.append(w_txt)
+    return {'intent': 'what_moved', 'spoken_text': _spoken_clean(" ".join(parts)),
+            'data': {'alerts': acts, 'splits': flagged, 'line_shop': shop_data, 'weather': w_data}}
+
+
+# ---- my record --------------------------------------------------------------
+
+def _clv_summary(ctx: Dict[str, Any]) -> Tuple[str, Any]:
+    try:
+        from qiso.clv_tracker import CLVTracker, DEFAULT_CLV_DB
+        db = Path(ctx.get('clv_db', DEFAULT_CLV_DB))
+        if not db.exists():
+            return "No closing line value has been tracked yet.", None
+        t = CLVTracker(db)
+        try:
+            s = t.summary()
+        finally:
+            t.close()
+    except Exception:
+        return "Closing line value is not available right now.", None
+    closed = int(s.get('total_closed') or 0)
+    if not closed:
+        return f"Closing line value: {int(s.get('total_recorded') or 0)} picks tracked, none closed yet.", s
+    ov = s.get('overall') or {}
+    mean = ov.get('mean_clv_prob_pts')
+    beat = ov.get('pct_beat_close_prob')
+    msg = f"Closing line value: {closed} picks closed"
+    if mean is not None:
+        msg += f", averaging {mean:+.1f} points versus the close"
+    if beat is not None:
+        msg += f", and {beat * 100:.0f} percent beat the closing line"
+    return msg + ".", s
+
+
+def _bet_log_summary(ctx: Dict[str, Any], low: str) -> Tuple[str, Any]:
+    try:
+        from qiso import bet_log as bl  # optional module from a parallel upgrade
+    except Exception:
+        return "The bet log is not set up yet.", None
+    try:
+        if hasattr(bl, 'bet_log_voice_response'):
+            kw = {}
+            if ctx.get('bet_log_path'):
+                kw['log_path'] = Path(ctx['bet_log_path'])
+            res = bl.bet_log_voice_response(low, **kw)
+            return str(res.get('spoken_text') or ''), res.get('data')
+        if hasattr(bl, 'read_bet_log'):
+            data = bl.read_bet_log()
+            return str(data.get('spoken_summary') or ''), data
+    except Exception:
+        pass
+    return "Your bet log could not be read right now.", None
+
+
+def _handle_record(q: str, low: str, ctx: Dict[str, Any]) -> Dict[str, Any]:
+    if _has(low, 'bet log', 'log', 'rules followed', 'rules broken', 'rule followed', 'rule broken',
+                'follow the rules', 'follow rules', 'break the rules', 'broke the rules'):
+        txt, data = _bet_log_summary(ctx, low)
+        return {'intent': 'bet_log', 'spoken_text': _spoken_clean(txt), 'data': data}
+    if _has(low, 'clv', 'closing line', 'closing line value'):
+        txt, data = _clv_summary(ctx)
+        return {'intent': 'clv', 'spoken_text': txt, 'data': data}
+    if 'archive' in low or ('compare' in low and 'season' in low):
+        return _legacy_route_voice_command(q, ctx)
+    if 'yesterday' in low or 'how did we do' in low:
+        return _legacy_route_voice_command(q, ctx)
+    res = _legacy_route_voice_command('my record', ctx)
+    if _has(low, 'bankroll'):
+        res['intent'] = 'record_bankroll'
+    return res
+
+
+# ---- health -----------------------------------------------------------------
+
+def _handle_health(q: str, low: str, ctx: Dict[str, Any]) -> Dict[str, Any]:
+    if 'drift' in low:
+        return _legacy_route_voice_command(q, ctx)
+    port = int(ctx.get('port', DEFAULT_PORT))
+    events_path = Path(ctx.get('events_path', DEFAULT_EVENTS))
+    drift_path = Path(ctx.get('drift_path', DEFAULT_DRIFT_PATH))
+    base = _legacy_route_voice_command('server status', ctx)
+    try:
+        from qiso.ledger_db import backend_name as _bn
+        backend = _bn()
+    except Exception:
+        backend = 'unknown'
+    drift_count = 0
+    if drift_path.exists():
+        try:
+            drift_count = int(json.loads(drift_path.read_text()).get('alert_count', 0))
+        except Exception:
+            drift_count = 0
+    store = {'postgres': 'a persistent Postgres database', 'sqlite': 'a local SQLite database'}.get(backend, f'the {backend} database')
+    drift_txt = f"{drift_count} model drift alert{'s' if drift_count != 1 else ''}" if drift_count else "no model drift alerts"
+    data = dict(base.get('data') or {})
+    data.update({'db_backend': backend, 'drift_alerts': drift_count})
+    return {'intent': 'server_status' if _has(low, 'server', 'watchdog', 'is it up') else 'health',
+            'spoken_text': f"{base['spoken_text']} The track record is stored in {store}, with {drift_txt}.",
+            'data': data}
+
+
+# ---- public router ----------------------------------------------------------
+
+def _help_response(q: str) -> Dict[str, Any]:
+    return {'intent': 'help', 'canonical_command': 'help', 'spoken_text': help_spoken_text(),
+            'data': {'commands': list_core_commands()}, 'heard': q}
+
+
+def route_voice_command(
+    command: str,
+    context: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
+    """Route any spoken phrase into one of the five core commands.
+
+    Every response has: canonical_command (one of CORE_COMMANDS or "help"),
+    spoken_text (plain English), intent (legacy feature name), and data.
+    """
+    ctx = context if context is not None else {}
+    q = (command or '').strip()
+    low = q.lower()
+    if not low or _has(low, 'help', 'commands', 'what can you do', 'menu', 'options'):
+        return _help_response(q)
+
+    canon = classify_command(q)
+    picks = ctx.get('picks') if ctx.get('picks') is not None else _load_latest_picks()
+
+    # A bare team/matchup name ("Packers vs Dolphins") goes to the prediction loop when one is active,
+    # otherwise it is treated as a matchup lookup under "show picks".
+    if canon is None and _matchup_rows(low, picks):
+        canon = "show picks"
+        if ctx.get('loop') is not None:
+            res = ctx['loop'].handle_utterance(q)
+            out = {'intent': 'prediction_loop', 'spoken_text': _spoken_clean(res.get('spoken_text')), 'data': res}
+            out['canonical_command'] = canon
+            return out
+    if canon is None:
+        return _help_response(q)
+
+    try:
+        if canon == "show picks":
+            out = _handle_show_picks(q, low, ctx, picks)
+        elif canon == "lock it":
+            out = _handle_lock(q, low, ctx, picks)
+        elif canon == "what moved":
+            out = _handle_moved(q, low, ctx, picks)
+        elif canon == "my record":
+            out = _handle_record(q, low, ctx)
+        else:
+            out = _handle_health(q, low, ctx)
+    except Exception as exc:  # never crash a voice request
+        out = {'intent': 'error', 'spoken_text': f"Sorry, I could not finish the {canon} request.", 'data': {'error': str(exc)}}
+    out = dict(out)
+    out['canonical_command'] = canon
+    out['spoken_text'] = _spoken_clean(out.get('spoken_text'))
+    return out
+
+

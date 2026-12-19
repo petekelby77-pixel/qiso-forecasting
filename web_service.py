@@ -251,7 +251,7 @@ pre{{overflow:auto;background:#080e1a;padding:12px;border-radius:10px;font-size:
 <div id="full-dashboard" class="hidden-dash">
   <section class="voice-bar" aria-label="Voice Command Bar">
     <button onclick="startVoiceListen()">Tap to Speak</button>
-    <input id="voice-input" type="text" placeholder="Ask QISO: e.g. show me today's NFL picks, server status, any line alerts..." />
+    <input id="voice-input" type="text" placeholder="Say: show picks, lock it, what moved, my record, or health" />
     <button class="btn-sec" onclick="sendVoiceCommand()">Ask</button>
     <div id="voice-reply" class="voice-reply"></div>
   </section>
