@@ -326,8 +326,21 @@ def render_record_page() -> str:
 <p><button type="button" id="rec-more">Show all matching picks</button></p>
 <p class="rec-note">Newest first, grouped by settlement date with each day's real W\u2013L. Source: committed verified CLV summary (data/clv_summary.json). Research &amp; tracking only.</p></section>'''
 
+    from qiso.recap_card import RECAP_CSS, recap_bar_html, recap_script
     body = (f'<div class="rec-head"><div><div class="rec-kicker">QISO &middot; Live Settled Results</div><h1>Live Win-Loss Tracker</h1></div>'
             f'<div class="rec-note">Verified settled picks {span} &middot; Research &amp; tracking only</div></div>'
-            + kpis + lens + sports_html + log)
-    js = '<script>window.RCR_RECORD = ' + _json(rows) + ';</script>' + RECORD_JS
-    return T._shell('Live Win-Loss Tracker', '/record', body, extra_css=RECORD_CSS, extra_js=js)
+            + recap_bar_html('record') + kpis + lens + sports_html + log)
+    recap_data = {
+        'overall_record': _rec(o),
+        'overall_pct': _pct(o['pct']),
+        'overall_n': f"{o['n']:,}",
+        'date_range': f"{st['first']} to {st['last']}" if rows else '',
+        'winners_record': _rec(win),
+        'winners_pct': _pct(win['pct']),
+        'clv_beat_pct': _pct(cp['beat_pct']),
+        'streak': streak_txt,
+        'last10': f"{stk['l10_w']}\u2013{stk['l10_l']}",
+        'sports': [{'sport': s['sport'], 'rec': _rec(s['all']), 'pct': _pct(s['all']['pct'])} for s in st['sports'][:6]],
+    }
+    js = '<script>window.RCR_RECORD = ' + _json(rows) + ';</script>' + RECORD_JS + recap_script(recap_data)
+    return T._shell('Live Win-Loss Tracker', '/record', body, extra_css=RECORD_CSS + RECAP_CSS, extra_js=js)

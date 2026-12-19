@@ -1,0 +1,211 @@
+{
+  "generated_for_date": "2026-12-19",
+  "subject": "Teddy Covers (WagerTalk TV) public video commentary",
+  "transcript_source": "TubeAlfred YouTube connector (English auto-generated captions). yt-dlp failed: YouTube returned HTTP 429 and a 'Sign in to confirm you're not a bot' error.",
+  "videos": [
+    {
+      "url": "https://www.youtube.com/watch?v=KFdpgPi5cdQ",
+      "title": "NFL Week 15 Predictions: Seahawks vs Eagles + Bears vs Bills Best Bets | Teddy Covers",
+      "channel": "WagerTalk TV: Sports Picks and Betting Tips",
+      "published": "Dec 18, 2026",
+      "duration": "08:29",
+      "chapters_from_description": {
+        "00:00": "Introduction",
+        "00:40": "Seahawks vs Eagles",
+        "04:00": "Bears vs Bills",
+        "07:55": "Opening Line Report on Monday"
+      },
+      "odds_listed_in_description": {
+        "Seattle Seahawks @ Philadelphia Eagles": "Seattle -11.5 / Philadelphia +11.5, total 38.5, ML Seattle -650 / Eagles +474",
+        "Chicago Bears @ Buffalo Bills": "Chicago +2.5 / Buffalo -2.5, total 56.5, ML Bears +130 / Bills -155"
+      },
+      "games": {
+        "Seattle Seahawks @ Philadelphia Eagles": {
+          "teddy_lean": "Philadelphia Eagles +11.5",
+          "transcript_quotes": [
+            "\"I'm not in a rush here to lay with the Seahawks. This may be one of those spots where you have to hold your nose and look at the Philadelphia side.\"",
+            "\"it feels to me like a more competitive game than the markets are giving credit for\"",
+            "\"11 and a half, only way I can look, count me in for Philadelphia.\""
+          ],
+          "takeaways": [
+            "Warns against letting last week's results drive this week's bets, except for how a team reacts to them.",
+            "Notes Seattle is off back-to-back blowout wins and held back-to-back opponents to 10 points.",
+            "Calls Philadelphia's previous game the worst it played all year (shutout, poor tackling).",
+            "Says Seattle has gone east only once this season, as a big favorite in Washington, and lost that game straight up; calls this not an optimal spot for Seattle.",
+            "Says Seattle's offense does not scare opponents and has one playmaker in JSN, so he is not eager to lay double digits.",
+            "Notes Philadelphia made the playoffs in each of the last six seasons and that locker-room quotes still back coach Nick Sirianni.",
+            "Host jokes Teddy would need a paper bag over his head to bet the Eagles, confirming Teddy is leaning Philadelphia."
+          ]
+        },
+        "Chicago Bears @ Buffalo Bills": {
+          "teddy_lean": "Chicago Bears +3 (underdog); also likes the over but prefers the dog",
+          "transcript_quotes": [
+            "\"we've seen nothing but Bills money. We've seen nothing but over money.\"",
+            "\"So I get the over, uh but at plus three, I only want the dog. My mind, that's the better of the two bets. Give me the Bears plus three on Saturday night.\""
+          ],
+          "takeaways": [
+            "Host says the 2.5s are gone and Buffalo is -3, with the 56.5 total holding steady.",
+            "Teddy recalls saying on the Opening Line Report to grab the over early when it was around 53.",
+            "Says Buffalo has allowed 30+ points in five games this season and won all five.",
+            "Recaps Buffalo trailing 30-13 the prior week and scoring five straight touchdowns; Josh Allen had only six incompletions and was not sacked.",
+            "Calls Buffalo's defense mediocre at best this season.",
+            "Says he is a Bears believer and would pick Chicago as the NFC team to reach the Super Bowl; says Chicago is undefeated in games Caleb Williams started and finished.",
+            "Notes the Saturday-night short-week road spot in Buffalo is a marquee game Chicago has not won many of yet.",
+            "Says Chicago has the better defense and can trade points with Buffalo; mentions possibly sprinkling the moneyline."
+          ]
+        }
+      },
+      "teddy_records_stated_in_video": [
+        "NFL 69% over the last four-plus weeks",
+        "All sports +36 units over the last four weeks",
+        "College football 8-3 in his last 11 (as stated: 'eight and three, I think')",
+        "College hoops 67% start to the season"
+      ]
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nzLmRoYBDXE",
+      "title": "NFL Week 15 Odds: Where Is the Early Sharp Money Going? | Teddy Covers' Opening Line Report",
+      "channel": "WagerTalk TV: Sports Picks and Betting Tips",
+      "published": "Streamed live on Dec 14, 2026 (description: Monday, December 14, 2026, 11 AM ET / 8 AM PT)",
+      "duration": "54:56",
+      "monday_opening_lines_from_description": {
+        "note": "Description states: 'Opening odds as of December 13. Odds subject to change.'",
+        "thursday_dec_17": [
+          {
+            "game": "San Francisco 49ers @ Los Angeles Chargers",
+            "line": "San Francisco -12.5",
+            "total": "47.5"
+          }
+        ],
+        "saturday_dec_19": [
+          {
+            "game": "Seattle Seahawks @ Philadelphia Eagles",
+            "line": "Seattle -8.5",
+            "total": "38.5"
+          },
+          {
+            "game": "Chicago Bears @ Buffalo Bills",
+            "line": "Buffalo -2.5",
+            "total": "53.5"
+          }
+        ],
+        "sunday_dec_20": [
+          {
+            "game": "Cincinnati Bengals @ Carolina Panthers",
+            "line": "Cincinnati -3",
+            "total": "51.5"
+          },
+          {
+            "game": "Miami Dolphins @ Green Bay Packers",
+            "line": "Green Bay -14",
+            "total": "43.5"
+          },
+          {
+            "game": "Jacksonville Jaguars @ Houston Texans",
+            "line": "Jacksonville -1.5",
+            "total": "47.5"
+          },
+          {
+            "game": "Cleveland Browns @ New York Giants",
+            "line": "NY Giants -3",
+            "total": "37.5"
+          },
+          {
+            "game": "Baltimore Ravens @ Pittsburgh Steelers",
+            "line": "Pittsburgh -3",
+            "total": "40.5"
+          },
+          {
+            "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+            "line": "Tampa Bay -6.5",
+            "total": "44.5"
+          },
+          {
+            "game": "Indianapolis Colts @ Tennessee Titans",
+            "line": "Tennessee -1.5",
+            "total": "46.5"
+          },
+          {
+            "game": "Atlanta Falcons @ Washington Commanders",
+            "line": "Washington -5.5",
+            "total": "40.5"
+          },
+          {
+            "game": "New York Jets @ Arizona Cardinals",
+            "line": "NY Jets -3",
+            "total": "45.5"
+          },
+          {
+            "game": "Dallas Cowboys @ Los Angeles Rams",
+            "line": "LA Rams -6",
+            "total": "51.5"
+          },
+          {
+            "game": "Denver Broncos @ Las Vegas Raiders",
+            "line": "Denver -4.5",
+            "total": "44.5"
+          },
+          {
+            "game": "Detroit Lions @ Minnesota Vikings",
+            "line": "Minnesota -2.5",
+            "total": "46.5"
+          }
+        ],
+        "monday_dec_21": [
+          {
+            "game": "New England Patriots @ Kansas City Chiefs",
+            "line": "Kansas City -10.5",
+            "total": "39.5"
+          }
+        ]
+      },
+      "saturday_game_commentary": {
+        "Seattle Seahawks @ Philadelphia Eagles": {
+          "segment": "~9:15-13:20 (chapter 09:51 'EBA: Seattle vs Philadelphia')",
+          "teddy_lean": "Early lean against Philadelphia (toward Seattle) at the Monday number; Teddy later leaned Philadelphia +11.5 in the Dec 18 video and posted Eagles +11.5 as a free pick on his profile for Dec 19.",
+          "transcript_quotes": [
+            "\"The the money's pouring in on Seattle right now.\"",
+            "\"last night when you're go when I'm going through the numbers, I'm like, we I have to crash Philadelphia. You just have to crash Philadelphia.\"",
+            "\"if you want the Seahawks, you can find a nine and a half right now. You can find a 10 right now. I'm not convinced those are going to be there for much longer.\""
+          ],
+          "takeaways": [
+            "Line history per Teddy: Seattle was 7.5 (total 40) before the prior week's games; opened Sunday night at 9.5 and 39; his power rating was 10.5; market moving to 10.5 during the show, with 9.5 still at FanDuel and some 10s available.",
+            "Total sitting 39 / 39.5.",
+            "Notes Philadelphia was shut out for the first time since 2017 and has been outscored 46-3 over its last five and a half quarters vs Arizona and Indianapolis.",
+            "Philadelphia 3-10 ATS for the season; had a cover vs Dallas on Thanksgiving but had not covered since.",
+            "Cites Sirianni ('we never want to put that product on the field') and locker-room support for him; says firing Sirianni would likely lead to Shane Steichen.",
+            "Seattle: Darnold had four incompletions and five touchdowns; back-to-back blowout wins; held four teams to 10 points or fewer; short week with travel but not an early start."
+          ]
+        },
+        "Chicago Bears @ Buffalo Bills": {
+          "segment": "~13:20-16:40 (chapter 13:51 'Chicago vs Buffalo')",
+          "teddy_lean": "No side stated in this segment; Teddy said it was too early to bet the over.",
+          "transcript_quotes": [
+            "\"My power number came Buffalo two and a half. The markets opened Buffalo two and a half.\"",
+            "\"I don't want to EBA over 55 in Buffalo and then we have wind and snow. It's just too early for that.\""
+          ],
+          "takeaways": [
+            "Lookahead lines ranged from Buffalo -1.5 to -3; the 3s were taken out by end of week, leaving 1.5 to 2.5; opened Buffalo -2.5.",
+            "Total: lookahead 51.5/52, opened 54.5, 55s showing during the show; some early over pressure but nothing significant.",
+            "Teddy and clients cashed against the Bears the prior day, calling it a bad spot for Chicago; three Bears were carted off, including LB Devin Bush (second on team in tackles), an injury concern for Chicago's defense.",
+            "Buffalo 5-0 this season when allowing 30+ points; Josh Allen had six incompletions, one interception and four touchdowns.",
+            "Flags kicker Tyler Bass missing two extra points, one late, as a concern in a close spread range."
+          ]
+        }
+      },
+      "other_notes": [
+        "At ~33:28-33:59 Teddy says he is 67% in the last month in the NFL and at 60% for the full season in college hoops.",
+        "No mention of Boise State in this transcript."
+      ]
+    }
+  ],
+  "profile_cross_check": {
+    "teddy_profile": "https://www.wagertalk.com/profile/teddy-covers",
+    "free_public_picks_dec_19_on_profile": [
+      "Los Angeles Lakers +5.5 (-110) @ Denver Nuggets",
+      "Philadelphia Eagles +11.5 (-110) vs Seattle Seahawks"
+    ],
+    "last20_dec_19": "Iowa +4.5 (-110) (pending at fetch)",
+    "boise_state_claim": "The claimed Teddy free pick 'Boise State +19.0 (-108)' was NOT found: 'Boise' does not appear anywhere on Teddy's WagerTalk profile page."
+  }
+}

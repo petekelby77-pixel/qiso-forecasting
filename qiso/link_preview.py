@@ -24,6 +24,8 @@ PAGE_NAMES = {
     '/bankroll': 'Bankroll',
     '/lab': 'Model Lab',
     '/simulator': 'QISO Simulator',
+    '/pros-picks': 'Pros Picks',
+    '/opening-lines': 'Opening Line Report',
 }
 
 _TITLE_RE = re.compile(r'<title>.*?</title>', re.S | re.I)

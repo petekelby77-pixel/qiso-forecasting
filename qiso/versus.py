@@ -469,8 +469,11 @@ def render_versus_page() -> str:
 <tbody id="vs-log"></tbody></table></div>
 <p class="vs-note">Tap signal chips on a game card or in the log to tag why you picked it (Edge Size, Line Move, Injury Flag, Sharp Split, High Win %, CLV Value, Model Confidence, External Pick).</p>
 <p class="vs-note">Results auto-grade from QISO's real settled winner picks once a game settles; use WIN / LOSS / PUSH to grade or override manually. Research &amp; tracking only.</p></section>''' + _sig.versus_perf_html()
-    js = ('<script>window.RCR_VS_GAMES = ' + _json(games) + '; window.RCR_VS_SETTLED = ' + _json(settled_winners()) + ';</script>' + VERSUS_JS + _sig.versus_signals_js())
-    doc = T._shell('Human vs Model', '/versus', body, extra_css=VERSUS_CSS, extra_js=js)
+    from qiso.recap_card import RECAP_CSS, recap_bar_html, recap_script
+    body = body.replace('<section class="vs-board"', recap_bar_html('versus') + '<section class="vs-board"', 1)
+    recap_data = {'qiso_record': qrec, 'qiso_pct': qpct, 'qiso_n': f"{q['n']:,}", 'sports': []}
+    js = ('<script>window.RCR_VS_GAMES = ' + _json(games) + '; window.RCR_VS_SETTLED = ' + _json(settled_winners()) + ';</script>' + VERSUS_JS + _sig.versus_signals_js() + recap_script(recap_data))
+    doc = T._shell('Human vs Model', '/versus', body, extra_css=VERSUS_CSS + RECAP_CSS, extra_js=js)
     # compact quick link back to the hub sidebar tools
     return doc
 
@@ -500,11 +503,13 @@ def inject_report_nav(doc: str) -> str:
     """Add the shared RCR HUD top nav + a Back to Home button at the top of /daily/report."""
     if 'id="rcr-report-nav"' in doc or '<body' not in doc:
         return doc
-    nav = [('Home', '/'), ("Today's Picks", '/daily'), ('QISO Simulator', '/simulator'), ('Bankroll', '/bankroll'),
-           ('Model Lab', '/lab'), ('History', '/history'), ('Human vs Model', '/versus'), ('Win-Loss', '/record'),
-           ('Full Model Report', '/daily/report')]
-    links = ''.join(f'<a class="nav-link{" active" if href == "/daily/report" else ""}" href="{href}">{html.escape(lbl)}</a>'
-                    for lbl, href in nav)
+    nav = [('Home', '/'), ("Today's Picks", '/daily'), ('Pros Picks', '/pros-picks'), ('Opening Lines', '/opening-lines'),
+           ('QISO Simulator', '/simulator'), ('Bankroll', '/bankroll'), ('Model Lab', '/lab'), ('History', '/history'),
+           ('Human vs Model', '/versus'), ('Win-Loss', '/record'), ('Full Model Report', '/daily/report')]
+    links = ''.join(
+        f'<a class="nav-link{" pros-glow" if href == "/pros-picks" else ""}{" active" if href == "/daily/report" else ""}" href="{href}">{html.escape(lbl)}</a>'
+        for lbl, href in nav
+    )
     block = ('<div id="rcr-report-nav"><nav class="topbar"><div class="brand"><strong>R · Rock City Read</strong> <span>QISO</span></div>'
              f'<div class="nav-links">{links}</div></nav>'
              '<div class="rcr-report-back"><a class="rcr-back-btn" href="/">&#8592; Back to Home</a></div></div>')

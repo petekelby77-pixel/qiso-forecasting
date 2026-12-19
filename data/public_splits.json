@@ -1,0 +1,90 @@
+{
+  "generated_for_date": "2026-12-19",
+  "slate_label": "NFL Week 15 (Sunday, Dec 20, 2026)",
+  "source": "Steve Merril — WagerTalk TV: NFL Week 15 Fade the Public",
+  "video_url": "https://www.youtube.com/watch?v=Y5tNoR5VkKc",
+  "video_title": "NFL Week 15: FADE THE PUBLIC? 6 Teams Bettors Are Backing | Steve Merril",
+  "published": "Dec 19, 2026",
+  "recent_record_note": "Fading the public is 12–5 over the last four weeks on Steve Merril's weekly Fade the Public show.",
+  "disclaimer": "Verified public-consensus sides from Steve Merril's Dec 19, 2026 WagerTalk TV breakdown (no fabricated ticket/money percentages). Research & tracking only — not betting advice.",
+  "games": [
+    {
+      "rank": 1,
+      "tier": "Official #1 Most Public Play",
+      "kickoff_et": "Sun 1:00 PM ET",
+      "matchup": "Atlanta Falcons @ Washington Commanders",
+      "public_side": "Washington Commanders -5.5",
+      "public_type": "Public Favorite",
+      "current_line": "Washington -5.5",
+      "merril_stance": "FADE",
+      "merril_pick": "Atlanta Falcons +5.5",
+      "timestamp": "1:03",
+      "notes": "Most public play by far in Week 15. Commanders are +12 in turnover margin vs. Falcons dead last at -13 (25-turnover net gap), and Atlanta enters 0–6 SU/ATS fitting 60% ATS contrarian spots after Washington's lucky Arizona cover and OT win over Houston."
+    },
+    {
+      "rank": 2,
+      "tier": "Official #2 Most Public Play",
+      "kickoff_et": "Sun 1:00 PM ET",
+      "matchup": "Baltimore Ravens @ Pittsburgh Steelers",
+      "public_side": "Pittsburgh Steelers -2.5",
+      "public_type": "Public Favorite",
+      "current_line": "Pittsburgh -2.5",
+      "merril_stance": "NEUTRAL",
+      "merril_pick": "Pass (would need Ravens +3 or more)",
+      "timestamp": "3:12",
+      "notes": "Steelers are 3–1 SU/ATS after a loss and own the NFL's #1 rush defense (~84 ypg allowed) against Baltimore's #7 rush offense. Merril is neutral: no hurry to back the #2 public side, not enough value on Baltimore at +2.5."
+    },
+    {
+      "rank": 3,
+      "tier": "Official #3 Most Public Play",
+      "kickoff_et": "Sun 4:25 PM ET",
+      "matchup": "Denver Broncos @ Las Vegas Raiders",
+      "public_side": "Denver Broncos -7",
+      "public_type": "Public Favorite",
+      "current_line": "Denver -7",
+      "merril_stance": "FADE",
+      "merril_pick": "Las Vegas Raiders +7",
+      "timestamp": "5:00",
+      "notes": "Raiders outgained Denver by ~20 yards (6.1 vs. 5.1 yards/play) in the Nov 22 meeting despite losing late by 14, and hold a 5.3 vs. 4.9 season yards/play edge. Merril fades Denver laying a full touchdown."
+    },
+    {
+      "rank": 4,
+      "tier": "Official #4 Most Public Play",
+      "kickoff_et": "Sun 4:25 PM ET",
+      "matchup": "Dallas Cowboys @ Los Angeles Rams",
+      "public_side": "Los Angeles Rams -3.5",
+      "public_type": "Public Favorite",
+      "current_line": "LA Rams -3.5",
+      "merril_stance": "AGREE",
+      "merril_pick": "Los Angeles Rams -3.5",
+      "timestamp": "6:21",
+      "notes": "Major matchup edge on the ground: Rams top-5 rush offense (>140 ypg) vs. Cowboys worst rush defense (~150 ypg allowed). Big step down in class for LA after facing KC, SF, and GB."
+    },
+    {
+      "rank": 5,
+      "tier": "Official #5 · Public Dog of the Week",
+      "kickoff_et": "Sun 8:20 PM ET (SNF)",
+      "matchup": "Detroit Lions @ Minnesota Vikings",
+      "public_side": "Detroit Lions +4.5",
+      "public_type": "Public Underdog",
+      "current_line": "Minnesota -4.5 / Total 44.5",
+      "merril_stance": "AGREE",
+      "merril_pick": "Detroit Lions +4.5 (and Over 44.5)",
+      "timestamp": "7:30",
+      "notes": "Rare public dog Merril agrees with. Lions beat Minnesota 19–15 on Nov 1 with 6.0 vs. 5.7 ypp, and the Vikings are 0–3 SU/ATS against top QBs (Goff, Allen, Purdy). Line looks inflated past a field goal."
+    },
+    {
+      "rank": 6,
+      "tier": "Additional Public Dog Lean",
+      "kickoff_et": "Sun 1:00 PM ET",
+      "matchup": "Cleveland Browns @ New York Giants",
+      "public_side": "Cleveland Browns +3",
+      "public_type": "Public Underdog",
+      "current_line": "NY Giants -3",
+      "merril_stance": "NEUTRAL",
+      "merril_pick": "Neutral / Pass (moved from 2.5 to key number 3)",
+      "timestamp": "9:49",
+      "notes": "Browns have the better defense and play heavy man-to-man coverage against young QB J.J. McCarthy. With the spread back at the key number of 3, Merril sees no Giants value left and stays neutral."
+    }
+  ]
+}

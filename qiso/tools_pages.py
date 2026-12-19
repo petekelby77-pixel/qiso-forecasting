@@ -124,7 +124,9 @@ def lab_records() -> List[Dict[str, Any]]:
 
 
 def streak_stats() -> Dict[str, Any]:
-    L = ledger_picks()
+    """Synced with /record (committed data/clv_summary.json settled picks)."""
+    from qiso.record import settled_records
+    L = [r for r in settled_records() if r.get('result') in ('win', 'loss')]
     if not L:
         return {}
     last = L[-1]['result']
@@ -138,7 +140,7 @@ def streak_stats() -> Dict[str, Any]:
     w = sum(1 for r in ten if r['result'] == 'win')
     tw = sum(1 for r in L if r['result'] == 'win')
     return {'kind': 'W' if last == 'win' else 'L', 'n': n, 'last10_w': w, 'last10_l': len(ten) - w,
-            'total': len(L), 'wins': tw, 'losses': len(L) - tw, 'last_start': L[-1]['start'],
+            'total': len(L), 'wins': tw, 'losses': len(L) - tw, 'last_start': L[-1].get('date') or '',
             'seq': ''.join('W' if r['result'] == 'win' else 'L' for r in ten)}
 
 
@@ -150,12 +152,12 @@ def streak_html() -> str:
     dots = ''.join(f'<i class="{"w" if ch == "W" else "l"}" title="{ch}"></i>' for ch in s['seq'])
     pct = 100.0 * s['wins'] / s['total']
     return (f'<section class="streak-card {cls}" id="streak-counter" aria-label="Current streak">'
-            f'<div class="streak-label">Current Streak &middot; Settled Ledger</div>'
+            f'<div class="streak-label">Current Streak &middot; Synced with Live Win-Loss Tracker</div>'
             f'<div class="streak-main"><span class="streak-num">{s["kind"]}{s["n"]}</span>'
             f'<span class="streak-kind">{"WIN" if cls == "win" else "LOSS"} RUN</span></div>'
             f'<div class="streak-side"><div class="streak-l10">Last 10 <b>{s["last10_w"]}–{s["last10_l"]}</b></div>'
             f'<div class="streak-dots" aria-label="Last 10 results, oldest to newest">{dots}</div>'
-            f'<div class="streak-meta">Ledger: {s["wins"]}–{s["losses"]} ({pct:.1f}%) across {s["total"]} settled picks</div></div>'
+            f'<div class="streak-meta">Settled Record: {s["wins"]:,}–{s["losses"]:,} ({pct:.1f}%) across {s["total"]:,} settled picks &middot; <a href="/record" style="color:#9fe9ff">View /record &rarr;</a></div></div>'
             f'</section>')
 
 
@@ -259,9 +261,13 @@ def inject_edge_meters(doc: str) -> str:
 # ------------------------------------------------------------------ shared page shell
 def _shell(title: str, active: str, body: str, extra_css: str = '', extra_js: str = '') -> str:
     from qiso.branding import logo_html, theme_css, apply_hud
-    nav = [('Home', '/'), ("Today's Picks", '/daily'), ('QISO Simulator', '/simulator'), ('Bankroll', '/bankroll'),
-           ('Model Lab', '/lab'), ('History', '/history'), ('Human vs Model', '/versus'), ('Win-Loss', '/record'), ('Full Model Report', '/daily/report')]
-    links = ''.join(f'<a class="nav-link{" active" if href == active else ""}" href="{href}">{html.escape(lbl)}</a>' for lbl, href in nav)
+    nav = [('Home', '/'), ("Today's Picks", '/daily'), ('Pros Picks', '/pros-picks'), ('Opening Lines', '/opening-lines'),
+           ('QISO Simulator', '/simulator'), ('Bankroll', '/bankroll'), ('Model Lab', '/lab'), ('History', '/history'),
+           ('Human vs Model', '/versus'), ('Win-Loss', '/record'), ('Full Model Report', '/daily/report')]
+    links = ''.join(
+        f'<a class="nav-link{" pros-glow" if href == "/pros-picks" else ""}{" active" if href == active else ""}" href="{href}">{html.escape(lbl)}</a>'
+        for lbl, href in nav
+    )
     doc = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)} | Rock City Read</title>

@@ -337,6 +337,8 @@ def home_sport_buttons_html() -> str:
         '<a class="tool-tab" href="/bankroll"><span class="tool-icon" aria-hidden="true">' + X.ICON_BANKROLL + '</span><span>Bankroll</span></a>'
         '<a class="tool-tab" href="/lab"><span class="tool-icon" aria-hidden="true">' + X.ICON_LAB + '</span><span>Model Lab</span></a>'
         '<a class="tool-tab" href="/history"><span class="tool-icon" aria-hidden="true">' + X.ICON_HISTORY + '</span><span>History</span></a>'
+        '<a class="tool-tab pros-glow" href="/pros-picks"><span class="tool-icon" aria-hidden="true">&#9733;</span><span>Pros Picks</span></a>'
+        '<a class="tool-tab" href="/opening-lines"><span class="tool-icon" aria-hidden="true">&#128200;</span><span>Opening Lines</span></a>'
         '<a class="tool-tab" href="/versus"><span class="tool-icon" aria-hidden="true">' + X.ICON_VERSUS + '</span><span>Human vs Model</span></a>'
         '<a class="tool-tab" href="/record"><span class="tool-icon" aria-hidden="true">' + X.ICON_RECORD + '</span><span>Win-Loss</span></a>'
     )
@@ -483,6 +485,11 @@ def sharp_panel_html(picks_dir: Path = PICKS_DIR) -> str:
                      '<div class="table-wrap sharp-table"><table><thead><tr><th>League</th><th>Game</th><th>Pick</th>'
                      '<th>Model win prob</th><th>Model minus market</th></tr></thead>'
                      f'<tbody>{rows}</tbody></table></div>')
+    try:  # NB-33 Public Side & Fade the Public (Week 15) panel
+        from qiso.public_splits import public_side_panel_html
+        parts.append(public_side_panel_html(picks_dir=picks_dir))
+    except Exception:
+        pass
     try:  # NB-32 Sharp Handicapper Picks panel (tracked external picks + personal log)
         from qiso.handicappers import handicapper_panel_html
         parts.append(handicapper_panel_html(picks_dir=picks_dir))
@@ -576,5 +583,9 @@ filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 7px rgba(0,200,255,.85))}
 .tool-icon{font-size:1.6rem;color:#7dff5a;text-shadow:0 0 10px rgba(0,255,102,.9);line-height:1}
 .tool-icon.chip{display:flex}
 .tool-icon.chip .qiso-chip{width:46px;height:46px;filter:drop-shadow(0 0 6px rgba(56,189,248,.7)) drop-shadow(0 0 4px rgba(240,184,73,.6))}
+.tool-tab.pros-glow{border:1.5px solid #00ff88 !important;background-image:repeating-linear-gradient(27deg,rgba(0,255,136,.09) 0 1px,transparent 1px 3px),linear-gradient(135deg,#072318,#06130e 55%,#0a291b) !important;box-shadow:inset 0 0 18px rgba(0,255,136,.24),0 0 16px rgba(0,255,136,.55) !important;filter:drop-shadow(0 0 10px rgba(0,255,136,.85)) !important;animation:pros-green-pulse 2.4s ease-in-out infinite}
+.tool-tab.pros-glow:hover{transform:translateY(-2px);box-shadow:inset 0 0 22px rgba(0,255,136,.38),0 0 24px rgba(0,255,136,.9) !important;filter:drop-shadow(0 0 14px rgba(0,255,136,1)) !important}
+.tool-tab.pros-glow span:last-child{background:linear-gradient(180deg,#ffffff 0%,#b8ffda 35%,#00ff88 85%,#7dffb3 100%) !important;-webkit-background-clip:text !important;background-clip:text !important;color:transparent !important;filter:drop-shadow(0 0 6px rgba(0,255,136,.95)) !important}
+@keyframes pros-green-pulse{0%,100%{box-shadow:inset 0 0 16px rgba(0,255,136,.22),0 0 14px rgba(0,255,136,.55)}50%{box-shadow:inset 0 0 22px rgba(0,255,136,.36),0 0 22px rgba(0,255,136,.88)}}
 @media (max-width:900px){.home-tools-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>'''

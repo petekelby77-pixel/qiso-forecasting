@@ -134,13 +134,15 @@ def _shared_nav(active: str = 'home') -> str:
     items = [
         ('home', '/', 'Home'),
         ('daily', '/daily', "Today's Picks"),
+        ('pros', '/pros-picks', 'Pros Picks'),
+        ('opening', '/opening-lines', 'Opening Lines'),
         ('report', '/daily/report', 'Full Model Report'),
         ('versus', '/versus', 'Human vs Model'),
         ('record', '/record', 'Win-Loss'),
     ]
     links = []
     for key, href, label in items:
-        cls = 'nav-link active' if key == active else 'nav-link'
+        cls = 'nav-link' + (' pros-glow' if href == '/pros-picks' else '') + (' active' if key == active else '')
         links.append(f'<a class="{cls}" href="{href}">{label}</a>')
     return (
         '<nav class="topbar">'
@@ -629,6 +631,22 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(render_record_page().encode('utf-8'), 'text/html; charset=utf-8')
             except Exception:
                 self.send_error(503, 'Win-loss tracker unavailable')
+            return
+
+        if path == '/pros-picks':
+            try:
+                from qiso.pros_picks import render_pros_picks_page
+                self._send(render_pros_picks_page().encode('utf-8'), 'text/html; charset=utf-8')
+            except Exception:
+                self.send_error(503, 'Pros Picks unavailable')
+            return
+
+        if path == '/opening-lines':
+            try:
+                from qiso.opening_lines import render_opening_lines_page
+                self._send(render_opening_lines_page().encode('utf-8'), 'text/html; charset=utf-8')
+            except Exception:
+                self.send_error(503, 'Opening Line Report unavailable')
             return
 
         if path in ('/bankroll', '/lab', '/history', '/versus'):

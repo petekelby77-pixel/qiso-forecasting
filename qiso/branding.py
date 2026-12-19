@@ -555,25 +555,33 @@ background:linear-gradient(180deg,#ffffff,#e3f2ff) !important;box-shadow:inset 0
 html[data-theme="light"] #home-sports .home-sport-btn .hs-code{color:#0369a1 !important;border-color:#0ea5e9 !important}
 html[data-theme="light"] #home-sports .home-sport-btn:hover,html[data-theme="light"] #home-sports .home-sport-btn:hover span{color:#ffffff !important;
 background:linear-gradient(180deg,#38bdf8,#0284c7) !important}
+.topbar .nav-links{gap:6px !important}
+.topbar .nav-link{padding:5px 9px !important;font-size:.64rem !important;white-space:nowrap}
+.nav-link.pros-glow{border:1px solid #00ff88 !important;color:#8bffc6 !important;background:linear-gradient(180deg,rgba(0,255,136,.18),rgba(4,22,14,.92)) !important;box-shadow:0 0 10px rgba(0,255,136,.6),inset 0 0 8px rgba(0,255,136,.22) !important;text-shadow:0 0 8px rgba(0,255,136,.85) !important;animation:nav-pros-pulse 2.4s ease-in-out infinite}
+.nav-link.pros-glow:hover,.nav-link.pros-glow.active{background:linear-gradient(180deg,#8bffc6,#00ff88 55%,#16a34a) !important;color:#03140c !important;text-shadow:none !important;box-shadow:0 0 16px rgba(0,255,136,.95) !important}
+@keyframes nav-pros-pulse{0%,100%{box-shadow:0 0 9px rgba(0,255,136,.52),inset 0 0 7px rgba(0,255,136,.18)}50%{box-shadow:0 0 16px rgba(0,255,136,.9),inset 0 0 11px rgba(0,255,136,.32)}}
 </style>'''
 
 
 def _add_record_nav(doc: str) -> str:
     def fix(m):
         inner = m.group(2)
-        if 'href="/record"' in inner:
-            return m.group(0)
         links = list(_NAV_LINK_RE.finditer(inner))
         if not links:
             return m.group(0)
-        cls = links[0].group(1).replace(' active', '')
-        link = f'<a class="nav-link{cls}" href="/record">Win-Loss</a>'
-        # place before Full Model Report when present, otherwise at the end
+        cls = links[0].group(1).replace(' active', '').replace(' pros-glow', '')
+        add = ''
+        if 'href="/pros-picks"' not in inner:
+            add += f'<a class="nav-link pros-glow{cls}" href="/pros-picks">Pros Picks</a>'
+        if 'href="/opening-lines"' not in inner:
+            add += f'<a class="nav-link{cls}" href="/opening-lines">Opening Lines</a>'
+        if 'href="/record"' not in inner:
+            add += f'<a class="nav-link{cls}" href="/record">Win-Loss</a>'
+        if not add:
+            return m.group(0)
         anchor = next((l for l in links if l.group(2) == '/daily/report'), None)
         pos = anchor.start() if anchor else len(inner.rstrip())
-        tail = inner[pos:]
-        sep = '' if (anchor is None or not tail) else ''
-        inner = inner[:pos] + link + ('' if anchor else '') + tail
+        inner = inner[:pos] + add + inner[pos:]
         return m.group(1) + inner + m.group(3)
     return _NAV_LINKS_RE.sub(fix, doc, count=1)
 
