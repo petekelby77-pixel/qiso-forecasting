@@ -1,0 +1,165 @@
+{
+  "rows": 1722,
+  "by_source": {
+    "daily_picks_csv": 310,
+    "notion_qiso_runs": 78,
+    "prospective_ledger": 1334
+  },
+  "by_sport": {
+    "CBB": 906,
+    "CFB": 206,
+    "NBA": 300,
+    "NFL": 129,
+    "NHL": 143,
+    "SOCCER": 38
+  },
+  "by_pick_type": {
+    "total": 232,
+    "winner": 1490
+  },
+  "by_result": {
+    "loss": 552,
+    "win": 1170
+  },
+  "overall": {
+    "win": 1170,
+    "loss": 552,
+    "push": 0,
+    "win_pct": 67.9
+  },
+  "record_by_source": {
+    "daily_picks_csv": {
+      "win": 170,
+      "loss": 140,
+      "push": 0,
+      "win_pct": 54.8
+    },
+    "notion_qiso_runs": {
+      "win": 42,
+      "loss": 36,
+      "push": 0,
+      "win_pct": 53.8
+    },
+    "prospective_ledger": {
+      "win": 958,
+      "loss": 376,
+      "push": 0,
+      "win_pct": 71.8
+    }
+  },
+  "record_by_sport": {
+    "CBB": {
+      "win": 690,
+      "loss": 216,
+      "push": 0,
+      "win_pct": 76.2
+    },
+    "CFB": {
+      "win": 128,
+      "loss": 78,
+      "push": 0,
+      "win_pct": 62.1
+    },
+    "NBA": {
+      "win": 171,
+      "loss": 129,
+      "push": 0,
+      "win_pct": 57.0
+    },
+    "NFL": {
+      "win": 82,
+      "loss": 47,
+      "push": 0,
+      "win_pct": 63.6
+    },
+    "NHL": {
+      "win": 84,
+      "loss": 59,
+      "push": 0,
+      "win_pct": 58.7
+    },
+    "SOCCER": {
+      "win": 15,
+      "loss": 23,
+      "push": 0,
+      "win_pct": 39.5
+    }
+  },
+  "record_by_pick_type": {
+    "total": {
+      "win": 112,
+      "loss": 120,
+      "push": 0,
+      "win_pct": 48.3
+    },
+    "winner": {
+      "win": 1058,
+      "loss": 432,
+      "push": 0,
+      "win_pct": 71.0
+    }
+  },
+  "record_by_confidence": {
+    "(blank)": {
+      "win": 1000,
+      "loss": 412,
+      "push": 0,
+      "win_pct": 70.8
+    },
+    "High": {
+      "win": 30,
+      "loss": 4,
+      "push": 0,
+      "win_pct": 88.2
+    },
+    "Low": {
+      "win": 90,
+      "loss": 104,
+      "push": 0,
+      "win_pct": 46.4
+    },
+    "Medium": {
+      "win": 50,
+      "loss": 32,
+      "push": 0,
+      "win_pct": 61.0
+    }
+  },
+  "source_x_pick_type": {
+    "daily_picks_csv / total": 155,
+    "daily_picks_csv / winner": 155,
+    "notion_qiso_runs / total": 77,
+    "notion_qiso_runs / winner": 1,
+    "prospective_ledger / winner": 1334
+  },
+  "source_x_sport": {
+    "daily_picks_csv / CFB": 54,
+    "daily_picks_csv / NBA": 178,
+    "daily_picks_csv / NFL": 78,
+    "notion_qiso_runs / CFB": 63,
+    "notion_qiso_runs / NBA": 5,
+    "notion_qiso_runs / NFL": 10,
+    "prospective_ledger / CBB": 906,
+    "prospective_ledger / CFB": 89,
+    "prospective_ledger / NBA": 117,
+    "prospective_ledger / NFL": 41,
+    "prospective_ledger / NHL": 143,
+    "prospective_ledger / SOCCER": 38
+  },
+  "date_range": [
+    "2026-11-28",
+    "2026-12-18"
+  ],
+  "daily_unsettled_games_skipped": 8,
+  "notion_stats": {
+    "included_total": 77,
+    "winner_duplicate_of_ledger_event": 86,
+    "included_winner": 1,
+    "daily_page": 15
+  },
+  "same_event_and_pick_type_in_multiple_sources": {
+    "daily_picks_csv + notion_qiso_runs": 35,
+    "daily_picks_csv + prospective_ledger": 139
+  },
+  "daily_rows_without_event_match": 24
+}
