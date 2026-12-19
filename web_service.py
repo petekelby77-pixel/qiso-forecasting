@@ -373,6 +373,17 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(503, 'Confidence map unavailable')
             return
 
+        if path == '/api/bet-log':
+            try:
+                from qiso.bet_log import read_bet_log
+                limit = int((qs.get('limit') or ['10'])[0])
+                data = read_bet_log(limit=limit, date=(qs.get('date') or [None])[0],
+                                    rule_status=(qs.get('status') or [None])[0])
+                self._send(json.dumps(data).encode(), 'application/json')
+            except Exception:
+                self.send_error(503, 'Bet log unavailable')
+            return
+
         if path == '/api/live':
             self._send(json.dumps(live_json()).encode(), 'application/json')
             return
@@ -500,6 +511,18 @@ class Handler(BaseHTTPRequestHandler):
                 _LOOP_SESSIONS[sid] = PredictionLoop(slate)
             res = _LOOP_SESSIONS[sid].handle_utterance(str(payload.get('utterance') or payload.get('command') or ''))
             self._send(json.dumps(res).encode(), 'application/json')
+            return
+
+        if path == '/api/bet-log/record':
+            try:
+                from qiso.bet_log import record_settled_bet
+                bet = payload.get('bet') if isinstance(payload.get('bet'), dict) else payload
+                if not isinstance(bet, dict) or not bet:
+                    self.send_error(400, 'Bet record required')
+                    return
+                self._send(json.dumps(record_settled_bet(bet)).encode(), 'application/json')
+            except Exception:
+                self.send_error(503, 'Bet log unavailable')
             return
 
         self.send_error(404)
