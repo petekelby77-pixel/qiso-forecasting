@@ -520,6 +520,73 @@ def apply_hud(doc: str) -> str:
         pass
     if 'id="qiso-clv-list-fix"' not in doc and '</head>' in doc:
         doc = doc.replace('</head>', CLV_LIST_FIX_CSS + '</head>', 1)
+    try:
+        doc = apply_nb31_polish(doc)
+    except Exception:
+        pass
+    return doc
+
+
+# NB-31: clean top-left brand text (drop the leading "R ·"), add the WIN-LOSS nav link on every page,
+# and restyle the homepage Sport Folder cards to glowing electric cyan-blue.
+_BRAND_R_RE = re.compile(r'(<div class="brand">\s*<strong>)\s*R\s*(?:·|&middot;|&#183;|&#xB7;)\s*', re.I)
+_NAV_LINKS_RE = re.compile(r'(<div class="nav-links">)(.*?)(</div>)', re.S)
+_NAV_LINK_RE = re.compile(r'<a class="nav-link([^"]*)" href="([^"]+)"')
+
+NB31_CSS = '''<style id="rcr-nb31-css">
+/* balanced brand box: equal left/right padding now that "R ·" is gone */
+.brand{padding-left:24px !important;padding-right:24px !important;justify-content:center !important}
+.brand strong{padding-left:.18em}
+/* homepage Sport Folder cards: crisp glowing electric cyan-blue */
+#home-sports .home-sport-btn{color:#e6fbff !important;
+background:linear-gradient(180deg,rgba(0,160,255,.22),rgba(6,18,34,.95) 55%,rgba(4,10,20,.97)) !important;
+box-shadow:inset 0 0 0 1px rgba(0,212,255,.95),inset 0 0 14px rgba(0,200,255,.18),0 0 8px rgba(0,200,255,.55),0 0 18px rgba(0,140,255,.25) !important;
+text-shadow:0 0 6px rgba(0,200,255,.85),0 0 14px rgba(0,160,255,.45) !important}
+#home-sports .home-sport-btn .hs-code{color:#bff4ff !important;border-color:#00d4ff !important;
+box-shadow:0 0 8px rgba(0,212,255,.8),inset 0 0 6px rgba(0,212,255,.3) !important;text-shadow:0 0 6px rgba(0,212,255,.9) !important}
+#home-sports .home-sport-btn:hover{color:#ffffff !important;
+background:linear-gradient(180deg,rgba(0,200,255,.55),rgba(0,110,220,.75) 55%,rgba(4,30,60,.95)) !important;
+box-shadow:inset 0 0 0 1px #bff4ff,inset 0 0 18px rgba(125,232,255,.45) !important;
+filter:drop-shadow(0 0 2px #7de8ff) drop-shadow(0 0 14px rgba(0,212,255,.9)) drop-shadow(0 0 28px rgba(0,140,255,.55)) !important;
+text-shadow:0 0 8px rgba(191,244,255,.95) !important}
+#home-sports .home-sport-btn:hover .hs-code{color:#ffffff !important;border-color:#bff4ff !important;text-shadow:0 0 8px rgba(191,244,255,.95) !important}
+html[data-theme="light"] #home-sports .home-sport-btn,html[data-theme="light"] #home-sports .home-sport-btn span{color:#0353a4 !important;text-shadow:none !important;
+background:linear-gradient(180deg,#ffffff,#e3f2ff) !important;box-shadow:inset 0 0 0 1px #0ea5e9,0 0 8px rgba(14,165,233,.35) !important}
+html[data-theme="light"] #home-sports .home-sport-btn .hs-code{color:#0369a1 !important;border-color:#0ea5e9 !important}
+html[data-theme="light"] #home-sports .home-sport-btn:hover,html[data-theme="light"] #home-sports .home-sport-btn:hover span{color:#ffffff !important;
+background:linear-gradient(180deg,#38bdf8,#0284c7) !important}
+</style>'''
+
+
+def _add_record_nav(doc: str) -> str:
+    def fix(m):
+        inner = m.group(2)
+        if 'href="/record"' in inner:
+            return m.group(0)
+        links = list(_NAV_LINK_RE.finditer(inner))
+        if not links:
+            return m.group(0)
+        cls = links[0].group(1).replace(' active', '')
+        link = f'<a class="nav-link{cls}" href="/record">Win-Loss</a>'
+        # place before Full Model Report when present, otherwise at the end
+        anchor = next((l for l in links if l.group(2) == '/daily/report'), None)
+        pos = anchor.start() if anchor else len(inner.rstrip())
+        tail = inner[pos:]
+        sep = '' if (anchor is None or not tail) else ''
+        inner = inner[:pos] + link + ('' if anchor else '') + tail
+        return m.group(1) + inner + m.group(3)
+    return _NAV_LINKS_RE.sub(fix, doc, count=1)
+
+
+def apply_nb31_polish(doc: str) -> str:
+    doc = _BRAND_R_RE.sub(lambda m: m.group(1), doc)
+    if '<div class="nav-links">' in doc:
+        doc = _add_record_nav(doc)
+    if 'id="rcr-nb31-css"' not in doc:
+        if '</head>' in doc:
+            doc = doc.replace('</head>', NB31_CSS + '</head>', 1)
+        else:
+            doc = NB31_CSS + doc
     return doc
 
 

@@ -338,6 +338,7 @@ def home_sport_buttons_html() -> str:
         '<a class="tool-tab" href="/lab"><span class="tool-icon" aria-hidden="true">' + X.ICON_LAB + '</span><span>Model Lab</span></a>'
         '<a class="tool-tab" href="/history"><span class="tool-icon" aria-hidden="true">' + X.ICON_HISTORY + '</span><span>History</span></a>'
         '<a class="tool-tab" href="/versus"><span class="tool-icon" aria-hidden="true">' + X.ICON_VERSUS + '</span><span>Human vs Model</span></a>'
+        '<a class="tool-tab" href="/record"><span class="tool-icon" aria-hidden="true">' + X.ICON_RECORD + '</span><span>Win-Loss</span></a>'
     )
     return ('<nav class="home-sports" id="home-sports" aria-label="Sport folders">'
             '<div class="home-sports-title">Games &middot; Sport Folders</div>'

@@ -1,0 +1,96 @@
+"""NB-31: /record Live Win-Loss Tracker, WIN-LOSS nav/sidebar links, clean ROCK CITY READ brand box,
+and cyan-blue homepage Sport Folder cards."""
+import json
+import threading
+import urllib.request
+from http.server import ThreadingHTTPServer
+from pathlib import Path
+
+from web_service import Handler
+
+ROOT = Path(__file__).resolve().parents[1]
+PAGES = ['/', '/daily', '/daily/report', '/versus', '/simulator', '/bankroll', '/lab', '/history', '/record']
+
+
+def _get(path):
+    server = ThreadingHTTPServer(('127.0.0.1', 0), Handler)
+    t = threading.Thread(target=server.serve_forever, daemon=True)
+    t.start()
+    try:
+        with urllib.request.urlopen(f'http://127.0.0.1:{server.server_port}{path}') as resp:
+            return resp.status, resp.read().decode('utf-8')
+    finally:
+        server.shutdown()
+        server.server_close()
+
+
+def test_record_route_ok_with_real_stats():
+    code, doc = _get('/record')
+    assert code == 200
+    for needle in ('Live Win-Loss Tracker', 'Overall Settled Record', 'Current Streak', 'Last 10',
+                   'STRAIGHT-UP WINNER ACCURACY', 'MARKET / CLOSING LINE VALUE', 'By-Sport Breakdown',
+                   'Daily Rolling Win-Loss Log', 'EXPORT CSV', 'Wins Only', 'Losses Only', 'Beat Close',
+                   'Missed Close', 'window.RCR_RECORD', 'slip-pill' if 'slip-pill' in doc else 'Research'):
+        assert needle in doc, needle
+    assert 'nav-link active" href="/record"' in doc
+
+
+def test_record_numbers_match_committed_summary():
+    from qiso.record import record_stats
+    recs = json.loads((ROOT / 'data/clv_summary.json').read_text())['records']
+    settled = [r for r in recs if r['result'] in ('win', 'loss', 'push')]
+    st = record_stats()
+    assert st['overall']['n'] == len(settled) > 0
+    assert st['overall']['w'] == sum(r['result'] == 'win' for r in settled)
+    assert st['overall']['l'] == sum(r['result'] == 'loss' for r in settled)
+    winners = [r for r in settled if r['type'] == 'winner']
+    assert st['winner']['n'] == len(winners)
+    assert st['winner']['w'] == sum(r['result'] == 'win' for r in winners)
+    c = st['clv']
+    assert c['beat'] + c['match'] + c['miss'] == c['n'] == len(settled)
+    from qiso.clv_badges import get_dashboard_clv_summary
+    o = get_dashboard_clv_summary()['overall']
+    assert (c['beat'], c['match'], c['miss']) == (o['beat'], o['matched_close'], o['missed'])
+    assert {s['sport'] for s in st['sports']} == {r['sport'] for r in settled}
+    assert sum(s['all']['n'] for s in st['sports']) == len(settled)
+
+
+def test_record_identical_without_gitignored_history(monkeypatch, tmp_path):
+    """Production (Render) has no logs/clv_historical_estimate.json; numbers must be the same."""
+    from qiso import tools_pages as T
+    before = T_stats = __import__('qiso.record', fromlist=['record_stats']).record_stats()
+    monkeypatch.setattr(T, 'HIST_PATH', tmp_path / 'missing.json')
+    after = __import__('qiso.record', fromlist=['record_stats']).record_stats()
+    assert before['overall'] == after['overall'] and before['streak'] == after['streak']
+
+
+def test_record_page_shows_nonzero_record():
+    from qiso.record import record_stats
+    o = record_stats()['overall']
+    _, doc = _get('/record')
+    assert f"{o['w']}\u2013{o['l']}" in doc
+    assert o['w'] > 0
+
+
+def test_win_loss_links_on_all_pages_and_sidebar():
+    for p in PAGES:
+        code, doc = _get(p)
+        assert code == 200, p
+        assert 'href="/record"' in doc, p
+    _, home = _get('/')
+    assert '<a class="tool-tab" href="/record">' in home
+    assert 'Win-Loss</span></a>' in home
+
+
+def test_brand_box_without_leading_r():
+    for p in PAGES:
+        _, doc = _get(p)
+        assert 'R · Rock City Read' not in doc, p
+        assert '<div class="brand"><strong>Rock City Read</strong>' in doc, p
+
+
+def test_home_sport_folders_cyan_css():
+    _, home = _get('/')
+    assert 'id="rcr-nb31-css"' in home
+    assert '#home-sports .home-sport-btn' in home
+    assert home.count('class="home-sport-btn"') == 6

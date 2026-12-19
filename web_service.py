@@ -136,6 +136,7 @@ def _shared_nav(active: str = 'home') -> str:
         ('daily', '/daily', "Today's Picks"),
         ('report', '/daily/report', 'Full Model Report'),
         ('versus', '/versus', 'Human vs Model'),
+        ('record', '/record', 'Win-Loss'),
     ]
     links = []
     for key, href, label in items:
@@ -613,6 +614,14 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(render_simulator_page().encode('utf-8'), 'text/html; charset=utf-8')
             except Exception:
                 self.send_error(503, 'Simulator unavailable')
+            return
+
+        if path == '/record':
+            try:
+                from qiso.record import render_record_page
+                self._send(render_record_page().encode('utf-8'), 'text/html; charset=utf-8')
+            except Exception:
+                self.send_error(503, 'Win-loss tracker unavailable')
             return
 
         if path in ('/bankroll', '/lab', '/history', '/versus'):

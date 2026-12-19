@@ -260,7 +260,7 @@ def inject_edge_meters(doc: str) -> str:
 def _shell(title: str, active: str, body: str, extra_css: str = '', extra_js: str = '') -> str:
     from qiso.branding import logo_html, theme_css, apply_hud
     nav = [('Home', '/'), ("Today's Picks", '/daily'), ('QISO Simulator', '/simulator'), ('Bankroll', '/bankroll'),
-           ('Model Lab', '/lab'), ('History', '/history'), ('Human vs Model', '/versus'), ('Full Model Report', '/daily/report')]
+           ('Model Lab', '/lab'), ('History', '/history'), ('Human vs Model', '/versus'), ('Win-Loss', '/record'), ('Full Model Report', '/daily/report')]
     links = ''.join(f'<a class="nav-link{" active" if href == active else ""}" href="{href}">{html.escape(lbl)}</a>' for lbl, href in nav)
     doc = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

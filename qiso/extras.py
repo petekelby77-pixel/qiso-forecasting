@@ -323,3 +323,14 @@ ICON_VERSUS = _icon(
     '<path d="M21 7V4M24 7V4M27 7V4M21 17v3M24 17v3M27 17v3M19 10h-2.5M19 14h-2.5M29 10h2M29 14h2" stroke="#7de8ff" stroke-width="1.4"/>'
     '<path d="M16.5 3l-2 12h3l-2 13" stroke="#f0b849" stroke-width="1.6"/>'
 )
+
+
+# NB-31: Win-Loss sidebar icon — trophy (gold) over W/L result bars (green wins, red losses).
+ICON_RECORD = _icon(
+    '<path d="M11 4h10v6a5 5 0 0 1-10 0z" stroke="#ffe08a"/><path d="M11 6H7.5a2.5 2.5 0 0 0 3.5 4M21 6h3.5a2.5 2.5 0 0 1-3.5 4" stroke="#ffe08a"/>'
+    '<path d="M16 15v3M12.5 19h7" stroke="#ffe08a"/>'
+    '<path d="M4 28h24" stroke="#7de8ff" stroke-width="1.4"/>'
+    '<rect x="5" y="24" width="3.5" height="4" fill="#00ff88" stroke="none"/><rect x="10" y="22" width="3.5" height="6" fill="#00ff88" stroke="none"/>'
+    '<rect x="15" y="25" width="3.5" height="3" fill="#ff3355" stroke="none"/><rect x="20" y="22.5" width="3.5" height="5.5" fill="#00ff88" stroke="none"/>'
+    '<rect x="25" y="25.5" width="3" height="2.5" fill="#ff3355" stroke="none"/>'
+)

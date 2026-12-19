@@ -499,7 +499,7 @@ def inject_report_nav(doc: str) -> str:
     if 'id="rcr-report-nav"' in doc or '<body' not in doc:
         return doc
     nav = [('Home', '/'), ("Today's Picks", '/daily'), ('QISO Simulator', '/simulator'), ('Bankroll', '/bankroll'),
-           ('Model Lab', '/lab'), ('History', '/history'), ('Human vs Model', '/versus'),
+           ('Model Lab', '/lab'), ('History', '/history'), ('Human vs Model', '/versus'), ('Win-Loss', '/record'),
            ('Full Model Report', '/daily/report')]
     links = ''.join(f'<a class="nav-link{" active" if href == "/daily/report" else ""}" href="{href}">{html.escape(lbl)}</a>'
                     for lbl, href in nav)
