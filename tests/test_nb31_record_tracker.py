@@ -1,3 +1,4 @@
+import re
 """NB-31: /record Live Win-Loss Tracker, WIN-LOSS nav/sidebar links, clean ROCK CITY READ brand box,
 and cyan-blue homepage Sport Folder cards."""
 import json
@@ -32,7 +33,7 @@ def test_record_route_ok_with_real_stats():
                    'Daily Rolling Win-Loss Log', 'EXPORT CSV', 'Wins Only', 'Losses Only', 'Beat Close',
                    'Missed Close', 'window.RCR_RECORD', 'slip-pill' if 'slip-pill' in doc else 'Research'):
         assert needle in doc, needle
-    assert 'nav-link active" href="/record"' in doc
+    assert re.search(r'nav-link active(?: wl-tab)?" href="/record"', doc)
 
 
 def test_record_numbers_match_committed_summary():

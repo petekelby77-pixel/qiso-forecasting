@@ -595,6 +595,32 @@ def apply_nb31_polish(doc: str) -> str:
             doc = doc.replace('</head>', NB31_CSS + '</head>', 1)
         else:
             doc = NB31_CSS + doc
+    doc = _style_winloss_nav(doc)
+    return doc
+
+
+_WL_NAV_RE = re.compile(r'(<a class="nav-link)([^"]*)(" href="/record">)Win-Loss(</a>)')
+WL_NAV_CSS = '''<style id="rcr-winloss-nav-css">
+.topbar .nav-link.wl-tab,.nav-links .nav-link.wl-tab,
+.topbar .nav-link.wl-tab.active,.topbar .nav-link.wl-tab:hover,
+.nav-links .nav-link.wl-tab.active,.nav-links .nav-link.wl-tab:hover{
+background:var(--hud-carbon) !important;background-size:14px 14px,14px 14px,7px 7px,auto !important;
+border:1px solid rgba(240,184,73,.55) !important}
+.nav-link.wl-tab .wl-win{color:#00ff88 !important;text-shadow:0 0 7px rgba(0,255,136,.85) !important}
+.nav-link.wl-tab .wl-loss{color:#ff3355 !important;text-shadow:0 0 7px rgba(255,51,85,.85) !important}
+.nav-link.wl-tab .wl-dash{color:#e2c37e !important}
+</style>'''
+
+
+def _style_winloss_nav(doc: str) -> str:
+    """Top-nav Win-Loss tab: 'Win' in green, 'Loss' in red, on a carbon-fiber background."""
+    doc = _WL_NAV_RE.sub(
+        lambda m: m.group(1) + m.group(2) + ' wl-tab' + m.group(3)
+        + '<span class="wl-win">Win</span><span class="wl-dash">-</span><span class="wl-loss">Loss</span>'
+        + m.group(4),
+        doc)
+    if 'class="nav-link' in doc and 'wl-tab' in doc and 'id="rcr-winloss-nav-css"' not in doc:
+        doc = doc.replace('</head>', WL_NAV_CSS + '</head>', 1) if '</head>' in doc else WL_NAV_CSS + doc
     return doc
 
 
