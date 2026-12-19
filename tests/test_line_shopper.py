@@ -214,9 +214,13 @@ def test_main_line_marking_uses_draftkings_line():
 def test_spread_and_total_model_approx():
     f = {'home_spread': -3.0, 'margin_80pct_interval': [-19.0, 19.0], 'total': 45.0, 'total_80pct_interval': [30.0, 60.0]}
     p, src = ls.model_prob(f, 'spread', 'home', -3.0)
-    assert p == pytest.approx(0.5, abs=1e-9) and 'approx' in src
-    p_dog, _ = ls.model_prob(f, 'spread', 'home', +3.0)
+    assert p == pytest.approx(0.5, abs=1e-9) and 'calibrated' in src
+    # Legacy (uncalibrated) normal curve still leans toward the projection.
+    p_dog, _ = ls.model_prob(f, 'spread', 'home', +3.0, calibration=None)
     assert p_dog > 0.5
+    # Calibrated curve: no sport given -> default slope 0 -> flat 50% (no fake lean).
+    p_dog_cal, src = ls.model_prob(f, 'spread', 'home', +3.0)
+    assert p_dog_cal == pytest.approx(0.5) and 'calibrated' in src
     po, _ = ls.model_prob(f, 'total', 'over', 45.0)
     pu, _ = ls.model_prob(f, 'total', 'under', 45.0)
     assert po == pytest.approx(0.5) and pu == pytest.approx(0.5)
@@ -295,3 +299,108 @@ def test_scan_writes_alert_log(tmp_path):
     assert saved['alerts'] == [] and out['actionable_count'] == 0
     assert 'kalshi' in out['feeds']
 
+
+# ---------------------------------------------------------------- empirical recalibration
+def _cbb_spread_forecast(margin_home):
+    return {'sport': 'cbb', 'home_spread': -margin_home, 'margin_80pct_interval': [-20.0, 20.0],
+            'total': 140.0, 'total_80pct_interval': [116.0, 164.0]}
+
+
+def test_calibration_file_loads_and_is_flat_where_no_signal():
+    cal = ls.load_calibration()
+    assert cal is not None and 'markets' in cal
+    for mk in ('spread', 'total'):
+        assert mk in cal['markets']
+        for sport, prm in cal['markets'][mk]['sports'].items():
+            assert prm['slope'] >= 0.0          # monotone
+            assert prm['intercept'] == 0.0      # symmetric about 50%
+    assert cal['markets']['spread']['sports']['cbb']['slope'] == 0.0
+    assert cal['markets']['total']['sports']['cbb']['slope'] == 0.0
+
+
+def test_even_money_spread_and_total_never_become_locks():
+    # Old curve: CBB projection ~15 pts off the line -> ~83% "lock". Calibrated: stays at 50%.
+    f = _cbb_spread_forecast(8.0)
+    legacy, _ = ls.legacy_model_prob(f, 'spread', 'home', +7.0)   # home projected by 8, line +7 -> D = +15
+    assert legacy > 0.80
+    for line in (-7.0, -3.0, 0.0, 4.0, 12.0):
+        for side in ('home', 'away'):
+            ln = line if side == 'home' else -line
+            p, src = ls.model_prob(f, 'spread', side, ln)
+            assert p == pytest.approx(0.5) and 'calibrated' in src
+    ft = dict(f, total=156.0)
+    legacy_o, _ = ls.legacy_model_prob(ft, 'total', 'over', 141.5)
+    assert legacy_o > 0.75
+    for line in (130.5, 141.5, 150.5, 165.5):
+        po, _ = ls.model_prob(ft, 'total', 'over', line)
+        pu, _ = ls.model_prob(ft, 'total', 'under', line)
+        assert po == pytest.approx(0.5) and pu == pytest.approx(0.5)
+
+
+def test_small_to_moderate_projection_differences_stay_near_50():
+    for sport in ('cbb', 'cfb', 'nba', 'nfl'):
+        for diff in (0.5, 1.5, 3.0, 6.0):
+            f = dict(_cbb_spread_forecast(diff), sport=sport)   # market line 0 -> D = diff
+            p, _ = ls.model_prob(f, 'spread', 'home', 0.0)
+            assert 0.5 <= p <= 0.55
+            ft = dict(f, total=150.0 + diff)
+            po, _ = ls.model_prob(ft, 'total', 'over', 150.0)
+            assert 0.5 <= po <= 0.55
+
+
+def test_calibrated_curve_monotone_and_symmetric():
+    cal = ls.load_calibration()
+    for sport in ('cbb', 'nhl', 'nba', 'unknown'):
+        for mk in ('spread', 'total'):
+            ps = [ls.calibrated_prob(cal, sport, mk, d) for d in [x / 2 for x in range(-40, 41)]]
+            assert all(b >= a - 1e-12 for a, b in zip(ps, ps[1:]))
+            for d in (0.5, 2.0, 7.5, 15.0):
+                assert ls.calibrated_prob(cal, sport, mk, d) + ls.calibrated_prob(cal, sport, mk, -d) == pytest.approx(1.0)
+            assert ls.calibrated_prob(cal, sport, mk, 0.0) == pytest.approx(0.5)
+
+
+def test_nhl_spread_keeps_small_empirical_signal():
+    cal = ls.load_calibration()
+    p = ls.calibrated_prob(cal, 'nhl', 'spread', 1.0)
+    assert 0.5 < p < 0.65          # real but modest signal, far from a lock
+    legacy = ls._phi(1.0 / (ls.MARGIN_80_WIDTH['nhl'] / (2 * ls.Z80)))
+    assert p < legacy
+
+
+def test_moneyline_unchanged_by_calibration():
+    f = {'sport': 'cbb', 'p_home': 0.7, 'p_away': 0.3}
+    assert ls.model_prob(f, 'moneyline', 'home', None) == ls.legacy_model_prob(f, 'moneyline', 'home', None)
+
+
+def test_fit_calibration_from_settled_flat_when_no_signal_and_signal_when_real():
+    import random
+    rng = random.Random(7)
+    noise = [(rng.uniform(-15, 15), rng.randint(0, 1)) for _ in range(800)]
+    signal = []
+    for _ in range(800):
+        d = rng.uniform(-2, 2)
+        p = 1 / (1 + pow(2.718281828, -1.2 * d))
+        signal.append((d, 1 if rng.random() < p else 0))
+    cal = ls.fit_calibration_from_settled({'spread': {'cbb': noise, 'nhl': signal}, 'total': {'cbb': noise}})
+    assert cal['markets']['spread']['sports']['cbb']['slope'] == 0.0
+    assert cal['markets']['total']['sports']['cbb']['slope'] == 0.0
+    assert cal['markets']['spread']['sports']['nhl']['slope'] > 0.5
+    # negative empirical slope is clamped to 0 (monotone)
+    anti = [(d, 0 if d > 0 else 1) for d, _ in noise]
+    cal2 = ls.fit_calibration_from_settled({'spread': {'nba': anti}})
+    assert cal2['markets']['spread']['sports']['nba']['slope'] == 0.0
+
+
+def test_custom_calibration_and_missing_file(tmp_path):
+    f = _cbb_spread_forecast(8.0)
+    assert ls.load_calibration(tmp_path / 'missing.json') is None
+    p_legacy, src = ls.model_prob(f, 'spread', 'home', +7.0, calibration=None)
+    assert p_legacy > 0.8 and 'approx' in src
+    custom = {'markets': {'spread': {'sports': {'cbb': {'slope': 0.1, 'intercept': 0.0}}}}}
+    p, src = ls.model_prob(f, 'spread', 'home', +7.0, calibration=custom)
+    assert p == pytest.approx(1 / (1 + pow(2.718281828, -1.5)), abs=1e-6) and 'calibrated' in src
+    path = tmp_path / 'cal.json'
+    path.write_text(json.dumps(custom))
+    assert ls.load_calibration(path) == custom
+    # shipped config round-trips through the loader
+    assert ls.load_calibration(ls.CALIBRATION_PATH)['version'] == 1

@@ -28,7 +28,10 @@ Actionable rule (all must hold)
 
 Model probabilities: moneyline uses QISO p_home / p_away (renormalised to two ways). Spread and
 total cover probabilities are approximated with a normal distribution fitted to the QISO
-projected margin/total and its published 80% interval (labelled "approx").
+projected margin/total and its published 80% interval (labelled "approx"). Since the recalibration,
+spread/total probabilities instead use the empirically fitted, flattened curve in
+config/line_shop_calibration.json (see "empirical calibration" below); the normal curve is kept as
+legacy_model_prob for before/after comparisons.
 """
 from __future__ import annotations
 
@@ -692,7 +695,8 @@ def load_model(day: date, report_dir: Path = ROOT / 'reports/daily', extra_dirs:
     return {}, None
 
 
-def model_prob(f: Optional[dict], market: str, side: str, line: Optional[float]) -> Tuple[Optional[float], str]:
+def legacy_model_prob(f: Optional[dict], market: str, side: str, line: Optional[float]) -> Tuple[Optional[float], str]:
+    """Pre-recalibration probability: normal curve fitted to the QISO projection + 80% interval."""
     if not f:
         return None, 'no QISO projection for this game'
     if market == 'moneyline':
@@ -723,6 +727,200 @@ def model_prob(f: Optional[dict], market: str, side: str, line: Optional[float])
         return (po if side == 'over' else 1.0 - po), 'approx: normal fit to QISO total + 80% interval'
     return None, 'unsupported market'
 
+
+def model_disagreement(f: dict, market: str, side: str, line: Optional[float]) -> Optional[float]:
+    """QISO projection minus the quoted line, signed toward `side` (positive = QISO leans this side)."""
+    if line is None:
+        return None
+    if market == 'spread':
+        hs = f.get('home_spread')
+        if hs is None:
+            return None
+        mu_home = -float(hs)
+        return (float(line) + mu_home) if side == 'home' else (float(line) - mu_home)
+    if market == 'total':
+        t = f.get('total')
+        if t is None:
+            return None
+        return (float(t) - float(line)) if side == 'over' else (float(line) - float(t))
+    return None
+
+
+def model_prob(f: Optional[dict], market: str, side: str, line: Optional[float],
+              calibration: Any = 'auto') -> Tuple[Optional[float], str]:
+    """QISO probability for one side.
+
+    Moneyline: QISO win probability (unchanged). Spread/total: empirically calibrated symmetric logistic
+    on the disagreement between the QISO projection and the quoted line (config/line_shop_calibration.json).
+    calibration='auto' loads the config file; pass a dict to use specific parameters, or None to get the
+    legacy normal-curve approximation.
+    """
+    if market not in ('spread', 'total'):
+        return legacy_model_prob(f, market, side, line)
+    cal = load_calibration() if calibration == 'auto' else calibration
+    if not f or not cal:
+        return legacy_model_prob(f, market, side, line)
+    # keep the legacy availability checks (projection + interval present)
+    legacy, why = legacy_model_prob(f, market, side, line)
+    if legacy is None:
+        return None, why
+    d = model_disagreement(f, market, side, line)
+    if d is None:
+        return legacy, why
+    p = calibrated_prob(cal, f.get('sport'), market, d)
+    if p is None:
+        return legacy, why
+    return p, f'calibrated: empirical logistic on QISO {"margin" if market == "spread" else "total"} vs line'
+
+
+# ----------------------------------------------------------------------------- empirical calibration
+# The old spread/total probability was a normal curve centred on the QISO projected margin/total whose
+# width was QISO's own forecast uncertainty (~15 points for CBB). Because QISO's disagreement with the
+# market line carries almost no information about who covers (settled Nov 28 - Dec 16 picks), that curve
+# turned ordinary 5-15 point disagreements on 50/50 lines into 65-90% "locks".
+#
+# The calibrated curve is a symmetric logistic on the disagreement D (QISO projection - market line,
+# signed toward the side being priced):
+#     p(side) = 1 / (1 + exp(-(intercept + slope * D)))
+# with the slope constrained to be >= 0 (monotone) and set to 0 unless it is statistically significant
+# on the settled picks (one-sided p < 0.05). intercept is 0 (symmetric: p(D) + p(-D) = 1), so a
+# projection sitting on the market line always reads exactly 50%.
+CALIBRATION_PATH = ROOT / 'config/line_shop_calibration.json'
+_CALIBRATION_CACHE: Dict[str, Any] = {}
+
+
+def _sigmoid(z: float) -> float:
+    if z >= 0:
+        return 1.0 / (1.0 + math.exp(-z))
+    e = math.exp(z)
+    return e / (1.0 + e)
+
+
+def load_calibration(path: Optional[Path] = None) -> Optional[dict]:
+    """Load config/line_shop_calibration.json (cached by path + mtime). None if missing/unreadable."""
+    p = Path(path) if path is not None else CALIBRATION_PATH
+    try:
+        mt = p.stat().st_mtime
+    except OSError:
+        return None
+    key = str(p)
+    hit = _CALIBRATION_CACHE.get(key)
+    if hit and hit[0] == mt:
+        return hit[1]
+    try:
+        cal = json.loads(p.read_text())
+    except Exception:  # noqa: BLE001
+        return None
+    if not isinstance(cal, dict) or 'markets' not in cal:
+        return None
+    _CALIBRATION_CACHE[key] = (mt, cal)
+    return cal
+
+
+def calibrated_prob(cal: dict, sport: Optional[str], market: str, disagreement: float) -> Optional[float]:
+    """Calibrated probability for the side whose signed disagreement with the line is `disagreement`."""
+    mk = (cal.get('markets') or {}).get(market)
+    if not mk:
+        return None
+    sports = mk.get('sports') or {}
+    prm = sports.get(str(sport or '').lower()) or mk.get('default')
+    if not prm:
+        return None
+    slope = float(prm.get('slope', 0.0))
+    intercept = float(prm.get('intercept', 0.0))
+    return _sigmoid(intercept + slope * float(disagreement))
+
+
+def _fit_logistic_slope(d: List[float], y: List[int], iters: int = 100) -> Tuple[float, float]:
+    """MLE slope (no intercept) of logistic(y ~ slope * d) by Newton-Raphson; returns (slope, std_err)."""
+    b = 0.0
+    for _ in range(iters):
+        g = h = 0.0
+        for di, yi in zip(d, y):
+            p = _sigmoid(b * di)
+            g += (yi - p) * di
+            h += p * (1.0 - p) * di * di
+        if h <= 1e-12:
+            break
+        step = g / h
+        b += step
+        if abs(step) < 1e-12:
+            break
+    info = sum(_sigmoid(b * di) * (1.0 - _sigmoid(b * di)) * di * di for di in d)
+    se = math.sqrt(1.0 / info) if info > 1e-12 else float('inf')
+    return b, se
+
+
+def _norm_sf_pos(z: float) -> float:
+    return 0.5 * math.erfc(z / math.sqrt(2.0))
+
+
+def fit_calibration_from_settled(samples: Dict[str, Dict[str, List[Tuple[float, int]]]],
+                               significance: float = 0.05,
+                               moneyline: Optional[Dict[str, List[Tuple[float, int]]]] = None) -> dict:
+    """Fit the flattened spread/total curve from settled picks.
+
+    samples: {'spread': {sport: [(D, covered), ...]}, 'total': {sport: [(D, over_hit), ...]}} where D is
+    the QISO projection minus the market line, signed toward the home side (spread) or the over (total),
+    and pushes are excluded. A sport's slope is the logistic MLE clamped at >= 0, and is kept only when
+    it is positive and one-sided p < `significance`; otherwise the slope is 0 (flat 50%).
+    moneyline (optional): {sport: [(p_home, home_won), ...]} -> Platt scaling check, applied only if it
+    improves the Brier score (reported, see 'moneyline').
+    """
+    out: Dict[str, Any] = {
+        'version': 1,
+        'method': ('symmetric logistic on disagreement D = QISO projection - market line; slope = MLE clamped '
+                   f'at >= 0 and kept only if one-sided p < {significance}; intercept 0'),
+        'significance': significance,
+        'markets': {},
+    }
+    for market in ('spread', 'total'):
+        sports_out: Dict[str, Any] = {}
+        all_d: List[float] = []
+        all_y: List[int] = []
+        for sport, rows in sorted((samples.get(market) or {}).items()):
+            d = [float(a) for a, _ in rows]
+            y = [int(b) for _, b in rows]
+            all_d += d
+            all_y += y
+            if not d:
+                continue
+            b, se = _fit_logistic_slope(d, y)
+            z = b / se if se not in (0.0, float('inf')) else 0.0
+            pval = _norm_sf_pos(z)
+            keep = b > 0 and pval < significance
+            sports_out[sport] = {
+                'slope': round(b, 6) if keep else 0.0,
+                'intercept': 0.0,
+                'fitted_slope_raw': round(b, 6),
+                'std_err': round(se, 6) if math.isfinite(se) else None,
+                'z': round(z, 3),
+                'p_one_sided': round(pval, 4),
+                'kept_signal': bool(keep),
+                'n': len(d),
+                'hit_rate_toward_projection': round(sum(1 for di, yi in zip(d, y) if (di > 0) == (yi == 1) and di != 0)
+                                                    / max(1, sum(1 for di in d if di != 0)), 4),
+            }
+        b, se = _fit_logistic_slope(all_d, all_y) if all_d else (0.0, float('inf'))
+        z = b / se if se not in (0.0, float('inf')) else 0.0
+        keep = b > 0 and _norm_sf_pos(z) < significance
+        out['markets'][market] = {
+            'sports': sports_out,
+            'default': {'slope': round(b, 6) if keep else 0.0, 'intercept': 0.0, 'fitted_slope_raw': round(b, 6),
+                        'n': len(all_d)},
+        }
+    if moneyline:
+        ml: Dict[str, Any] = {}
+        for sport, rows in sorted(moneyline.items()):
+            ps = [min(max(float(p), 1e-6), 1 - 1e-6) for p, _ in rows]
+            ys = [int(v) for _, v in rows]
+            if len(ps) < 10:
+                continue
+            raw_brier = sum((p - v) ** 2 for p, v in zip(ps, ys)) / len(ps)
+            ml[sport] = {'n': len(ps), 'raw_brier': round(raw_brier, 4)}
+        out['moneyline'] = {'applied': False, 'sports': ml,
+                            'note': 'QISO moneyline probabilities are left unchanged (see calibration report).'}
+    return out
 
 # ----------------------------------------------------------------------------- analysis
 def side_label(g: Game, market: str, side: str, line: Optional[float]) -> str:

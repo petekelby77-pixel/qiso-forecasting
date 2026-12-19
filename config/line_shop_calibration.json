@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "method": "symmetric logistic on disagreement D = QISO projection - market line; slope = MLE clamped at >= 0 and kept only if one-sided p < 0.05; intercept 0",
+  "significance": 0.05,
+  "markets": {
+    "spread": {
+      "sports": {
+        "cbb": {
+          "slope": 0.0,
+          "intercept": 0.0,
+          "fitted_slope_raw": -0.004103,
+          "std_err": 0.008568,
+          "z": -0.479,
+          "p_one_sided": 0.684,
+          "kept_signal": false,
+          "n": 758,
+          "hit_rate_toward_projection": 0.4868
+        },
+        "cfb": {
+          "slope": 0.0,
+          "intercept": 0.0,
+          "fitted_slope_raw": 0.018233,
+          "std_err": 0.029332,
+          "z": 0.622,
+          "p_one_sided": 0.2671,
+          "kept_signal": false,
+          "n": 88,
+          "hit_rate_toward_projection": 0.5227
+        },
+        "nba": {
+          "slope": 0.0,
+          "intercept": 0.0,
+          "fitted_slope_raw": -0.064559,
+          "std_err": 0.051203,
+          "z": -1.261,
+          "p_one_sided": 0.8963,
+          "kept_signal": false,
+          "n": 118,
+          "hit_rate_toward_projection": 0.4322
+        },
+        "nfl": {
+          "slope": 0.0,
+          "intercept": 0.0,
+          "fitted_slope_raw": -0.092837,
+          "std_err": 0.086702,
+          "z": -1.071,
+          "p_one_sided": 0.8579,
+          "kept_signal": false,
+          "n": 41,
+          "hit_rate_toward_projection": 0.3902
+        },
+        "nhl": {
+          "slope": 0.384753,
+          "intercept": 0.0,
+          "fitted_slope_raw": 0.384753,
+          "std_err": 0.156472,
+          "z": 2.459,
+          "p_one_sided": 0.007,
+          "kept_signal": true,
+          "n": 144,
+          "hit_rate_toward_projection": 0.5625
+        }
+      },
+      "default": {
+        "slope": 0.0,
+        "intercept": 0.0,
+        "fitted_slope_raw": -0.003691,
+        "n": 1149
+      }
+    },
+    "total": {
+      "sports": {
+        "cbb": {
+          "slope": 0.0,
+          "intercept": 0.0,
+          "fitted_slope_raw": -0.008648,
+          "std_err": 0.007636,
+          "z": -1.133,
+          "p_one_sided": 0.8713,
+          "kept_signal": false,
+          "n": 759,
+          "hit_rate_toward_projection": 0.4769
+        },
+        "cfb": {
+          "slope": 0.0,
+          "intercept": 0.0,
+          "fitted_slope_raw": 0.031694,
+          "std_err": 0.033711,
+          "z": 0.94,
+          "p_one_sided": 0.1736,
+          "kept_signal": false,
+          "n": 90,
+          "hit_rate_toward_projection": 0.4889
+        },
+        "nba": {
+          "slope": 0.0,
+          "intercept": 0.0,
+          "fitted_slope_raw": 0.027938,
+          "std_err": 0.020633,
+          "z": 1.354,
+          "p_one_sided": 0.0879,
+          "kept_signal": false,
+          "n": 118,
+          "hit_rate_toward_projection": 0.5508
+        },
+        "nfl": {
+          "slope": 0.0,
+          "intercept": 0.0,
+          "fitted_slope_raw": -0.032785,
+          "std_err": 0.067998,
+          "z": -0.482,
+          "p_one_sided": 0.6852,
+          "kept_signal": false,
+          "n": 41,
+          "hit_rate_toward_projection": 0.5366
+        },
+        "nhl": {
+          "slope": 0.0,
+          "intercept": 0.0,
+          "fitted_slope_raw": 0.476886,
+          "std_err": 0.369156,
+          "z": 1.292,
+          "p_one_sided": 0.0982,
+          "kept_signal": false,
+          "n": 144,
+          "hit_rate_toward_projection": 0.5594
+        }
+      },
+      "default": {
+        "slope": 0.0,
+        "intercept": 0.0,
+        "fitted_slope_raw": -0.002706,
+        "n": 1152
+      }
+    }
+  },
+  "moneyline": {
+    "applied": false,
+    "sports": {
+      "cbb": {
+        "n": 925,
+        "raw_brier": 0.1513
+      },
+      "cfb": {
+        "n": 90,
+        "raw_brier": 0.1903
+      },
+      "nba": {
+        "n": 118,
+        "raw_brier": 0.2466
+      },
+      "nfl": {
+        "n": 41,
+        "raw_brier": 0.2203
+      },
+      "nhl": {
+        "n": 144,
+        "raw_brier": 0.2309
+      }
+    },
+    "note": "QISO moneyline win probabilities are left unchanged: out-of-sample Platt scaling did not improve them (5-fold Brier raw 0.1733 vs pooled Platt 0.1732 vs per-sport Platt 0.1754)."
+  },
+  "training_data": {
+    "settled_games": 1318,
+    "dates": "2026-11-28 to 2026-12-16",
+    "sources": "reports/daily/picks/picks-<date>.csv (QISO projections, same source the line shopper reads), final scores from data/espn_cache, market spread/total from the picks CSV (DraftKings via ESPN) filled from daily report sportsbook observations and data/market_history",
+    "by_sport": {
+      "cbb": 925,
+      "cfb": 90,
+      "nba": 118,
+      "nfl": 41,
+      "nhl": 144
+    },
+    "prospective_ledger_overlap": 1296
+  },
+  "fitted_on": "settled QISO picks 2026-11-28 to 2026-12-16 (1,318 games with final scores; spread 1,149 / total 1,152 with a market line, pushes excluded)",
+  "validation": {
+    "spread": {
+      "old_brier": 0.2795,
+      "new_brier": 0.2503,
+      "coinflip_brier": 0.25,
+      "old_logloss": 0.7683,
+      "new_logloss": 0.6939,
+      "time_split": {
+        "train_before": "2026-12-07",
+        "n_test": 478,
+        "old_brier": 0.2837,
+        "new_brier": 0.2485
+      }
+    },
+    "total": {
+      "old_brier": 0.2786,
+      "new_brier": 0.2508,
+      "coinflip_brier": 0.25,
+      "old_logloss": 0.7608,
+      "new_logloss": 0.6949,
+      "time_split": {
+        "train_before": "2026-12-07",
+        "n_test": 480,
+        "old_brier": 0.2763,
+        "new_brier": 0.25
+      }
+    },
+    "moneyline": {
+      "raw_brier": 0.1733,
+      "platt_pooled_brier": 0.1732,
+      "platt_per_sport_brier": 0.1754,
+      "raw_logloss": 0.5095,
+      "platt_pooled_logloss": 0.5089
+    },
+    "note": "Brier score, 5-fold cross-validation grouped by slate date; lower is better. 0.25 = always 50%."
+  }
+}
