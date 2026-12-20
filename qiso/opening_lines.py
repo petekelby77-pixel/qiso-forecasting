@@ -229,6 +229,22 @@ def build_opening_rows(report: Dict[str, Any], picks_dir: Path = HC.PICKS_DIR) -
 
 
 OPENING_CSS = '''<style id="rcr-opening-lines-css">
+/* Wide banner. Keep the original artwork at its native aspect ratio. */
+#site-logo{padding-top:0;margin:4px 0 16px !important}
+#site-logo .logo-frame{
+  width:min(1320px,98vw);gap:0;box-sizing:border-box;
+  border-block:1px solid rgba(231,183,93,.55);
+  background:linear-gradient(90deg,rgba(14,90,51,.17),#030506 44%,#030506 56%,rgba(107,22,28,.17)),
+    repeating-linear-gradient(135deg,#101417 0 3px,#080a0c 3px 6px)}
+#site-logo .site-logo{
+  width:min(480px,73vw) !important;height:auto !important;padding:0;
+  filter:none !important;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent) !important;
+  mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent) !important}
+#site-logo .logo-laser{display:block}
+#site-logo .site-logo-caption{display:none}
+@media(max-width:480px){#site-logo .site-logo{width:77vw !important}}
+
 .ol-hero{padding:18px 22px;margin:0 0 18px;background:linear-gradient(135deg,rgba(0,212,255,.10),rgba(8,12,18,.94) 55%);
 border:1px solid rgba(0,212,255,.65);
 clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);
