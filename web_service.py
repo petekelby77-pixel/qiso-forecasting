@@ -814,4 +814,17 @@ def _auto_migrate_postgres_on_startup():
 
 if __name__ == '__main__':
     _auto_migrate_postgres_on_startup()
+    import threading
+    import subprocess
+    import sys
+    import time
+    def refresh_live_feeds():
+        while True:
+            try:
+                subprocess.run([sys.executable, str(ROOT / 'live_update.py'), '--days', '2'],
+                               cwd=ROOT, check=True, timeout=240)
+            except Exception as exc:
+                print(f'QISO live refresh failed: {exc}', flush=True)
+            time.sleep(600)
+    threading.Thread(target=refresh_live_feeds, daemon=True, name='qiso-live-refresh').start()
     ThreadingHTTPServer(('0.0.0.0', int(os.environ.get('PORT', '8000'))), Handler).serve_forever()
