@@ -787,6 +787,37 @@ linear-gradient(135deg,#ffe2a0 0%,#d4a24c 32%,#6b4a1e 58%,#c98a3a 80%,#ffe2a0 10
 @media (max-width:640px){.topbar .rcr-corner-chip{margin-left:auto;padding:2px;border-radius:10px}
 .topbar .rcr-corner-chip img{height:32px;border-radius:7px}}
 @media (max-width:380px){.topbar .rcr-corner-chip img{height:28px}}
+/* NB-41 follow-up: make the bronze corner chip read as a real glowing microchip (same logo size) */
+.topbar .rcr-corner-chip{position:relative;overflow:visible;border-radius:4px !important;margin-left:18px;
+border:1px solid transparent;
+background:linear-gradient(145deg,#1a1c22 0%,#07080b 45%,#15120c 100%) padding-box,
+linear-gradient(135deg,#fff0c2 0%,#d4a24c 25%,#5a3d16 50%,#e0b25c 75%,#fff0c2 100%) border-box;
+box-shadow:0 0 0 1px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,226,160,.45),inset 0 -1px 0 rgba(0,0,0,.9),
+inset 1px 0 0 rgba(255,226,160,.25),inset -1px 0 0 rgba(0,0,0,.8),
+0 0 10px rgba(240,184,73,.7),0 0 24px rgba(212,162,76,.4);
+animation:rcr-chip-glow 2.2s ease-in-out infinite}
+.topbar .rcr-corner-chip img{border-radius:2px !important;box-shadow:0 0 0 1px rgba(212,162,76,.55)}
+/* metallic gold/bronze IC pins on all four edges */
+.topbar .rcr-corner-chip::before{content:"";position:absolute;inset:-6px;pointer-events:none;z-index:0;
+background:
+repeating-linear-gradient(90deg,#fff0c2 0 2px,#c98a3a 2px 4px,transparent 4px 9px) top center/calc(100% - 26px) 6px no-repeat,
+repeating-linear-gradient(90deg,#fff0c2 0 2px,#c98a3a 2px 4px,transparent 4px 9px) bottom center/calc(100% - 26px) 6px no-repeat,
+repeating-linear-gradient(180deg,#fff0c2 0 2px,#c98a3a 2px 4px,transparent 4px 9px) left center/6px calc(100% - 24px) no-repeat,
+repeating-linear-gradient(180deg,#fff0c2 0 2px,#c98a3a 2px 4px,transparent 4px 9px) right center/6px calc(100% - 24px) no-repeat;
+filter:drop-shadow(0 0 2px rgba(240,184,73,.85))}
+.topbar .rcr-corner-chip img{position:relative;z-index:1}
+/* pin-1 orientation dot */
+.topbar .rcr-corner-chip::after{content:"";position:absolute;left:1px;top:1px;width:3px;height:3px;border-radius:50%;
+background:#ffe2a0;box-shadow:inset 0 0 1px #6b4a1e,0 0 3px rgba(255,226,160,.9);z-index:2;pointer-events:none}
+.topbar .rcr-corner-chip:hover,.topbar .rcr-corner-chip:focus-visible{transform:translateY(-1px);outline:none}
+@keyframes rcr-chip-glow{0%,100%{box-shadow:0 0 0 1px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,226,160,.45),inset 0 -1px 0 rgba(0,0,0,.9),
+inset 1px 0 0 rgba(255,226,160,.25),inset -1px 0 0 rgba(0,0,0,.8),0 0 8px rgba(240,184,73,.55),0 0 18px rgba(212,162,76,.3)}
+50%{box-shadow:0 0 0 1px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,226,160,.6),inset 0 -1px 0 rgba(0,0,0,.9),
+inset 1px 0 0 rgba(255,226,160,.35),inset -1px 0 0 rgba(0,0,0,.8),0 0 16px rgba(255,214,120,.95),0 0 34px rgba(240,184,73,.6)}}
+@media (prefers-reduced-motion:reduce){.topbar .rcr-corner-chip{animation:none !important}}
+@media (max-width:1100px){.topbar .rcr-corner-chip{margin-left:14px}}
+@media (max-width:640px){.topbar .rcr-corner-chip{margin-left:auto;margin-right:6px;border-radius:3px !important}
+.topbar .rcr-corner-chip::before{inset:-5px}}
 </style>'''
 
 
