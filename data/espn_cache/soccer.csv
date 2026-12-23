@@ -469,23 +469,33 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401878748,2026-12-06,2026-12-06T14:00:00+00:00,soccer,361,366,0.0,1.0,False,Newcastle United,Sunderland,espn
 401879209,2026-12-06,2026-12-06T16:30:00+00:00,soccer,367,359,1.0,1.0,False,Tottenham Hotspur,Arsenal,espn
 401879212,2026-12-06,2026-12-06T14:00:00+00:00,soccer,368,370,2.0,2.0,False,Everton,Fulham,espn
-401878742,2026-12-12,2026-12-12T17:30:00+00:00,soccer,382,363,3,3,False,Manchester City,Chelsea,espn
-401878743,2026-12-12,2026-12-12T15:00:00+00:00,soccer,364,357,0,0,False,Liverpool,Leeds United,espn
-401878744,2026-12-12,2026-12-12T15:00:00+00:00,soccer,373,361,0,3,False,Ipswich Town,Newcastle United,espn
-401879206,2026-12-12,2026-12-12T15:00:00+00:00,soccer,370,337,0,2,False,Fulham,Brentford,espn
-401878741,2026-12-13,2026-12-13T14:00:00+00:00,soccer,366,393,2,2,False,Sunderland,Nottingham Forest,espn
-401878745,2026-12-13,2026-12-13T14:00:00+00:00,soccer,331,368,2,1,False,Brighton & Hove Albion,Everton,espn
-401878746,2026-12-13,2026-12-13T14:00:00+00:00,soccer,359,349,4,1,False,Arsenal,AFC Bournemouth,espn
-401879207,2026-12-13,2026-12-13T19:00:00+00:00,soccer,384,360,2,1,False,Crystal Palace,Manchester United,espn
-401879208,2026-12-13,2026-12-13T16:30:00+00:00,soccer,388,362,0,6,False,Coventry City,Aston Villa,espn
-401879205,2026-12-14,2026-12-14T20:00:00+00:00,soccer,306,367,2,0,False,Hull City,Tottenham Hotspur,espn
-401878740,2026-12-19,2026-12-19T15:00:00+00:00,soccer,349,388,,,False,AFC Bournemouth,Coventry City,espn
-401879199,2026-12-19,2026-12-19T15:00:00+00:00,soccer,382,306,,,False,Manchester City,Hull City,espn
-401879200,2026-12-19,2026-12-19T17:30:00+00:00,soccer,364,367,,,False,Liverpool,Tottenham Hotspur,espn
-401879201,2026-12-19,2026-12-19T15:00:00+00:00,soccer,357,370,,,False,Leeds United,Fulham,espn
-401879203,2026-12-19,2026-12-19T12:30:00+00:00,soccer,337,361,,,False,Brentford,Newcastle United,espn
-401878738,2026-12-20,2026-12-20T14:00:00+00:00,soccer,366,384,,,False,Sunderland,Crystal Palace,espn
-401878739,2026-12-20,2026-12-20T14:00:00+00:00,soccer,331,373,,,False,Brighton & Hove Albion,Ipswich Town,espn
-401879198,2026-12-20,2026-12-20T14:00:00+00:00,soccer,393,368,,,False,Nottingham Forest,Everton,espn
-401879204,2026-12-20,2026-12-20T16:30:00+00:00,soccer,359,360,,,False,Arsenal,Manchester United,espn
-401879202,2026-12-21,2026-12-21T20:00:00+00:00,soccer,363,362,,,False,Chelsea,Aston Villa,espn
+401878742,2026-12-12,2026-12-12T17:30:00+00:00,soccer,382,363,3.0,3.0,False,Manchester City,Chelsea,espn
+401878743,2026-12-12,2026-12-12T15:00:00+00:00,soccer,364,357,0.0,0.0,False,Liverpool,Leeds United,espn
+401878744,2026-12-12,2026-12-12T15:00:00+00:00,soccer,373,361,0.0,3.0,False,Ipswich Town,Newcastle United,espn
+401879206,2026-12-12,2026-12-12T15:00:00+00:00,soccer,370,337,0.0,2.0,False,Fulham,Brentford,espn
+401878741,2026-12-13,2026-12-13T14:00:00+00:00,soccer,366,393,2.0,2.0,False,Sunderland,Nottingham Forest,espn
+401878745,2026-12-13,2026-12-13T14:00:00+00:00,soccer,331,368,2.0,1.0,False,Brighton & Hove Albion,Everton,espn
+401878746,2026-12-13,2026-12-13T14:00:00+00:00,soccer,359,349,4.0,1.0,False,Arsenal,AFC Bournemouth,espn
+401879207,2026-12-13,2026-12-13T19:00:00+00:00,soccer,384,360,2.0,1.0,False,Crystal Palace,Manchester United,espn
+401879208,2026-12-13,2026-12-13T16:30:00+00:00,soccer,388,362,0.0,6.0,False,Coventry City,Aston Villa,espn
+401879205,2026-12-14,2026-12-14T20:00:00+00:00,soccer,306,367,2.0,0.0,False,Hull City,Tottenham Hotspur,espn
+401878740,2026-12-19,2026-12-19T15:00:00+00:00,soccer,349,388,1,1,False,AFC Bournemouth,Coventry City,espn
+401879199,2026-12-19,2026-12-19T15:00:00+00:00,soccer,382,306,2,1,False,Manchester City,Hull City,espn
+401879200,2026-12-19,2026-12-19T17:30:00+00:00,soccer,364,367,2,1,False,Liverpool,Tottenham Hotspur,espn
+401879201,2026-12-19,2026-12-19T15:00:00+00:00,soccer,357,370,3,0,False,Leeds United,Fulham,espn
+401879203,2026-12-19,2026-12-19T12:30:00+00:00,soccer,337,361,1,4,False,Brentford,Newcastle United,espn
+401878738,2026-12-20,2026-12-20T14:00:00+00:00,soccer,366,384,2,2,False,Sunderland,Crystal Palace,espn
+401878739,2026-12-20,2026-12-20T14:00:00+00:00,soccer,331,373,4,0,False,Brighton & Hove Albion,Ipswich Town,espn
+401879198,2026-12-20,2026-12-20T14:00:00+00:00,soccer,393,368,2,1,False,Nottingham Forest,Everton,espn
+401879204,2026-12-20,2026-12-20T16:30:00+00:00,soccer,359,360,3,2,False,Arsenal,Manchester United,espn
+401879202,2026-12-21,2026-12-21T20:00:00+00:00,soccer,363,362,0,2,False,Chelsea,Aston Villa,espn
+401878731,2026-12-26,2026-12-26T15:00:00+00:00,soccer,367,349,,,False,Tottenham Hotspur,AFC Bournemouth,espn
+401878732,2026-12-26,2026-12-26T20:00:00+00:00,soccer,361,382,,,False,Newcastle United,Manchester City,espn
+401878733,2026-12-26,2026-12-26T17:30:00+00:00,soccer,306,364,,,False,Hull City,Liverpool,espn
+401878734,2026-12-26,2026-12-26T15:00:00+00:00,soccer,370,331,,,False,Fulham,Brighton & Hove Albion,espn
+401878737,2026-12-26,2026-12-26T12:30:00+00:00,soccer,362,357,,,False,Aston Villa,Leeds United,espn
+401879196,2026-12-26,2026-12-26T15:00:00+00:00,soccer,373,337,,,False,Ipswich Town,Brentford,espn
+401879197,2026-12-26,2026-12-26T15:00:00+00:00,soccer,368,366,,,False,Everton,Sunderland,espn
+401878735,2026-12-27,2026-12-27T19:00:00+00:00,soccer,384,359,,,False,Crystal Palace,Arsenal,espn
+401878736,2026-12-27,2026-12-27T14:00:00+00:00,soccer,388,363,,,False,Coventry City,Chelsea,espn
+401879195,2026-12-27,2026-12-27T16:30:00+00:00,soccer,360,393,,,False,Manchester United,Nottingham Forest,espn

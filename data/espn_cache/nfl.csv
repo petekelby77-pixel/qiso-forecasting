@@ -479,34 +479,49 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401873107,2026-12-06,2026-12-07T01:20:00+00:00,nfl,23,34,13.0,10.0,False,Pittsburgh Steelers,Houston Texans,espn
 401873108,2026-12-07,2026-12-08T01:15:00+00:00,nfl,26,6,36.0,10.0,False,Seattle Seahawks,Dallas Cowboys,espn
 401873109,2026-12-10,2026-12-11T01:15:00+00:00,nfl,17,16,9.0,10.0,False,New England Patriots,Minnesota Vikings,espn
-401873110,2026-12-13,2026-12-13T18:00:00+00:00,nfl,5,1,27,13,False,Cleveland Browns,Atlanta Falcons,espn
-401873111,2026-12-13,2026-12-13T18:00:00+00:00,nfl,15,3,23,29,False,Miami Dolphins,Chicago Bears,espn
-401873112,2026-12-13,2026-12-13T18:00:00+00:00,nfl,20,7,22,24,False,New York Jets,Denver Broncos,espn
-401873113,2026-12-13,2026-12-13T18:00:00+00:00,nfl,28,34,22,19,False,Washington Commanders,Houston Texans,espn
-401873114,2026-12-13,2026-12-13T18:00:00+00:00,nfl,21,11,0,27,False,Philadelphia Eagles,Indianapolis Colts,espn
-401873115,2026-12-13,2026-12-13T18:00:00+00:00,nfl,29,18,52,35,False,Carolina Panthers,New Orleans Saints,espn
-401873116,2026-12-13,2026-12-13T18:00:00+00:00,nfl,33,27,32,33,False,Baltimore Ravens,Tampa Bay Buccaneers,espn
-401873117,2026-12-13,2026-12-13T18:00:00+00:00,nfl,8,10,31,24,False,Detroit Lions,Tennessee Titans,espn
-401873118,2026-12-13,2026-12-13T21:05:00+00:00,nfl,13,24,18,41,False,Las Vegas Raiders,Los Angeles Chargers,espn
-401873119,2026-12-13,2026-12-13T18:00:00+00:00,nfl,4,12,30,20,False,Cincinnati Bengals,Kansas City Chiefs,espn
-401873120,2026-12-13,2026-12-13T21:25:00+00:00,nfl,25,14,27,12,False,San Francisco 49ers,Los Angeles Rams,espn
-401873121,2026-12-13,2026-12-13T21:25:00+00:00,nfl,26,19,38,10,False,Seattle Seahawks,New York Giants,espn
-401873122,2026-12-13,2026-12-14T01:20:00+00:00,nfl,9,2,37,40,False,Green Bay Packers,Buffalo Bills,espn
-401873123,2026-12-14,2026-12-15T01:15:00+00:00,nfl,30,23,27,9,False,Jacksonville Jaguars,Pittsburgh Steelers,espn
+401873110,2026-12-13,2026-12-13T18:00:00+00:00,nfl,5,1,27.0,13.0,False,Cleveland Browns,Atlanta Falcons,espn
+401873111,2026-12-13,2026-12-13T18:00:00+00:00,nfl,15,3,23.0,29.0,False,Miami Dolphins,Chicago Bears,espn
+401873112,2026-12-13,2026-12-13T18:00:00+00:00,nfl,20,7,22.0,24.0,False,New York Jets,Denver Broncos,espn
+401873113,2026-12-13,2026-12-13T18:00:00+00:00,nfl,28,34,22.0,19.0,False,Washington Commanders,Houston Texans,espn
+401873114,2026-12-13,2026-12-13T18:00:00+00:00,nfl,21,11,0.0,27.0,False,Philadelphia Eagles,Indianapolis Colts,espn
+401873115,2026-12-13,2026-12-13T18:00:00+00:00,nfl,29,18,52.0,35.0,False,Carolina Panthers,New Orleans Saints,espn
+401873116,2026-12-13,2026-12-13T18:00:00+00:00,nfl,33,27,32.0,33.0,False,Baltimore Ravens,Tampa Bay Buccaneers,espn
+401873117,2026-12-13,2026-12-13T18:00:00+00:00,nfl,8,10,31.0,24.0,False,Detroit Lions,Tennessee Titans,espn
+401873118,2026-12-13,2026-12-13T21:05:00+00:00,nfl,13,24,18.0,41.0,False,Las Vegas Raiders,Los Angeles Chargers,espn
+401873119,2026-12-13,2026-12-13T18:00:00+00:00,nfl,4,12,30.0,20.0,False,Cincinnati Bengals,Kansas City Chiefs,espn
+401873120,2026-12-13,2026-12-13T21:25:00+00:00,nfl,25,14,27.0,12.0,False,San Francisco 49ers,Los Angeles Rams,espn
+401873121,2026-12-13,2026-12-13T21:25:00+00:00,nfl,26,19,38.0,10.0,False,Seattle Seahawks,New York Giants,espn
+401873122,2026-12-13,2026-12-14T01:20:00+00:00,nfl,9,2,37.0,40.0,False,Green Bay Packers,Buffalo Bills,espn
+401873123,2026-12-14,2026-12-15T01:15:00+00:00,nfl,30,23,27.0,9.0,False,Jacksonville Jaguars,Pittsburgh Steelers,espn
 401873124,2026-12-17,2026-12-18T01:15:00+00:00,nfl,24,25,21,31,False,Los Angeles Chargers,San Francisco 49ers,espn
-401873125,2026-12-19,2026-12-19T22:00:00+00:00,nfl,21,26,,,False,Philadelphia Eagles,Seattle Seahawks,espn
-401873126,2026-12-19,2026-12-20T01:20:00+00:00,nfl,2,3,,,False,Buffalo Bills,Chicago Bears,espn
-401873127,2026-12-20,2026-12-20T18:00:00+00:00,nfl,28,1,,,False,Washington Commanders,Atlanta Falcons,espn
-401873128,2026-12-20,2026-12-20T18:00:00+00:00,nfl,23,33,,,False,Pittsburgh Steelers,Baltimore Ravens,espn
-401873129,2026-12-20,2026-12-20T18:00:00+00:00,nfl,29,4,,,False,Carolina Panthers,Cincinnati Bengals,espn
-401873130,2026-12-20,2026-12-20T18:00:00+00:00,nfl,19,5,,,False,New York Giants,Cleveland Browns,espn
-401873131,2026-12-20,2026-12-20T18:00:00+00:00,nfl,10,11,,,False,Tennessee Titans,Indianapolis Colts,espn
-401873132,2026-12-20,2026-12-20T18:00:00+00:00,nfl,34,30,,,False,Houston Texans,Jacksonville Jaguars,espn
-401873133,2026-12-20,2026-12-20T18:00:00+00:00,nfl,9,15,,,False,Green Bay Packers,Miami Dolphins,espn
-401873134,2026-12-20,2026-12-20T18:00:00+00:00,nfl,27,18,,,False,Tampa Bay Buccaneers,New Orleans Saints,espn
-401873135,2026-12-20,2026-12-20T21:05:00+00:00,nfl,22,20,,,False,Arizona Cardinals,New York Jets,espn
-401873136,2026-12-20,2026-12-20T21:25:00+00:00,nfl,14,6,,,False,Los Angeles Rams,Dallas Cowboys,espn
-401873137,2026-12-20,2026-12-20T21:25:00+00:00,nfl,13,7,,,False,Las Vegas Raiders,Denver Broncos,espn
-401873138,2026-12-20,2026-12-21T01:20:00+00:00,nfl,16,8,,,False,Minnesota Vikings,Detroit Lions,espn
-401873139,2026-12-21,2026-12-22T01:15:00+00:00,nfl,12,17,,,False,Kansas City Chiefs,New England Patriots,espn
+401873125,2026-12-19,2026-12-19T22:00:00+00:00,nfl,21,26,17,25,False,Philadelphia Eagles,Seattle Seahawks,espn
+401873126,2026-12-19,2026-12-20T01:20:00+00:00,nfl,2,3,34,28,False,Buffalo Bills,Chicago Bears,espn
+401873127,2026-12-20,2026-12-20T18:00:00+00:00,nfl,28,1,21,22,False,Washington Commanders,Atlanta Falcons,espn
+401873128,2026-12-20,2026-12-20T18:00:00+00:00,nfl,23,33,13,13,False,Pittsburgh Steelers,Baltimore Ravens,espn
+401873129,2026-12-20,2026-12-20T18:00:00+00:00,nfl,29,4,45,20,False,Carolina Panthers,Cincinnati Bengals,espn
+401873130,2026-12-20,2026-12-20T18:00:00+00:00,nfl,19,5,21,13,False,New York Giants,Cleveland Browns,espn
+401873131,2026-12-20,2026-12-20T18:00:00+00:00,nfl,10,11,20,14,False,Tennessee Titans,Indianapolis Colts,espn
+401873132,2026-12-20,2026-12-20T18:00:00+00:00,nfl,34,30,10,16,False,Houston Texans,Jacksonville Jaguars,espn
+401873133,2026-12-20,2026-12-20T18:00:00+00:00,nfl,9,15,28,7,False,Green Bay Packers,Miami Dolphins,espn
+401873134,2026-12-20,2026-12-20T18:00:00+00:00,nfl,27,18,20,32,False,Tampa Bay Buccaneers,New Orleans Saints,espn
+401873135,2026-12-20,2026-12-20T21:05:00+00:00,nfl,22,20,14,35,False,Arizona Cardinals,New York Jets,espn
+401873136,2026-12-20,2026-12-20T21:25:00+00:00,nfl,14,6,30,23,False,Los Angeles Rams,Dallas Cowboys,espn
+401873137,2026-12-20,2026-12-20T21:25:00+00:00,nfl,13,7,30,31,False,Las Vegas Raiders,Denver Broncos,espn
+401873138,2026-12-20,2026-12-21T01:20:00+00:00,nfl,16,8,24,27,False,Minnesota Vikings,Detroit Lions,espn
+401873139,2026-12-21,2026-12-22T01:15:00+00:00,nfl,12,17,20,23,False,Kansas City Chiefs,New England Patriots,espn
 401873140,2026-12-24,2026-12-25T01:15:00+00:00,nfl,21,34,,,False,Philadelphia Eagles,Houston Texans,espn
+401873141,2026-12-25,2026-12-25T18:00:00+00:00,nfl,3,9,,,False,Chicago Bears,Green Bay Packers,espn
+401873142,2026-12-25,2026-12-25T21:30:00+00:00,nfl,7,2,,,False,Denver Broncos,Buffalo Bills,espn
+401873143,2026-12-25,2026-12-26T01:15:00+00:00,nfl,26,14,,,False,Seattle Seahawks,Los Angeles Rams,espn
+401873145,2026-12-26,2026-12-26T21:30:00+00:00,nfl,11,4,,,False,Indianapolis Colts,Cincinnati Bengals,espn
+401873147,2026-12-26,2026-12-27T01:00:00+00:00,nfl,16,28,,,False,Minnesota Vikings,Washington Commanders,espn
+401873144,2026-12-27,2026-12-27T18:00:00+00:00,nfl,23,29,,,False,Pittsburgh Steelers,Carolina Panthers,espn
+401873146,2026-12-27,2026-12-27T18:00:00+00:00,nfl,1,27,,,False,Atlanta Falcons,Tampa Bay Buccaneers,espn
+401873148,2026-12-27,2026-12-27T18:00:00+00:00,nfl,18,22,,,False,New Orleans Saints,Arizona Cardinals,espn
+401873149,2026-12-27,2026-12-27T18:00:00+00:00,nfl,33,5,,,False,Baltimore Ravens,Cleveland Browns,espn
+401873150,2026-12-27,2026-12-27T18:00:00+00:00,nfl,15,24,,,False,Miami Dolphins,Los Angeles Chargers,espn
+401873151,2026-12-27,2026-12-27T18:00:00+00:00,nfl,20,17,,,False,New York Jets,New England Patriots,espn
+401873152,2026-12-27,2026-12-27T21:05:00+00:00,nfl,13,10,,,False,Las Vegas Raiders,Tennessee Titans,espn
+401873153,2026-12-27,2026-12-27T21:25:00+00:00,nfl,12,25,,,False,Kansas City Chiefs,San Francisco 49ers,espn
+401873154,2026-12-27,2026-12-28T01:20:00+00:00,nfl,6,30,,,False,Dallas Cowboys,Jacksonville Jaguars,espn
+401873155,2026-12-28,2026-12-29T01:15:00+00:00,nfl,8,19,,,False,Detroit Lions,New York Giants,espn
