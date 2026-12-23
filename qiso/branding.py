@@ -524,6 +524,10 @@ def apply_hud(doc: str) -> str:
         doc = apply_nb31_polish(doc)
     except Exception:
         pass
+    try:
+        doc = apply_nb39_logo(doc)
+    except Exception:
+        pass
     return doc
 
 
@@ -742,3 +746,59 @@ box-shadow:inset 3px 0 0 rgba(240,184,73,.55),inset 0 0 14px rgba(0,212,255,.04)
 html[data-theme="light"] .clv-list li{background:linear-gradient(90deg,#ffffff,#eef1f6) !important}
 @media (max-width:640px){.clv-list li{flex-wrap:wrap}}
 </style>'''
+
+
+# NB-39: gold-bronze RCR / Rock City Read logo. Used for the hero banner on every page (replacing the
+# older neon-chip rcr-qiso-logo.jpg) and for the compact top-right corner chip in the top HUD bar.
+BRONZE_LOGO_PATH = '/static/rcr-bronze-logo.jpg'
+BRONZE_LOGO_ALT = 'RCR Rock City Read'
+BRONZE_W, BRONZE_H = 1500, 858
+_OLD_LOGO_SRC_RE = re.compile(r'(<img class="site-logo"[^>]*?)src="/static/rcr-qiso-logo\.jpg"([^>]*)>')
+_TOPBAR_RE = re.compile(r'(<nav class="topbar">.*?)(</nav>)', re.S)
+
+CORNER_CHIP_HTML = (
+    '<a class="rcr-corner-chip" href="/" aria-label="Rock City Read home" title="Rock City Read">'
+    f'<img src="{BRONZE_LOGO_PATH}" alt="{BRONZE_LOGO_ALT}" width="{BRONZE_W}" height="{BRONZE_H}" decoding="async">'
+    '</a>'
+)
+
+NB39_CSS = '''<style id="rcr-nb39-css">
+/* NB-39: top-right gold-bronze RCR corner chip */
+.topbar .rcr-corner-chip{flex:0 0 auto;display:inline-flex;align-items:center;margin-left:12px;padding:3px;
+border-radius:12px;border:1px solid transparent;line-height:0;text-decoration:none;
+background:linear-gradient(180deg,#0c0e12,#050608) padding-box,
+linear-gradient(135deg,#ffe2a0 0%,#d4a24c 32%,#6b4a1e 58%,#c98a3a 80%,#ffe2a0 100%) border-box;
+box-shadow:0 0 0 1px rgba(0,0,0,.85),0 0 10px rgba(212,162,76,.55),0 0 22px rgba(240,184,73,.22),inset 0 0 8px rgba(0,0,0,.7);
+transition:box-shadow .18s ease,transform .18s ease}
+.topbar .rcr-corner-chip:hover,.topbar .rcr-corner-chip:focus-visible{transform:translateY(-1px);
+box-shadow:0 0 0 1px rgba(0,0,0,.85),0 0 14px rgba(240,184,73,.85),0 0 30px rgba(240,184,73,.35),inset 0 0 8px rgba(0,0,0,.7);outline:none}
+.topbar .rcr-corner-chip img{display:block;height:44px;width:auto;aspect-ratio:1500/858;border-radius:9px;object-fit:cover}
+html[data-theme="light"] .topbar .rcr-corner-chip{background:linear-gradient(180deg,#111318,#050608) padding-box,
+linear-gradient(135deg,#ffe2a0 0%,#d4a24c 32%,#6b4a1e 58%,#c98a3a 80%,#ffe2a0 100%) border-box}
+@media (max-width:1100px){.topbar .rcr-corner-chip img{height:38px}.topbar .rcr-corner-chip{margin-left:8px}}
+@media (max-width:640px){.topbar .rcr-corner-chip{margin-left:auto;padding:2px;border-radius:10px}
+.topbar .rcr-corner-chip img{height:32px;border-radius:7px}}
+@media (max-width:380px){.topbar .rcr-corner-chip img{height:28px}}
+</style>'''
+
+
+def _swap_hero_logo(m: 're.Match') -> str:
+    attrs = m.group(1) + m.group(2)
+    attrs = re.sub(r'\s(?:width|height|alt)="[^"]*"', '', attrs)
+    return (f'{attrs} src="{BRONZE_LOGO_PATH}" alt="{BRONZE_LOGO_ALT}" '
+            f'width="{BRONZE_W}" height="{BRONZE_H}">')
+
+
+def apply_nb39_logo(doc: str) -> str:
+    """NB-39: swap the hero banner to the gold-bronze RCR logo and add the top-right corner chip.
+    Idempotent; safe on stored pages."""
+    doc = _OLD_LOGO_SRC_RE.sub(_swap_hero_logo, doc)
+    if '<nav class="topbar">' in doc:
+        def _chip(m):
+            if 'class="rcr-corner-chip"' in m.group(1):
+                return m.group(0)
+            return m.group(1) + CORNER_CHIP_HTML + m.group(2)
+        doc = _TOPBAR_RE.sub(_chip, doc)
+    if 'id="rcr-nb39-css"' not in doc:
+        doc = doc.replace('</head>', NB39_CSS + '</head>', 1) if '</head>' in doc else NB39_CSS + doc
+    return doc

@@ -106,10 +106,10 @@ def test_link_preview_meta_on_every_page():
         for needle in ('<meta property="og:site_name" content="Rock City Read">',
                        '<meta property="og:title" content="Rock City Read',
                        '<meta property="og:type" content="website">',
-                       '<meta property="og:image" content="https://qiso-forecasting.onrender.com/static/rcr-qiso-logo.jpg">',
+                       '<meta property="og:image" content="https://qiso-forecasting.onrender.com/static/rcr-bronze-logo.jpg">',
                        '<meta name="twitter:card" content="summary_large_image">',
                        '<meta name="twitter:title" content="Rock City Read',
-                       '<meta name="twitter:image" content="https://qiso-forecasting.onrender.com/static/rcr-qiso-logo.jpg">',
+                       '<meta name="twitter:image" content="https://qiso-forecasting.onrender.com/static/rcr-bronze-logo.jpg">',
                        'Live sports forecasting, closing-line value, sharp signals, and model vs. human tracking'):
             assert needle in doc, (p, needle)
         assert doc.count('property="og:title"') == 1, p

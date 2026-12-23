@@ -141,8 +141,8 @@ def test_logo_route_and_pages_reference_logo():
             code, _, page = _get(server, path)
             assert code == 200
             text = page.decode('utf-8')
-            assert 'src="/static/rcr-qiso-logo.jpg"' in text, path
-            assert 'alt="RCR Rock City Read — Powered by QISO"' in text, path
+            assert 'src="/static/rcr-bronze-logo.jpg"' in text, path
+            assert 'alt="RCR Rock City Read"' in text, path
         home = _get(server, '/')[2].decode('utf-8')
         assert home.index('id="site-logo"') < home.index('id="first-screen"')
     finally:
@@ -153,14 +153,14 @@ def test_report_page_gets_logo_and_theme_at_serve_time():
     from qiso.branding import apply_branding
     old = '<html><head><style>body{background:#000}</style></head><body><main><h1>Report</h1></main></body></html>'
     out = apply_branding(old)
-    assert 'src="/static/rcr-qiso-logo.jpg"' in out and '--rcr-gold' in out
+    assert 'src="/static/rcr-bronze-logo.jpg"' in out and '--rcr-gold' in out
     assert apply_branding(out) == out  # idempotent
     server = _serve()
     try:
         code, _, page = _get(server, '/daily/report')
         assert code == 200
         text = page.decode('utf-8')
-        assert 'src="/static/rcr-qiso-logo.jpg"' in text and '--rcr-gold' in text
+        assert 'src="/static/rcr-bronze-logo.jpg"' in text and '--rcr-gold' in text
         assert text.count('id="site-logo"') == 1
         daily = _get(server, '/daily')[2].decode('utf-8')
         assert daily.count('id="site-logo"') == 1

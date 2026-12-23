@@ -9,7 +9,7 @@ import html
 import re
 
 BASE = 'https://qiso-forecasting.onrender.com'
-IMAGE = BASE + '/static/rcr-qiso-logo.jpg'
+IMAGE = BASE + '/static/rcr-bronze-logo.jpg'
 DESCRIPTION = ('Live sports forecasting, closing-line value, sharp signals, and model vs. human tracking '
                '\u2014 powered by QISO.')
 MARKER = '<!-- NB-32 link preview -->'
