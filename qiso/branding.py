@@ -528,6 +528,10 @@ def apply_hud(doc: str) -> str:
         doc = apply_nb39_logo(doc)
     except Exception:
         pass
+    try:
+        doc = apply_nb40_injury_nav(doc)
+    except Exception:
+        pass
     return doc
 
 
@@ -748,8 +752,8 @@ html[data-theme="light"] .clv-list li{background:linear-gradient(90deg,#ffffff,#
 </style>'''
 
 
-# NB-39: gold-bronze RCR / Rock City Read logo. Used for the hero banner on every page (replacing the
-# older neon-chip rcr-qiso-logo.jpg) and for the compact top-right corner chip in the top HUD bar.
+# NB-39: gold-bronze RCR / Rock City Read logo for the compact top-right corner chip in the top HUD bar.
+# NB-40: the hero banner and OG/link-preview image are the original neon-chip rcr-qiso-logo.jpg again.
 BRONZE_LOGO_PATH = '/static/rcr-bronze-logo.jpg'
 BRONZE_LOGO_ALT = 'RCR Rock City Read'
 BRONZE_W, BRONZE_H = 1500, 858
@@ -790,9 +794,10 @@ def _swap_hero_logo(m: 're.Match') -> str:
 
 
 def apply_nb39_logo(doc: str) -> str:
-    """NB-39: swap the hero banner to the gold-bronze RCR logo and add the top-right corner chip.
+    """NB-39: add the top-right gold-bronze corner chip (NB-40: hero banner left as the original neon-chip logo).
     Idempotent; safe on stored pages."""
-    doc = _OLD_LOGO_SRC_RE.sub(_swap_hero_logo, doc)
+    # NB-40 (Peter): hero banner stays the original neon-chip rcr-qiso-logo.jpg from 0fc2b58;
+    # the gold-bronze logo is used only for the top-right corner chip.
     if '<nav class="topbar">' in doc:
         def _chip(m):
             if 'class="rcr-corner-chip"' in m.group(1):
@@ -801,4 +806,56 @@ def apply_nb39_logo(doc: str) -> str:
         doc = _TOPBAR_RE.sub(_chip, doc)
     if 'id="rcr-nb39-css"' not in doc:
         doc = doc.replace('</head>', NB39_CSS + '</head>', 1) if '</head>' in doc else NB39_CSS + doc
+    return doc
+
+
+# NB-40: INJURY REPORT top-nav tab on every page, right after Win-Loss (next to Full Model Report).
+# Hospital red: crisp medical-red border, red glow, tiny red medical cross icon. No blue, no green.
+_INJ_NAV_LINK = (
+    '<a class="nav-link inj-tab{active}" href="/injuries">'
+    '<svg class="inj-cross" viewBox="0 0 16 16" width="11" height="11" aria-hidden="true" focusable="false">'
+    '<path d="M6 1.5h4v4.5h4.5v4H10v4.5H6V10H1.5V6H6z" fill="#ff1f3d" stroke="#ffb3bd" stroke-width=".7"/></svg>'
+    'INJURY REPORT</a>'
+)
+_WL_LINK_END_RE = re.compile(r'<a class="nav-link[^"]*" href="/record">.*?</a>', re.S)
+_REPORT_LINK_RE = re.compile(r'<a class="nav-link[^"]*" href="/daily/report">')
+
+NB40_NAV_CSS = '''<style id="rcr-nb40-nav-css">
+.topbar .nav-link.inj-tab,.nav-links .nav-link.inj-tab{display:inline-flex !important;align-items:center;gap:5px;
+border:1px solid #ff1f3d !important;color:#ffb3bd !important;
+background:linear-gradient(180deg,rgba(255,31,61,.20),rgba(22,4,8,.92)) !important;
+box-shadow:0 0 10px rgba(255,31,61,.6),inset 0 0 8px rgba(255,31,61,.22) !important;
+text-shadow:0 0 8px rgba(255,31,61,.85) !important;animation:nav-inj-pulse 2.4s ease-in-out infinite}
+.topbar .nav-link.inj-tab:hover,.topbar .nav-link.inj-tab.active,
+.nav-links .nav-link.inj-tab:hover,.nav-links .nav-link.inj-tab.active{
+background:linear-gradient(180deg,#ff8a9a,#ff1f3d 55%,#b3001b) !important;color:#fff !important;text-shadow:none !important;
+box-shadow:0 0 16px rgba(255,31,61,.95) !important}
+.nav-link.inj-tab .inj-cross{flex:0 0 auto;filter:drop-shadow(0 0 3px rgba(255,31,61,.9))}
+.nav-link.inj-tab:hover .inj-cross path,.nav-link.inj-tab.active .inj-cross path{fill:#fff !important;stroke:#ffd6dc !important}
+@keyframes nav-inj-pulse{0%,100%{box-shadow:0 0 9px rgba(255,31,61,.52),inset 0 0 7px rgba(255,31,61,.18)}50%{box-shadow:0 0 16px rgba(255,31,61,.9),inset 0 0 11px rgba(255,31,61,.32)}}
+html[data-theme="light"] .nav-link.inj-tab{color:#b3001b !important;text-shadow:none !important}
+</style>'''
+
+
+def apply_nb40_injury_nav(doc: str, active: bool = False) -> str:
+    """Insert the hospital-red INJURY REPORT tab into the shared top nav. Idempotent."""
+    if '<div class="nav-links">' not in doc:
+        return doc
+
+    def fix(m):
+        inner = m.group(2)
+        if 'href="/injuries"' in inner:
+            return m.group(0)
+        link = _INJ_NAV_LINK.format(active=' active' if active else '')
+        wl = _WL_LINK_END_RE.search(inner)
+        if wl:
+            pos = wl.end()
+        else:
+            rp = _REPORT_LINK_RE.search(inner)
+            pos = rp.start() if rp else len(inner.rstrip())
+        return m.group(1) + inner[:pos] + link + inner[pos:] + m.group(3)
+
+    doc = _NAV_LINKS_RE.sub(fix, doc, count=1)
+    if 'id="rcr-nb40-nav-css"' not in doc and 'href="/injuries"' in doc:
+        doc = doc.replace('</head>', NB40_NAV_CSS + '</head>', 1) if '</head>' in doc else NB40_NAV_CSS + doc
     return doc

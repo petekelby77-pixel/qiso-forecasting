@@ -1,4 +1,4 @@
-"""NB-39: gold-bronze RCR logo as the top-right corner chip and the hero banner on every page."""
+"""NB-39: gold-bronze RCR logo as the top-right corner chip (NB-40: hero banner back to the original neon-chip logo)."""
 import threading
 import urllib.error
 import urllib.request
@@ -35,7 +35,7 @@ def test_bronze_logo_is_served():
 
 
 @pytest.mark.parametrize('path', PAGES)
-def test_pages_have_top_right_chip_and_bronze_hero(path):
+def test_pages_have_top_right_bronze_chip_and_original_hero(path):
     server = _serve()
     try:
         code, _, page = _get(server, path)
@@ -49,10 +49,12 @@ def test_pages_have_top_right_chip_and_bronze_hero(path):
             assert nav.index('class="rcr-corner-chip"') > nav.index('<div class="nav-links">'), path
         assert '<a class="rcr-corner-chip" href="/"' in text, path
         assert 'id="rcr-nb39-css"' in text, path
-        assert 'src="/static/rcr-qiso-logo.jpg"' not in text, path
+        # NB-40 (Peter): bronze logo only in the top-right chip; hero + OG preview are the original neon-chip logo.
+        assert 'src="/static/rcr-bronze-logo.jpg"' in navs[0] or any('src="/static/rcr-bronze-logo.jpg"' in n for n in navs), path
         if 'id="site-logo"' in text:
-            assert 'class="site-logo" ' in text and 'src="/static/rcr-bronze-logo.jpg"' in text, path
-        assert 'https://qiso-forecasting.onrender.com/static/rcr-bronze-logo.jpg' in text, path
+            assert 'src="/static/rcr-qiso-logo.jpg"' in text, path
+            assert 'src="/static/rcr-bronze-logo.jpg"' not in text.split('id="site-logo"', 1)[1][:400], path
+        assert 'https://qiso-forecasting.onrender.com/static/rcr-qiso-logo.jpg' in text, path
     finally:
         server.shutdown()
 
@@ -65,6 +67,6 @@ def test_apply_nb39_is_idempotent():
            'width="1080" height="605" decoding="async"></body></html>')
     out = apply_nb39_logo(doc)
     assert out.count('class="rcr-corner-chip"') == 1
-    assert 'src="/static/rcr-qiso-logo.jpg"' not in out
+    assert 'src="/static/rcr-qiso-logo.jpg"' in out  # NB-40: original hero kept
     assert 'width="1500" height="858"' in out
     assert apply_nb39_logo(out) == out

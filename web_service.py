@@ -632,6 +632,22 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(503, 'Simulator unavailable')
             return
 
+        if path == '/injuries':
+            try:
+                from qiso.injury_report import render_injury_report_page
+                self._send(render_injury_report_page().encode('utf-8'), 'text/html; charset=utf-8')
+            except Exception:
+                self.send_error(503, 'Injury Report unavailable')
+            return
+
+        if path == '/api/injury-report':
+            try:
+                from qiso.injury_report import report_json
+                self._send(json.dumps(report_json(), default=str).encode(), 'application/json')
+            except Exception:
+                self.send_error(503, 'Injury Report unavailable')
+            return
+
         if path == '/record':
             try:
                 from qiso.record import render_record_page
