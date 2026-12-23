@@ -150,8 +150,17 @@ def load_injury_feed(sport: str, inj_dir: Path = INJ_DIR,
     return df, 'ok'
 
 
-def team_outs(feed: pd.DataFrame, sport: str, team_id: Any) -> List[Dict[str, Any]]:
-    rows = feed[feed['team_id'].astype(str) == str(team_id)]
+def _norm_team(v: Any) -> str:
+    import unicodedata, re
+    s = unicodedata.normalize('NFKD', str(v or '')).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]', '', s)
+
+
+def team_outs(feed: pd.DataFrame, sport: str, team_id: Any, team_name: Any = None) -> List[Dict[str, Any]]:
+    if team_id is None and team_name is not None and 'team' in feed.columns:
+        rows = feed[feed['team'].map(_norm_team) == _norm_team(team_name)]
+    else:
+        rows = feed[feed['team_id'].astype(str) == str(team_id)]
     outs = []
     for r in rows.to_dict('records'):
         if _is_out(sport, r.get('status')):
@@ -228,10 +237,19 @@ def adjust_frame(df: pd.DataFrame, day: str, ids: Optional[Dict[Tuple[str, str],
                                'inj_home_out': '', 'inj_away_out': '', 'inj_home_burden': None,
                                'inj_away_burden': None, 'inj_note': note}
         tids = ids.get((sport, str(r.get('event_id'))))
-        if feed is not None and tids is None:
-            res['inj_note'] = 'team ids not found in daily report'
+        by_name = False
+        if feed is not None and tids is None and 'team' in feed.columns:
+            # Daily report JSON not deployed: match ESPN injury rows by team display name instead.
+            names = {_norm_team(x) for x in feed['team'].dropna()}
+            if _norm_team(r.get('home')) in names or _norm_team(r.get('away')) in names:
+                by_name = True
+        if feed is not None and tids is None and not by_name:
+            res['inj_note'] = 'teams not found in ESPN injury feed / daily report'
         elif feed is not None:
-            h_outs, a_outs = team_outs(feed, sport, tids[0]), team_outs(feed, sport, tids[1])
+            if by_name:
+                h_outs, a_outs = team_outs(feed, sport, None, r.get('home')), team_outs(feed, sport, None, r.get('away'))
+            else:
+                h_outs, a_outs = team_outs(feed, sport, tids[0]), team_outs(feed, sport, tids[1])
             d, hb, ab = spread_delta(sport, h_outs, a_outs)
             raw_sp = _num(r.get('model_home_spread'))
             pshift = prob_shift(sport, raw_sp, d)
