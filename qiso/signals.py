@@ -111,6 +111,7 @@ __COMMON__
     var s = settledFor(p), q = null;
     if (s) { var sp = norm(s.pick); if (sp === norm(p.qiso_pick)) q = s.result; else if (sp === norm(p.other)) q = flip(s.result); }
     if (p.manual) return p.manual;
+    if (p.choice === 'custom') return null;  // NB-41: custom picks are graded manually only
     if (q) return p.choice === 'agree' ? q : flip(q);
     return null;
   }
@@ -207,6 +208,7 @@ __COMMON__
     var s = settledFor(p), q = null;
     if (s) { var sp = norm(s.pick); if (sp === norm(p.qiso_pick)) q = s.result; else if (sp === norm(p.other)) q = flip(s.result); }
     if (p.manual) return { r: p.manual, src: 'manual' };
+    if (p.choice === 'custom') return { r: null, src: '' };  // NB-41
     if (q) return { r: p.choice === 'agree' ? q : flip(q), src: 'auto' };
     return { r: null, src: '' };
   }
@@ -227,7 +229,7 @@ __COMMON__
     tb.innerHTML = a.map(function(p){
       var g = grade(p), res = g.r || 'pending';
       return '<tr><td class="mono">' + sEsc(p.date) + '</td><td>' + sEsc(p.sport ? p.sport + ' \u00b7 ' : '') + sEsc(p.game) + '</td>' +
-        '<td><b>' + sEsc(p.user_line || p.user_pick) + '</b></td><td>' + (p.choice === 'agree' ? 'AGREE' : 'FADE') + '</td>' +
+        '<td><b>' + sEsc(p.user_line || p.user_pick) + '</b></td><td>' + (p.choice === 'agree' ? 'AGREE' : (p.choice === 'custom' ? 'CUSTOM' : 'FADE')) + '</td>' +
         '<td>' + sEsc(String(res).toUpperCase()) + (g.src ? ' (' + g.src + ')' : '') + '</td>' +
         '<td>' + chips('data-sig-log', key(p), p.signals || [], '') + '</td></tr>';
     }).join('');

@@ -224,6 +224,7 @@ def lined_games() -> Dict[str, Any]:
     """Today's real lined games from the latest picks file (the same source /daily renders)."""
     from qiso import tools_pages as T
     df = T._latest_picks()
+    _live_splits_cache.clear()  # NB-41: re-read the live splits file on every page render
     out: List[Dict[str, Any]] = []
     slate = ''
     if df is None:
@@ -242,6 +243,8 @@ def lined_games() -> Dict[str, Any]:
         pick_spread = hs if pick_home else -hs
         p = _num(r.get('pick_prob'))
         start = str(r.get('start_pt') or '')
+        if str(r.get('game_state') or 'pre').lower() in ('post', 'final'):
+            continue
         out.append({
             'id': str(r.get('event_id') or ''), 'sport': T._sport(r.get('sport')),
             'date': start[:10] or slate, 'start': start,
@@ -251,9 +254,64 @@ def lined_games() -> Dict[str, Any]:
             'qiso_line': f'{pick} {_fmt_spread(pick_spread)}',
             'other_line': f'{other} {_fmt_spread(-pick_spread)}',
             'home_spread': hs,
+            'splits_html': _splits_html(r),
+            'injury_html': _injury_html(r),
+            'auto_signals': _auto_signals(r),
         })
     out.sort(key=lambda g: (g['start'], g['sport'], g['game']))
     return {'slate': slate, 'games': out}
+
+
+_live_splits_cache: Dict[str, Any] = {}
+
+
+def _start_utc(start_pt: str) -> Optional[str]:
+    try:
+        import pandas as pd
+        return pd.Timestamp(str(start_pt)[:16]).tz_localize('America/Los_Angeles').tz_convert('UTC').isoformat()
+    except Exception:
+        return None
+
+
+def _splits_html(r: Any) -> str:
+    """NB-41: same live ScoresAndOdds ticket/money cell /daily shows; honest 'Splits: N/A' otherwise."""
+    try:
+        from qiso.sharp_splits import splits_cell_html, load_live_splits
+        if 'live' not in _live_splits_cache:
+            _live_splits_cache['live'] = load_live_splits()
+        return splits_cell_html(str(r.get('sport') or ''), str(r.get('away') or ''), str(r.get('home') or ''),
+                                _start_utc(str(r.get('start_pt') or '')), _live_splits_cache['live'])
+    except Exception:
+        return '<span class="splits-na muted">Splits: N/A</span>'
+
+
+def _injury_html(r: Any) -> str:
+    """NB-41: same ESPN injury-adjustment badge /daily shows (unavailable shown honestly)."""
+    try:
+        from qiso.injury_adjust import injury_badge_html
+        return injury_badge_html({k: r.get(k) for k in r.keys()}) or '<span class="inj-detail">Injury status: not reported</span>'
+    except Exception:
+        return ''
+
+
+def _auto_signals(r: Any) -> List[str]:
+    """NB-41: signal tags pre-filled on one-tap AGREE/FADE logs, only from real data on the game."""
+    tags: List[str] = []
+    try:
+        from qiso.sharp_splits import match_game, sharp_signals
+        live = _live_splits_cache.get('live') or {}
+        g = match_game(str(r.get('sport') or '').lower(), str(r.get('away') or ''), str(r.get('home') or ''),
+                       _start_utc(str(r.get('start_pt') or '')), live.get('games') or [])
+        if g and (g.get('sharp_signals') or sharp_signals(g)):
+            tags.append('Sharp Split')
+    except Exception:
+        pass
+    if str(r.get('inj_status') or '') == 'ADJUSTED':
+        tags.append('Injury Flag')
+    p = _num(r.get('pick_prob'))
+    if p is not None and p >= 0.65:
+        tags.append('High Win %')
+    return tags
 
 
 def settled_winners() -> List[Dict[str, Any]]:
@@ -277,7 +335,16 @@ def qiso_ledger_record() -> Dict[str, Any]:
     L = T.ledger_picks()
     w = sum(1 for r in L if r['result'] == 'win')
     n = len(L)
-    return {'w': w, 'l': n - w, 'n': n, 'pct': round(100 * w / n, 1) if n else None}
+    streak = ''
+    if L:
+        last = L[-1]['result']
+        k = 0
+        for r in reversed(L):
+            if r['result'] != last:
+                break
+            k += 1
+        streak = ('W' if last == 'win' else 'L') + str(k)
+    return {'w': w, 'l': n - w, 'n': n, 'pct': round(100 * w / n, 1) if n else None, 'streak': streak}
 
 
 VERSUS_CSS = '''<style id="rcr-versus-css">
@@ -322,6 +389,45 @@ font-weight:700;background:rgba(6,10,16,.9);border:1px solid rgba(0,212,255,.6);
 .vs-tools button{cursor:pointer;padding:6px 12px;font-family:'Orbitron',system-ui,sans-serif;font-size:.64rem;letter-spacing:.12em;
 background:rgba(6,10,16,.9);color:#ffe08a;border:1px solid rgba(255,184,0,.7)}
 @media (max-width:820px){.vs-board{grid-template-columns:1fr}.vs-mid{text-align:center}}
+/* NB-41 upgrades */
+.vs-h2h{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.vs-h2h div{padding:8px;border:1px solid rgba(240,184,73,.35);background:rgba(4,8,14,.6)}
+.vs-h2h b{display:block;font-family:'JetBrains Mono',monospace;font-size:1.05rem;color:#ffe08a}
+.vs-h2h span{font-size:.62rem;text-transform:uppercase;letter-spacing:.1em;color:#a9c7d6}
+.vs-game .vs-extra{margin-top:6px;font-size:.74rem}
+.vs-game .vs-extra .inj-cell{margin-top:3px}
+.vs-game .lg .tip{color:#ffe08a}
+.vs-custom{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;align-items:end;margin-top:8px}
+.vs-custom label{display:flex;flex-direction:column;gap:3px;font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:#9fe9ff}
+.vs-custom input,.vs-custom select{padding:9px 8px;font-size:16px;background:rgba(4,8,14,.85);color:#f1f5f9;border:1px solid rgba(0,212,255,.45);min-width:0;width:100%;box-sizing:border-box}
+.vs-custom-btns{display:flex;gap:6px;flex-wrap:wrap;grid-column:1/-1}
+.vs-custom-btns button{flex:1 1 90px;cursor:pointer;min-height:42px;padding:8px 10px;font-family:'Orbitron',system-ui,sans-serif;font-weight:700;font-size:.66rem;letter-spacing:.1em;
+background:rgba(6,10,16,.9);border:1px solid rgba(0,212,255,.6);color:#d6f7ff}
+.vs-custom-btns button[data-log="win"]{border-color:#00ff88;color:#7dffa8}
+.vs-custom-btns button[data-log="loss"]{border-color:#ff3355;color:#ffb3c0}
+.vs-custom-btns button[data-log="push"]{border-color:#94a3b8}
+#vs-custom-msg{margin:6px 0 0}
+.vs-pill.custom{color:#9fe9ff;border-color:#00d4ff}
+.vs-res button{min-height:28px;min-width:40px}
+@media (max-width:700px){
+.vs-board{gap:10px;margin:10px 0 14px}.vs-card{padding:12px 12px}.vs-card .vs-rec{font-size:2rem}
+.vs-stats{gap:5px}.vs-stats div,.vs-h2h div{padding:6px}.vs-stats b{font-size:1rem}
+.vs-games{grid-template-columns:1fr;gap:9px}
+.vs-btns button{min-height:44px;font-size:.66rem}
+.vs-log-wrap table,.vs-log-wrap thead{display:block}.vs-log-wrap thead{display:none}
+.vs-log-wrap tbody{display:grid;gap:8px}
+.vs-log-wrap tr{display:grid;grid-template-columns:1fr 1fr;gap:3px 8px;padding:9px 10px;border:1px solid rgba(0,212,255,.3);background:rgba(6,10,16,.85)}
+.vs-log-wrap td{display:block;border:0 !important;padding:2px 0 !important;white-space:normal !important}
+.vs-log-wrap td:nth-child(2),.vs-log-wrap td:nth-child(6),.vs-log-wrap td.vs-sig-cell{grid-column:1/-1}
+.vs-log-wrap td::before{display:block;font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:#9fe9ff}
+.vs-log-wrap td:nth-child(3)::before{content:"Your pick"}.vs-log-wrap td:nth-child(4)::before{content:"QISO pick"}
+.vs-log-wrap td:nth-child(6)::before{content:"Result"}
+.vs-res button{min-height:38px;min-width:52px;font-size:.74rem}
+.vs-del{min-height:36px;min-width:36px}
+td .sig-chips{min-width:0 !important}
+}
+html[data-theme="light"] .vs-custom input,html[data-theme="light"] .vs-custom select{background:#fff;color:#0f172a}
+html[data-theme="light"] .vs-h2h div{background:#fff}
 html[data-theme="light"] .vs-card,html[data-theme="light"] .vs-game{background:linear-gradient(150deg,#f8fafc,#e6eaf0)}
 html[data-theme="light"] .vs-stats div{background:#fff}
 html[data-theme="light"] .vs-stats b,html[data-theme="light"] .vs-game .qp{color:#0f172a}
@@ -357,16 +463,31 @@ VERSUS_JS = r'''<script id="rcr-versus-js">
       else if (sp === norm(p.other)) q = flip(s.result);
     }
     if (p.manual) return { you: p.manual, qiso: q, src: 'manual' };
+    if (p.choice === 'custom') return { you: null, qiso: q, src: '' };
     if (q) { return { you: p.choice === 'agree' ? q : flip(q), qiso: q, src: 'auto' }; }
     return { you: null, qiso: null, src: '' };
   }
   function rec(list){ var w = 0, l = 0, p = 0; list.forEach(function(r){ if (r === 'win') w++; else if (r === 'loss') l++; else if (r === 'push') p++; }); return { w: w, l: l, p: p }; }
   function recTxt(r){ return r.w + '\u2013' + r.l + (r.p ? '\u2013' + r.p : ''); }
   function pct(w, l){ return (w + l) ? (100 * w / (w + l)).toFixed(1) + '%' : '\u2014'; }
+  function streak(list){
+    var res = list.filter(function(r){ return r === 'win' || r === 'loss'; });
+    if (!res.length) return '—';
+    var last = res[res.length - 1], k = 0;
+    for (var i = res.length - 1; i >= 0 && res[i] === last; i--) k++;
+    return (last === 'win' ? 'W' : 'L') + k;
+  }
+  function chrono(a){ return a.slice().sort(function(x, y){ return String(x.date || '').localeCompare(String(y.date || '')) || String(x.ts || '').localeCompare(String(y.ts || '')); }); }
+  function setTxt(id, v){ var el = document.getElementById(id); if (el) el.textContent = v; }
   function renderBoard(){
-    var a = load(), you = [], agree = 0, con = [], qm = [];
-    a.forEach(function(p){ var g = grade(p); if (p.choice === 'agree') agree++; else con.push(g.you); you.push(g.you); if (g.qiso) qm.push(g.qiso); });
-    var yr = rec(you), cr = rec(con), qr = rec(qm);
+    var a = load(), you = [], agree = 0, con = [], qm = [], ag = [], fd = [];
+    chrono(a).forEach(function(p){ var g = grade(p);
+      if (p.choice === 'agree') { agree++; ag.push(g.you); } else if (p.choice === 'fade') { con.push(g.you); fd.push(g.you); }
+      you.push(g.you); if (g.qiso && p.choice !== 'custom') qm.push(g.qiso); });
+    var yr = rec(you), cr = rec(con), qr = rec(qm), ar = rec(ag), fr = rec(fd);
+    setTxt('vs-you-streak', streak(you));
+    setTxt('vs-agree-wr', ar.w + ar.l ? recTxt(ar) + ' · ' + pct(ar.w, ar.l) : '—');
+    setTxt('vs-fade-wr', fr.w + fr.l ? recTxt(fr) + ' · ' + pct(fr.w, fr.l) : '—');
     document.getElementById('vs-you-rec').textContent = recTxt(yr);
     document.getElementById('vs-you-sub').textContent = a.length + ' logged pick' + (a.length === 1 ? '' : 's') + ' \u00b7 ' + (yr.w + yr.l + yr.p) + ' graded';
     document.getElementById('vs-you-pct').textContent = pct(yr.w, yr.l);
@@ -379,11 +500,13 @@ VERSUS_JS = r'''<script id="rcr-versus-js">
     if (!G.length) { box.innerHTML = '<p class="vs-note">No lined games posted for today.</p>'; return; }
     box.innerHTML = G.map(function(g, i){
       var cur = null; a.forEach(function(p){ if (key(p) === g.id + '|' + g.date) cur = p; });
-      return '<div class="vs-game" data-i="' + i + '"><div class="lg">' + esc(g.sport) + ' &middot; ' + esc(g.start) + '</div>' +
+      var tip = String(g.start || '').replace(/^\d{4}-\d{2}-\d{2}\s*/, '').replace(/\s*PST$/, ' PT');
+      return '<div class="vs-game" data-i="' + i + '"><div class="lg">' + esc(g.sport) + ' &middot; <span class="tip">Tip ' + esc(tip || g.start) + '</span></div>' +
         '<div class="mu">' + esc(g.game) + '</div>' +
         '<div class="qp">Line: <b>' + esc(g.qiso_line) + '</b> &middot; QISO pick: <b>' + esc(g.qiso_pick) + '</b>' + (g.qiso_prob != null ? ' (' + g.qiso_prob.toFixed(0) + '%)' : '') + '</div>' +
+        '<div class="vs-extra">' + (g.splits_html || '<span class="splits-na muted">Splits: N/A</span>') + '<div class="inj-cell">' + (g.injury_html || '') + '</div></div>' +
         '<div class="vs-btns"><button type="button" class="agree' + (cur && cur.choice === 'agree' ? ' on' : '') + '" data-c="agree">AGREE (QISO): ' + esc(g.qiso_pick) + '</button>' +
-        '<button type="button" class="fade' + (cur && cur.choice === 'fade' ? ' on' : '') + '" data-c="fade">FADE: ' + esc(g.other) + '</button></div></div>';
+        '<button type="button" class="fade' + (cur && cur.choice === 'fade' ? ' on' : '') + '" data-c="fade">FADE (DOG/OPP): ' + esc(g.other) + '</button></div></div>';
     }).join('');
   }
   function renderLog(){
@@ -397,7 +520,7 @@ VERSUS_JS = r'''<script id="rcr-versus-js">
       var btns = ['win', 'loss', 'push'].map(function(r){ return '<button type="button" data-k="' + k + '" data-r="' + r + '" class="' + (p.manual === r ? 'on' : '') + '">' + r.toUpperCase() + '</button>'; }).join('');
       return '<tr><td class="mono">' + esc(p.date) + '</td><td>' + esc(p.sport ? p.sport + ' \u00b7 ' : '') + esc(p.game) + '</td>' +
         '<td><b>' + esc(p.user_line || p.user_pick) + '</b></td><td>' + esc(p.qiso_line || p.qiso_pick) + '</td>' +
-        '<td><span class="vs-pill ' + p.choice + '">' + (p.choice === 'agree' ? 'AGREE' : 'FADE') + '</span></td>' +
+        '<td><span class="vs-pill ' + p.choice + '">' + (p.choice === 'agree' ? 'AGREE' : (p.choice === 'fade' ? 'FADE' : 'CUSTOM')) + '</span></td>' +
         '<td><span class="res-' + (g.you || 'push') + '">' + res + '</span>' + (g.src === 'auto' ? '<span class="vs-auto">auto-graded from QISO settled result</span>' : (g.src === 'manual' ? '<span class="vs-auto">manual</span>' : '')) +
         '<span class="vs-res">' + btns + '</span></td>' +
         '<td class="vs-sig-cell"></td><td><button type="button" class="vs-del" data-del="' + k + '" aria-label="Delete">\u2715</button></td></tr>';
@@ -414,15 +537,40 @@ VERSUS_JS = r'''<script id="rcr-versus-js">
         a.push({ ts: new Date().toISOString(), event_id: g.id, date: g.date, sport: g.sport, game: g.game, away: g.away, home: g.home,
           line: g.qiso_line, qiso_pick: g.qiso_pick, qiso_line: g.qiso_line, other: g.other,
           choice: t.dataset.c, user_pick: t.dataset.c === 'agree' ? g.qiso_pick : g.other,
-          user_line: t.dataset.c === 'agree' ? g.qiso_line : g.other_line, manual: null });
+          user_line: t.dataset.c === 'agree' ? g.qiso_line : g.other_line, manual: null,
+          signals: (was && Array.isArray(was.signals)) ? was.signals.slice() : undefined });
       }
-      save(a); renderAll(); return;
+      save(a);
+      if (window.RCR_VS_PREFILL) { try { window.RCR_VS_PREFILL(g, t.dataset.c); } catch (e) {} }
+      renderAll(); return;
     }
     if (t.dataset.r && t.dataset.k) {
       var b = load(); b.forEach(function(p){ if (key(p) === t.dataset.k) p.manual = (p.manual === t.dataset.r) ? null : t.dataset.r; });
       save(b); renderAll(); return;
     }
     if (t.dataset.del) { save(load().filter(function(p){ return key(p) !== t.dataset.del; })); renderAll(); return; }
+    if (t.dataset.log) {
+      var pickEl = document.getElementById('vs-c-pick'), msg = document.getElementById('vs-custom-msg');
+      var pick = (pickEl && pickEl.value || '').trim();
+      if (!pick) { if (msg) msg.textContent = 'Type your pick first (e.g. Patriots).'; if (pickEl) pickEl.focus(); return; }
+      var gameEl = document.getElementById('vs-c-game'), dateEl = document.getElementById('vs-c-date'),
+          sportEl = document.getElementById('vs-c-sport'), chEl = document.getElementById('vs-c-choice'), qEl = document.getElementById('vs-c-qiso');
+      var game = (gameEl && gameEl.value || '').trim() || pick;
+      var dt = (dateEl && dateEl.value) || new Date().toLocaleDateString('en-CA');
+      var sport = (sportEl && sportEl.value) || '';
+      var choice = (chEl && chEl.value) || 'custom';
+      var qiso = (qEl && qEl.value || '').trim();
+      var stamp = new Date().toISOString();
+      var parts = game.split(/\s+(?:@|vs\.?|v)\s+/i);
+      var entry = { ts: stamp, event_id: 'custom-' + stamp + '-' + Math.random().toString(36).slice(2, 7), date: dt, sport: sport,
+        game: game, away: parts.length === 2 ? parts[0].trim() : '', home: parts.length === 2 ? parts[1].trim() : '',
+        qiso_pick: qiso, qiso_line: qiso, other: '', choice: choice, user_pick: pick, user_line: pick,
+        manual: t.dataset.log === 'pending' ? null : t.dataset.log, custom: true, signals: [] };
+      var arr = load(); arr.push(entry); save(arr);
+      if (msg) msg.textContent = 'Logged: ' + pick + (game !== pick ? ' (' + game + ')' : '') + ' \u00b7 ' + dt + ' \u00b7 ' + (entry.manual ? entry.manual.toUpperCase() : 'PENDING');
+      pickEl.value = ''; if (gameEl) gameEl.value = ''; if (qEl) qEl.value = '';
+      renderAll(); return;
+    }
     if (t.id === 'vs-csv') {
       var rows = [['Date', 'League', 'Matchup', 'Your Pick', 'QISO Pick', 'Agree/Fade', 'Result', 'Graded By', 'Logged At']];
       load().forEach(function(p){ var g = grade(p); rows.push([p.date, p.sport, p.game, p.user_line || p.user_pick, p.qiso_line || p.qiso_pick, p.choice, g.you || 'pending', g.src, p.ts]); });
@@ -432,7 +580,25 @@ VERSUS_JS = r'''<script id="rcr-versus-js">
       setTimeout(function(){ URL.revokeObjectURL(url); }, 1000);
     }
   });
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', renderAll); else renderAll();
+  window.RCR_VS_PREFILL = function(g, choice){
+    var KEY2 = 'rcr_human_vs_model_v1', PEND = 'rcr_signal_pending_v1';
+    var a; try { a = JSON.parse(localStorage.getItem(KEY2) || '[]'); } catch (e) { a = []; }
+    var pd; try { pd = JSON.parse(localStorage.getItem(PEND) || '{}') || {}; } catch (e) { pd = {}; }
+    var k = g.id + '|' + g.date, auto = Array.isArray(g.auto_signals) ? g.auto_signals : [];
+    for (var i = 0; i < a.length; i++) {
+      var p = a[i];
+      if ((p.event_id || p.game) + '|' + p.date !== k) continue;
+      var base = Array.isArray(p.signals) ? p.signals : (Array.isArray(pd[k]) ? pd[k] : []);
+      var merged = base.slice();
+      auto.forEach(function(s){ if (merged.indexOf(s) < 0) merged.push(s); });
+      p.signals = merged;
+      if (pd[k] !== undefined) { delete pd[k]; try { localStorage.setItem(PEND, JSON.stringify(pd)); } catch (e) {} }
+      try { localStorage.setItem(KEY2, JSON.stringify(a)); } catch (e) {}
+      return;
+    }
+  };
+  function initDate(){ var d = document.getElementById('vs-c-date'); if (d && !d.value) { var n = new Date(); d.value = new Date(n.getTime() - n.getTimezoneOffset() * 60000).toISOString().slice(0, 10); } }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ renderAll(); initDate(); }); else { renderAll(); initDate(); }
   window.addEventListener('storage', function(e){ if (e.key === KEY) renderAll(); });
 })();
 </script>'''
@@ -440,6 +606,14 @@ VERSUS_JS = r'''<script id="rcr-versus-js">
 
 def _json(obj: Any) -> str:
     return json.dumps(obj).replace('</', '<' + chr(92) + '/')
+
+
+def _extra_css() -> str:
+    try:
+        from qiso.sharp_splits import SPLITS_CSS
+        return SPLITS_CSS
+    except Exception:
+        return ''
 
 
 def render_versus_page() -> str:
@@ -455,17 +629,31 @@ def render_versus_page() -> str:
 <p class="vs-note">Your picks vs QISO on today's real lined games. Your log is saved in this browser only. Research &amp; tracking only — no real-money wagering.</p>
 <section class="vs-board" aria-label="Head-to-head scoreboard">
   <div class="vs-card human"><h2>YOU (HUMAN)</h2><div class="vs-rec" id="vs-you-rec">0–0</div><div class="vs-sub" id="vs-you-sub">0 logged picks</div>
-    <div class="vs-stats"><div><b id="vs-you-pct">—</b><span>Win %</span></div><div><b id="vs-agree">—</b><span>Agreement rate</span></div><div><b id="vs-contra">—</b><span>Contrarian record</span></div></div></div>
+    <div class="vs-stats"><div><b id="vs-you-pct">—</b><span>Win %</span></div><div><b id="vs-agree">—</b><span>Agreement rate</span></div><div><b id="vs-contra">—</b><span>Contrarian record</span></div></div>
+    <div class="vs-h2h" aria-label="Streak and agree vs fade win rates"><div><b id="vs-you-streak">—</b><span>Current streak</span></div><div><b id="vs-agree-wr">—</b><span>Agree-with-QISO win rate</span></div><div><b id="vs-fade-wr">—</b><span>Fade-QISO win rate</span></div></div></div>
   <div class="vs-mid" aria-hidden="true">VS</div>
   <div class="vs-card model"><h2>QISO MODEL</h2><div class="vs-rec">{qrec}</div><div class="vs-sub">Verified settled ledger &middot; {q['n']:,} picks &middot; {qpct} win rate</div>
-    <div class="vs-stats"><div><b>{qpct}</b><span>Win %</span></div><div><b id="vs-model-h2h">—</b><span>On your logged games</span></div><div><b>{len(games)}</b><span>Lined games today</span></div></div></div>
+    <div class="vs-stats"><div><b>{qpct}</b><span>Win %</span></div><div><b id="vs-model-h2h">—</b><span>On your logged games</span></div><div><b>{len(games)}</b><span>Lined games today</span></div></div>
+    <div class="vs-h2h"><div><b>{html.escape(q.get('streak') or '') or '—'}</b><span>Current streak</span></div><div><b>{q['n']:,}</b><span>Settled picks</span></div></div></div>
 </section>
-<section class="tp-panel"><h2 style="margin-top:0">Log Your Pick &middot; Today's Lined Games{(' &middot; ' + slate) if slate else ''}</h2>
+<section class="tp-panel" id="vs-slate"><h2 style="margin-top:0">Live Slate &middot; One-Tap Agree / Fade &middot; Today's Lined Games{(' &middot; ' + slate) if slate else ''}</h2>
 <p class="vs-note">Click AGREE to take QISO's side or FADE to take the other side. Click again to undo.</p>
 <div class="vs-games" id="vs-games"></div></section>
+<section class="tp-panel" id="vs-custom"><h2 style="margin-top:0">Quick Custom Pick</h2>
+<p class="vs-note">Log any pick in two taps: type your pick (e.g. Patriots, or Raiders vs Browns) and tap LOG WIN, LOG LOSS, LOG PUSH or LOG PENDING. Saved in this browser only.</p>
+<div class="vs-custom">
+<label>Your pick<input id="vs-c-pick" type="text" placeholder="e.g. Patriots" autocomplete="off"></label>
+<label>Matchup (optional)<input id="vs-c-game" type="text" placeholder="e.g. Raiders vs Browns" autocomplete="off"></label>
+<label>Date<input id="vs-c-date" type="date"></label>
+<label>Sport<select id="vs-c-sport"><option value="">—</option><option>NFL</option><option>NBA</option><option>CBB</option><option>CFB</option><option>NHL</option><option>MLB</option><option>Soccer</option></select></label>
+<label>Vs QISO<select id="vs-c-choice"><option value="custom">Not compared</option><option value="agree">Agreed with QISO</option><option value="fade">Faded QISO</option></select></label>
+<label>QISO pick (optional)<input id="vs-c-qiso" type="text" placeholder="e.g. Patriots" autocomplete="off"></label>
+<div class="vs-custom-btns"><button type="button" data-log="win">LOG WIN</button><button type="button" data-log="loss">LOG LOSS</button><button type="button" data-log="push">LOG PUSH</button><button type="button" data-log="pending">LOG PENDING</button></div>
+</div>
+<p class="vs-note" id="vs-custom-msg" aria-live="polite"></p></section>
 <section class="tp-panel"><h2 style="margin-top:0">Head-to-Head Pick Log</h2>
 <div class="vs-tools"><span class="vs-note" id="vs-log-count"></span><button type="button" id="vs-csv">EXPORT CSV</button><a class="vs-note" href="/history">QISO settled history &rarr;</a></div>
-<div class="tp-table-wrap"><table class="tp-table"><thead><tr><th>Date</th><th>Matchup</th><th>Your Pick</th><th>QISO Pick</th><th>Agree/Fade</th><th>Result (Win / Loss / Push)</th><th>Signals</th><th></th></tr></thead>
+<div class="tp-table-wrap vs-log-wrap"><table class="tp-table"><thead><tr><th>Date</th><th>Matchup</th><th>Your Pick</th><th>QISO Pick</th><th>Agree/Fade</th><th>Result (Win / Loss / Push)</th><th>Signals</th><th></th></tr></thead>
 <tbody id="vs-log"></tbody></table></div>
 <p class="vs-note">Tap signal chips on a game card or in the log to tag why you picked it (Edge Size, Line Move, Injury Flag, Sharp Split, High Win %, CLV Value, Model Confidence, External Pick).</p>
 <p class="vs-note">Results auto-grade from QISO's real settled winner picks once a game settles; use WIN / LOSS / PUSH to grade or override manually. Research &amp; tracking only.</p></section>''' + _sig.versus_perf_html()
@@ -473,7 +661,7 @@ def render_versus_page() -> str:
     body = body.replace('<section class="vs-board"', recap_bar_html('versus') + '<section class="vs-board"', 1)
     recap_data = {'qiso_record': qrec, 'qiso_pct': qpct, 'qiso_n': f"{q['n']:,}", 'sports': []}
     js = ('<script>window.RCR_VS_GAMES = ' + _json(games) + '; window.RCR_VS_SETTLED = ' + _json(settled_winners()) + ';</script>' + VERSUS_JS + _sig.versus_signals_js() + recap_script(recap_data))
-    doc = T._shell('Human vs Model', '/versus', body, extra_css=VERSUS_CSS + RECAP_CSS, extra_js=js)
+    doc = T._shell('Human vs Model', '/versus', body, extra_css=VERSUS_CSS + RECAP_CSS + _extra_css(), extra_js=js)
     # compact quick link back to the hub sidebar tools
     return doc
 

@@ -161,8 +161,8 @@ h1,h2,.clv-tracker h2{animation:hud-sheen 7s ease-in-out infinite}
  box-shadow:0 1px 0 rgba(56,189,248,.35),0 0 22px rgba(56,189,248,.10),0 6px 20px rgba(0,0,0,.6) !important;
  padding:10px 22px !important}
 .topbar::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:2px;
-background:linear-gradient(90deg,rgba(34,229,104,0) 0%,#22e568 22%,#f0b849 50%,#ff3b3b 78%,rgba(255,59,59,0) 100%);
-box-shadow:0 0 10px rgba(240,184,73,.55);opacity:.9}
+background:linear-gradient(90deg,transparent,rgba(56,189,248,0) 0%,#38bdf8 20%,#00d4ff 50%,#38bdf8 80%,transparent);
+box-shadow:0 0 10px rgba(0,212,255,.55);opacity:.9}
 .hud-status{display:inline-flex;align-items:center;gap:8px;margin-left:auto;margin-right:18px;
 font-family:'Orbitron',system-ui,sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.18em;color:#9ff7bd;
 padding:5px 12px;border:1px solid rgba(34,229,104,.45);background:rgba(6,20,12,.7);
@@ -532,6 +532,10 @@ def apply_hud(doc: str) -> str:
         doc = apply_nb40_injury_nav(doc)
     except Exception:
         pass
+    try:
+        doc = apply_nb41_ticker(doc)
+    except Exception:
+        pass
     return doc
 
 
@@ -806,6 +810,47 @@ def apply_nb39_logo(doc: str) -> str:
         doc = _TOPBAR_RE.sub(_chip, doc)
     if 'id="rcr-nb39-css"' not in doc:
         doc = doc.replace('</head>', NB39_CSS + '</head>', 1) if '</head>' in doc else NB39_CSS + doc
+    return doc
+
+
+# NB-41: glowing blue ticker strip under the shared top HUD bar (replaces the old rainbow divider line).
+_TICKER_ITEM = '<span>ROCK CITY READ&ensp;&bull;&ensp;POWERED BY QISO</span>'
+TICKER_HTML = (
+    '<div class="rcr-ticker" aria-hidden="true"><div class="rcr-ticker-track">'
+    + '<div class="rcr-ticker-group">' + _TICKER_ITEM * 8 + '</div>'
+    + '<div class="rcr-ticker-group">' + _TICKER_ITEM * 8 + '</div>'
+    + '</div></div>'
+)
+NB41_TICKER_CSS = """<style id="rcr-nb41-ticker-css">
+/* NB-41: hide the old divider line under the top bar; the blue ticker strip replaces it */
+.topbar::after{display:none !important;content:none !important}
+.topbar .rcr-ticker{flex:0 0 calc(100% + 44px);width:calc(100% + 44px);margin:8px -22px -10px;height:26px;overflow:hidden;
+position:relative;display:flex;align-items:center;box-sizing:border-box;
+background:linear-gradient(180deg,rgba(0,40,70,.55),rgba(2,12,26,.82));
+border-top:1px solid #00d4ff;border-bottom:1px solid #38bdf8;
+box-shadow:0 0 10px rgba(0,212,255,.55),0 0 22px rgba(56,189,248,.22),inset 0 0 12px rgba(0,212,255,.16)}
+.topbar .rcr-ticker-track{display:flex;width:max-content;animation:rcr-ticker-scroll 38s linear infinite;will-change:transform}
+.topbar .rcr-ticker-group{display:flex;flex:0 0 auto;align-items:center}
+.topbar .rcr-ticker-group span{flex:0 0 auto;white-space:nowrap;padding:0 26px;
+font-family:'Orbitron',system-ui,sans-serif;font-weight:700;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;
+color:#7de8ff;text-shadow:0 0 6px rgba(0,212,255,.9),0 0 14px rgba(56,189,248,.55)}
+@keyframes rcr-ticker-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.topbar .rcr-ticker-track{animation:none !important}}
+@media (max-width:640px){.topbar .rcr-ticker{flex-basis:calc(100% + 44px);margin-top:6px}
+.topbar .rcr-ticker-group span{font-size:.64rem;padding:0 18px}}
+html[data-theme="light"] .topbar .rcr-ticker{background:linear-gradient(180deg,#e0f2fe,#f0f9ff)}
+html[data-theme="light"] .topbar .rcr-ticker-group span{color:#0369a1;text-shadow:none}
+</style>"""
+
+
+def apply_nb41_ticker(doc: str) -> str:
+    """NB-41: add the glowing blue ROCK CITY READ / POWERED BY QISO marquee strip inside the shared top bar. Idempotent."""
+    if '<nav class="topbar">' in doc and 'class="rcr-ticker"' not in doc:
+        def _tick(m):
+            return m.group(1) + TICKER_HTML + m.group(2)
+        doc = _TOPBAR_RE.sub(_tick, doc, count=1)
+    if 'id="rcr-nb41-ticker-css"' not in doc and 'class="rcr-ticker"' in doc:
+        doc = doc.replace('</head>', NB41_TICKER_CSS + '</head>', 1) if '</head>' in doc else NB41_TICKER_CSS + doc
     return doc
 
 
