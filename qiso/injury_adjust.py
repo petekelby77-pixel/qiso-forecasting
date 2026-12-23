@@ -23,6 +23,7 @@ Research & tracking only - not betting advice.
 from __future__ import annotations
 
 import html
+import os
 import json
 import math
 from datetime import datetime, timezone
@@ -79,12 +80,60 @@ def _is_out(sport: str, status: Any) -> bool:
     return sport in DOUBTFUL_COUNTS and s.startswith('doubtful')
 
 
+def _older_than(p: Path, minutes: float) -> bool:
+    import time
+    try:
+        return (time.time() - p.stat().st_mtime) / 60.0 > minutes
+    except OSError:
+        return True
+
+
+def fetch_espn_injuries(sport: str, inj_dir: Path = INJ_DIR, timeout: int = 10) -> bool:
+    """Fetch ESPN's public league injury feed and write data/live/injuries/<sport>.csv (same columns as live_update)."""
+    import json as _json
+    from urllib.request import Request, urlopen
+    leagues = {'nba': 'basketball/nba', 'nfl': 'football/nfl', 'nhl': 'hockey/nhl', 'cfb': 'football/college-football'}
+    if sport not in leagues or os.environ.get('QISO_OFFLINE', '').lower() in ('1', 'true', 'on'):
+        return False
+    out = {'out', 'injured reserve', 'doubtful', 'suspension', 'suspended', 'day-to-day out',
+           'physically unable to perform'}
+    keypos = {'nfl': {'QB'}, 'cfb': {'QB'}, 'nhl': {'G'}, 'nba': set()}
+    try:
+        req = Request(f'https://site.api.espn.com/apis/site/v2/sports/{leagues[sport]}/injuries',
+                      headers={'User-Agent': 'QISO research/11'})
+        with urlopen(req, timeout=timeout) as resp:  # noqa: S310 - public feed
+            payload = _json.load(resp)
+        rows = []
+        for team in payload.get('injuries', []):
+            for i in team.get('injuries', []):
+                a = i.get('athlete') or {}
+                pos = ((a.get('position') or {}).get('abbreviation') or '').upper()
+                status = (i.get('status') or (i.get('type') or {}).get('description') or '').strip()
+                low = status.lower()
+                rows.append({'sport': sport, 'team_id': str(team.get('id')), 'team': team.get('displayName'),
+                             'player': a.get('displayName'), 'position': pos, 'status': status,
+                             'out': low in out or low.startswith('out'), 'questionable': low.startswith('questionable'),
+                             'key_position': pos in keypos.get(sport, set()),
+                             'updated': i.get('date'), 'note': i.get('shortComment')})
+        inj_dir.mkdir(parents=True, exist_ok=True)
+        pd.DataFrame(rows, columns=['sport', 'team_id', 'team', 'player', 'position', 'status', 'out',
+                                    'questionable', 'key_position', 'updated', 'note']).to_csv(
+            inj_dir / f'{sport}.csv', index=False)
+        return True
+    except Exception:
+        return False
+
+
 def load_injury_feed(sport: str, inj_dir: Path = INJ_DIR,
                      now: Optional[datetime] = None) -> Tuple[Optional[pd.DataFrame], str]:
     sport = sport.lower()
     if sport not in FEED_SPORTS:
         return None, 'ESPN publishes no league injury feed for this league'
     p = Path(inj_dir) / f'{sport}.csv'
+    if not p.exists() or _older_than(p, 45):
+        # data/live is gitignored, so a fresh Render deploy has no injury CSVs until live_update runs.
+        # Pull the same public ESPN feed directly (short timeout) and cache it.
+        fetch_espn_injuries(sport, Path(inj_dir))
     if not p.exists():
         return None, 'ESPN injury file missing'
     try:

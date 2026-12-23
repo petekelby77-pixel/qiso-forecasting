@@ -88,7 +88,7 @@
     }
   ],
   "live_splits": {
-    "fetched_at_utc": "2026-12-23T01:08:12+00:00",
+    "fetched_at_utc": "2026-12-23T01:11:49+00:00",
     "source": "ScoresAndOdds consensus (public ticket % / money %)",
     "source_urls": {
       "nba": "https://www.scoresandodds.com/nba/consensus-picks",
@@ -3246,22 +3246,39 @@
             "side_a": "ASU (+9.5)",
             "side_b": "WASH (-9.5)",
             "available": true,
-            "tickets_a": 40,
-            "tickets_b": 60,
-            "money_a": 28,
-            "money_b": 72
+            "tickets_a": 44,
+            "tickets_b": 56,
+            "money_a": 27,
+            "money_b": 73
           },
           "total": {
-            "side_a": "Over (o47.5)",
-            "side_b": "Under (u47.5)",
+            "side_a": "Over (o46.5)",
+            "side_b": "Under (u46.5)",
             "available": true,
-            "tickets_a": 71,
-            "tickets_b": 29,
-            "money_a": 59,
-            "money_b": 41
+            "tickets_a": 72,
+            "tickets_b": 28,
+            "money_a": 55,
+            "money_b": 45
           }
         },
-        "sharp_signals": []
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "WASH (-9.5)",
+            "tickets": 56,
+            "money": 73,
+            "gap": 17
+          },
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (46.5)",
+            "tickets": 28,
+            "money": 45,
+            "gap": 17
+          }
+        ]
       },
       {
         "sport": "cfb",
