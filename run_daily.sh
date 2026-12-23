@@ -86,6 +86,7 @@ step "export picks + Notion-ready rows (with read-only Kalshi asks when reachabl
 [ "$ONLINE" = 1 ] && run "$PY" propose_kalshi_contracts.py > "$AUD/kalshi-proposals-$DAY.json"
 run "$PY" export_picks.py
 run "$PY" live_board.py
+run "$PY" refresh_nb38.py "$DAY" || echo "!!! NB-38 splits/injury refresh failed"
 
 step "static dashboard + local deployment preflight"
 run "$PY" static_dashboard.py reports/public

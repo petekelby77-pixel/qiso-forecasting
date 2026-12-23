@@ -86,5 +86,5986 @@
       "timestamp": "9:49",
       "notes": "Browns have the better defense and play heavy man-to-man coverage against young QB J.J. McCarthy. With the spread back at the key number of 3, Merril sees no Giants value left and stays neutral."
     }
-  ]
+  ],
+  "live_splits": {
+    "fetched_at_utc": "2026-12-23T01:08:12+00:00",
+    "source": "ScoresAndOdds consensus (public ticket % / money %)",
+    "source_urls": {
+      "nba": "https://www.scoresandodds.com/nba/consensus-picks",
+      "cbb": "https://www.scoresandodds.com/ncaab/consensus-picks",
+      "cfb": "https://www.scoresandodds.com/ncaaf/consensus-picks",
+      "nfl": "https://www.scoresandodds.com/nfl/consensus-picks",
+      "nhl": "https://www.scoresandodds.com/nhl/consensus-picks"
+    },
+    "status": {
+      "nba": "ok (3 games)",
+      "cbb": "ok (74 games)",
+      "cfb": "ok (44 games)",
+      "nfl": "ok (16 games)",
+      "nhl": "ok (11 games)"
+    },
+    "sharp_rule": "Money % exceeds Ticket % by >= 15 points on a side",
+    "games": [
+      {
+        "sport": "nba",
+        "source_event": "nba/236741750",
+        "away": "Raptors",
+        "home": "Wizards",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "TOR",
+            "side_b": "WAS",
+            "available": true,
+            "tickets_a": 47,
+            "tickets_b": 53,
+            "money_a": 30,
+            "money_b": 70
+          },
+          "spread": {
+            "side_a": "TOR (-1.5)",
+            "side_b": "WAS (+1.5)",
+            "available": true,
+            "tickets_a": 40,
+            "tickets_b": 60,
+            "money_a": 43,
+            "money_b": 57
+          },
+          "total": {
+            "side_a": "Over (o221.5)",
+            "side_b": "Under (u221.5)",
+            "available": true,
+            "tickets_a": 70,
+            "tickets_b": 30,
+            "money_a": 73,
+            "money_b": 27
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "b",
+            "label": "WAS",
+            "tickets": 53,
+            "money": 70,
+            "gap": 17
+          }
+        ]
+      },
+      {
+        "sport": "nba",
+        "source_event": "nba/236741690",
+        "away": "Pistons",
+        "home": "Thunder",
+        "start_utc": "2026-12-23T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "DET",
+            "side_b": "OKC",
+            "available": true,
+            "tickets_a": 28,
+            "tickets_b": 72,
+            "money_a": 20,
+            "money_b": 80
+          },
+          "spread": {
+            "side_a": "DET (-1.5)",
+            "side_b": "OKC (+1.5)",
+            "available": true,
+            "tickets_a": 31,
+            "tickets_b": 69,
+            "money_a": 42,
+            "money_b": 58
+          },
+          "total": {
+            "side_a": "Over (o218.5)",
+            "side_b": "Under (u218.5)",
+            "available": true,
+            "tickets_a": 78,
+            "tickets_b": 22,
+            "money_a": 77,
+            "money_b": 23
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nba",
+        "source_event": "nba/236741720",
+        "away": "Mavericks",
+        "home": "Warriors",
+        "start_utc": "2026-12-23T03:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "DAL",
+            "side_b": "GSW",
+            "available": true,
+            "tickets_a": 46,
+            "tickets_b": 54,
+            "money_a": 64,
+            "money_b": 36
+          },
+          "spread": {
+            "side_a": "DAL (-3.5)",
+            "side_b": "GSW (+3.5)",
+            "available": true,
+            "tickets_a": 46,
+            "tickets_b": 54,
+            "money_a": 65,
+            "money_b": 35
+          },
+          "total": {
+            "side_a": "Over (o221.5)",
+            "side_b": "Under (u221.5)",
+            "available": true,
+            "tickets_a": 72,
+            "tickets_b": 28,
+            "money_a": 62,
+            "money_b": 38
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "DAL (-3.5)",
+            "tickets": 46,
+            "money": 65,
+            "gap": 19
+          },
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "DAL",
+            "tickets": 46,
+            "money": 64,
+            "gap": 18
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236935010",
+        "away": "American",
+        "home": "Penn",
+        "start_utc": "2026-12-22T23:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "AMER",
+            "side_b": "PENN",
+            "available": false
+          },
+          "spread": {
+            "side_a": "AMER (+6.5)",
+            "side_b": "PENN (-6.5)",
+            "available": true,
+            "tickets_a": 70,
+            "tickets_b": 30,
+            "money_a": 65,
+            "money_b": 35
+          },
+          "total": {
+            "side_a": "Over (o149.5)",
+            "side_b": "Under (u149.5)",
+            "available": true,
+            "tickets_a": 78,
+            "tickets_b": 22,
+            "money_a": 78,
+            "money_b": 22
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937850",
+        "away": "Buffalo",
+        "home": "Rhode Island",
+        "start_utc": "2026-12-22T23:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "BUFF",
+            "side_b": "URI",
+            "available": false
+          },
+          "spread": {
+            "side_a": "BUFF (+6.5)",
+            "side_b": "URI (-6.5)",
+            "available": true,
+            "tickets_a": 77,
+            "tickets_b": 23,
+            "money_a": 75,
+            "money_b": 25
+          },
+          "total": {
+            "side_a": "Over (o144.5)",
+            "side_b": "Under (u144.5)",
+            "available": true,
+            "tickets_a": 88,
+            "tickets_b": 12,
+            "money_a": 66,
+            "money_b": 34
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (144.5)",
+            "tickets": 12,
+            "money": 34,
+            "gap": 22
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236936330",
+        "away": "Norfolk State",
+        "home": "Drexel",
+        "start_utc": "2026-12-22T23:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "NORF",
+            "side_b": "DREX",
+            "available": false
+          },
+          "spread": {
+            "side_a": "NORF (+6.5)",
+            "side_b": "DREX (-6.5)",
+            "available": true,
+            "tickets_a": 43,
+            "tickets_b": 57,
+            "money_a": 39,
+            "money_b": 61
+          },
+          "total": {
+            "side_a": "Over (o140.5)",
+            "side_b": "Under (u140.5)",
+            "available": true,
+            "tickets_a": 85,
+            "tickets_b": 15,
+            "money_a": 86,
+            "money_b": 14
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236934110",
+        "away": "Bethune-Cookman",
+        "home": "Florida State",
+        "start_utc": "2026-12-22T23:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "COOK",
+            "side_b": "FSU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "COOK (+21.5)",
+            "side_b": "FSU (-21.5)",
+            "available": true,
+            "tickets_a": 68,
+            "tickets_b": 32,
+            "money_a": 69,
+            "money_b": 31
+          },
+          "total": {
+            "side_a": "Over (o155.5)",
+            "side_b": "Under (u155.5)",
+            "available": true,
+            "tickets_a": 63,
+            "tickets_b": 37,
+            "money_a": 59,
+            "money_b": 41
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236943010",
+        "away": "Western Carolina",
+        "home": "Wofford",
+        "start_utc": "2026-12-22T23:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "WCU",
+            "side_b": "WOF",
+            "available": true,
+            "tickets_a": 40,
+            "tickets_b": 60,
+            "money_a": 54,
+            "money_b": 46
+          },
+          "spread": {
+            "side_a": "WCU (-1.5)",
+            "side_b": "WOF (+1.5)",
+            "available": true,
+            "tickets_a": 79,
+            "tickets_b": 21,
+            "money_a": 66,
+            "money_b": 34
+          },
+          "total": {
+            "side_a": "Over (o153.5)",
+            "side_b": "Under (u153.5)",
+            "available": true,
+            "tickets_a": 70,
+            "tickets_b": 30,
+            "money_a": 67,
+            "money_b": 33
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236972700",
+        "away": "Providence",
+        "home": "Villanova",
+        "start_utc": "2026-12-22T23:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "PROV",
+            "side_b": "VILL",
+            "available": true,
+            "tickets_a": 15,
+            "tickets_b": 85,
+            "money_a": 16,
+            "money_b": 84
+          },
+          "spread": {
+            "side_a": "PROV (+1.5)",
+            "side_b": "VILL (-1.5)",
+            "available": true,
+            "tickets_a": 27,
+            "tickets_b": 73,
+            "money_a": 52,
+            "money_b": 48
+          },
+          "total": {
+            "side_a": "Over (o144.5)",
+            "side_b": "Under (u144.5)",
+            "available": true,
+            "tickets_a": 82,
+            "tickets_b": 18,
+            "money_a": 72,
+            "money_b": 28
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "PROV (+1.5)",
+            "tickets": 27,
+            "money": 52,
+            "gap": 25
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236938840",
+        "away": "Marist",
+        "home": "Cincinnati",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "MRST",
+            "side_b": "CIN",
+            "available": false
+          },
+          "spread": {
+            "side_a": "MRST (+29.5)",
+            "side_b": "CIN (-29.5)",
+            "available": true,
+            "tickets_a": 53,
+            "tickets_b": 47,
+            "money_a": 51,
+            "money_b": 49
+          },
+          "total": {
+            "side_a": "Over (o132.5)",
+            "side_b": "Under (u132.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236936230",
+        "away": "Furman",
+        "home": "East Tennessee State",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "FUR",
+            "side_b": "ETSU",
+            "available": true,
+            "tickets_a": 20,
+            "tickets_b": 80,
+            "money_a": 76,
+            "money_b": 24
+          },
+          "spread": {
+            "side_a": "FUR (+1.5)",
+            "side_b": "ETSU (-1.5)",
+            "available": true,
+            "tickets_a": 74,
+            "tickets_b": 26,
+            "money_a": 65,
+            "money_b": 35
+          },
+          "total": {
+            "side_a": "Over (o145.5)",
+            "side_b": "Under (u145.5)",
+            "available": true,
+            "tickets_a": 46,
+            "tickets_b": 54,
+            "money_a": 14,
+            "money_b": 86
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (145.5)",
+            "tickets": 54,
+            "money": 86,
+            "gap": 32
+          },
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "FUR",
+            "tickets": 20,
+            "money": 76,
+            "gap": 56
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236983990",
+        "away": "Central Michigan",
+        "home": "Arkansas",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CMU",
+            "side_b": "ARK",
+            "available": false
+          },
+          "spread": {
+            "side_a": "CMU (+27.5)",
+            "side_b": "ARK (-27.5)",
+            "available": true,
+            "tickets_a": 30,
+            "tickets_b": 70,
+            "money_a": 29,
+            "money_b": 71
+          },
+          "total": {
+            "side_a": "Over (o154.5)",
+            "side_b": "Under (u154.5)",
+            "available": true,
+            "tickets_a": 64,
+            "tickets_b": 36,
+            "money_a": 91,
+            "money_b": 9
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (154.5)",
+            "tickets": 64,
+            "money": 91,
+            "gap": 27
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236935750",
+        "away": "Saint Joseph's",
+        "home": "Penn State",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "JOES",
+            "side_b": "PSU",
+            "available": true,
+            "tickets_a": 46,
+            "tickets_b": 54,
+            "money_a": 30,
+            "money_b": 70
+          },
+          "spread": {
+            "side_a": "JOES (-1.5)",
+            "side_b": "PSU (+1.5)",
+            "available": true,
+            "tickets_a": 48,
+            "tickets_b": 52,
+            "money_a": 31,
+            "money_b": 69
+          },
+          "total": {
+            "side_a": "Over (o147.5)",
+            "side_b": "Under (u147.5)",
+            "available": true,
+            "tickets_a": 86,
+            "tickets_b": 14,
+            "money_a": 88,
+            "money_b": 12
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "PSU (+1.5)",
+            "tickets": 52,
+            "money": 69,
+            "gap": 17
+          },
+          {
+            "market": "moneyline",
+            "side": "b",
+            "label": "PSU",
+            "tickets": 54,
+            "money": 70,
+            "gap": 16
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236940880",
+        "away": "Longwood",
+        "home": "Georgia Tech",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "LONG",
+            "side_b": "GT",
+            "available": false
+          },
+          "spread": {
+            "side_a": "LONG (+9.5)",
+            "side_b": "GT (-9.5)",
+            "available": true,
+            "tickets_a": 64,
+            "tickets_b": 36,
+            "money_a": 45,
+            "money_b": 55
+          },
+          "total": {
+            "side_a": "Over (o161.5)",
+            "side_b": "Under (u161.5)",
+            "available": true,
+            "tickets_a": 26,
+            "tickets_b": 74,
+            "money_a": 26,
+            "money_b": 74
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "GT (-9.5)",
+            "tickets": 36,
+            "money": 55,
+            "gap": 19
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236976100",
+        "away": "Temple",
+        "home": "Princeton",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "TEM",
+            "side_b": "PRIN",
+            "available": false
+          },
+          "spread": {
+            "side_a": "TEM (+1.5)",
+            "side_b": "PRIN (-1.5)",
+            "available": true,
+            "tickets_a": 37,
+            "tickets_b": 63,
+            "money_a": 36,
+            "money_b": 64
+          },
+          "total": {
+            "side_a": "Over (o144.5)",
+            "side_b": "Under (u144.5)",
+            "available": true,
+            "tickets_a": 74,
+            "tickets_b": 26,
+            "money_a": 74,
+            "money_b": 26
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236935710",
+        "away": "Elon",
+        "home": "Radford",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "ELON",
+            "side_b": "RAD",
+            "available": true,
+            "tickets_a": 24,
+            "tickets_b": 76,
+            "money_a": 36,
+            "money_b": 64
+          },
+          "spread": {
+            "side_a": "ELON (+1.5)",
+            "side_b": "RAD (-1.5)",
+            "available": true,
+            "tickets_a": 58,
+            "tickets_b": 42,
+            "money_a": 53,
+            "money_b": 47
+          },
+          "total": {
+            "side_a": "Over (o146.5)",
+            "side_b": "Under (u146.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236984000",
+        "away": "Southern Illinois",
+        "home": "Drake",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "SIU",
+            "side_b": "DRKE",
+            "available": false
+          },
+          "spread": {
+            "side_a": "SIU (+4.5)",
+            "side_b": "DRKE (-4.5)",
+            "available": true,
+            "tickets_a": 39,
+            "tickets_b": 61,
+            "money_a": 51,
+            "money_b": 49
+          },
+          "total": {
+            "side_a": "Over (o148.5)",
+            "side_b": "Under (u148.5)",
+            "available": true,
+            "tickets_a": 85,
+            "tickets_b": 15,
+            "money_a": 84,
+            "money_b": 16
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236938850",
+        "away": "FDU",
+        "home": "Indiana",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "FDU",
+            "side_b": "IND",
+            "available": false
+          },
+          "spread": {
+            "side_a": "FDU (+34.5)",
+            "side_b": "IND (-34.5)",
+            "available": true,
+            "tickets_a": 40,
+            "tickets_b": 60,
+            "money_a": 36,
+            "money_b": 64
+          },
+          "total": {
+            "side_a": "Over (o149.5)",
+            "side_b": "Under (u149.5)",
+            "available": true,
+            "tickets_a": 37,
+            "tickets_b": 63,
+            "money_a": 56,
+            "money_b": 44
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (149.5)",
+            "tickets": 37,
+            "money": 56,
+            "gap": 19
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236940620",
+        "away": "Wright State",
+        "home": "Miami (OH)",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "WRST",
+            "side_b": "M-OH",
+            "available": false
+          },
+          "spread": {
+            "side_a": "WRST (+4.5)",
+            "side_b": "M-OH (-4.5)",
+            "available": true,
+            "tickets_a": 39,
+            "tickets_b": 61,
+            "money_a": 62,
+            "money_b": 38
+          },
+          "total": {
+            "side_a": "Over (o161.5)",
+            "side_b": "Under (u161.5)",
+            "available": true,
+            "tickets_a": 67,
+            "tickets_b": 33,
+            "money_a": 72,
+            "money_b": 28
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "WRST (+4.5)",
+            "tickets": 39,
+            "money": 62,
+            "gap": 23
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/237030570",
+        "away": "UC Santa Barbara",
+        "home": "Fresno State",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UCSB",
+            "side_b": "FRES",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UCSB (-4.5)",
+            "side_b": "FRES (+4.5)",
+            "available": true,
+            "tickets_a": 30,
+            "tickets_b": 70,
+            "money_a": 65,
+            "money_b": 35
+          },
+          "total": {
+            "side_a": "Over (o145.5)",
+            "side_b": "Under (u145.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "UCSB (-4.5)",
+            "tickets": 30,
+            "money": 65,
+            "gap": 35
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236939590",
+        "away": "Samford",
+        "home": "Chattanooga",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "SAM",
+            "side_b": "CHAT",
+            "available": false
+          },
+          "spread": {
+            "side_a": "SAM (+3.5)",
+            "side_b": "CHAT (-3.5)",
+            "available": true,
+            "tickets_a": 29,
+            "tickets_b": 71,
+            "money_a": 54,
+            "money_b": 46
+          },
+          "total": {
+            "side_a": "Over (o147.5)",
+            "side_b": "Under (u147.5)",
+            "available": true,
+            "tickets_a": 71,
+            "tickets_b": 29,
+            "money_a": 12,
+            "money_b": 88
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "SAM (+3.5)",
+            "tickets": 29,
+            "money": 54,
+            "gap": 25
+          },
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (147.5)",
+            "tickets": 29,
+            "money": 88,
+            "gap": 59
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236984030",
+        "away": "South Florida",
+        "home": "Charleston",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "USF",
+            "side_b": "COFC",
+            "available": false
+          },
+          "spread": {
+            "side_a": "USF (-3.5)",
+            "side_b": "COFC (+3.5)",
+            "available": true,
+            "tickets_a": 71,
+            "tickets_b": 29,
+            "money_a": 52,
+            "money_b": 48
+          },
+          "total": {
+            "side_a": "Over (o173.5)",
+            "side_b": "Under (u173.5)",
+            "available": true,
+            "tickets_a": 27,
+            "tickets_b": 73,
+            "money_a": 41,
+            "money_b": 59
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "COFC (+3.5)",
+            "tickets": 29,
+            "money": 48,
+            "gap": 19
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236936950",
+        "away": "Morgan State",
+        "home": "VCU",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "MORG",
+            "side_b": "VCU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "MORG (+35.5)",
+            "side_b": "VCU (-35.5)",
+            "available": true,
+            "tickets_a": 42,
+            "tickets_b": 58,
+            "money_a": 30,
+            "money_b": 70
+          },
+          "total": {
+            "side_a": "Over (o158.5)",
+            "side_b": "Under (u158.5)",
+            "available": true,
+            "tickets_a": 65,
+            "tickets_b": 35,
+            "money_a": 73,
+            "money_b": 27
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937950",
+        "away": "Bryant",
+        "home": "George Mason",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "BRY",
+            "side_b": "GMU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "BRY (+18.5)",
+            "side_b": "GMU (-18.5)",
+            "available": false
+          },
+          "total": {
+            "side_a": "Over (o134.5)",
+            "side_b": "Under (u134.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236936320",
+        "away": "Stonehill",
+        "home": "Boston College",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "STNH",
+            "side_b": "BC",
+            "available": false
+          },
+          "spread": {
+            "side_a": "STNH (+23.5)",
+            "side_b": "BC (-23.5)",
+            "available": true,
+            "tickets_a": 29,
+            "tickets_b": 71,
+            "money_a": 36,
+            "money_b": 64
+          },
+          "total": {
+            "side_a": "Over (o132.5)",
+            "side_b": "Under (u132.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236935250",
+        "away": "Mercer",
+        "home": "Tennessee Tech",
+        "start_utc": "2026-12-23T00:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "MER",
+            "side_b": "TNTC",
+            "available": false
+          },
+          "spread": {
+            "side_a": "MER (+13.5)",
+            "side_b": "TNTC (-13.5)",
+            "available": true,
+            "tickets_a": 30,
+            "tickets_b": 70,
+            "money_a": 13,
+            "money_b": 87
+          },
+          "total": {
+            "side_a": "Over (o181.5)",
+            "side_b": "Under (u181.5)",
+            "available": true,
+            "tickets_a": 16,
+            "tickets_b": 84,
+            "money_a": 40,
+            "money_b": 60
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "TNTC (-13.5)",
+            "tickets": 70,
+            "money": 87,
+            "gap": 17
+          },
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (181.5)",
+            "tickets": 16,
+            "money": 40,
+            "gap": 24
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236939680",
+        "away": "UC San Diego",
+        "home": "San Jose State",
+        "start_utc": "2026-12-23T00:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UCSD",
+            "side_b": "SJSU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UCSD (+8.5)",
+            "side_b": "SJSU (-8.5)",
+            "available": true,
+            "tickets_a": 70,
+            "tickets_b": 30,
+            "money_a": 75,
+            "money_b": 25
+          },
+          "total": {
+            "side_a": "Over (o150.5)",
+            "side_b": "Under (u150.5)",
+            "available": true,
+            "tickets_a": 69,
+            "tickets_b": 31,
+            "money_a": 61,
+            "money_b": 39
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236944630",
+        "away": "UMBC",
+        "home": "Grand Canyon",
+        "start_utc": "2026-12-23T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UMBC",
+            "side_b": "GC",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UMBC (+28.5)",
+            "side_b": "GC (-28.5)",
+            "available": true,
+            "tickets_a": 30,
+            "tickets_b": 70,
+            "money_a": 29,
+            "money_b": 71
+          },
+          "total": {
+            "side_a": "Over (o152.5)",
+            "side_b": "Under (u152.5)",
+            "available": true,
+            "tickets_a": 80,
+            "tickets_b": 20,
+            "money_a": 99,
+            "money_b": 1
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (152.5)",
+            "tickets": 80,
+            "money": 99,
+            "gap": 19
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937200",
+        "away": "St. Thomas",
+        "home": "Stanford",
+        "start_utc": "2026-12-23T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UST",
+            "side_b": "STAN",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UST (+9.5)",
+            "side_b": "STAN (-9.5)",
+            "available": true,
+            "tickets_a": 29,
+            "tickets_b": 71,
+            "money_a": 67,
+            "money_b": 33
+          },
+          "total": {
+            "side_a": "Over (o142.5)",
+            "side_b": "Under (u142.5)",
+            "available": true,
+            "tickets_a": 74,
+            "tickets_b": 26,
+            "money_a": 64,
+            "money_b": 36
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "UST (+9.5)",
+            "tickets": 29,
+            "money": 67,
+            "gap": 38
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937220",
+        "away": "Little Rock",
+        "home": "Memphis",
+        "start_utc": "2026-12-23T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UALR",
+            "side_b": "MEM",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UALR (+15.5)",
+            "side_b": "MEM (-15.5)",
+            "available": true,
+            "tickets_a": 31,
+            "tickets_b": 69,
+            "money_a": 16,
+            "money_b": 84
+          },
+          "total": {
+            "side_a": "Over (o163.5)",
+            "side_b": "Under (u163.5)",
+            "available": true,
+            "tickets_a": 52,
+            "tickets_b": 48,
+            "money_a": 68,
+            "money_b": 32
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "MEM (-15.5)",
+            "tickets": 69,
+            "money": 84,
+            "gap": 15
+          },
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (163.5)",
+            "tickets": 52,
+            "money": 68,
+            "gap": 16
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236940580",
+        "away": "Canisius",
+        "home": "DePaul",
+        "start_utc": "2026-12-23T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CAN",
+            "side_b": "DEP",
+            "available": false
+          },
+          "spread": {
+            "side_a": "CAN (+35.5)",
+            "side_b": "DEP (-35.5)",
+            "available": true,
+            "tickets_a": 35,
+            "tickets_b": 65,
+            "money_a": 37,
+            "money_b": 63
+          },
+          "total": {
+            "side_a": "Over (o139.5)",
+            "side_b": "Under (u139.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236935930",
+        "away": "Houston Christian",
+        "home": "TCU",
+        "start_utc": "2026-12-23T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "HCU",
+            "side_b": "TCU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "HCU (+23.5)",
+            "side_b": "TCU (-23.5)",
+            "available": true,
+            "tickets_a": 43,
+            "tickets_b": 57,
+            "money_a": 54,
+            "money_b": 46
+          },
+          "total": {
+            "side_a": "Over (o146.5)",
+            "side_b": "Under (u146.5)",
+            "available": true,
+            "tickets_a": 51,
+            "tickets_b": 49,
+            "money_a": 23,
+            "money_b": 77
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (146.5)",
+            "tickets": 49,
+            "money": 77,
+            "gap": 28
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236935560",
+        "away": "Purdue Fort Wayne",
+        "home": "Wisconsin",
+        "start_utc": "2026-12-23T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "PFW",
+            "side_b": "WIS",
+            "available": false
+          },
+          "spread": {
+            "side_a": "PFW (+25.5)",
+            "side_b": "WIS (-25.5)",
+            "available": true,
+            "tickets_a": 40,
+            "tickets_b": 60,
+            "money_a": 38,
+            "money_b": 62
+          },
+          "total": {
+            "side_a": "Over (o143.5)",
+            "side_b": "Under (u143.5)",
+            "available": true,
+            "tickets_a": 90,
+            "tickets_b": 10,
+            "money_a": 80,
+            "money_b": 20
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236942000",
+        "away": "Chicago State",
+        "home": "Missouri",
+        "start_utc": "2026-12-23T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CHS",
+            "side_b": "MIZZ",
+            "available": false
+          },
+          "spread": {
+            "side_a": "CHS (+28.5)",
+            "side_b": "MIZZ (-28.5)",
+            "available": true,
+            "tickets_a": 27,
+            "tickets_b": 73,
+            "money_a": 20,
+            "money_b": 80
+          },
+          "total": {
+            "side_a": "Over (o142.5)",
+            "side_b": "Under (u142.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236972750",
+        "away": "Creighton",
+        "home": "Xavier",
+        "start_utc": "2026-12-23T01:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CREI",
+            "side_b": "XAV",
+            "available": true,
+            "tickets_a": 11,
+            "tickets_b": 89,
+            "money_a": 50,
+            "money_b": 50
+          },
+          "spread": {
+            "side_a": "CREI (+4.5)",
+            "side_b": "XAV (-4.5)",
+            "available": true,
+            "tickets_a": 63,
+            "tickets_b": 37,
+            "money_a": 72,
+            "money_b": 28
+          },
+          "total": {
+            "side_a": "Over (o158.5)",
+            "side_b": "Under (u158.5)",
+            "available": true,
+            "tickets_a": 38,
+            "tickets_b": 62,
+            "money_a": 63,
+            "money_b": 37
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (158.5)",
+            "tickets": 38,
+            "money": 63,
+            "gap": 25
+          },
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "CREI",
+            "tickets": 11,
+            "money": 50,
+            "gap": 39
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236942570",
+        "away": "Oklahoma",
+        "home": "SMU",
+        "start_utc": "2026-12-23T01:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "OKLA",
+            "side_b": "SMU",
+            "available": true,
+            "tickets_a": 11,
+            "tickets_b": 89,
+            "money_a": 12,
+            "money_b": 88
+          },
+          "spread": {
+            "side_a": "OKLA (+3.5)",
+            "side_b": "SMU (-3.5)",
+            "available": true,
+            "tickets_a": 38,
+            "tickets_b": 62,
+            "money_a": 74,
+            "money_b": 26
+          },
+          "total": {
+            "side_a": "Over (o146.5)",
+            "side_b": "Under (u146.5)",
+            "available": true,
+            "tickets_a": 66,
+            "tickets_b": 34,
+            "money_a": 61,
+            "money_b": 39
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "OKLA (+3.5)",
+            "tickets": 38,
+            "money": 74,
+            "gap": 36
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236938220",
+        "away": "Lehigh",
+        "home": "Auburn",
+        "start_utc": "2026-12-23T01:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "LEH",
+            "side_b": "AUB",
+            "available": false
+          },
+          "spread": {
+            "side_a": "LEH (+29.5)",
+            "side_b": "AUB (-29.5)",
+            "available": true,
+            "tickets_a": 38,
+            "tickets_b": 62,
+            "money_a": 38,
+            "money_b": 62
+          },
+          "total": {
+            "side_a": "Over (o148.5)",
+            "side_b": "Under (u148.5)",
+            "available": true,
+            "tickets_a": 60,
+            "tickets_b": 40,
+            "money_a": 58,
+            "money_b": 42
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236984010",
+        "away": "Evansville",
+        "home": "Valparaiso",
+        "start_utc": "2026-12-23T02:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "EVAN",
+            "side_b": "VALP",
+            "available": false
+          },
+          "spread": {
+            "side_a": "EVAN (+10.5)",
+            "side_b": "VALP (-10.5)",
+            "available": true,
+            "tickets_a": 30,
+            "tickets_b": 70,
+            "money_a": 59,
+            "money_b": 41
+          },
+          "total": {
+            "side_a": "Over (o148.5)",
+            "side_b": "Under (u148.5)",
+            "available": true,
+            "tickets_a": 81,
+            "tickets_b": 19,
+            "money_a": 78,
+            "money_b": 22
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "EVAN (+10.5)",
+            "tickets": 30,
+            "money": 59,
+            "gap": 29
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236935290",
+        "away": "La Salle",
+        "home": "BYU",
+        "start_utc": "2026-12-23T02:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "LAS",
+            "side_b": "BYU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "LAS (+27.5)",
+            "side_b": "BYU (-27.5)",
+            "available": true,
+            "tickets_a": 42,
+            "tickets_b": 58,
+            "money_a": 22,
+            "money_b": 78
+          },
+          "total": {
+            "side_a": "Over (o162.5)",
+            "side_b": "Under (u162.5)",
+            "available": true,
+            "tickets_a": 55,
+            "tickets_b": 45,
+            "money_a": 79,
+            "money_b": 21
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "BYU (-27.5)",
+            "tickets": 58,
+            "money": 78,
+            "gap": 20
+          },
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (162.5)",
+            "tickets": 55,
+            "money": 79,
+            "gap": 24
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236944640",
+        "away": "Southern Utah",
+        "home": "Utah",
+        "start_utc": "2026-12-23T02:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "SUU",
+            "side_b": "UTAH",
+            "available": false
+          },
+          "spread": {
+            "side_a": "SUU (+14.5)",
+            "side_b": "UTAH (-14.5)",
+            "available": true,
+            "tickets_a": 15,
+            "tickets_b": 85,
+            "money_a": 24,
+            "money_b": 76
+          },
+          "total": {
+            "side_a": "Over (o147.5)",
+            "side_b": "Under (u147.5)",
+            "available": true,
+            "tickets_a": 65,
+            "tickets_b": 35,
+            "money_a": 48,
+            "money_b": 52
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (147.5)",
+            "tickets": 35,
+            "money": 52,
+            "gap": 17
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937690",
+        "away": "Harvard",
+        "home": "Saint Mary's",
+        "start_utc": "2026-12-23T02:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "HARV",
+            "side_b": "SMC",
+            "available": false
+          },
+          "spread": {
+            "side_a": "HARV (+17.5)",
+            "side_b": "SMC (-17.5)",
+            "available": true,
+            "tickets_a": 14,
+            "tickets_b": 86,
+            "money_a": 12,
+            "money_b": 88
+          },
+          "total": {
+            "side_a": "Over (o140.5)",
+            "side_b": "Under (u140.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236943660",
+        "away": "Eastern Washington",
+        "home": "Washington State",
+        "start_utc": "2026-12-23T03:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "EWU",
+            "side_b": "WSU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "EWU (+5.5)",
+            "side_b": "WSU (-5.5)",
+            "available": true,
+            "tickets_a": 47,
+            "tickets_b": 53,
+            "money_a": 47,
+            "money_b": 53
+          },
+          "total": {
+            "side_a": "Over (o149.5)",
+            "side_b": "Under (u149.5)",
+            "available": true,
+            "tickets_a": 89,
+            "tickets_b": 11,
+            "money_a": 87,
+            "money_b": 13
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937050",
+        "away": "UC Davis",
+        "home": "Seattle",
+        "start_utc": "2026-12-23T03:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UCD",
+            "side_b": "SEA",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UCD (+15.5)",
+            "side_b": "SEA (-15.5)",
+            "available": false
+          },
+          "total": {
+            "side_a": "Over (o141.5)",
+            "side_b": "Under (u141.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937860",
+        "away": "Cal Poly",
+        "home": "UNLV",
+        "start_utc": "2026-12-23T03:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CP",
+            "side_b": "UNLV",
+            "available": false
+          },
+          "spread": {
+            "side_a": "CP (+11.5)",
+            "side_b": "UNLV (-11.5)",
+            "available": true,
+            "tickets_a": 21,
+            "tickets_b": 79,
+            "money_a": 19,
+            "money_b": 81
+          },
+          "total": {
+            "side_a": "Over (o166.5)",
+            "side_b": "Under (u166.5)",
+            "available": true,
+            "tickets_a": 22,
+            "tickets_b": 78,
+            "money_a": 50,
+            "money_b": 50
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (166.5)",
+            "tickets": 22,
+            "money": 50,
+            "gap": 28
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236936560",
+        "away": "Western Michigan",
+        "home": "USC",
+        "start_utc": "2026-12-23T03:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "WMU",
+            "side_b": "USC",
+            "available": false
+          },
+          "spread": {
+            "side_a": "WMU (+22.5)",
+            "side_b": "USC (-22.5)",
+            "available": true,
+            "tickets_a": 19,
+            "tickets_b": 81,
+            "money_a": 22,
+            "money_b": 78
+          },
+          "total": {
+            "side_a": "Over (o148.5)",
+            "side_b": "Under (u148.5)",
+            "available": true,
+            "tickets_a": 81,
+            "tickets_b": 19,
+            "money_a": 72,
+            "money_b": 28
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236939770",
+        "away": "North Dakota State",
+        "home": "Cal State Northridge",
+        "start_utc": "2026-12-23T03:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "NDSU",
+            "side_b": "CSN",
+            "available": false
+          },
+          "spread": {
+            "side_a": "NDSU (+5.5)",
+            "side_b": "CSN (-5.5)",
+            "available": true,
+            "tickets_a": 42,
+            "tickets_b": 58,
+            "money_a": 26,
+            "money_b": 74
+          },
+          "total": {
+            "side_a": "Over (o165.5)",
+            "side_b": "Under (u165.5)",
+            "available": true,
+            "tickets_a": 43,
+            "tickets_b": 57,
+            "money_a": 50,
+            "money_b": 50
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "CSN (-5.5)",
+            "tickets": 58,
+            "money": 74,
+            "gap": 16
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937560",
+        "away": "Pacific",
+        "home": "Sacramento State",
+        "start_utc": "2026-12-23T03:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "PAC",
+            "side_b": "SAC",
+            "available": true,
+            "tickets_a": 81,
+            "tickets_b": 19,
+            "money_a": 35,
+            "money_b": 65
+          },
+          "spread": {
+            "side_a": "PAC (-1.5)",
+            "side_b": "SAC (+1.5)",
+            "available": true,
+            "tickets_a": 53,
+            "tickets_b": 47,
+            "money_a": 38,
+            "money_b": 62
+          },
+          "total": {
+            "side_a": "Over (o145.5)",
+            "side_b": "Under (u145.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "SAC (+1.5)",
+            "tickets": 47,
+            "money": 62,
+            "gap": 15
+          },
+          {
+            "market": "moneyline",
+            "side": "b",
+            "label": "SAC",
+            "tickets": 19,
+            "money": 65,
+            "gap": 46
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236935670",
+        "away": "Western Kentucky",
+        "home": "Tulane",
+        "start_utc": "2026-12-22T17:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "WKU",
+            "side_b": "TULN",
+            "available": false
+          },
+          "spread": {
+            "side_a": "WKU (-9.5)",
+            "side_b": "TULN (+9.5)",
+            "available": true,
+            "tickets_a": 46,
+            "tickets_b": 54,
+            "money_a": 31,
+            "money_b": 69
+          },
+          "total": {
+            "side_a": "Over (o154.5)",
+            "side_b": "Under (u154.5)",
+            "available": true,
+            "tickets_a": 76,
+            "tickets_b": 24,
+            "money_a": 88,
+            "money_b": 12
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "TULN (+9.5)",
+            "tickets": 54,
+            "money": 69,
+            "gap": 15
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236971580",
+        "away": "Charleston Southern",
+        "home": "IU Indy",
+        "start_utc": "2026-12-22T17:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CHSO",
+            "side_b": "IUIN",
+            "available": true,
+            "tickets_a": 10,
+            "tickets_b": 90,
+            "money_a": 59,
+            "money_b": 41
+          },
+          "spread": {
+            "side_a": "CHSO (+4.5)",
+            "side_b": "IUIN (-4.5)",
+            "available": true,
+            "tickets_a": 46,
+            "tickets_b": 54,
+            "money_a": 61,
+            "money_b": 39
+          },
+          "total": {
+            "side_a": "Over (o162.5)",
+            "side_b": "Under (u162.5)",
+            "available": true,
+            "tickets_a": 70,
+            "tickets_b": 30,
+            "money_a": 71,
+            "money_b": 29
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "CHSO (+4.5)",
+            "tickets": 46,
+            "money": 61,
+            "gap": 15
+          },
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "CHSO",
+            "tickets": 10,
+            "money": 59,
+            "gap": 49
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236935680",
+        "away": "Coastal Carolina",
+        "home": "William & Mary",
+        "start_utc": "2026-12-22T17:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CCAR",
+            "side_b": "WM",
+            "available": false
+          },
+          "spread": {
+            "side_a": "CCAR (+7.5)",
+            "side_b": "WM (-7.5)",
+            "available": true,
+            "tickets_a": 46,
+            "tickets_b": 54,
+            "money_a": 36,
+            "money_b": 64
+          },
+          "total": {
+            "side_a": "Over (o162.5)",
+            "side_b": "Under (u162.5)",
+            "available": true,
+            "tickets_a": 76,
+            "tickets_b": 24,
+            "money_a": 87,
+            "money_b": 13
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937640",
+        "away": "Sacred Heart",
+        "home": "Kentucky",
+        "start_utc": "2026-12-22T18:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "SHU",
+            "side_b": "UK",
+            "available": false
+          },
+          "spread": {
+            "side_a": "SHU (+30.5)",
+            "side_b": "UK (-30.5)",
+            "available": true,
+            "tickets_a": 45,
+            "tickets_b": 55,
+            "money_a": 28,
+            "money_b": 72
+          },
+          "total": {
+            "side_a": "Over (o165.5)",
+            "side_b": "Under (u165.5)",
+            "available": true,
+            "tickets_a": 57,
+            "tickets_b": 43,
+            "money_a": 78,
+            "money_b": 22
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "UK (-30.5)",
+            "tickets": 55,
+            "money": 72,
+            "gap": 17
+          },
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (165.5)",
+            "tickets": 57,
+            "money": 78,
+            "gap": 21
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236935840",
+        "away": "Alabama A&M",
+        "home": "NC State",
+        "start_utc": "2026-12-22T18:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "AAMU",
+            "side_b": "NCST",
+            "available": false
+          },
+          "spread": {
+            "side_a": "AAMU (+30.5)",
+            "side_b": "NCST (-30.5)",
+            "available": true,
+            "tickets_a": 37,
+            "tickets_b": 63,
+            "money_a": 27,
+            "money_b": 73
+          },
+          "total": {
+            "side_a": "Over (o143.5)",
+            "side_b": "Under (u143.5)",
+            "available": true,
+            "tickets_a": 82,
+            "tickets_b": 18,
+            "money_a": 66,
+            "money_b": 34
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (143.5)",
+            "tickets": 18,
+            "money": 34,
+            "gap": 16
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236935090",
+        "away": "Towson",
+        "home": "UCF",
+        "start_utc": "2026-12-22T18:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "TOWS",
+            "side_b": "UCF",
+            "available": false
+          },
+          "spread": {
+            "side_a": "TOWS (+9.5)",
+            "side_b": "UCF (-9.5)",
+            "available": true,
+            "tickets_a": 36,
+            "tickets_b": 64,
+            "money_a": 61,
+            "money_b": 39
+          },
+          "total": {
+            "side_a": "Over (o144.5)",
+            "side_b": "Under (u144.5)",
+            "available": true,
+            "tickets_a": 84,
+            "tickets_b": 16,
+            "money_a": 52,
+            "money_b": 48
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "TOWS (+9.5)",
+            "tickets": 36,
+            "money": 61,
+            "gap": 25
+          },
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (144.5)",
+            "tickets": 16,
+            "money": 48,
+            "gap": 32
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236938370",
+        "away": "Fairfield",
+        "home": "New Hampshire",
+        "start_utc": "2026-12-22T18:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "FAIR",
+            "side_b": "UNH",
+            "available": true,
+            "tickets_a": 88,
+            "tickets_b": 12,
+            "money_a": 74,
+            "money_b": 26
+          },
+          "spread": {
+            "side_a": "FAIR (-3.5)",
+            "side_b": "UNH (+3.5)",
+            "available": true,
+            "tickets_a": 55,
+            "tickets_b": 45,
+            "money_a": 40,
+            "money_b": 60
+          },
+          "total": {
+            "side_a": "Over (o136.5)",
+            "side_b": "Under (u136.5)",
+            "available": true,
+            "tickets_a": 89,
+            "tickets_b": 11,
+            "money_a": 64,
+            "money_b": 36
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "UNH (+3.5)",
+            "tickets": 45,
+            "money": 60,
+            "gap": 15
+          },
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (136.5)",
+            "tickets": 11,
+            "money": 36,
+            "gap": 25
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236972770",
+        "away": "Texas Southern",
+        "home": "Rice",
+        "start_utc": "2026-12-22T19:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "TXSO",
+            "side_b": "RICE",
+            "available": false
+          },
+          "spread": {
+            "side_a": "TXSO (+13.5)",
+            "side_b": "RICE (-13.5)",
+            "available": true,
+            "tickets_a": 22,
+            "tickets_b": 78,
+            "money_a": 21,
+            "money_b": 79
+          },
+          "total": {
+            "side_a": "Over (o153.5)",
+            "side_b": "Under (u153.5)",
+            "available": true,
+            "tickets_a": 81,
+            "tickets_b": 19,
+            "money_a": 77,
+            "money_b": 23
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236941710",
+        "away": "Colgate",
+        "home": "Clemson",
+        "start_utc": "2026-12-22T19:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "COLG",
+            "side_b": "CLEM",
+            "available": false
+          },
+          "spread": {
+            "side_a": "COLG (+14.5)",
+            "side_b": "CLEM (-14.5)",
+            "available": true,
+            "tickets_a": 34,
+            "tickets_b": 66,
+            "money_a": 29,
+            "money_b": 71
+          },
+          "total": {
+            "side_a": "Over (o138.5)",
+            "side_b": "Under (u138.5)",
+            "available": true,
+            "tickets_a": 89,
+            "tickets_b": 11,
+            "money_a": 95,
+            "money_b": 5
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/237491410",
+        "away": "Tennessee-Martin",
+        "home": "Davidson",
+        "start_utc": "2026-12-22T19:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UTM",
+            "side_b": "DAV",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UTM (+8.5)",
+            "side_b": "DAV (-8.5)",
+            "available": true,
+            "tickets_a": 29,
+            "tickets_b": 71,
+            "money_a": 49,
+            "money_b": 51
+          },
+          "total": {
+            "side_a": "Over (o135.5)",
+            "side_b": "Under (u135.5)",
+            "available": true,
+            "tickets_a": 89,
+            "tickets_b": 11,
+            "money_a": 88,
+            "money_b": 12
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "UTM (+8.5)",
+            "tickets": 29,
+            "money": 49,
+            "gap": 20
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937030",
+        "away": "Jackson State",
+        "home": "Louisiana Tech",
+        "start_utc": "2026-12-22T20:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "JKST",
+            "side_b": "LT",
+            "available": false
+          },
+          "spread": {
+            "side_a": "JKST (+12.5)",
+            "side_b": "LT (-12.5)",
+            "available": true,
+            "tickets_a": 28,
+            "tickets_b": 72,
+            "money_a": 46,
+            "money_b": 54
+          },
+          "total": {
+            "side_a": "Over (o132.5)",
+            "side_b": "Under (u132.5)",
+            "available": true,
+            "tickets_a": 84,
+            "tickets_b": 16,
+            "money_a": 74,
+            "money_b": 26
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "JKST (+12.5)",
+            "tickets": 28,
+            "money": 46,
+            "gap": 18
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236938890",
+        "away": "North Dakota",
+        "home": "Colorado",
+        "start_utc": "2026-12-22T20:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UND",
+            "side_b": "COLO",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UND (+20.5)",
+            "side_b": "COLO (-20.5)",
+            "available": true,
+            "tickets_a": 19,
+            "tickets_b": 81,
+            "money_a": 54,
+            "money_b": 46
+          },
+          "total": {
+            "side_a": "Over (o151.5)",
+            "side_b": "Under (u151.5)",
+            "available": true,
+            "tickets_a": 69,
+            "tickets_b": 31,
+            "money_a": 77,
+            "money_b": 23
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "UND (+20.5)",
+            "tickets": 19,
+            "money": 54,
+            "gap": 35
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236935350",
+        "away": "Coppin State",
+        "home": "James Madison",
+        "start_utc": "2026-12-22T20:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "COPP",
+            "side_b": "JMU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "COPP (+19.5)",
+            "side_b": "JMU (-19.5)",
+            "available": true,
+            "tickets_a": 27,
+            "tickets_b": 73,
+            "money_a": 21,
+            "money_b": 79
+          },
+          "total": {
+            "side_a": "Over (o137.5)",
+            "side_b": "Under (u137.5)",
+            "available": true,
+            "tickets_a": 86,
+            "tickets_b": 14,
+            "money_a": 86,
+            "money_b": 14
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937490",
+        "away": "Maryland-Eastern Shore",
+        "home": "Liberty",
+        "start_utc": "2026-12-22T21:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UMES",
+            "side_b": "LIB",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UMES (+26.5)",
+            "side_b": "LIB (-26.5)",
+            "available": true,
+            "tickets_a": 21,
+            "tickets_b": 79,
+            "money_a": 12,
+            "money_b": 88
+          },
+          "total": {
+            "side_a": "Over (o130.5)",
+            "side_b": "Under (u130.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236936500",
+        "away": "Mississippi Valley State",
+        "home": "Ohio State",
+        "start_utc": "2026-12-22T21:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "MVSU",
+            "side_b": "OSU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "MVSU (+32.5)",
+            "side_b": "OSU (-32.5)",
+            "available": true,
+            "tickets_a": 29,
+            "tickets_b": 71,
+            "money_a": 23,
+            "money_b": 77
+          },
+          "total": {
+            "side_a": "Over (o152.5)",
+            "side_b": "Under (u152.5)",
+            "available": true,
+            "tickets_a": 76,
+            "tickets_b": 24,
+            "money_a": 49,
+            "money_b": 51
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (152.5)",
+            "tickets": 24,
+            "money": 51,
+            "gap": 27
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236978000",
+        "away": "North Carolina Central",
+        "home": "South Carolina",
+        "start_utc": "2026-12-22T21:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "NCCU",
+            "side_b": "SCAR",
+            "available": false
+          },
+          "spread": {
+            "side_a": "NCCU (+27.5)",
+            "side_b": "SCAR (-27.5)",
+            "available": true,
+            "tickets_a": 31,
+            "tickets_b": 69,
+            "money_a": 27,
+            "money_b": 73
+          },
+          "total": {
+            "side_a": "Over (o137.5)",
+            "side_b": "Under (u137.5)",
+            "available": true,
+            "tickets_a": 86,
+            "tickets_b": 14,
+            "money_a": 88,
+            "money_b": 12
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236938360",
+        "away": "Stony Brook",
+        "home": "Brown",
+        "start_utc": "2026-12-22T21:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "STON",
+            "side_b": "BRWN",
+            "available": false
+          },
+          "spread": {
+            "side_a": "STON (-5.5)",
+            "side_b": "BRWN (+5.5)",
+            "available": true,
+            "tickets_a": 46,
+            "tickets_b": 54,
+            "money_a": 53,
+            "money_b": 47
+          },
+          "total": {
+            "side_a": "Over (o136.5)",
+            "side_b": "Under (u136.5)",
+            "available": true,
+            "tickets_a": 83,
+            "tickets_b": 17,
+            "money_a": 70,
+            "money_b": 30
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/237031320",
+        "away": "Southern Miss",
+        "home": "Ole Miss",
+        "start_utc": "2026-12-22T21:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "USM",
+            "side_b": "MISS",
+            "available": false
+          },
+          "spread": {
+            "side_a": "USM (+28.5)",
+            "side_b": "MISS (-28.5)",
+            "available": true,
+            "tickets_a": 27,
+            "tickets_b": 73,
+            "money_a": 19,
+            "money_b": 81
+          },
+          "total": {
+            "side_a": "Over (o146.5)",
+            "side_b": "Under (u146.5)",
+            "available": true,
+            "tickets_a": 77,
+            "tickets_b": 23,
+            "money_a": 71,
+            "money_b": 29
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236938630",
+        "away": "Binghamton",
+        "home": "Syracuse",
+        "start_utc": "2026-12-22T21:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "BING",
+            "side_b": "SYR",
+            "available": false
+          },
+          "spread": {
+            "side_a": "BING (+28.5)",
+            "side_b": "SYR (-28.5)",
+            "available": true,
+            "tickets_a": 54,
+            "tickets_b": 46,
+            "money_a": 28,
+            "money_b": 72
+          },
+          "total": {
+            "side_a": "Over (o142.5)",
+            "side_b": "Under (u142.5)",
+            "available": true,
+            "tickets_a": 69,
+            "tickets_b": 31,
+            "money_a": 81,
+            "money_b": 19
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "SYR (-28.5)",
+            "tickets": 46,
+            "money": 72,
+            "gap": 26
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236942460",
+        "away": "Presbyterian",
+        "home": "Wake Forest",
+        "start_utc": "2026-12-22T21:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "PRE",
+            "side_b": "WAKE",
+            "available": false
+          },
+          "spread": {
+            "side_a": "PRE (+17.5)",
+            "side_b": "WAKE (-17.5)",
+            "available": true,
+            "tickets_a": 41,
+            "tickets_b": 59,
+            "money_a": 26,
+            "money_b": 74
+          },
+          "total": {
+            "side_a": "Over (o145.5)",
+            "side_b": "Under (u145.5)",
+            "available": true,
+            "tickets_a": 62,
+            "tickets_b": 38,
+            "money_a": 15,
+            "money_b": 85
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "WAKE (-17.5)",
+            "tickets": 59,
+            "money": 74,
+            "gap": 15
+          },
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (145.5)",
+            "tickets": 38,
+            "money": 85,
+            "gap": 47
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236940610",
+        "away": "Cal State Bakersfield",
+        "home": "San Diego",
+        "start_utc": "2026-12-22T21:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CSB",
+            "side_b": "USD",
+            "available": false
+          },
+          "spread": {
+            "side_a": "CSB (+9.5)",
+            "side_b": "USD (-9.5)",
+            "available": true,
+            "tickets_a": 42,
+            "tickets_b": 58,
+            "money_a": 69,
+            "money_b": 31
+          },
+          "total": {
+            "side_a": "Over (o146.5)",
+            "side_b": "Under (u146.5)",
+            "available": true,
+            "tickets_a": 65,
+            "tickets_b": 35,
+            "money_a": 53,
+            "money_b": 47
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "CSB (+9.5)",
+            "tickets": 42,
+            "money": 69,
+            "gap": 27
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236978720",
+        "away": "UC Riverside",
+        "home": "UCLA",
+        "start_utc": "2026-12-22T21:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UCRV",
+            "side_b": "UCLA",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UCRV (+28.5)",
+            "side_b": "UCLA (-28.5)",
+            "available": true,
+            "tickets_a": 45,
+            "tickets_b": 55,
+            "money_a": 24,
+            "money_b": 76
+          },
+          "total": {
+            "side_a": "Over (o151.5)",
+            "side_b": "Under (u151.5)",
+            "available": true,
+            "tickets_a": 66,
+            "tickets_b": 34,
+            "money_a": 22,
+            "money_b": 78
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "UCLA (-28.5)",
+            "tickets": 55,
+            "money": 76,
+            "gap": 21
+          },
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (151.5)",
+            "tickets": 34,
+            "money": 78,
+            "gap": 44
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/237492790",
+        "away": "Portland",
+        "home": "Long Beach State",
+        "start_utc": "2026-12-22T22:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "PORT",
+            "side_b": "LBSU",
+            "available": true,
+            "tickets_a": 41,
+            "tickets_b": 59,
+            "money_a": 44,
+            "money_b": 56
+          },
+          "spread": {
+            "side_a": "PORT (+1.5)",
+            "side_b": "LBSU (-1.5)",
+            "available": true,
+            "tickets_a": 84,
+            "tickets_b": 16,
+            "money_a": 89,
+            "money_b": 11
+          },
+          "total": {
+            "side_a": "Over (o145.5)",
+            "side_b": "Under (u145.5)",
+            "available": true,
+            "tickets_a": 85,
+            "tickets_b": 15,
+            "money_a": 55,
+            "money_b": 45
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (145.5)",
+            "tickets": 15,
+            "money": 45,
+            "gap": 30
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236939720",
+        "away": "Wyoming",
+        "home": "Loyola Marymount",
+        "start_utc": "2026-12-22T23:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "WYO",
+            "side_b": "LMU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "WYO (-5.5)",
+            "side_b": "LMU (+5.5)",
+            "available": false
+          },
+          "total": {
+            "side_a": "Over (o143.5)",
+            "side_b": "Under (u143.5)",
+            "available": true,
+            "tickets_a": 76,
+            "tickets_b": 24,
+            "money_a": 74,
+            "money_b": 26
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236936590",
+        "away": "Indiana State",
+        "home": "Kansas",
+        "start_utc": "2026-12-22T23:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "INST",
+            "side_b": "KU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "INST (+32.5)",
+            "side_b": "KU (-32.5)",
+            "available": true,
+            "tickets_a": 59,
+            "tickets_b": 41,
+            "money_a": 42,
+            "money_b": 58
+          },
+          "total": {
+            "side_a": "Over (o154.5)",
+            "side_b": "Under (u154.5)",
+            "available": true,
+            "tickets_a": 60,
+            "tickets_b": 40,
+            "money_a": 51,
+            "money_b": 49
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "KU (-32.5)",
+            "tickets": 41,
+            "money": 58,
+            "gap": 17
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937450",
+        "away": "Louisiana",
+        "home": "LSU",
+        "start_utc": "2026-12-22T23:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UL",
+            "side_b": "LSU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UL (+27.5)",
+            "side_b": "LSU (-27.5)",
+            "available": true,
+            "tickets_a": 20,
+            "tickets_b": 80,
+            "money_a": 12,
+            "money_b": 88
+          },
+          "total": {
+            "side_a": "Over (o137.5)",
+            "side_b": "Under (u137.5)",
+            "available": true,
+            "tickets_a": 88,
+            "tickets_b": 12,
+            "money_a": 36,
+            "money_b": 64
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (137.5)",
+            "tickets": 12,
+            "money": 64,
+            "gap": 52
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236972730",
+        "away": "LIU",
+        "home": "San Diego State",
+        "start_utc": "2026-12-22T23:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "LIU",
+            "side_b": "SDSU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "LIU (+28.5)",
+            "side_b": "SDSU (-28.5)",
+            "available": true,
+            "tickets_a": 27,
+            "tickets_b": 73,
+            "money_a": 26,
+            "money_b": 74
+          },
+          "total": {
+            "side_a": "Over (o144.5)",
+            "side_b": "Under (u144.5)",
+            "available": true,
+            "tickets_a": 89,
+            "tickets_b": 11,
+            "money_a": 85,
+            "money_b": 15
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236938910",
+        "away": "Northeastern",
+        "home": "California",
+        "start_utc": "2026-12-22T23:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "NE",
+            "side_b": "CAL",
+            "available": false
+          },
+          "spread": {
+            "side_a": "NE (+16.5)",
+            "side_b": "CAL (-16.5)",
+            "available": true,
+            "tickets_a": 43,
+            "tickets_b": 57,
+            "money_a": 35,
+            "money_b": 65
+          },
+          "total": {
+            "side_a": "Over (o151.5)",
+            "side_b": "Under (u151.5)",
+            "available": true,
+            "tickets_a": 54,
+            "tickets_b": 46,
+            "money_a": 49,
+            "money_b": 51
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/237031340",
+        "away": "Oakland",
+        "home": "Michigan State",
+        "start_utc": "2026-12-22T23:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "OAK",
+            "side_b": "MSU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "OAK (+28.5)",
+            "side_b": "MSU (-28.5)",
+            "available": true,
+            "tickets_a": 42,
+            "tickets_b": 58,
+            "money_a": 20,
+            "money_b": 80
+          },
+          "total": {
+            "side_a": "Over (o145.5)",
+            "side_b": "Under (u145.5)",
+            "available": true,
+            "tickets_a": 72,
+            "tickets_b": 28,
+            "money_a": 54,
+            "money_b": 46
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "MSU (-28.5)",
+            "tickets": 58,
+            "money": 80,
+            "gap": 22
+          },
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (145.5)",
+            "tickets": 28,
+            "money": 46,
+            "gap": 18
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/237662150",
+        "away": "North Carolina A&T",
+        "home": "Charlotte",
+        "start_utc": "2026-12-22T23:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "NCAT",
+            "side_b": "CHAR",
+            "available": false
+          },
+          "spread": {
+            "side_a": "NCAT (+15.5)",
+            "side_b": "CHAR (-15.5)",
+            "available": true,
+            "tickets_a": 54,
+            "tickets_b": 46,
+            "money_a": 54,
+            "money_b": 46
+          },
+          "total": {
+            "side_a": "Over (o143.5)",
+            "side_b": "Under (u143.5)",
+            "available": true,
+            "tickets_a": 83,
+            "tickets_b": 17,
+            "money_a": 20,
+            "money_b": 80
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (143.5)",
+            "tickets": 17,
+            "money": 80,
+            "gap": 63
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998400",
+        "away": "Toledo",
+        "home": "Georgia Southern",
+        "start_utc": "2026-12-22T22:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "TOL",
+            "side_b": "GASO",
+            "available": false
+          },
+          "spread": {
+            "side_a": "TOL (+13.5)",
+            "side_b": "GASO (-13.5)",
+            "available": true,
+            "tickets_a": 55,
+            "tickets_b": 45,
+            "money_a": 13,
+            "money_b": 87
+          },
+          "total": {
+            "side_a": "Over (o50.5)",
+            "side_b": "Under (u50.5)",
+            "available": true,
+            "tickets_a": 59,
+            "tickets_b": 41,
+            "money_a": 42,
+            "money_b": 58
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "GASO (-13.5)",
+            "tickets": 45,
+            "money": 87,
+            "gap": 42
+          },
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (50.5)",
+            "tickets": 41,
+            "money": 58,
+            "gap": 17
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998510",
+        "away": "Arizona State",
+        "home": "Washington",
+        "start_utc": "2026-12-23T01:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "ASU",
+            "side_b": "WASH",
+            "available": false
+          },
+          "spread": {
+            "side_a": "ASU (+9.5)",
+            "side_b": "WASH (-9.5)",
+            "available": true,
+            "tickets_a": 40,
+            "tickets_b": 60,
+            "money_a": 28,
+            "money_b": 72
+          },
+          "total": {
+            "side_a": "Over (o47.5)",
+            "side_b": "Under (u47.5)",
+            "available": true,
+            "tickets_a": 71,
+            "tickets_b": 29,
+            "money_a": 59,
+            "money_b": 41
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998270",
+        "away": "Louisiana",
+        "home": "Jacksonville State",
+        "start_utc": "2026-12-23T19:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UL",
+            "side_b": "JVST",
+            "available": true,
+            "tickets_a": 72,
+            "tickets_b": 28,
+            "money_a": 78,
+            "money_b": 22
+          },
+          "spread": {
+            "side_a": "UL (-3)",
+            "side_b": "JVST (+3)",
+            "available": true,
+            "tickets_a": 50,
+            "tickets_b": 50,
+            "money_a": 64,
+            "money_b": 36
+          },
+          "total": {
+            "side_a": "Over (o49.5)",
+            "side_b": "Under (u49.5)",
+            "available": true,
+            "tickets_a": 66,
+            "tickets_b": 34,
+            "money_a": 77,
+            "money_b": 23
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998260",
+        "away": "UTSA",
+        "home": "Air Force",
+        "start_utc": "2026-12-23T22:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UTSA",
+            "side_b": "AFA",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UTSA (+10)",
+            "side_b": "AFA (-10)",
+            "available": true,
+            "tickets_a": 76,
+            "tickets_b": 24,
+            "money_a": 39,
+            "money_b": 61
+          },
+          "total": {
+            "side_a": "Over (o54.5)",
+            "side_b": "Under (u54.5)",
+            "available": true,
+            "tickets_a": 54,
+            "tickets_b": 46,
+            "money_a": 74,
+            "money_b": 26
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "AFA (-10)",
+            "tickets": 24,
+            "money": 61,
+            "gap": 37
+          },
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (54.5)",
+            "tickets": 54,
+            "money": 74,
+            "gap": 20
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998430",
+        "away": "Stanford",
+        "home": "Oregon State",
+        "start_utc": "2026-12-24T00:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "STAN",
+            "side_b": "ORST",
+            "available": true,
+            "tickets_a": 14,
+            "tickets_b": 86,
+            "money_a": 23,
+            "money_b": 77
+          },
+          "spread": {
+            "side_a": "STAN (+1.5)",
+            "side_b": "ORST (-1.5)",
+            "available": true,
+            "tickets_a": 37,
+            "tickets_b": 63,
+            "money_a": 25,
+            "money_b": 75
+          },
+          "total": {
+            "side_a": "Over (o64.5)",
+            "side_b": "Under (u64.5)",
+            "available": true,
+            "tickets_a": 46,
+            "tickets_b": 54,
+            "money_a": 58,
+            "money_b": 42
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998450",
+        "away": "Liberty",
+        "home": "New Mexico",
+        "start_utc": "2026-12-24T02:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "LIB",
+            "side_b": "UNM",
+            "available": true,
+            "tickets_a": 82,
+            "tickets_b": 18,
+            "money_a": 52,
+            "money_b": 48
+          },
+          "spread": {
+            "side_a": "LIB (-3.5)",
+            "side_b": "UNM (+3.5)",
+            "available": true,
+            "tickets_a": 45,
+            "tickets_b": 55,
+            "money_a": 53,
+            "money_b": 47
+          },
+          "total": {
+            "side_a": "Over (o43.5)",
+            "side_b": "Under (u43.5)",
+            "available": true,
+            "tickets_a": 80,
+            "tickets_b": 20,
+            "money_a": 86,
+            "money_b": 14
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "b",
+            "label": "UNM",
+            "tickets": 18,
+            "money": 48,
+            "gap": 30
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998420",
+        "away": "Wyoming",
+        "home": "Tulane",
+        "start_utc": "2026-12-24T19:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "WYO",
+            "side_b": "TULN",
+            "available": true,
+            "tickets_a": 78,
+            "tickets_b": 22,
+            "money_a": 28,
+            "money_b": 72
+          },
+          "spread": {
+            "side_a": "WYO (-1.5)",
+            "side_b": "TULN (+1.5)",
+            "available": true,
+            "tickets_a": 49,
+            "tickets_b": 51,
+            "money_a": 62,
+            "money_b": 38
+          },
+          "total": {
+            "side_a": "Over (o46.5)",
+            "side_b": "Under (u46.5)",
+            "available": true,
+            "tickets_a": 72,
+            "tickets_b": 28,
+            "money_a": 79,
+            "money_b": 21
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "b",
+            "label": "TULN",
+            "tickets": 22,
+            "money": 72,
+            "gap": 50
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998290",
+        "away": "San Diego State",
+        "home": "UNLV",
+        "start_utc": "2026-12-25T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "SDSU",
+            "side_b": "UNLV",
+            "available": true,
+            "tickets_a": 16,
+            "tickets_b": 84,
+            "money_a": 46,
+            "money_b": 54
+          },
+          "spread": {
+            "side_a": "SDSU (+2.5)",
+            "side_b": "UNLV (-2.5)",
+            "available": true,
+            "tickets_a": 48,
+            "tickets_b": 52,
+            "money_a": 64,
+            "money_b": 36
+          },
+          "total": {
+            "side_a": "Over (o50.5)",
+            "side_b": "Under (u50.5)",
+            "available": true,
+            "tickets_a": 64,
+            "tickets_b": 36,
+            "money_a": 66,
+            "money_b": 34
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "SDSU (+2.5)",
+            "tickets": 48,
+            "money": 64,
+            "gap": 16
+          },
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "SDSU",
+            "tickets": 16,
+            "money": 46,
+            "gap": 30
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998300",
+        "away": "Virginia",
+        "home": "Northwestern",
+        "start_utc": "2026-12-26T17:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UVA",
+            "side_b": "NW",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UVA (+2.5)",
+            "side_b": "NW (-2.5)",
+            "available": true,
+            "tickets_a": 42,
+            "tickets_b": 58,
+            "money_a": 39,
+            "money_b": 61
+          },
+          "total": {
+            "side_a": "Over (o42.5)",
+            "side_b": "Under (u42.5)",
+            "available": true,
+            "tickets_a": 86,
+            "tickets_b": 14,
+            "money_a": 92,
+            "money_b": 8
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998470",
+        "away": "James Madison",
+        "home": "Pittsburgh",
+        "start_utc": "2026-12-26T19:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "JMU",
+            "side_b": "PITT",
+            "available": false
+          },
+          "spread": {
+            "side_a": "JMU (-4.5)",
+            "side_b": "PITT (+4.5)",
+            "available": true,
+            "tickets_a": 41,
+            "tickets_b": 59,
+            "money_a": 41,
+            "money_b": 59
+          },
+          "total": {
+            "side_a": "Over (o51.5)",
+            "side_b": "Under (u51.5)",
+            "available": true,
+            "tickets_a": 52,
+            "tickets_b": 48,
+            "money_a": 57,
+            "money_b": 43
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998310",
+        "away": "Illinois",
+        "home": "North Carolina",
+        "start_utc": "2026-12-26T20:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "ILL",
+            "side_b": "UNC",
+            "available": false
+          },
+          "spread": {
+            "side_a": "ILL (+6.5)",
+            "side_b": "UNC (-6.5)",
+            "available": true,
+            "tickets_a": 57,
+            "tickets_b": 43,
+            "money_a": 49,
+            "money_b": 51
+          },
+          "total": {
+            "side_a": "Over (o47.5)",
+            "side_b": "Under (u47.5)",
+            "available": true,
+            "tickets_a": 68,
+            "tickets_b": 32,
+            "money_a": 73,
+            "money_b": 27
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998410",
+        "away": "Marshall",
+        "home": "Central Michigan",
+        "start_utc": "2026-12-26T22:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "MRSH",
+            "side_b": "CMU",
+            "available": true,
+            "tickets_a": 83,
+            "tickets_b": 17,
+            "money_a": 66,
+            "money_b": 34
+          },
+          "spread": {
+            "side_a": "MRSH (-3.5)",
+            "side_b": "CMU (+3.5)",
+            "available": true,
+            "tickets_a": 43,
+            "tickets_b": 57,
+            "money_a": 62,
+            "money_b": 38
+          },
+          "total": {
+            "side_a": "Over (o46.5)",
+            "side_b": "Under (u46.5)",
+            "available": true,
+            "tickets_a": 70,
+            "tickets_b": 30,
+            "money_a": 61,
+            "money_b": 39
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "MRSH (-3.5)",
+            "tickets": 43,
+            "money": 62,
+            "gap": 19
+          },
+          {
+            "market": "moneyline",
+            "side": "b",
+            "label": "CMU",
+            "tickets": 17,
+            "money": 34,
+            "gap": 17
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998460",
+        "away": "Minnesota",
+        "home": "UCF",
+        "start_utc": "2026-12-27T00:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "MINN",
+            "side_b": "UCF",
+            "available": false
+          },
+          "spread": {
+            "side_a": "MINN (+3)",
+            "side_b": "UCF (-3)",
+            "available": true,
+            "tickets_a": 53,
+            "tickets_b": 47,
+            "money_a": 39,
+            "money_b": 61
+          },
+          "total": {
+            "side_a": "Over (o41.5)",
+            "side_b": "Under (u41.5)",
+            "available": true,
+            "tickets_a": 87,
+            "tickets_b": 13,
+            "money_a": 89,
+            "money_b": 11
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998200",
+        "away": "Army",
+        "home": "Virginia Tech",
+        "start_utc": "2026-12-28T19:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "ARMY",
+            "side_b": "VT",
+            "available": false
+          },
+          "spread": {
+            "side_a": "ARMY (+2.5)",
+            "side_b": "VT (-2.5)",
+            "available": true,
+            "tickets_a": 43,
+            "tickets_b": 57,
+            "money_a": 21,
+            "money_b": 79
+          },
+          "total": {
+            "side_a": "Over (o49.5)",
+            "side_b": "Under (u49.5)",
+            "available": true,
+            "tickets_a": 51,
+            "tickets_b": 49,
+            "money_a": 52,
+            "money_b": 48
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "VT (-2.5)",
+            "tickets": 57,
+            "money": 79,
+            "gap": 22
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998490",
+        "away": "Duke",
+        "home": "Arizona",
+        "start_utc": "2026-12-28T22:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "DUKE",
+            "side_b": "ARI",
+            "available": false
+          },
+          "spread": {
+            "side_a": "DUKE (+5.5)",
+            "side_b": "ARI (-5.5)",
+            "available": true,
+            "tickets_a": 38,
+            "tickets_b": 62,
+            "money_a": 16,
+            "money_b": 84
+          },
+          "total": {
+            "side_a": "Over (o51.5)",
+            "side_b": "Under (u51.5)",
+            "available": true,
+            "tickets_a": 39,
+            "tickets_b": 61,
+            "money_a": 58,
+            "money_b": 42
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "ARI (-5.5)",
+            "tickets": 62,
+            "money": 84,
+            "gap": 22
+          },
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (51.5)",
+            "tickets": 39,
+            "money": 58,
+            "gap": 19
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998550",
+        "away": "East Carolina",
+        "home": "South Carolina",
+        "start_utc": "2026-12-29T19:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "ECU",
+            "side_b": "SC",
+            "available": false
+          },
+          "spread": {
+            "side_a": "ECU (+14.5)",
+            "side_b": "SC (-14.5)",
+            "available": false
+          },
+          "total": {
+            "side_a": "Over (o46.5)",
+            "side_b": "Under (u46.5)",
+            "available": true,
+            "tickets_a": 73,
+            "tickets_b": 27,
+            "money_a": 84,
+            "money_b": 16
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998190",
+        "away": "Oklahoma State",
+        "home": "Clemson",
+        "start_utc": "2026-12-29T22:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "OKST",
+            "side_b": "CLEM",
+            "available": true,
+            "tickets_a": 32,
+            "tickets_b": 68,
+            "money_a": 13,
+            "money_b": 87
+          },
+          "spread": {
+            "side_a": "OKST (+2.5)",
+            "side_b": "CLEM (-2.5)",
+            "available": true,
+            "tickets_a": 70,
+            "tickets_b": 30,
+            "money_a": 51,
+            "money_b": 49
+          },
+          "total": {
+            "side_a": "Over (o51.5)",
+            "side_b": "Under (u51.5)",
+            "available": true,
+            "tickets_a": 39,
+            "tickets_b": 61,
+            "money_a": 40,
+            "money_b": 60
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "CLEM (-2.5)",
+            "tickets": 30,
+            "money": 49,
+            "gap": 19
+          },
+          {
+            "market": "moneyline",
+            "side": "b",
+            "label": "CLEM",
+            "tickets": 68,
+            "money": 87,
+            "gap": 19
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998220",
+        "away": "Houston",
+        "home": "Oregon",
+        "start_utc": "2026-12-30T02:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "HOU",
+            "side_b": "ORE",
+            "available": false
+          },
+          "spread": {
+            "side_a": "HOU (+3)",
+            "side_b": "ORE (-3)",
+            "available": true,
+            "tickets_a": 40,
+            "tickets_b": 60,
+            "money_a": 68,
+            "money_b": 32
+          },
+          "total": {
+            "side_a": "Over (o56.5)",
+            "side_b": "Under (u56.5)",
+            "available": true,
+            "tickets_a": 41,
+            "tickets_b": 59,
+            "money_a": 65,
+            "money_b": 35
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "HOU (+3)",
+            "tickets": 40,
+            "money": 68,
+            "gap": 28
+          },
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (56.5)",
+            "tickets": 41,
+            "money": 65,
+            "gap": 24
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998340",
+        "away": "Louisville",
+        "home": "Auburn",
+        "start_utc": "2026-12-30T16:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "LOU",
+            "side_b": "AUB",
+            "available": false
+          },
+          "spread": {
+            "side_a": "LOU (+7.5)",
+            "side_b": "AUB (-7.5)",
+            "available": true,
+            "tickets_a": 41,
+            "tickets_b": 59,
+            "money_a": 13,
+            "money_b": 87
+          },
+          "total": {
+            "side_a": "Over (o50.5)",
+            "side_b": "Under (u50.5)",
+            "available": true,
+            "tickets_a": 61,
+            "tickets_b": 39,
+            "money_a": 77,
+            "money_b": 23
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "AUB (-7.5)",
+            "tickets": 59,
+            "money": 87,
+            "gap": 28
+          },
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (50.5)",
+            "tickets": 61,
+            "money": 77,
+            "gap": 16
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998330",
+        "away": "Penn State",
+        "home": "Kentucky",
+        "start_utc": "2026-12-30T20:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "PSU",
+            "side_b": "UK",
+            "available": true,
+            "tickets_a": 13,
+            "tickets_b": 87,
+            "money_a": 17,
+            "money_b": 83
+          },
+          "spread": {
+            "side_a": "PSU (+3)",
+            "side_b": "UK (-3)",
+            "available": true,
+            "tickets_a": 32,
+            "tickets_b": 68,
+            "money_a": 24,
+            "money_b": 76
+          },
+          "total": {
+            "side_a": "Over (o45.5)",
+            "side_b": "Under (u45.5)",
+            "available": true,
+            "tickets_a": 74,
+            "tickets_b": 26,
+            "money_a": 84,
+            "money_b": 16
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/242058440",
+        "away": "Miami (FL)",
+        "home": "Utah",
+        "start_utc": "2026-12-31T00:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "MIA",
+            "side_b": "UTAH",
+            "available": true,
+            "tickets_a": 59,
+            "tickets_b": 41,
+            "money_a": 45,
+            "money_b": 55
+          },
+          "spread": {
+            "side_a": "MIA (-1.5)",
+            "side_b": "UTAH (+1.5)",
+            "available": true,
+            "tickets_a": 34,
+            "tickets_b": 66,
+            "money_a": 15,
+            "money_b": 85
+          },
+          "total": {
+            "side_a": "Over (o59.5)",
+            "side_b": "Under (u59.5)",
+            "available": true,
+            "tickets_a": 47,
+            "tickets_b": 53,
+            "money_a": 81,
+            "money_b": 19
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "UTAH (+1.5)",
+            "tickets": 66,
+            "money": 85,
+            "gap": 19
+          },
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (59.5)",
+            "tickets": 47,
+            "money": 81,
+            "gap": 34
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998320",
+        "away": "Florida",
+        "home": "Nebraska",
+        "start_utc": "2026-12-31T17:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "FLA",
+            "side_b": "NEB",
+            "available": false
+          },
+          "spread": {
+            "side_a": "FLA (-3)",
+            "side_b": "NEB (+3)",
+            "available": true,
+            "tickets_a": 62,
+            "tickets_b": 38,
+            "money_a": 81,
+            "money_b": 19
+          },
+          "total": {
+            "side_a": "Over (o47.5)",
+            "side_b": "Under (u47.5)",
+            "available": true,
+            "tickets_a": 68,
+            "tickets_b": 32,
+            "money_a": 66,
+            "money_b": 34
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "FLA (-3)",
+            "tickets": 62,
+            "money": 81,
+            "gap": 19
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998500",
+        "away": "SMU",
+        "home": "UCLA",
+        "start_utc": "2026-12-31T19:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "SMU",
+            "side_b": "UCLA",
+            "available": false
+          },
+          "spread": {
+            "side_a": "SMU (+4.5)",
+            "side_b": "UCLA (-4.5)",
+            "available": true,
+            "tickets_a": 45,
+            "tickets_b": 55,
+            "money_a": 13,
+            "money_b": 87
+          },
+          "total": {
+            "side_a": "Over (o49.5)",
+            "side_b": "Under (u49.5)",
+            "available": true,
+            "tickets_a": 72,
+            "tickets_b": 28,
+            "money_a": 79,
+            "money_b": 21
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "UCLA (-4.5)",
+            "tickets": 55,
+            "money": 87,
+            "gap": 32
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998480",
+        "away": "USC",
+        "home": "Ole Miss",
+        "start_utc": "2026-12-31T20:45:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "USC",
+            "side_b": "MISS",
+            "available": true,
+            "tickets_a": 33,
+            "tickets_b": 67,
+            "money_a": 48,
+            "money_b": 52
+          },
+          "spread": {
+            "side_a": "USC (-1.5)",
+            "side_b": "MISS (+1.5)",
+            "available": true,
+            "tickets_a": 25,
+            "tickets_b": 75,
+            "money_a": 19,
+            "money_b": 81
+          },
+          "total": {
+            "side_a": "Over (o61.5)",
+            "side_b": "Under (u61.5)",
+            "available": true,
+            "tickets_a": 38,
+            "tickets_b": 62,
+            "money_a": 61,
+            "money_b": 39
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (61.5)",
+            "tickets": 38,
+            "money": 61,
+            "gap": 23
+          },
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "USC",
+            "tickets": 33,
+            "money": 48,
+            "gap": 15
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998520",
+        "away": "Baylor",
+        "home": "Missouri",
+        "start_utc": "2027-01-01T00:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "BAY",
+            "side_b": "MIZ",
+            "available": false
+          },
+          "spread": {
+            "side_a": "BAY (+3)",
+            "side_b": "MIZ (-3)",
+            "available": true,
+            "tickets_a": 28,
+            "tickets_b": 72,
+            "money_a": 18,
+            "money_b": 82
+          },
+          "total": {
+            "side_a": "Over (o42.5)",
+            "side_b": "Under (u42.5)",
+            "available": true,
+            "tickets_a": 90,
+            "tickets_b": 10,
+            "money_a": 95,
+            "money_b": 5
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/242056480",
+        "away": "Iowa",
+        "home": "Notre Dame",
+        "start_utc": "2027-01-01T17:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "IOWA",
+            "side_b": "ND",
+            "available": true,
+            "tickets_a": 10,
+            "tickets_b": 90,
+            "money_a": 31,
+            "money_b": 69
+          },
+          "spread": {
+            "side_a": "IOWA (+9.5)",
+            "side_b": "ND (-9.5)",
+            "available": true,
+            "tickets_a": 73,
+            "tickets_b": 27,
+            "money_a": 63,
+            "money_b": 37
+          },
+          "total": {
+            "side_a": "Over (o43.5)",
+            "side_b": "Under (u43.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "IOWA",
+            "tickets": 10,
+            "money": 31,
+            "gap": 21
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/242052840",
+        "away": "BYU",
+        "home": "Georgia",
+        "start_utc": "2027-01-01T21:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "BYU",
+            "side_b": "UGA",
+            "available": false
+          },
+          "spread": {
+            "side_a": "BYU (+17.5)",
+            "side_b": "UGA (-17.5)",
+            "available": true,
+            "tickets_a": 56,
+            "tickets_b": 44,
+            "money_a": 62,
+            "money_b": 38
+          },
+          "total": {
+            "side_a": "Over (o49.5)",
+            "side_b": "Under (u49.5)",
+            "available": true,
+            "tickets_a": 78,
+            "tickets_b": 22,
+            "money_a": 74,
+            "money_b": 26
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/242056530",
+        "away": "Texas",
+        "home": "Wake Forest",
+        "start_utc": "2027-01-02T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "TEX",
+            "side_b": "WF",
+            "available": true,
+            "tickets_a": 78,
+            "tickets_b": 22,
+            "money_a": 77,
+            "money_b": 23
+          },
+          "spread": {
+            "side_a": "TEX (-3)",
+            "side_b": "WF (+3)",
+            "available": true,
+            "tickets_a": 38,
+            "tickets_b": 62,
+            "money_a": 22,
+            "money_b": 78
+          },
+          "total": {
+            "side_a": "Over (o51.5)",
+            "side_b": "Under (u51.5)",
+            "available": true,
+            "tickets_a": 64,
+            "tickets_b": 36,
+            "money_a": 82,
+            "money_b": 18
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "WF (+3)",
+            "tickets": 62,
+            "money": 78,
+            "gap": 16
+          },
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (51.5)",
+            "tickets": 64,
+            "money": 82,
+            "gap": 18
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998210",
+        "away": "Oklahoma",
+        "home": "Wisconsin",
+        "start_utc": "2027-01-02T17:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "OU",
+            "side_b": "WIS",
+            "available": false
+          },
+          "total": {
+            "side_a": "Over (o37.5)",
+            "side_b": "Under (u37.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998530",
+        "away": "Memphis",
+        "home": "Louisiana Tech",
+        "start_utc": "2027-01-02T20:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "MEM",
+            "side_b": "LT",
+            "available": false
+          },
+          "total": {
+            "side_a": "Over (o55.5)",
+            "side_b": "Under (u55.5)",
+            "available": true,
+            "tickets_a": 43,
+            "tickets_b": 57,
+            "money_a": 55,
+            "money_b": 45
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998540",
+        "away": "Ohio",
+        "home": "North Dakota State",
+        "start_utc": "2027-01-02T21:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "OHIO",
+            "side_b": "NDSU",
+            "available": false
+          },
+          "total": {
+            "side_a": "Over (o44.5)",
+            "side_b": "Under (u44.5)",
+            "available": true,
+            "tickets_a": 88,
+            "tickets_b": 12,
+            "money_a": 89,
+            "money_b": 11
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998350",
+        "away": "Iowa State",
+        "home": "LSU",
+        "start_utc": "2027-01-03T00:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "ISU",
+            "side_b": "LSU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "ISU (+7)",
+            "side_b": "LSU (-7)",
+            "available": false
+          },
+          "total": {
+            "side_a": "Over (o52.5)",
+            "side_b": "Under (u52.5)",
+            "available": true,
+            "tickets_a": 51,
+            "tickets_b": 49,
+            "money_a": 68,
+            "money_b": 32
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (52.5)",
+            "tickets": 51,
+            "money": 68,
+            "gap": 17
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998360",
+        "away": "Kennesaw State",
+        "home": "Tulsa",
+        "start_utc": "2026-12-15T22:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "KENN",
+            "side_b": "TLSA",
+            "available": true,
+            "tickets_a": 15,
+            "tickets_b": 85,
+            "money_a": 48,
+            "money_b": 52
+          },
+          "spread": {
+            "side_a": "KENN (+3.5)",
+            "side_b": "TLSA (-3.5)",
+            "available": true,
+            "tickets_a": 60,
+            "tickets_b": 40,
+            "money_a": 70,
+            "money_b": 30
+          },
+          "total": {
+            "side_a": "Over (o56.5)",
+            "side_b": "Under (u56.5)",
+            "available": true,
+            "tickets_a": 62,
+            "tickets_b": 38,
+            "money_a": 80,
+            "money_b": 20
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (56.5)",
+            "tickets": 62,
+            "money": 80,
+            "gap": 18
+          },
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "KENN",
+            "tickets": 15,
+            "money": 48,
+            "gap": 33
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998370",
+        "away": "North Texas",
+        "home": "Buffalo",
+        "start_utc": "2026-12-16T02:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UNT",
+            "side_b": "BUFF",
+            "available": false
+          },
+          "spread": {
+            "side_a": "UNT (-13.5)",
+            "side_b": "BUFF (+13.5)",
+            "available": true,
+            "tickets_a": 45,
+            "tickets_b": 55,
+            "money_a": 60,
+            "money_b": 40
+          },
+          "total": {
+            "side_a": "Over (o56.5)",
+            "side_b": "Under (u56.5)",
+            "available": true,
+            "tickets_a": 64,
+            "tickets_b": 36,
+            "money_a": 62,
+            "money_b": 38
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "UNT (-13.5)",
+            "tickets": 45,
+            "money": 60,
+            "gap": 15
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998440",
+        "away": "Fresno State",
+        "home": "South Alabama",
+        "start_utc": "2026-12-17T00:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "FRES",
+            "side_b": "USA",
+            "available": true,
+            "tickets_a": 84,
+            "tickets_b": 16,
+            "money_a": 70,
+            "money_b": 30
+          },
+          "spread": {
+            "side_a": "FRES (-2.5)",
+            "side_b": "USA (+2.5)",
+            "available": true,
+            "tickets_a": 39,
+            "tickets_b": 61,
+            "money_a": 26,
+            "money_b": 74
+          },
+          "total": {
+            "side_a": "Over (o56.5)",
+            "side_b": "Under (u56.5)",
+            "available": true,
+            "tickets_a": 60,
+            "tickets_b": 40,
+            "money_a": 78,
+            "money_b": 22
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (56.5)",
+            "tickets": 60,
+            "money": 78,
+            "gap": 18
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998380",
+        "away": "UConn",
+        "home": "Florida Atlantic",
+        "start_utc": "2026-12-18T16:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UCONN",
+            "side_b": "FAU",
+            "available": true,
+            "tickets_a": 68,
+            "tickets_b": 32,
+            "money_a": 66,
+            "money_b": 34
+          },
+          "spread": {
+            "side_a": "UCONN (-1.5)",
+            "side_b": "FAU (+1.5)",
+            "available": true,
+            "tickets_a": 41,
+            "tickets_b": 59,
+            "money_a": 19,
+            "money_b": 81
+          },
+          "total": {
+            "side_a": "Over (o69.5)",
+            "side_b": "Under (u69.5)",
+            "available": true,
+            "tickets_a": 48,
+            "tickets_b": 52,
+            "money_a": 62,
+            "money_b": 38
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "FAU (+1.5)",
+            "tickets": 59,
+            "money": 81,
+            "gap": 22
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998280",
+        "away": "Cincinnati",
+        "home": "Alabama",
+        "start_utc": "2026-12-18T19:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CIN",
+            "side_b": "BAMA",
+            "available": false
+          },
+          "spread": {
+            "side_a": "CIN (+14)",
+            "side_b": "BAMA (-14)",
+            "available": true,
+            "tickets_a": 24,
+            "tickets_b": 76,
+            "money_a": 16,
+            "money_b": 84
+          },
+          "total": {
+            "side_a": "Over (o56.5)",
+            "side_b": "Under (u56.5)",
+            "available": true,
+            "tickets_a": 62,
+            "tickets_b": 38,
+            "money_a": 71,
+            "money_b": 29
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998140",
+        "away": "Indiana",
+        "home": "BYU",
+        "start_utc": "2026-12-19T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "IU",
+            "side_b": "BYU",
+            "available": true,
+            "tickets_a": 61,
+            "tickets_b": 39,
+            "money_a": 52,
+            "money_b": 48
+          },
+          "spread": {
+            "side_a": "IU (+1.5)",
+            "side_b": "BYU (-1.5)",
+            "available": true,
+            "tickets_a": 57,
+            "tickets_b": 43,
+            "money_a": 47,
+            "money_b": 53
+          },
+          "total": {
+            "side_a": "Over (o43.5)",
+            "side_b": "Under (u43.5)",
+            "available": true,
+            "tickets_a": 69,
+            "tickets_b": 31,
+            "money_a": 64,
+            "money_b": 36
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998160",
+        "away": "Iowa",
+        "home": "Tennessee",
+        "start_utc": "2026-12-19T17:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "IOWA",
+            "side_b": "TENN",
+            "available": true,
+            "tickets_a": 18,
+            "tickets_b": 82,
+            "money_a": 41,
+            "money_b": 59
+          },
+          "spread": {
+            "side_a": "IOWA (+3.5)",
+            "side_b": "TENN (-3.5)",
+            "available": true,
+            "tickets_a": 43,
+            "tickets_b": 57,
+            "money_a": 50,
+            "money_b": 50
+          },
+          "total": {
+            "side_a": "Over (o37.5)",
+            "side_b": "Under (u37.5)",
+            "available": true,
+            "tickets_a": 75,
+            "tickets_b": 25,
+            "money_a": 70,
+            "money_b": 30
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "IOWA",
+            "tickets": 18,
+            "money": 41,
+            "gap": 23
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998170",
+        "away": "Boise State",
+        "home": "Texas",
+        "start_utc": "2026-12-19T20:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "BOISE",
+            "side_b": "TEX",
+            "available": false
+          },
+          "spread": {
+            "side_a": "BOISE (+19.5)",
+            "side_b": "TEX (-19.5)",
+            "available": true,
+            "tickets_a": 56,
+            "tickets_b": 44,
+            "money_a": 63,
+            "money_b": 37
+          },
+          "total": {
+            "side_a": "Over (o51.5)",
+            "side_b": "Under (u51.5)",
+            "available": true,
+            "tickets_a": 66,
+            "tickets_b": 34,
+            "money_a": 61,
+            "money_b": 39
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998150",
+        "away": "Texas Tech",
+        "home": "Miami (FL)",
+        "start_utc": "2026-12-20T00:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "TTU",
+            "side_b": "MIA",
+            "available": true,
+            "tickets_a": 14,
+            "tickets_b": 86,
+            "money_a": 18,
+            "money_b": 82
+          },
+          "spread": {
+            "side_a": "TTU (+8.5)",
+            "side_b": "MIA (-8.5)",
+            "available": true,
+            "tickets_a": 61,
+            "tickets_b": 39,
+            "money_a": 63,
+            "money_b": 37
+          },
+          "total": {
+            "side_a": "Over (o61.5)",
+            "side_b": "Under (u61.5)",
+            "available": true,
+            "tickets_a": 61,
+            "tickets_b": 39,
+            "money_a": 52,
+            "money_b": 48
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998390",
+        "away": "Appalachian State",
+        "home": "Middle Tennessee",
+        "start_utc": "2026-12-21T16:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "APP",
+            "side_b": "MTSU",
+            "available": false
+          },
+          "spread": {
+            "side_a": "APP (-7)",
+            "side_b": "MTSU (+7)",
+            "available": true,
+            "tickets_a": 63,
+            "tickets_b": 37,
+            "money_a": 76,
+            "money_b": 24
+          },
+          "total": {
+            "side_a": "Over (o49.5)",
+            "side_b": "Under (u49.5)",
+            "available": true,
+            "tickets_a": 62,
+            "tickets_b": 38,
+            "money_a": 37,
+            "money_b": 63
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (49.5)",
+            "tickets": 38,
+            "money": 63,
+            "gap": 25
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998250",
+        "away": "Western Michigan",
+        "home": "Texas State",
+        "start_utc": "2026-12-21T19:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "WMU",
+            "side_b": "TXST",
+            "available": false
+          },
+          "spread": {
+            "side_a": "WMU (+16.5)",
+            "side_b": "TXST (-16.5)",
+            "available": true,
+            "tickets_a": 36,
+            "tickets_b": 64,
+            "money_a": 20,
+            "money_b": 80
+          },
+          "total": {
+            "side_a": "Over (o59.5)",
+            "side_b": "Under (u59.5)",
+            "available": true,
+            "tickets_a": 58,
+            "tickets_b": 42,
+            "money_a": 90,
+            "money_b": 10
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "b",
+            "label": "TXST (-16.5)",
+            "tickets": 64,
+            "money": 80,
+            "gap": 16
+          },
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (59.5)",
+            "tickets": 58,
+            "money": 90,
+            "gap": 32
+          }
+        ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241979220",
+        "away": "Delaware",
+        "home": "Miami (OH)",
+        "start_utc": "2026-12-22T18:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "DEL",
+            "side_b": "M-OH",
+            "available": true,
+            "tickets_a": 79,
+            "tickets_b": 21,
+            "money_a": 71,
+            "money_b": 29
+          },
+          "spread": {
+            "side_a": "DEL (-4)",
+            "side_b": "M-OH (+4)",
+            "available": true,
+            "tickets_a": 43,
+            "tickets_b": 57,
+            "money_a": 64,
+            "money_b": 36
+          },
+          "total": {
+            "side_a": "Over (o58.5)",
+            "side_b": "Under (u58.5)",
+            "available": true,
+            "tickets_a": 61,
+            "tickets_b": 39,
+            "money_a": 80,
+            "money_b": 20
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "DEL (-4)",
+            "tickets": 43,
+            "money": 64,
+            "gap": 21
+          },
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (58.5)",
+            "tickets": 61,
+            "money": 80,
+            "gap": 19
+          }
+        ]
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986210",
+        "away": "Texans",
+        "home": "Eagles",
+        "start_utc": "2026-12-25T01:15:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "HOU",
+            "side_b": "PHI",
+            "available": true,
+            "tickets_a": 67,
+            "tickets_b": 33,
+            "money_a": 70,
+            "money_b": 30
+          },
+          "spread": {
+            "side_a": "HOU (-7)",
+            "side_b": "PHI (+7)",
+            "available": true,
+            "tickets_a": 49,
+            "tickets_b": 51,
+            "money_a": 57,
+            "money_b": 43
+          },
+          "total": {
+            "side_a": "Over (o36.5)",
+            "side_b": "Under (u36.5)",
+            "available": true,
+            "tickets_a": 79,
+            "tickets_b": 21,
+            "money_a": 73,
+            "money_b": 27
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986220",
+        "away": "Packers",
+        "home": "Bears",
+        "start_utc": "2026-12-25T18:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "GB",
+            "side_b": "CHI",
+            "available": true,
+            "tickets_a": 14,
+            "tickets_b": 86,
+            "money_a": 14,
+            "money_b": 86
+          },
+          "spread": {
+            "side_a": "GB (+3.5)",
+            "side_b": "CHI (-3.5)",
+            "available": true,
+            "tickets_a": 39,
+            "tickets_b": 61,
+            "money_a": 38,
+            "money_b": 62
+          },
+          "total": {
+            "side_a": "Over (o48.5)",
+            "side_b": "Under (u48.5)",
+            "available": true,
+            "tickets_a": 75,
+            "tickets_b": 25,
+            "money_a": 73,
+            "money_b": 27
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986230",
+        "away": "Bills",
+        "home": "Broncos",
+        "start_utc": "2026-12-25T21:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "BUF",
+            "side_b": "DEN",
+            "available": true,
+            "tickets_a": 85,
+            "tickets_b": 15,
+            "money_a": 87,
+            "money_b": 13
+          },
+          "spread": {
+            "side_a": "BUF (-3)",
+            "side_b": "DEN (+3)",
+            "available": true,
+            "tickets_a": 58,
+            "tickets_b": 42,
+            "money_a": 45,
+            "money_b": 55
+          },
+          "total": {
+            "side_a": "Over (o52.5)",
+            "side_b": "Under (u52.5)",
+            "available": true,
+            "tickets_a": 67,
+            "tickets_b": 33,
+            "money_a": 69,
+            "money_b": 31
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986240",
+        "away": "Rams",
+        "home": "Seahawks",
+        "start_utc": "2026-12-26T01:15:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "LA",
+            "side_b": "SEA",
+            "available": true,
+            "tickets_a": 21,
+            "tickets_b": 79,
+            "money_a": 28,
+            "money_b": 72
+          },
+          "spread": {
+            "side_a": "LA (+3.5)",
+            "side_b": "SEA (-3.5)",
+            "available": true,
+            "tickets_a": 48,
+            "tickets_b": 52,
+            "money_a": 63,
+            "money_b": 37
+          },
+          "total": {
+            "side_a": "Over (o40.5)",
+            "side_b": "Under (u40.5)",
+            "available": true,
+            "tickets_a": 80,
+            "tickets_b": 20,
+            "money_a": 87,
+            "money_b": 13
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "LA (+3.5)",
+            "tickets": 48,
+            "money": 63,
+            "gap": 15
+          }
+        ]
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986320",
+        "away": "Bengals",
+        "home": "Colts",
+        "start_utc": "2026-12-26T21:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CIN",
+            "side_b": "IND",
+            "available": false
+          },
+          "spread": {
+            "side_a": "CIN (-7)",
+            "side_b": "IND (+7)",
+            "available": true,
+            "tickets_a": 73,
+            "tickets_b": 27,
+            "money_a": 74,
+            "money_b": 26
+          },
+          "total": {
+            "side_a": "Over (o53.5)",
+            "side_b": "Under (u53.5)",
+            "available": true,
+            "tickets_a": 57,
+            "tickets_b": 43,
+            "money_a": 75,
+            "money_b": 25
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (53.5)",
+            "tickets": 57,
+            "money": 75,
+            "gap": 18
+          }
+        ]
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986310",
+        "away": "Commanders",
+        "home": "Vikings",
+        "start_utc": "2026-12-27T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "WAS",
+            "side_b": "MIN",
+            "available": false
+          },
+          "spread": {
+            "side_a": "WAS (+7)",
+            "side_b": "MIN (-7)",
+            "available": true,
+            "tickets_a": 27,
+            "tickets_b": 73,
+            "money_a": 15,
+            "money_b": 85
+          },
+          "total": {
+            "side_a": "Over (o42.5)",
+            "side_b": "Under (u42.5)",
+            "available": true,
+            "tickets_a": 79,
+            "tickets_b": 21,
+            "money_a": 71,
+            "money_b": 29
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986280",
+        "away": "Buccaneers",
+        "home": "Falcons",
+        "start_utc": "2026-12-27T18:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "TB",
+            "side_b": "ATL",
+            "available": true,
+            "tickets_a": 81,
+            "tickets_b": 19,
+            "money_a": 53,
+            "money_b": 47
+          },
+          "spread": {
+            "side_a": "TB (-3)",
+            "side_b": "ATL (+3)",
+            "available": true,
+            "tickets_a": 47,
+            "tickets_b": 53,
+            "money_a": 41,
+            "money_b": 59
+          },
+          "total": {
+            "side_a": "Over (o42.5)",
+            "side_b": "Under (u42.5)",
+            "available": true,
+            "tickets_a": 84,
+            "tickets_b": 16,
+            "money_a": 86,
+            "money_b": 14
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "b",
+            "label": "ATL",
+            "tickets": 19,
+            "money": 47,
+            "gap": 28
+          }
+        ]
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986250",
+        "away": "Panthers",
+        "home": "Steelers",
+        "start_utc": "2026-12-27T18:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CAR",
+            "side_b": "PIT",
+            "available": false
+          },
+          "spread": {
+            "side_a": "CAR (-3)",
+            "side_b": "PIT (+3)",
+            "available": true,
+            "tickets_a": 66,
+            "tickets_b": 34,
+            "money_a": 62,
+            "money_b": 38
+          },
+          "total": {
+            "side_a": "Over (o42.5)",
+            "side_b": "Under (u42.5)",
+            "available": true,
+            "tickets_a": 85,
+            "tickets_b": 15,
+            "money_a": 84,
+            "money_b": 16
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986300",
+        "away": "Cardinals",
+        "home": "Saints",
+        "start_utc": "2026-12-27T18:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "ARI",
+            "side_b": "NO",
+            "available": false
+          },
+          "spread": {
+            "side_a": "ARI (+6.5)",
+            "side_b": "NO (-6.5)",
+            "available": true,
+            "tickets_a": 46,
+            "tickets_b": 54,
+            "money_a": 60,
+            "money_b": 40
+          },
+          "total": {
+            "side_a": "Over (o44.5)",
+            "side_b": "Under (u44.5)",
+            "available": true,
+            "tickets_a": 80,
+            "tickets_b": 20,
+            "money_a": 80,
+            "money_b": 20
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986270",
+        "away": "Browns",
+        "home": "Ravens",
+        "start_utc": "2026-12-27T18:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CLE",
+            "side_b": "BAL",
+            "available": true,
+            "tickets_a": 52,
+            "tickets_b": 48,
+            "money_a": 86,
+            "money_b": 14
+          },
+          "spread": {
+            "side_a": "CLE (+3)",
+            "side_b": "BAL (-3)",
+            "available": true,
+            "tickets_a": 80,
+            "tickets_b": 20,
+            "money_a": 75,
+            "money_b": 25
+          },
+          "total": {
+            "side_a": "Over (o40.5)",
+            "side_b": "Under (u40.5)",
+            "available": true,
+            "tickets_a": 81,
+            "tickets_b": 19,
+            "money_a": 78,
+            "money_b": 22
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "CLE",
+            "tickets": 52,
+            "money": 86,
+            "gap": 34
+          }
+        ]
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986260",
+        "away": "Chargers",
+        "home": "Dolphins",
+        "start_utc": "2026-12-27T18:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "LAC",
+            "side_b": "MIA",
+            "available": true,
+            "tickets_a": 89,
+            "tickets_b": 11,
+            "money_a": 88,
+            "money_b": 12
+          },
+          "spread": {
+            "side_a": "LAC (-4.5)",
+            "side_b": "MIA (+4.5)",
+            "available": true,
+            "tickets_a": 57,
+            "tickets_b": 43,
+            "money_a": 47,
+            "money_b": 53
+          },
+          "total": {
+            "side_a": "Over (o41.5)",
+            "side_b": "Under (u41.5)",
+            "available": true,
+            "tickets_a": 78,
+            "tickets_b": 22,
+            "money_a": 86,
+            "money_b": 14
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986290",
+        "away": "Patriots",
+        "home": "Jets",
+        "start_utc": "2026-12-27T18:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "NE",
+            "side_b": "NYJ",
+            "available": true,
+            "tickets_a": 54,
+            "tickets_b": 46,
+            "money_a": 83,
+            "money_b": 17
+          },
+          "spread": {
+            "side_a": "NE (+1.5)",
+            "side_b": "NYJ (-1.5)",
+            "available": true,
+            "tickets_a": 82,
+            "tickets_b": 18,
+            "money_a": 88,
+            "money_b": 12
+          },
+          "total": {
+            "side_a": "Over (o40.5)",
+            "side_b": "Under (u40.5)",
+            "available": true,
+            "tickets_a": 81,
+            "tickets_b": 19,
+            "money_a": 85,
+            "money_b": 15
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "NE",
+            "tickets": 54,
+            "money": 83,
+            "gap": 29
+          }
+        ]
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986330",
+        "away": "Titans",
+        "home": "Raiders",
+        "start_utc": "2026-12-27T21:05:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "TEN",
+            "side_b": "LV",
+            "available": true,
+            "tickets_a": 15,
+            "tickets_b": 85,
+            "money_a": 12,
+            "money_b": 88
+          },
+          "spread": {
+            "side_a": "TEN (+2.5)",
+            "side_b": "LV (-2.5)",
+            "available": true,
+            "tickets_a": 46,
+            "tickets_b": 54,
+            "money_a": 39,
+            "money_b": 61
+          },
+          "total": {
+            "side_a": "Over (o51.5)",
+            "side_b": "Under (u51.5)",
+            "available": true,
+            "tickets_a": 61,
+            "tickets_b": 39,
+            "money_a": 74,
+            "money_b": 26
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986340",
+        "away": "49ers",
+        "home": "Chiefs",
+        "start_utc": "2026-12-27T21:25:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "SF",
+            "side_b": "KC",
+            "available": true,
+            "tickets_a": 90,
+            "tickets_b": 10,
+            "money_a": 77,
+            "money_b": 23
+          },
+          "spread": {
+            "side_a": "SF (-3)",
+            "side_b": "KC (+3)",
+            "available": true,
+            "tickets_a": 67,
+            "tickets_b": 33,
+            "money_a": 64,
+            "money_b": 36
+          },
+          "total": {
+            "side_a": "Over (o46.5)",
+            "side_b": "Under (u46.5)",
+            "available": true,
+            "tickets_a": 78,
+            "tickets_b": 22,
+            "money_a": 75,
+            "money_b": 25
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986350",
+        "away": "Jaguars",
+        "home": "Cowboys",
+        "start_utc": "2026-12-28T01:20:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "JAC",
+            "side_b": "DAL",
+            "available": false
+          },
+          "spread": {
+            "side_a": "JAC (-3.5)",
+            "side_b": "DAL (+3.5)",
+            "available": true,
+            "tickets_a": 59,
+            "tickets_b": 41,
+            "money_a": 45,
+            "money_b": 55
+          },
+          "total": {
+            "side_a": "Over (o54.5)",
+            "side_b": "Under (u54.5)",
+            "available": true,
+            "tickets_a": 64,
+            "tickets_b": 36,
+            "money_a": 74,
+            "money_b": 26
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nfl",
+        "source_event": "nfl/35986360",
+        "away": "Giants",
+        "home": "Lions",
+        "start_utc": "2026-12-29T01:15:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "NYG",
+            "side_b": "DET",
+            "available": false
+          },
+          "spread": {
+            "side_a": "NYG (+5.5)",
+            "side_b": "DET (-5.5)",
+            "available": true,
+            "tickets_a": 29,
+            "tickets_b": 71,
+            "money_a": 28,
+            "money_b": 72
+          },
+          "total": {
+            "side_a": "Over (o50.5)",
+            "side_b": "Under (u50.5)",
+            "available": true,
+            "tickets_a": 77,
+            "tickets_b": 23,
+            "money_a": 78,
+            "money_b": 22
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nhl",
+        "source_event": "nhl/201058030",
+        "away": "Sabres",
+        "home": "Penguins",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "BUF",
+            "side_b": "PIT",
+            "available": true,
+            "tickets_a": 68,
+            "tickets_b": 32,
+            "money_a": 76,
+            "money_b": 24
+          },
+          "spread": {
+            "side_a": "BUF (-1.5)",
+            "side_b": "PIT (+1.5)",
+            "available": true,
+            "tickets_a": 52,
+            "tickets_b": 48,
+            "money_a": 60,
+            "money_b": 40
+          },
+          "total": {
+            "side_a": "Over (o6.5)",
+            "side_b": "Under (u6.5)",
+            "available": true,
+            "tickets_a": 75,
+            "tickets_b": 25,
+            "money_a": 93,
+            "money_b": 7
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (6.5)",
+            "tickets": 75,
+            "money": 93,
+            "gap": 18
+          }
+        ]
+      },
+      {
+        "sport": "nhl",
+        "source_event": "nhl/201058260",
+        "away": "Devils",
+        "home": "Rangers",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "NJ",
+            "side_b": "NYR",
+            "available": false
+          },
+          "spread": {
+            "side_a": "NJ (-1.5)",
+            "side_b": "NYR (+1.5)",
+            "available": false
+          },
+          "total": {
+            "side_a": "Over (o6.5)",
+            "side_b": "Under (u6.5)",
+            "available": true,
+            "tickets_a": 76,
+            "tickets_b": 24,
+            "money_a": 92,
+            "money_b": 8
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (6.5)",
+            "tickets": 76,
+            "money": 92,
+            "gap": 16
+          }
+        ]
+      },
+      {
+        "sport": "nhl",
+        "source_event": "nhl/201058270",
+        "away": "Canadiens",
+        "home": "Blue Jackets",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "MTL",
+            "side_b": "CBJ",
+            "available": false
+          },
+          "spread": {
+            "side_a": "MTL (-1.5)",
+            "side_b": "CBJ (+1.5)",
+            "available": true,
+            "tickets_a": 49,
+            "tickets_b": 51,
+            "money_a": 59,
+            "money_b": 41
+          },
+          "total": {
+            "side_a": "Over (o5.5)",
+            "side_b": "Under (u5.5)",
+            "available": true,
+            "tickets_a": 82,
+            "tickets_b": 18,
+            "money_a": 92,
+            "money_b": 8
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nhl",
+        "source_event": "nhl/201058190",
+        "away": "Maple Leafs",
+        "home": "Red Wings",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "TOR",
+            "side_b": "DET",
+            "available": true,
+            "tickets_a": 11,
+            "tickets_b": 89,
+            "money_a": 34,
+            "money_b": 66
+          },
+          "spread": {
+            "side_a": "TOR (+1.5)",
+            "side_b": "DET (-1.5)",
+            "available": false
+          },
+          "total": {
+            "side_a": "Over (o5.5)",
+            "side_b": "Under (u5.5)",
+            "available": true,
+            "tickets_a": 72,
+            "tickets_b": 28,
+            "money_a": 76,
+            "money_b": 24
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "TOR",
+            "tickets": 11,
+            "money": 34,
+            "gap": 23
+          }
+        ]
+      },
+      {
+        "sport": "nhl",
+        "source_event": "nhl/201058220",
+        "away": "Bruins",
+        "home": "Islanders",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "BOS",
+            "side_b": "NYI",
+            "available": true,
+            "tickets_a": 62,
+            "tickets_b": 38,
+            "money_a": 77,
+            "money_b": 23
+          },
+          "spread": {
+            "side_a": "BOS (-1.5)",
+            "side_b": "NYI (+1.5)",
+            "available": true,
+            "tickets_a": 38,
+            "tickets_b": 62,
+            "money_a": 32,
+            "money_b": 68
+          },
+          "total": {
+            "side_a": "Over (o6.5)",
+            "side_b": "Under (u6.5)",
+            "available": true,
+            "tickets_a": 75,
+            "tickets_b": 25,
+            "money_a": 81,
+            "money_b": 19
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "BOS",
+            "tickets": 62,
+            "money": 77,
+            "gap": 15
+          }
+        ]
+      },
+      {
+        "sport": "nhl",
+        "source_event": "nhl/201058130",
+        "away": "Blues",
+        "home": "Lightning",
+        "start_utc": "2026-12-23T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "STL",
+            "side_b": "TB",
+            "available": true,
+            "tickets_a": 11,
+            "tickets_b": 89,
+            "money_a": 20,
+            "money_b": 80
+          },
+          "spread": {
+            "side_a": "STL (+1.5)",
+            "side_b": "TB (-1.5)",
+            "available": true,
+            "tickets_a": 53,
+            "tickets_b": 47,
+            "money_a": 66,
+            "money_b": 34
+          },
+          "total": {
+            "side_a": "Over (o5.5)",
+            "side_b": "Under (u5.5)",
+            "available": true,
+            "tickets_a": 81,
+            "tickets_b": 19,
+            "money_a": 94,
+            "money_b": 6
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nhl",
+        "source_event": "nhl/201058440",
+        "away": "Kings",
+        "home": "Wild",
+        "start_utc": "2026-12-23T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "LA",
+            "side_b": "MIN",
+            "available": false
+          },
+          "spread": {
+            "side_a": "LA (+1.5)",
+            "side_b": "MIN (-1.5)",
+            "available": true,
+            "tickets_a": 35,
+            "tickets_b": 65,
+            "money_a": 53,
+            "money_b": 47
+          },
+          "total": {
+            "side_a": "Over (o6.5)",
+            "side_b": "Under (u6.5)",
+            "available": true,
+            "tickets_a": 78,
+            "tickets_b": 22,
+            "money_a": 86,
+            "money_b": 14
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "spread",
+            "side": "a",
+            "label": "LA (+1.5)",
+            "tickets": 35,
+            "money": 53,
+            "gap": 18
+          }
+        ]
+      },
+      {
+        "sport": "nhl",
+        "source_event": "nhl/201058380",
+        "away": "Flames",
+        "home": "Stars",
+        "start_utc": "2026-12-23T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CGY",
+            "side_b": "DAL",
+            "available": false
+          },
+          "spread": {
+            "side_a": "CGY (+1.5)",
+            "side_b": "DAL (-1.5)",
+            "available": false
+          },
+          "total": {
+            "side_a": "Over (o5.5)",
+            "side_b": "Under (u5.5)",
+            "available": true,
+            "tickets_a": 77,
+            "tickets_b": 23,
+            "money_a": 85,
+            "money_b": 15
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nhl",
+        "source_event": "nhl/201058350",
+        "away": "Jets",
+        "home": "Predators",
+        "start_utc": "2026-12-23T01:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "WPG",
+            "side_b": "NSH",
+            "available": true,
+            "tickets_a": 13,
+            "tickets_b": 87,
+            "money_a": 29,
+            "money_b": 71
+          },
+          "spread": {
+            "side_a": "WPG (+1.5)",
+            "side_b": "NSH (-1.5)",
+            "available": true,
+            "tickets_a": 46,
+            "tickets_b": 54,
+            "money_a": 35,
+            "money_b": 65
+          },
+          "total": {
+            "side_a": "Over (o6.5)",
+            "side_b": "Under (u6.5)",
+            "available": true,
+            "tickets_a": 76,
+            "tickets_b": 24,
+            "money_a": 77,
+            "money_b": 23
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "WPG",
+            "tickets": 13,
+            "money": 29,
+            "gap": 16
+          }
+        ]
+      },
+      {
+        "sport": "nhl",
+        "source_event": "nhl/201058330",
+        "away": "Golden Knights",
+        "home": "Ducks",
+        "start_utc": "2026-12-23T02:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "VGK",
+            "side_b": "ANA",
+            "available": true,
+            "tickets_a": 70,
+            "tickets_b": 30,
+            "money_a": 68,
+            "money_b": 32
+          },
+          "spread": {
+            "side_a": "VGK (-1.5)",
+            "side_b": "ANA (+1.5)",
+            "available": true,
+            "tickets_a": 48,
+            "tickets_b": 52,
+            "money_a": 44,
+            "money_b": 56
+          },
+          "total": {
+            "side_a": "Over (o6.5)",
+            "side_b": "Under (u6.5)",
+            "available": true,
+            "tickets_a": 80,
+            "tickets_b": 20,
+            "money_a": 87,
+            "money_b": 13
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nhl",
+        "source_event": "nhl/201058460",
+        "away": "Sharks",
+        "home": "Kraken",
+        "start_utc": "2026-12-23T02:40:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "SJ",
+            "side_b": "SEA",
+            "available": true,
+            "tickets_a": 77,
+            "tickets_b": 23,
+            "money_a": 58,
+            "money_b": 42
+          },
+          "spread": {
+            "side_a": "SJ (-1.5)",
+            "side_b": "SEA (+1.5)",
+            "available": true,
+            "tickets_a": 52,
+            "tickets_b": 48,
+            "money_a": 50,
+            "money_b": 50
+          },
+          "total": {
+            "side_a": "Over (o6.5)",
+            "side_b": "Under (u6.5)",
+            "available": true,
+            "tickets_a": 68,
+            "tickets_b": 32,
+            "money_a": 70,
+            "money_b": 30
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "b",
+            "label": "SEA",
+            "tickets": 23,
+            "money": 42,
+            "gap": 19
+          }
+        ]
+      }
+    ]
+  }
 }

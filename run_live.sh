@@ -26,6 +26,7 @@ while true; do
     "$PY" totals_forecast.py > logs/totals_last.json || echo "!!! totals forecast failed"
     "$PY" export_picks.py > /dev/null || echo "!!! export failed"
     "$PY" live_board.py > /dev/null || echo "!!! live board failed"
+    "$PY" refresh_nb38.py "$DAY" > logs/nb38_last.json || echo "!!! NB-38 splits/injury refresh failed"
     PORT="$PORT" ./ensure_web.sh
     "$PY" - <<'PY'
 import json

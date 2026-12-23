@@ -1,0 +1,287 @@
+"""NB-38: conservative, transparent injury adjustment for QISO spread / win-probability projections.
+
+Source: the ESPN league injury feeds already pulled by live_update.py into data/live/injuries/<sport>.csv
+(nba, nfl, nhl, cfb). ESPN publishes no league injury feed for CBB / soccer, and the CFB feed is only
+used when it is current, so those games are marked UNAVAILABLE rather than guessed.
+
+Method (documented, deterministic, capped):
+  * Only confirmed unavailable players count: status Out / Injured Reserve / Suspension (Doubtful too for
+    NFL/CFB). Day-To-Day / Questionable are listed but not counted.
+  * Each unavailable player gets a small position weight (points of spread). Players are ranked by weight
+    and later ones are discounted (diminishing returns), each team's burden is capped, and the net
+    home-minus-away shift is capped per sport.
+  * inj_spread_delta is added to the raw home spread (home-spread convention: positive = home underdog),
+    so home outs push the home spread up and away outs push it down.
+  * The win-probability shift uses the normal margin model with the sport's margin SD, scaled by 0.5
+    (conservative) and capped.
+  * Raw values are preserved in raw_model_home_spread / raw_p_home / raw_p_home_v2.
+
+Status values: ADJUSTED, NO_INJURIES, UNAVAILABLE.
+
+Research & tracking only - not betting advice.
+"""
+from __future__ import annotations
+
+import html
+import json
+import math
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Tuple
+
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parent.parent
+INJ_DIR = ROOT / 'data' / 'live' / 'injuries'
+PICKS_DIR = ROOT / 'reports' / 'daily' / 'picks'
+REPORTS_DIR = ROOT / 'reports' / 'daily'
+
+OUT_STATUSES = {'out', 'injured reserve', 'suspension', 'suspended', 'physically unable to perform'}
+DOUBTFUL_COUNTS = {'nfl', 'cfb'}
+
+WEIGHTS: Dict[str, Dict[str, float]] = {
+    'nba': {'G': 0.9, 'F': 0.9, 'C': 0.8, '*': 0.8},
+    'nfl': {'QB': 3.0, 'OT': 0.5, 'T': 0.5, 'WR': 0.4, 'CB': 0.4, 'EDGE': 0.4, 'DE': 0.35, 'OLB': 0.3,
+            '*': 0.25},
+    'cfb': {'QB': 3.0, 'OT': 0.5, 'WR': 0.4, 'CB': 0.4, '*': 0.25},
+    'nhl': {'G': 0.6, 'D': 0.15, 'C': 0.15, 'LW': 0.15, 'RW': 0.15, '*': 0.15},
+}
+TEAM_CAP = {'nba': 6.0, 'nfl': 5.0, 'cfb': 5.0, 'nhl': 1.2}
+NET_CAP = {'nba': 7.0, 'nfl': 6.0, 'cfb': 6.0, 'nhl': 1.5}
+MARGIN_SD = {'nba': 12.0, 'nfl': 13.5, 'cfb': 16.0, 'nhl': 2.3, 'cbb': 11.0}
+PROB_SCALE = 0.5
+PROB_SHIFT_CAP = 0.15
+DIMINISH = 0.8
+FEED_SPORTS = {'nba', 'nfl', 'nhl', 'cfb'}
+STALE_DAYS = 21
+
+NEW_COLS = ['inj_status', 'inj_spread_delta', 'inj_prob_delta', 'inj_home_out', 'inj_away_out',
+            'inj_home_burden', 'inj_away_burden', 'inj_note']
+RAW_PAIRS = [('raw_model_home_spread', 'model_home_spread'), ('raw_p_home', 'p_home'),
+             ('raw_p_home_v2', 'p_home_v2'), ('raw_pick', 'pick'), ('raw_pick_prob', 'pick_prob'),
+             ('raw_v2_pick', 'v2_pick'), ('raw_v2_pick_prob', 'v2_pick_prob'), ('raw_ats_lean', 'ats_lean'),
+             ('raw_ats_v2', 'ats_v2'), ('raw_edge_spread_info', 'edge_spread_info'),
+             ('raw_injury_flags', 'injury_flags')]
+
+
+def _num(v: Any) -> Optional[float]:
+    try:
+        f = float(v)
+    except (TypeError, ValueError):
+        return None
+    return f if math.isfinite(f) else None
+
+
+def _is_out(sport: str, status: Any) -> bool:
+    s = str(status or '').strip().lower()
+    if s in OUT_STATUSES or s.startswith('out'):
+        return True
+    return sport in DOUBTFUL_COUNTS and s.startswith('doubtful')
+
+
+def load_injury_feed(sport: str, inj_dir: Path = INJ_DIR,
+                     now: Optional[datetime] = None) -> Tuple[Optional[pd.DataFrame], str]:
+    sport = sport.lower()
+    if sport not in FEED_SPORTS:
+        return None, 'ESPN publishes no league injury feed for this league'
+    p = Path(inj_dir) / f'{sport}.csv'
+    if not p.exists():
+        return None, 'ESPN injury file missing'
+    try:
+        df = pd.read_csv(p, dtype={'team_id': str})
+    except Exception as exc:
+        return None, f'ESPN injury file unreadable: {type(exc).__name__}'
+    if df.empty:
+        return None, 'ESPN injury feed empty'
+    upd = pd.to_datetime(df.get('updated'), utc=True, errors='coerce')
+    newest = upd.max()
+    now = now or datetime.now(timezone.utc)
+    if pd.isna(newest) or (pd.Timestamp(now) - newest).days > STALE_DAYS:
+        return None, f'ESPN {sport.upper()} injury feed stale'
+    return df, 'ok'
+
+
+def team_outs(feed: pd.DataFrame, sport: str, team_id: Any) -> List[Dict[str, Any]]:
+    rows = feed[feed['team_id'].astype(str) == str(team_id)]
+    outs = []
+    for r in rows.to_dict('records'):
+        if _is_out(sport, r.get('status')):
+            outs.append({'player': str(r.get('player') or ''), 'position': str(r.get('position') or '').upper(),
+                         'status': str(r.get('status') or '')})
+    return outs
+
+
+def team_burden(sport: str, outs: List[Dict[str, Any]]) -> float:
+    w = WEIGHTS.get(sport, {})
+    vals = sorted((w.get(o['position'], w.get('*', 0.25)) for o in outs), reverse=True)
+    total = sum(v * (DIMINISH ** i) for i, v in enumerate(vals))
+    return round(min(total, TEAM_CAP.get(sport, 5.0)), 3)
+
+
+def spread_delta(sport: str, home_outs: List[Dict[str, Any]], away_outs: List[Dict[str, Any]]) -> Tuple[float, float, float]:
+    hb, ab = team_burden(sport, home_outs), team_burden(sport, away_outs)
+    cap = NET_CAP.get(sport, 6.0)
+    return round(max(-cap, min(cap, hb - ab)), 2), hb, ab
+
+
+def _phi(x: float) -> float:
+    return 0.5 * (1.0 + math.erf(x / math.sqrt(2.0)))
+
+
+def prob_shift(sport: str, raw_spread: Optional[float], delta: float) -> float:
+    if raw_spread is None or abs(delta) < 1e-9:
+        return 0.0
+    sd = MARGIN_SD.get(sport, 12.0)
+    shift = PROB_SCALE * (_phi(-(raw_spread + delta) / sd) - _phi(-raw_spread / sd))
+    return round(max(-PROB_SHIFT_CAP, min(PROB_SHIFT_CAP, shift)), 4)
+
+
+def _names(outs: List[Dict[str, Any]]) -> str:
+    return '; '.join(f"{o['player']} ({o['position']})" if o['position'] else o['player'] for o in outs)
+
+
+def event_team_ids(day: str, reports_dir: Path = REPORTS_DIR) -> Dict[Tuple[str, str], Tuple[str, str]]:
+    out: Dict[Tuple[str, str], Tuple[str, str]] = {}
+    for f in sorted(Path(reports_dir).glob(f'{day}_*.json')):
+        try:
+            rep = json.loads(f.read_text())
+        except Exception:
+            continue
+        for fc in rep.get('forecasts', []):
+            out[(str(fc.get('sport')), str(fc.get('event_id')))] = (str(fc.get('home_team')), str(fc.get('away_team')))
+    return out
+
+
+def _restore_raw(df: pd.DataFrame) -> pd.DataFrame:
+    for raw, col in RAW_PAIRS:
+        if col not in df.columns:
+            continue
+        if raw in df.columns:
+            df[col] = df[raw]
+        else:
+            df[raw] = df[col]
+    return df
+
+
+def adjust_frame(df: pd.DataFrame, day: str, ids: Optional[Dict[Tuple[str, str], Tuple[str, str]]] = None,
+                 feeds: Optional[Dict[str, Tuple[Optional[pd.DataFrame], str]]] = None,
+                 is_v2: bool = False) -> pd.DataFrame:
+    df = _restore_raw(df.copy())
+    ids = event_team_ids(day) if ids is None else ids
+    feeds = {} if feeds is None else feeds
+    results = []
+    for idx, r in df.iterrows():
+        sport = str(r.get('sport', '')).lower()
+        if sport not in feeds:
+            feeds[sport] = load_injury_feed(sport)
+        feed, note = feeds[sport]
+        res: Dict[str, Any] = {'inj_status': 'UNAVAILABLE', 'inj_spread_delta': 0.0, 'inj_prob_delta': 0.0,
+                               'inj_home_out': '', 'inj_away_out': '', 'inj_home_burden': None,
+                               'inj_away_burden': None, 'inj_note': note}
+        tids = ids.get((sport, str(r.get('event_id'))))
+        if feed is not None and tids is None:
+            res['inj_note'] = 'team ids not found in daily report'
+        elif feed is not None:
+            h_outs, a_outs = team_outs(feed, sport, tids[0]), team_outs(feed, sport, tids[1])
+            d, hb, ab = spread_delta(sport, h_outs, a_outs)
+            raw_sp = _num(r.get('model_home_spread'))
+            pshift = prob_shift(sport, raw_sp, d)
+            res.update(inj_status='ADJUSTED' if (h_outs or a_outs) else 'NO_INJURIES',
+                       inj_spread_delta=d, inj_prob_delta=pshift, inj_home_out=_names(h_outs),
+                       inj_away_out=_names(a_outs), inj_home_burden=hb, inj_away_burden=ab,
+                       inj_note=f'ESPN injuries: {len(a_outs)} away / {len(h_outs)} home confirmed out')
+            if h_outs or a_outs:
+                flags = [f"{r.get('away')}: {o['player']} ({o['position']}) {o['status']}" for o in a_outs]
+                flags += [f"{r.get('home')}: {o['player']} ({o['position']}) {o['status']}" for o in h_outs]
+                if 'injury_flags' in df.columns:
+                    df.at[idx, 'injury_flags'] = ' | '.join(flags)
+                mkt = _num(r.get('market_home_spread'))
+                if d != 0 and raw_sp is not None:
+                    new_sp = round(raw_sp + d, 2)
+                    df.at[idx, 'model_home_spread'] = new_sp
+                    if mkt is not None:
+                        lean = (f"{r.get('home')} {mkt:+g}" if new_sp < mkt else f"{r.get('away')} {-mkt:+g}")
+                        if 'ats_lean' in df.columns:
+                            prev = str(r.get('ats_lean') or '')
+                            df.at[idx, 'ats_lean'] = prev if prev.startswith('PASS') else lean
+                        if is_v2 and 'ats_v2' in df.columns and not str(r.get('ats_v2') or '').startswith('PASS'):
+                            df.at[idx, 'ats_v2'] = lean
+                        if 'edge_spread_info' in df.columns:
+                            df.at[idx, 'edge_spread_info'] = round(new_sp - mkt, 2)
+                if pshift != 0:
+                    p = _num(r.get('p_home'))
+                    if p is not None:
+                        pn = round(min(0.999, max(0.001, p + pshift)), 4)
+                        df.at[idx, 'p_home'] = pn
+                        if 'p_away' in df.columns and sport != 'soccer':
+                            df.at[idx, 'p_away'] = round(1 - pn, 4)
+                        if 'pick' in df.columns:
+                            df.at[idx, 'pick'] = r.get('home') if pn >= 0.5 else r.get('away')
+                            df.at[idx, 'pick_prob'] = round(max(pn, 1 - pn), 4)
+                    if 'p_home_v2' in df.columns:
+                        p2 = _num(r.get('p_home_v2'))
+                        if p2 is not None:
+                            pn2 = round(min(0.999, max(0.001, p2 + pshift)), 4)
+                            df.at[idx, 'p_home_v2'] = pn2
+                            if 'v2_pick' in df.columns:
+                                df.at[idx, 'v2_pick'] = r.get('home') if pn2 >= 0.5 else r.get('away')
+                                df.at[idx, 'v2_pick_prob'] = round(max(pn2, 1 - pn2), 4)
+        results.append(res)
+    for c in NEW_COLS:
+        df[c] = [x[c] for x in results]
+    return df
+
+
+def adjust_day(day: str, picks_dir: Path = PICKS_DIR) -> Dict[str, Any]:
+    picks_dir = Path(picks_dir)
+    summary: Dict[str, Any] = {'day': day, 'files': {}}
+    ids = event_team_ids(day)
+    feeds: Dict[str, Tuple[Optional[pd.DataFrame], str]] = {}
+    for name, v2 in ((f'picks-{day}.csv', False), (f'picks-v2-{day}.csv', True)):
+        p = picks_dir / name
+        if not p.exists():
+            continue
+        df = pd.read_csv(p, dtype={'event_id': str})
+        out = adjust_frame(df, day, ids=ids, feeds=feeds, is_v2=v2)
+        out.to_csv(p, index=False)
+        summary['files'][name] = out['inj_status'].value_counts().to_dict()
+    return summary
+
+
+def _short(names: Any, n: int = 7) -> str:
+    parts = [x.strip().split(' (')[0] for x in str(names or '').split(';') if x.strip()]
+    if len(parts) > n:
+        return ', '.join(parts[:n]) + f' +{len(parts) - n}'
+    return ', '.join(parts)
+
+
+def _present(v: Any) -> bool:
+    return v is not None and not (isinstance(v, float) and math.isnan(v)) and str(v).strip() not in ('', 'nan')
+
+
+def injury_badge_html(r: Dict[str, Any]) -> str:
+    st = str(r.get('inj_status') or '')
+    e = html.escape
+    if st == 'ADJUSTED':
+        d = _num(r.get('inj_spread_delta')) or 0.0
+        raw, adj = _num(r.get('raw_model_home_spread')), _num(r.get('model_home_spread'))
+        home = str(r.get('home') or 'Home')
+        det = ''
+        if raw is not None and adj is not None:
+            det = f' <span class="inj-detail">raw {e(home)} {raw:+.2f} &rarr; adj {adj:+.2f}</span>'
+        pk = 'p_home_v2' if _num(r.get('p_home_v2')) is not None else 'p_home'
+        rp, ap = _num(r.get('raw_' + pk)), _num(r.get(pk))
+        if rp is not None and ap is not None:
+            det += f' <span class="inj-detail">P(home) {rp * 100:.1f}% &rarr; {ap * 100:.1f}%</span>'
+        outs = []
+        if _present(r.get('inj_away_out')):
+            outs.append(f"{e(str(r.get('away')))} out: {e(_short(r.get('inj_away_out')))}")
+        if _present(r.get('inj_home_out')):
+            outs.append(f"{e(home)} out: {e(_short(r.get('inj_home_out')))}")
+        return (f'<span class="badge inj-adj">Injury-Adjusted &middot; Adj: {d:+.1f} pts</span>{det}'
+                + (f'<div class="inj-detail">{" | ".join(outs)}</div>' if outs else ''))
+    if st == 'NO_INJURIES':
+        return '<span class="inj-detail">Injuries checked (ESPN): none out</span>'
+    if st == 'UNAVAILABLE':
+        return '<span class="inj-detail">Injury adjustment: unavailable</span>'
+    return ''

@@ -19,6 +19,10 @@ import pandas as pd
 
 from qiso.spread_display import SPREAD_CSS, spread_row_html
 from qiso.branding import logo_html, theme_css
+try:
+    from qiso.sharp_splits import SPLITS_CSS
+except Exception:
+    SPLITS_CSS = ''
 
 ROOT = Path(__file__).resolve().parent
 PICKS_DIR = ROOT / 'reports/daily/picks'
@@ -94,6 +98,54 @@ def _rank(r: Dict[str, Any]) -> float:
         return 0.0
 
 
+def _merge_v2_columns(df: 'pd.DataFrame', picks_csv: Path) -> 'pd.DataFrame':
+    """NB-38: bring injury-adjustment + v2 columns from picks-v2-<day>.csv onto the board rows."""
+    day = picks_csv.stem.replace('picks-', '')
+    v2_path = picks_csv.parent / f'picks-v2-{day}.csv'
+    if not v2_path.exists() or 'event_id' not in df.columns:
+        return df
+    try:
+        v2 = pd.read_csv(v2_path, dtype={'event_id': str})
+    except Exception:
+        return df
+    cols = [c for c in ('p_home_v2', 'raw_p_home_v2', 'v2_pick', 'v2_pick_prob', 'ats_v2') if c in v2.columns]
+    inj = [c for c in v2.columns if c.startswith(('inj_', 'raw_')) and c not in df.columns and c not in cols]
+    if not cols and not inj:
+        return df
+    key = ['sport', 'event_id']
+    sub = v2[key + cols + inj].drop_duplicates(key)
+    df = df.copy()
+    df['sport'] = df['sport'].astype(str)
+    sub = sub.copy(); sub['sport'] = sub['sport'].astype(str)
+    return df.merge(sub, on=key, how='left')
+
+
+def _start_utc(r: Dict[str, Any]):
+    try:
+        return pd.Timestamp(str(r.get('start_pt'))[:16]).tz_localize('America/Los_Angeles').tz_convert('UTC').isoformat()
+    except Exception:
+        return None
+
+
+def _nb38_extras(r: Dict[str, Any], live_splits: Dict[str, Any]) -> str:
+    """Live ticket/money splits + injury-adjustment badge for one game row."""
+    out = ''
+    try:
+        from qiso.sharp_splits import splits_cell_html
+        out += splits_cell_html(str(r.get('sport', '')), str(r.get('away', '')), str(r.get('home', '')),
+                                _start_utc(r), live_splits)
+    except Exception:
+        pass
+    try:
+        from qiso.injury_adjust import injury_badge_html
+        badge = injury_badge_html(r)
+        if badge:
+            out += f'<div class="inj-cell">{badge}</div>'
+    except Exception:
+        pass
+    return out
+
+
 def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) -> Path:
     if picks_csv is None:
         csvs = sorted(PICKS_DIR.glob('picks-2026-*.csv'))
@@ -102,10 +154,17 @@ def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) 
     rows: List[Dict[str, Any]] = []
     as_of = 'Latest'
     if picks_csv and Path(picks_csv).exists():
-        df = pd.read_csv(picks_csv)
+        df = pd.read_csv(picks_csv, dtype={'event_id': str})
+        df = _merge_v2_columns(df, Path(picks_csv))
         rows = df.to_dict('records')
         if rows:
             as_of = str(rows[0].get('as_of', picks_csv.stem))
+
+    try:
+        from qiso.sharp_splits import load_live_splits
+        live_splits = load_live_splits()
+    except Exception:
+        live_splits = {}
 
     upcoming = [r for r in rows if str(r.get('game_state', 'pre')).lower() not in ('post', 'final') and r.get('sport_status', 'active') == 'active']
     finished = [r for r in rows if str(r.get('game_state', 'pre')).lower() in ('post', 'final')]
@@ -161,7 +220,7 @@ def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) 
             f'<td>{ou_cell}</td>'
             f'<td>{split_cell}</td>'
             f'<td>{stake_cell}</td>'
-            f'<td class="muted">{_clean_injury(r.get("injury_flags"))}</td>'
+            f'<td class="muted">{_clean_injury(r.get("injury_flags"))}{_nb38_extras(r, live_splits)}</td>'
             f'</tr>'
         )
 
@@ -233,7 +292,7 @@ details.unlined-section{{background:var(--panel);border:1px solid var(--border);
 details.unlined-section summary{{cursor:pointer;font-weight:700;color:var(--gold)}}
 .unlined-list{{margin:10px 0 0 0;padding-left:20px}}
 .unlined-list li{{margin:4px 0}}
-</style></head><body>
+</style>{SPLITS_CSS}</head><body>
 <nav class="topbar">
   <div class="brand"><strong>R · Rock City Read</strong> <span>QISO</span></div>
   <div class="nav-links">

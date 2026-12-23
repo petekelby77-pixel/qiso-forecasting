@@ -640,7 +640,7 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(503, 'Win-loss tracker unavailable')
             return
 
-        if path == '/pros-picks':
+        if path in ('/pros-picks', '/pros'):
             try:
                 from qiso.pros_picks import render_pros_picks_page
                 self._send(render_pros_picks_page().encode('utf-8'), 'text/html; charset=utf-8')
@@ -813,18 +813,39 @@ def _auto_migrate_postgres_on_startup():
 
 
 if __name__ == '__main__':
-    _auto_migrate_postgres_on_startup()
     import threading
     import subprocess
     import sys
     import time
+
+    # NB-38 cold-start fix: bind the port and start serving FIRST. Nothing network-bound (Postgres
+    # migration, ESPN live feeds, ScoresAndOdds splits) runs before the server accepts connections,
+    # so Render health checks / first visitors never hit a 502 while boot refreshes run.
+    server = ThreadingHTTPServer(('0.0.0.0', int(os.environ.get('PORT', '8000'))), Handler)
+    server.daemon_threads = True
+
+    STARTUP_DELAY = float(os.environ.get('QISO_STARTUP_DELAY', '8'))
+    REFRESH_EVERY = float(os.environ.get('QISO_REFRESH_EVERY', '600'))
+
+    def _run(cmd, timeout):
+        try:
+            subprocess.run(cmd, cwd=ROOT, check=True, timeout=timeout,
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        except Exception as exc:
+            print(f'QISO background step failed ({' '.join(cmd)}): {exc}', flush=True)
+
     def refresh_live_feeds():
+        time.sleep(STARTUP_DELAY)  # let the cold start serve health checks before any network work
+        try:
+            _auto_migrate_postgres_on_startup()
+        except Exception as exc:
+            print(f'QISO postgres migration skipped: {exc}', flush=True)
         while True:
-            try:
-                subprocess.run([sys.executable, str(ROOT / 'live_update.py'), '--days', '2'],
-                               cwd=ROOT, check=True, timeout=240)
-            except Exception as exc:
-                print(f'QISO live refresh failed: {exc}', flush=True)
-            time.sleep(600)
-    threading.Thread(target=refresh_live_feeds, daemon=True, name='qiso-live-refresh').start()
-    ThreadingHTTPServer(('0.0.0.0', int(os.environ.get('PORT', '8000'))), Handler).serve_forever()
+            _run([sys.executable, str(ROOT / 'live_update.py'), '--days', '2'], timeout=180)
+            # NB-38: live ticket/money splits + injury-adjusted projections, then re-render /daily.
+            _run([sys.executable, str(ROOT / 'refresh_nb38.py')], timeout=180)
+            time.sleep(REFRESH_EVERY)
+
+    if os.environ.get('QISO_BACKGROUND_REFRESH', 'on').lower() not in ('off', '0', 'false'):
+        threading.Thread(target=refresh_live_feeds, daemon=True, name='qiso-live-refresh').start()
+    server.serve_forever()
