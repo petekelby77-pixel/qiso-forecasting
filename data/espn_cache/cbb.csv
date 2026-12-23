@@ -8612,51 +8612,51 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401927869,2026-12-14,2026-12-14T17:00:00+00:00,cbb,2464,130183,93.0,65.0,False,Northern Arizona Lumberjacks,Justice Lions,espn
 401929435,2026-12-14,2026-12-15T01:00:00+00:00,cbb,2571,63,93.0,39.0,False,South Dakota State Jackrabbits,Buena Vista Beavers,espn
 401929443,2026-12-14,2026-12-15T01:00:00+00:00,cbb,2572,2657,70.0,43.0,False,Southern Miss Golden Eagles,Tuskegee Golden Tigers,espn
-401906798,2026-12-15,2026-12-16T00:30:00+00:00,cbb,344,2400,85,47,False,Mississippi State Bulldogs,Mississippi Valley State Delta Devils,espn
-401909499,2026-12-15,2026-12-16T01:00:00+00:00,cbb,156,116,85,53,False,Creighton Bluejays,Mount St. Mary's Mountaineers,espn
-401909570,2026-12-15,2026-12-16T00:00:00+00:00,cbb,150,2097,80,69,False,Duke Blue Devils,Campbell Fighting Camels,espn
-401909713,2026-12-15,2026-12-16T00:00:00+00:00,cbb,221,2182,93,67,False,Pittsburgh Panthers,Drexel Dragons,espn
-401909734,2026-12-15,2026-12-16T02:00:00+00:00,cbb,154,2241,96,61,False,Wake Forest Demon Deacons,Gardner-Webb Runnin' Bulldogs,espn
-401909767,2026-12-15,2026-12-16T02:00:00+00:00,cbb,38,13,99,79,False,Colorado Buffaloes,Cal Poly Mustangs,espn
-401911192,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2168,292,67,55,False,Dayton Flyers,UT Rio Grande Valley Vaqueros,espn
-401911258,2026-12-15,2026-12-16T01:00:00+00:00,cbb,139,50,93,51,False,Saint Louis Billikens,Florida A&M Rattlers,espn
-401912713,2026-12-15,2026-12-16T00:00:00+00:00,cbb,152,153,84,86,True,NC State Wolfpack,North Carolina Tar Heels,espn
-401916300,2026-12-15,2026-12-16T01:00:00+00:00,cbb,120,2415,95,51,False,Maryland Terrapins,Morgan State Bears,espn
-401916322,2026-12-15,2026-12-15T23:00:00+00:00,cbb,194,2619,99,76,False,Ohio State Buckeyes,Stony Brook Seawolves,espn
-401917574,2026-12-15,2026-12-16T03:00:00+00:00,cbb,2547,2046,81,61,False,Seattle U Redhawks,Austin Peay Governors,espn
-401917575,2026-12-15,2026-12-16T02:00:00+00:00,cbb,166,279,55,52,False,New Mexico State Aggies,Pacific Tigers,espn
-401917943,2026-12-15,2026-12-16T00:30:00+00:00,cbb,2110,2837,93,87,False,Central Arkansas Bears,East Texas A&M Lions,espn
-401918080,2026-12-15,2026-12-16T02:00:00+00:00,cbb,2579,228,57,66,False,South Carolina Gamecocks,Clemson Tigers,espn
-401919854,2026-12-15,2026-12-15T16:00:00+00:00,cbb,284,2517,100,46,False,Stonehill Skyhawks,Regis College Pride,espn
-401920206,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2670,2115,67,38,False,VCU Rams,Central Connecticut Blue Devils,espn
-401920375,2026-12-15,2026-12-16T01:00:00+00:00,cbb,2900,28,81,63,False,St. Thomas Tommies,UC San Diego Tritons,espn
-401920418,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2272,2428,86,58,False,High Point Panthers,North Carolina Central Eagles,espn
-401920689,2026-12-15,2026-12-16T00:00:00+00:00,cbb,41,2169,97,54,False,UConn Huskies,Delaware State Hornets,espn
-401920754,2026-12-15,2026-12-16T00:00:00+00:00,cbb,145,2754,94,64,False,Ole Miss Rebels,Youngstown State Penguins,espn
-401920802,2026-12-15,2026-12-16T01:00:00+00:00,cbb,2393,2,64,87,True,Middle Tennessee Blue Raiders,Auburn Tigers,espn
-401920892,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2550,2430,76,61,False,Seton Hall Pirates,UNC Greensboro Spartans,espn
-401920909,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2184,48,68,71,False,Duquesne Dukes,Delaware Blue Hens,espn
-401920968,2026-12-15,2026-12-15T22:00:00+00:00,cbb,2413,2453,80,69,False,Morehead State Eagles,North Alabama Lions,espn
-401921039,2026-12-15,2026-12-16T01:00:00+00:00,cbb,202,2296,86,66,False,Tulsa Golden Hurricane,Jackson State Tigers,espn
-401921137,2026-12-15,2026-12-16T00:30:00+00:00,cbb,2641,2916,79,35,False,Texas Tech Red Raiders,Incarnate Word Cardinals,espn
-401921195,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2429,314,84,71,False,Charlotte 49ers,Iona Gaels,espn
-401921290,2026-12-15,2026-12-16T00:00:00+00:00,cbb,107,477,90,42,False,Holy Cross Crusaders,Lesley Lynx,espn
-401921744,2026-12-15,2026-12-16T02:00:00+00:00,cbb,252,2692,106,57,False,BYU Cougars,Weber State Wildcats,espn
-401922057,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2515,495,93,43,False,Radford Highlanders,Bluefield Ramblin' Rams,espn
-401922511,2026-12-15,2026-12-16T01:00:00+00:00,cbb,339,2181,74,79,False,Evansville Purple Aces,Drake Bulldogs,espn
-401922512,2026-12-15,2026-12-16T00:00:00+00:00,cbb,82,282,79,64,False,UIC Flames,Indiana State Sycamores,espn
-401924885,2026-12-15,2026-12-15T22:00:00+00:00,cbb,2405,2561,77,78,False,Monmouth Hawks,Siena Saints,espn
-401924900,2026-12-15,2026-12-16T02:00:00+00:00,cbb,167,2382,92,77,False,New Mexico Lobos,Mercer Bears,espn
-401925643,2026-12-15,2026-12-16T01:00:00+00:00,cbb,2010,2917,82,34,False,Alabama A&M Bulldogs,LeMoyne-Owen Magicians,espn
-401926110,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2193,94,84,66,False,East Tennessee State Buccaneers,Northern Kentucky Norse,espn
-401926119,2026-12-15,2026-12-15T17:00:00+00:00,cbb,2535,2081,86,51,False,Samford Bulldogs,Bryan Lions,espn
-401926121,2026-12-15,2026-12-15T22:00:00+00:00,cbb,2504,2637,103,51,False,Prairie View A&M Panthers,Texas College Steers,espn
-401926872,2026-12-15,2026-12-16T01:00:00+00:00,cbb,2031,270,84,69,False,Little Rock Trojans,Milwaukee Panthers,espn
-401928349,2026-12-15,2026-12-15T17:00:00+00:00,cbb,2506,2019,107,65,False,Presbyterian Blue Hose,Allen Yellow Jackets,espn
-401928798,2026-12-15,2026-12-16T01:45:00+00:00,cbb,2437,2534,67,71,False,Omaha Mavericks,Sam Houston Bearkats,espn
-401929043,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2815,433,104,48,False,Lindenwood Lions,Westminster (MO) Blue Jays,espn
-401929361,2026-12-15,2026-12-15T17:00:00+00:00,cbb,250,2326,102,60,False,UT Arlington Mavericks,LeTourneau Yellow Jackets,espn
-401929622,2026-12-15,2026-12-16T00:30:00+00:00,cbb,2636,3158,85,55,False,UTSA Roadrunners,Our Lady of the Lake Saints,espn
+401906798,2026-12-15,2026-12-16T00:30:00+00:00,cbb,344,2400,85.0,47.0,False,Mississippi State Bulldogs,Mississippi Valley State Delta Devils,espn
+401909499,2026-12-15,2026-12-16T01:00:00+00:00,cbb,156,116,85.0,53.0,False,Creighton Bluejays,Mount St. Mary's Mountaineers,espn
+401909570,2026-12-15,2026-12-16T00:00:00+00:00,cbb,150,2097,80.0,69.0,False,Duke Blue Devils,Campbell Fighting Camels,espn
+401909713,2026-12-15,2026-12-16T00:00:00+00:00,cbb,221,2182,93.0,67.0,False,Pittsburgh Panthers,Drexel Dragons,espn
+401909734,2026-12-15,2026-12-16T02:00:00+00:00,cbb,154,2241,96.0,61.0,False,Wake Forest Demon Deacons,Gardner-Webb Runnin' Bulldogs,espn
+401909767,2026-12-15,2026-12-16T02:00:00+00:00,cbb,38,13,99.0,79.0,False,Colorado Buffaloes,Cal Poly Mustangs,espn
+401911192,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2168,292,67.0,55.0,False,Dayton Flyers,UT Rio Grande Valley Vaqueros,espn
+401911258,2026-12-15,2026-12-16T01:00:00+00:00,cbb,139,50,93.0,51.0,False,Saint Louis Billikens,Florida A&M Rattlers,espn
+401912713,2026-12-15,2026-12-16T00:00:00+00:00,cbb,152,153,84.0,86.0,True,NC State Wolfpack,North Carolina Tar Heels,espn
+401916300,2026-12-15,2026-12-16T01:00:00+00:00,cbb,120,2415,95.0,51.0,False,Maryland Terrapins,Morgan State Bears,espn
+401916322,2026-12-15,2026-12-15T23:00:00+00:00,cbb,194,2619,99.0,76.0,False,Ohio State Buckeyes,Stony Brook Seawolves,espn
+401917574,2026-12-15,2026-12-16T03:00:00+00:00,cbb,2547,2046,81.0,61.0,False,Seattle U Redhawks,Austin Peay Governors,espn
+401917575,2026-12-15,2026-12-16T02:00:00+00:00,cbb,166,279,55.0,52.0,False,New Mexico State Aggies,Pacific Tigers,espn
+401917943,2026-12-15,2026-12-16T00:30:00+00:00,cbb,2110,2837,93.0,87.0,False,Central Arkansas Bears,East Texas A&M Lions,espn
+401918080,2026-12-15,2026-12-16T02:00:00+00:00,cbb,2579,228,57.0,66.0,False,South Carolina Gamecocks,Clemson Tigers,espn
+401919854,2026-12-15,2026-12-15T16:00:00+00:00,cbb,284,2517,100.0,46.0,False,Stonehill Skyhawks,Regis College Pride,espn
+401920206,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2670,2115,67.0,38.0,False,VCU Rams,Central Connecticut Blue Devils,espn
+401920375,2026-12-15,2026-12-16T01:00:00+00:00,cbb,2900,28,81.0,63.0,False,St. Thomas Tommies,UC San Diego Tritons,espn
+401920418,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2272,2428,86.0,58.0,False,High Point Panthers,North Carolina Central Eagles,espn
+401920689,2026-12-15,2026-12-16T00:00:00+00:00,cbb,41,2169,97.0,54.0,False,UConn Huskies,Delaware State Hornets,espn
+401920754,2026-12-15,2026-12-16T00:00:00+00:00,cbb,145,2754,94.0,64.0,False,Ole Miss Rebels,Youngstown State Penguins,espn
+401920802,2026-12-15,2026-12-16T01:00:00+00:00,cbb,2393,2,64.0,87.0,True,Middle Tennessee Blue Raiders,Auburn Tigers,espn
+401920892,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2550,2430,76.0,61.0,False,Seton Hall Pirates,UNC Greensboro Spartans,espn
+401920909,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2184,48,68.0,71.0,False,Duquesne Dukes,Delaware Blue Hens,espn
+401920968,2026-12-15,2026-12-15T22:00:00+00:00,cbb,2413,2453,80.0,69.0,False,Morehead State Eagles,North Alabama Lions,espn
+401921039,2026-12-15,2026-12-16T01:00:00+00:00,cbb,202,2296,86.0,66.0,False,Tulsa Golden Hurricane,Jackson State Tigers,espn
+401921137,2026-12-15,2026-12-16T00:30:00+00:00,cbb,2641,2916,79.0,35.0,False,Texas Tech Red Raiders,Incarnate Word Cardinals,espn
+401921195,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2429,314,84.0,71.0,False,Charlotte 49ers,Iona Gaels,espn
+401921290,2026-12-15,2026-12-16T00:00:00+00:00,cbb,107,477,90.0,42.0,False,Holy Cross Crusaders,Lesley Lynx,espn
+401921744,2026-12-15,2026-12-16T02:00:00+00:00,cbb,252,2692,106.0,57.0,False,BYU Cougars,Weber State Wildcats,espn
+401922057,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2515,495,93.0,43.0,False,Radford Highlanders,Bluefield Ramblin' Rams,espn
+401922511,2026-12-15,2026-12-16T01:00:00+00:00,cbb,339,2181,74.0,79.0,False,Evansville Purple Aces,Drake Bulldogs,espn
+401922512,2026-12-15,2026-12-16T00:00:00+00:00,cbb,82,282,79.0,64.0,False,UIC Flames,Indiana State Sycamores,espn
+401924885,2026-12-15,2026-12-15T22:00:00+00:00,cbb,2405,2561,77.0,78.0,False,Monmouth Hawks,Siena Saints,espn
+401924900,2026-12-15,2026-12-16T02:00:00+00:00,cbb,167,2382,92.0,77.0,False,New Mexico Lobos,Mercer Bears,espn
+401925643,2026-12-15,2026-12-16T01:00:00+00:00,cbb,2010,2917,82.0,34.0,False,Alabama A&M Bulldogs,LeMoyne-Owen Magicians,espn
+401926110,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2193,94,84.0,66.0,False,East Tennessee State Buccaneers,Northern Kentucky Norse,espn
+401926119,2026-12-15,2026-12-15T17:00:00+00:00,cbb,2535,2081,86.0,51.0,False,Samford Bulldogs,Bryan Lions,espn
+401926121,2026-12-15,2026-12-15T22:00:00+00:00,cbb,2504,2637,103.0,51.0,False,Prairie View A&M Panthers,Texas College Steers,espn
+401926872,2026-12-15,2026-12-16T01:00:00+00:00,cbb,2031,270,84.0,69.0,False,Little Rock Trojans,Milwaukee Panthers,espn
+401928349,2026-12-15,2026-12-15T17:00:00+00:00,cbb,2506,2019,107.0,65.0,False,Presbyterian Blue Hose,Allen Yellow Jackets,espn
+401928798,2026-12-15,2026-12-16T01:45:00+00:00,cbb,2437,2534,67.0,71.0,False,Omaha Mavericks,Sam Houston Bearkats,espn
+401929043,2026-12-15,2026-12-16T00:00:00+00:00,cbb,2815,433,104.0,48.0,False,Lindenwood Lions,Westminster (MO) Blue Jays,espn
+401929361,2026-12-15,2026-12-15T17:00:00+00:00,cbb,250,2326,102.0,60.0,False,UT Arlington Mavericks,LeTourneau Yellow Jackets,espn
+401929622,2026-12-15,2026-12-16T00:30:00+00:00,cbb,2636,3158,85.0,55.0,False,UTSA Roadrunners,Our Lady of the Lake Saints,espn
 401902285,2026-12-16,2026-12-17T00:00:00+00:00,cbb,2086,2908,88,48,False,Butler Bulldogs,South Carolina Upstate Spartans,espn
 401906766,2026-12-16,2026-12-17T00:00:00+00:00,cbb,58,333,91,102,False,South Florida Bulls,Alabama Crimson Tide,espn
 401906788,2026-12-16,2026-12-16T23:00:00+00:00,cbb,61,2698,90,71,False,Georgia Bulldogs,West Georgia Wolves,espn
@@ -8959,71 +8959,99 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401932059,2026-12-21,2026-12-22T02:30:00+00:00,cbb,2638,2309,61,65,False,UTEP Miners,Kent State Golden Flashes,espn
 401932195,2026-12-21,2026-12-21T19:00:00+00:00,cbb,2229,3174,123,48,False,Florida International Panthers,Trinity College of Jacksonville Eagles,espn
 401942284,2026-12-21,2026-12-22T01:30:00+00:00,cbb,166,131646,121,56,False,New Mexico State Aggies,Nelson American Indian Warriors,espn
-401906813,2026-12-22,2026-12-23T01:30:00+00:00,cbb,2567,201,,,False,SMU Mustangs,Oklahoma Sooners,espn
-401909511,2026-12-22,2026-12-23T01:00:00+00:00,cbb,305,2099,,,False,DePaul Blue Demons,Canisius Golden Griffins,espn
-401909724,2026-12-22,2026-12-22T21:00:00+00:00,cbb,183,2066,92.0,44.0,False,Syracuse Orange,Binghamton Bearcats,espn
-401909736,2026-12-22,2026-12-22T21:00:00+00:00,cbb,154,2506,94.0,76.0,False,Wake Forest Demon Deacons,Presbyterian Blue Hose,espn
-401909769,2026-12-22,2026-12-22T20:00:00+00:00,cbb,38,155,106.0,58.0,False,Colorado Buffaloes,North Dakota Fighting Hawks,espn
-401911061,2026-12-22,2026-12-22T19:00:00+00:00,cbb,189,508,102.0,54.0,False,Bowling Green Falcons,Cornerstone CORNERSTNE,espn
-401911317,2026-12-22,2026-12-22T21:00:00+00:00,cbb,225,2619,78.0,71.0,False,Brown Bears,Stony Brook Seawolves,espn
-401911354,2026-12-22,2026-12-23T01:00:00+00:00,cbb,2253,2378,,,False,Grand Canyon Lopes,UMBC Retrievers,espn
-401911387,2026-12-22,2026-12-22T17:00:00+00:00,cbb,85,2127,98.0,78.0,False,IU Indianapolis Jaguars,Charleston Southern Buccaneers,espn
-401911478,2026-12-22,2026-12-23T00:30:00+00:00,cbb,23,28,,,False,San José State Spartans,UC San Diego Tritons,espn
-401911529,2026-12-22,2026-12-23T03:00:00+00:00,cbb,2547,302,,,False,Seattle U Redhawks,UC Davis Aggies,espn
-401911831,2026-12-22,2026-12-23T00:30:00+00:00,cbb,2635,2382,,,False,Tennessee Tech Golden Eagles,Mercer Bears,espn
-401916323,2026-12-22,2026-12-22T21:00:00+00:00,cbb,194,2400,74.0,55.0,False,Ohio State Buckeyes,Mississippi Valley State Delta Devils,espn
-401917584,2026-12-22,2026-12-22T21:00:00+00:00,cbb,301,2934,76.0,72.0,False,San Diego Toreros,Cal State Bakersfield Roadrunners,espn
-401917585,2026-12-22,2026-12-23T02:00:00+00:00,cbb,2608,108,,,False,Saint Mary's Gaels,Harvard Crimson,espn
-401917586,2026-12-22,2026-12-23T03:00:00+00:00,cbb,16,279,,,False,Sacramento State Hornets,Pacific Tigers,espn
-401917587,2026-12-22,2026-12-22T22:00:00+00:00,cbb,299,2501,75.0,83.0,False,Long Beach State Beach,Portland Pilots,espn
-401918082,2026-12-22,2026-12-22T19:00:00+00:00,cbb,228,2142,72.0,61.0,False,Clemson Tigers,Colgate Raiders,espn
-401918460,2026-12-22,2026-12-22T17:00:00+00:00,cbb,2729,324,88.0,80.0,False,William & Mary Tribe,Coastal Carolina Chanticleers,espn
-401918965,2026-12-22,2026-12-22T18:00:00+00:00,cbb,152,2010,88.0,42.0,False,NC State Wolfpack,Alabama A&M Bulldogs,espn
-401918990,2026-12-22,2026-12-23T01:00:00+00:00,cbb,235,2031,,,False,Memphis Tigers,Little Rock Trojans,espn
-401919013,2026-12-22,2026-12-22T17:00:00+00:00,cbb,2655,98,88.0,93.0,True,Tulane Green Wave,Western Kentucky Hilltoppers,espn
-401919054,2026-12-22,2026-12-23T01:00:00+00:00,cbb,2628,2277,,,False,TCU Horned Frogs,Houston Christian Huskies,espn
-401919742,2026-12-22,2026-12-23T01:00:00+00:00,cbb,142,2130,,,False,Missouri Tigers,Chicago State Cougars,espn
-401920127,2026-12-22,2026-12-23T03:00:00+00:00,cbb,2439,13,,,False,UNLV Rebels,Cal Poly Mustangs,espn
-401920295,2026-12-22,2026-12-22T20:00:00+00:00,cbb,2239,134743,108.0,44.0,False,Cal State Fullerton Titans,Grace (CA) Talons,espn
-401920303,2026-12-22,2026-12-23T03:00:00+00:00,cbb,2463,2449,,,False,Cal State Northridge Matadors,North Dakota State Bison,espn
-401920574,2026-12-22,2026-12-23T01:30:00+00:00,cbb,2752,156,,,False,Xavier Musketeers,Creighton Bluejays,espn
-401920725,2026-12-22,2026-12-23T03:00:00+00:00,cbb,331,265,,,True,Eastern Washington Eagles,Washington State Cougars,espn
-401920804,2026-12-22,2026-12-23T01:30:00+00:00,cbb,2,2329,,,False,Auburn Tigers,Lehigh Mountain Hawks,espn
-401920854,2026-12-22,2026-12-23T01:00:00+00:00,cbb,24,2900,,,False,Stanford Cardinal,St. Thomas Tommies,espn
-401920898,2026-12-22,2026-12-23T01:00:00+00:00,cbb,275,2870,,,False,Wisconsin Badgers,Purdue Fort Wayne Mastodons,espn
-401921040,2026-12-22,2026-12-22T20:00:00+00:00,cbb,2348,2296,65.0,52.0,False,Louisiana Tech Bulldogs,Jackson State Tigers,espn
-401921103,2026-12-22,2026-12-22T19:00:00+00:00,cbb,242,2640,79.0,83.0,False,Rice Owls,Texas Southern Tigers,espn
-401921745,2026-12-22,2026-12-23T02:00:00+00:00,cbb,252,2325,,,False,BYU Cougars,La Salle Explorers,espn
-401921759,2026-12-22,2026-12-22T18:00:00+00:00,cbb,2116,119,83.0,48.0,False,UCF Knights,Towson Tigers,espn
-401921762,2026-12-22,2026-12-23T02:00:00+00:00,cbb,254,253,,,False,Utah Utes,Southern Utah Thunderbirds,espn
-401921807,2026-12-22,2026-12-22T18:00:00+00:00,cbb,96,2529,91.0,66.0,False,Kentucky Wildcats,Sacred Heart Pioneers,espn
-401921823,2026-12-22,2026-12-22T21:00:00+00:00,cbb,2579,2428,98.0,62.0,False,South Carolina Gamecocks,North Carolina Central Eagles,espn
-401922520,2026-12-22,2026-12-23T02:00:00+00:00,cbb,2674,339,,,False,Valparaiso Beacons,Evansville Purple Aces,espn
-401923314,2026-12-22,2026-12-22T18:00:00+00:00,cbb,160,2217,66.0,70.0,False,New Hampshire Wildcats,Fairfield Stags,espn
-401925635,2026-12-22,2026-12-22T20:00:00+00:00,cbb,256,2154,70.0,57.0,False,James Madison Dukes,Coppin State Eagles,espn
-401925666,2026-12-22,2026-12-23T04:59:00+00:00,cbb,62,2011,,,False,Hawai'i Rainbow Warriors,Alabama State Hornets,espn
-401925778,2026-12-22,2026-12-22T19:00:00+00:00,cbb,2166,2630,98.0,79.0,False,Davidson Wildcats,UT Martin Skyhawks,espn
-401925836,2026-12-22,2026-12-22T19:00:00+00:00,cbb,249,3154,116.0,54.0,False,North Texas Mean Green,Southwest Mustangs,espn
-401925844,2026-12-22,2026-12-22T21:00:00+00:00,cbb,2335,2379,97.0,50.0,False,Liberty Flames,Maryland Eastern Shore Hawks,espn
-401925885,2026-12-22,2026-12-22T20:00:00+00:00,cbb,147,2465,115.0,50.0,False,Montana State Bobcats,Northwest University Eagles,espn
-401926072,2026-12-22,2026-12-22T20:00:00+00:00,cbb,2197,3107,112.0,42.0,False,Eastern Illinois Panthers,East West Phantoms,espn
-401926139,2026-12-22,2026-12-22T21:00:00+00:00,cbb,26,27,82.0,50.0,False,UCLA Bruins,UC Riverside Highlanders,espn
-401926156,2026-12-22,2026-12-22T17:00:00+00:00,cbb,2546,126824,87.0,65.0,False,Southeast Missouri State Redhawks,Saint Mary of the Woods Pomeroys,espn
-401926775,2026-12-22,2026-12-23T03:00:00+00:00,cbb,30,2711,,,False,USC Trojans,Western Michigan Broncos,espn
-401929376,2026-12-22,2026-12-22T21:00:00+00:00,cbb,145,2572,85.0,56.0,True,Ole Miss Rebels,Southern Miss Golden Eagles,espn
-401929402,2026-12-22,2026-12-23T01:00:00+00:00,cbb,198,3079,,,False,Oral Roberts Golden Eagles,Central Baptist Mustangs,espn
-401929446,2026-12-22,2026-12-23T01:30:00+00:00,cbb,2032,3168,,,False,Arkansas State Red Wolves,Crowley's Ridge Pioneers,espn
-401929451,2026-12-22,2026-12-22T18:00:00+00:00,cbb,2247,3189,94.0,62.0,False,Georgia State Panthers,Coastal Georgia Mariner,espn
-401929453,2026-12-22,2026-12-22T18:00:00+00:00,cbb,295,3111,78.0,66.0,False,Old Dominion Monarchs,Apprentice School Builders,espn
-401929619,2026-12-22,2026-12-22T18:00:00+00:00,cbb,2612,2871,94.0,59.0,False,Saint Peter's Peacocks,Kean Cougars,espn
-401929623,2026-12-22,2026-12-22T18:00:00+00:00,cbb,2636,2281,107.0,62.0,False,UTSA Roadrunners,Huston Tillotson Rams,espn
+401906813,2026-12-22,2026-12-23T01:30:00+00:00,cbb,2567,201,73,51,False,SMU Mustangs,Oklahoma Sooners,espn
+401909511,2026-12-22,2026-12-23T01:00:00+00:00,cbb,305,2099,81,44,False,DePaul Blue Demons,Canisius Golden Griffins,espn
+401909561,2026-12-22,2026-12-23T00:00:00+00:00,cbb,103,284,57,55,False,Boston College Eagles,Stonehill Skyhawks,espn
+401909704,2026-12-22,2026-12-22T23:00:00+00:00,cbb,52,2065,76,73,False,Florida State Seminoles,Bethune-Cookman Wildcats,espn
+401909724,2026-12-22,2026-12-22T21:00:00+00:00,cbb,183,2066,92,44,False,Syracuse Orange,Binghamton Bearcats,espn
+401909736,2026-12-22,2026-12-22T21:00:00+00:00,cbb,154,2506,94,76,False,Wake Forest Demon Deacons,Presbyterian Blue Hose,espn
+401909769,2026-12-22,2026-12-22T20:00:00+00:00,cbb,38,155,106,58,False,Colorado Buffaloes,North Dakota Fighting Hawks,espn
+401909794,2026-12-22,2026-12-22T23:00:00+00:00,cbb,2305,282,91,61,False,Kansas Jayhawks,Indiana State Sycamores,espn
+401911061,2026-12-22,2026-12-22T19:00:00+00:00,cbb,189,508,102,54,False,Bowling Green Falcons,Cornerstone CORNERSTNE,espn
+401911062,2026-12-22,2026-12-22T23:00:00+00:00,cbb,227,2084,67,59,False,Rhode Island Rams,Buffalo Bulls,espn
+401911063,2026-12-22,2026-12-23T00:00:00+00:00,cbb,8,2117,88,57,False,Arkansas Razorbacks,Central Michigan Chippewas,espn
+401911064,2026-12-22,2026-12-23T00:00:00+00:00,cbb,193,2750,70,61,False,Miami (OH) RedHawks,Wright State Raiders,espn
+401911317,2026-12-22,2026-12-22T21:00:00+00:00,cbb,225,2619,78,71,False,Brown Bears,Stony Brook Seawolves,espn
+401911354,2026-12-22,2026-12-23T01:00:00+00:00,cbb,2253,2378,94,54,False,Grand Canyon Lopes,UMBC Retrievers,espn
+401911387,2026-12-22,2026-12-22T17:00:00+00:00,cbb,85,2127,98,78,False,IU Indianapolis Jaguars,Charleston Southern Buccaneers,espn
+401911478,2026-12-22,2026-12-23T00:30:00+00:00,cbb,23,28,83,67,False,San José State Spartans,UC San Diego Tritons,espn
+401911529,2026-12-22,2026-12-23T03:00:00+00:00,cbb,2547,302,85,71,False,Seattle U Redhawks,UC Davis Aggies,espn
+401911830,2026-12-22,2026-12-23T00:00:00+00:00,cbb,2193,231,86,84,False,East Tennessee State Buccaneers,Furman Paladins,espn
+401911831,2026-12-22,2026-12-23T00:30:00+00:00,cbb,2635,2382,95,86,False,Tennessee Tech Golden Eagles,Mercer Bears,espn
+401911832,2026-12-22,2026-12-23T00:00:00+00:00,cbb,236,2535,74,78,False,Chattanooga Mocs,Samford Bulldogs,espn
+401911833,2026-12-22,2026-12-22T23:00:00+00:00,cbb,2747,2717,72,84,False,Wofford Terriers,Western Carolina Catamounts,espn
+401912219,2026-12-22,2026-12-22T23:00:00+00:00,cbb,219,44,73,57,False,Pennsylvania Quakers,American University Eagles,espn
+401916295,2026-12-22,2026-12-23T00:00:00+00:00,cbb,84,161,92,61,False,Indiana Hoosiers,Fairleigh Dickinson Knights,espn
+401916323,2026-12-22,2026-12-22T21:00:00+00:00,cbb,194,2400,74,55,False,Ohio State Buckeyes,Mississippi Valley State Delta Devils,espn
+401917179,2026-12-22,2026-12-23T00:00:00+00:00,cbb,213,2603,55,66,True,Penn State Nittany Lions,Saint Joseph's Hawks,espn
+401917584,2026-12-22,2026-12-22T21:00:00+00:00,cbb,301,2934,76,72,False,San Diego Toreros,Cal State Bakersfield Roadrunners,espn
+401917585,2026-12-22,2026-12-23T02:00:00+00:00,cbb,2608,108,87,72,False,Saint Mary's Gaels,Harvard Crimson,espn
+401917586,2026-12-22,2026-12-23T03:00:00+00:00,cbb,16,279,75,83,False,Sacramento State Hornets,Pacific Tigers,espn
+401917587,2026-12-22,2026-12-22T22:00:00+00:00,cbb,299,2501,75,83,False,Long Beach State Beach,Portland Pilots,espn
+401917588,2026-12-22,2026-12-22T23:00:00+00:00,cbb,2351,2751,71,67,False,Loyola Marymount Lions,Wyoming Cowboys,espn
+401918063,2026-12-22,2026-12-22T23:00:00+00:00,cbb,25,111,73,57,False,California Golden Bears,Northeastern Huskies,espn
+401918082,2026-12-22,2026-12-22T19:00:00+00:00,cbb,228,2142,72,61,False,Clemson Tigers,Colgate Raiders,espn
+401918460,2026-12-22,2026-12-22T17:00:00+00:00,cbb,2729,324,88,80,False,William & Mary Tribe,Coastal Carolina Chanticleers,espn
+401918965,2026-12-22,2026-12-22T18:00:00+00:00,cbb,152,2010,88,42,False,NC State Wolfpack,Alabama A&M Bulldogs,espn
+401918990,2026-12-22,2026-12-23T01:00:00+00:00,cbb,235,2031,102,67,False,Memphis Tigers,Little Rock Trojans,espn
+401919000,2026-12-22,2026-12-23T00:00:00+00:00,cbb,232,58,81,86,False,Charleston Cougars,South Florida Bulls,espn
+401919013,2026-12-22,2026-12-22T17:00:00+00:00,cbb,2655,98,88,93,True,Tulane Green Wave,Western Kentucky Hilltoppers,espn
+401919054,2026-12-22,2026-12-23T01:00:00+00:00,cbb,2628,2277,99,79,False,TCU Horned Frogs,Houston Christian Huskies,espn
+401919742,2026-12-22,2026-12-23T01:00:00+00:00,cbb,142,2130,71,48,False,Missouri Tigers,Chicago State Cougars,espn
+401919814,2026-12-22,2026-12-22T23:00:00+00:00,cbb,21,112358,86,49,False,San Diego State Aztecs,Long Island University Sharks,espn
+401920082,2026-12-22,2026-12-23T00:00:00+00:00,cbb,2244,2803,77,63,False,George Mason Patriots,Bryant Bulldogs,espn
+401920127,2026-12-22,2026-12-23T03:00:00+00:00,cbb,2439,13,92,89,False,UNLV Rebels,Cal Poly Mustangs,espn
+401920208,2026-12-22,2026-12-23T00:00:00+00:00,cbb,2670,2415,100,71,False,VCU Rams,Morgan State Bears,espn
+401920295,2026-12-22,2026-12-22T20:00:00+00:00,cbb,2239,134743,108,44,False,Cal State Fullerton Titans,Grace (CA) Talons,espn
+401920303,2026-12-22,2026-12-23T03:00:00+00:00,cbb,2463,2449,90,74,False,Cal State Northridge Matadors,North Dakota State Bison,espn
+401920314,2026-12-22,2026-12-23T00:00:00+00:00,cbb,59,2344,84,74,False,Georgia Tech Yellow Jackets,Longwood Lancers,espn
+401920574,2026-12-22,2026-12-23T01:30:00+00:00,cbb,2752,156,71,65,False,Xavier Musketeers,Creighton Bluejays,espn
+401920575,2026-12-22,2026-12-22T23:30:00+00:00,cbb,222,2507,73,64,False,Villanova Wildcats,Providence Friars,espn
+401920725,2026-12-22,2026-12-23T03:00:00+00:00,cbb,331,265,59,65,True,Eastern Washington Eagles,Washington State Cougars,espn
+401920804,2026-12-22,2026-12-23T01:30:00+00:00,cbb,2,2329,90,59,False,Auburn Tigers,Lehigh Mountain Hawks,espn
+401920854,2026-12-22,2026-12-23T01:00:00+00:00,cbb,24,2900,72,59,False,Stanford Cardinal,St. Thomas Tommies,espn
+401920898,2026-12-22,2026-12-23T01:00:00+00:00,cbb,275,2870,71,40,False,Wisconsin Badgers,Purdue Fort Wayne Mastodons,espn
+401921040,2026-12-22,2026-12-22T20:00:00+00:00,cbb,2348,2296,65,52,False,Louisiana Tech Bulldogs,Jackson State Tigers,espn
+401921103,2026-12-22,2026-12-22T19:00:00+00:00,cbb,242,2640,79,83,False,Rice Owls,Texas Southern Tigers,espn
+401921147,2026-12-22,2026-12-23T00:00:00+00:00,cbb,2515,2210,77,73,False,Radford Highlanders,Elon Phoenix,espn
+401921164,2026-12-22,2026-12-22T23:00:00+00:00,cbb,2429,2448,89,70,False,Charlotte 49ers,North Carolina A&T Aggies,espn
+401921745,2026-12-22,2026-12-23T02:00:00+00:00,cbb,252,2325,78,49,False,BYU Cougars,La Salle Explorers,espn
+401921751,2026-12-22,2026-12-23T00:00:00+00:00,cbb,2132,2368,73,55,False,Cincinnati Bearcats,Marist Red Foxes,espn
+401921759,2026-12-22,2026-12-22T18:00:00+00:00,cbb,2116,119,83,48,False,UCF Knights,Towson Tigers,espn
+401921762,2026-12-22,2026-12-23T02:00:00+00:00,cbb,254,253,68,58,False,Utah Utes,Southern Utah Thunderbirds,espn
+401921807,2026-12-22,2026-12-22T18:00:00+00:00,cbb,96,2529,91,66,False,Kentucky Wildcats,Sacred Heart Pioneers,espn
+401921813,2026-12-22,2026-12-22T23:00:00+00:00,cbb,99,309,83,66,False,LSU Tigers,Louisiana Ragin' Cajuns,espn
+401921823,2026-12-22,2026-12-22T21:00:00+00:00,cbb,2579,2428,98,62,False,South Carolina Gamecocks,North Carolina Central Eagles,espn
+401922519,2026-12-22,2026-12-23T00:00:00+00:00,cbb,2181,79,79,70,False,Drake Bulldogs,Southern Illinois Salukis,espn
+401922520,2026-12-22,2026-12-23T02:00:00+00:00,cbb,2674,339,82,75,False,Valparaiso Beacons,Evansville Purple Aces,espn
+401923314,2026-12-22,2026-12-22T18:00:00+00:00,cbb,160,2217,66,70,False,New Hampshire Wildcats,Fairfield Stags,espn
+401924740,2026-12-22,2026-12-23T00:00:00+00:00,cbb,163,218,67,78,False,Princeton Tigers,Temple Owls,espn
+401925635,2026-12-22,2026-12-22T20:00:00+00:00,cbb,256,2154,70,57,False,James Madison Dukes,Coppin State Eagles,espn
+401925666,2026-12-22,2026-12-23T04:59:00+00:00,cbb,62,2011,79,67,False,Hawai'i Rainbow Warriors,Alabama State Hornets,espn
+401925759,2026-12-22,2026-12-22T23:00:00+00:00,cbb,127,2473,100,57,False,Michigan State Spartans,Oakland Golden Grizzlies,espn
+401925778,2026-12-22,2026-12-22T19:00:00+00:00,cbb,2166,2630,98,79,False,Davidson Wildcats,UT Martin Skyhawks,espn
+401925836,2026-12-22,2026-12-22T19:00:00+00:00,cbb,249,3154,116,54,False,North Texas Mean Green,Southwest Mustangs,espn
+401925844,2026-12-22,2026-12-22T21:00:00+00:00,cbb,2335,2379,97,50,False,Liberty Flames,Maryland Eastern Shore Hawks,espn
+401925885,2026-12-22,2026-12-22T20:00:00+00:00,cbb,147,2465,115,50,False,Montana State Bobcats,Northwest University Eagles,espn
+401925903,2026-12-22,2026-12-22T23:00:00+00:00,cbb,2182,2450,77,73,False,Drexel Dragons,Norfolk State Spartans,espn
+401926072,2026-12-22,2026-12-22T20:00:00+00:00,cbb,2197,3107,112,42,False,Eastern Illinois Panthers,East West Phantoms,espn
+401926139,2026-12-22,2026-12-22T21:00:00+00:00,cbb,26,27,82,50,False,UCLA Bruins,UC Riverside Highlanders,espn
+401926156,2026-12-22,2026-12-22T17:00:00+00:00,cbb,2546,126824,87,65,False,Southeast Missouri State Redhawks,Saint Mary of the Woods Pomeroys,espn
+401926775,2026-12-22,2026-12-23T03:00:00+00:00,cbb,30,2711,82,62,False,USC Trojans,Western Michigan Broncos,espn
+401928355,2026-12-22,2026-12-23T00:00:00+00:00,cbb,278,2540,68,56,False,Fresno State Bulldogs,UC Santa Barbara Gauchos,espn
+401929376,2026-12-22,2026-12-22T21:00:00+00:00,cbb,145,2572,85,56,True,Ole Miss Rebels,Southern Miss Golden Eagles,espn
+401929402,2026-12-22,2026-12-23T01:00:00+00:00,cbb,198,3079,105,57,False,Oral Roberts Golden Eagles,Central Baptist Mustangs,espn
+401929446,2026-12-22,2026-12-23T01:30:00+00:00,cbb,2032,3168,101,50,False,Arkansas State Red Wolves,Crowley's Ridge Pioneers,espn
+401929451,2026-12-22,2026-12-22T18:00:00+00:00,cbb,2247,3189,94,62,False,Georgia State Panthers,Coastal Georgia Mariner,espn
+401929453,2026-12-22,2026-12-22T18:00:00+00:00,cbb,295,3111,78,66,False,Old Dominion Monarchs,Apprentice School Builders,espn
+401929619,2026-12-22,2026-12-22T18:00:00+00:00,cbb,2612,2871,94,59,False,Saint Peter's Peacocks,Kean Cougars,espn
+401929623,2026-12-22,2026-12-22T18:00:00+00:00,cbb,2636,2281,107,62,False,UTSA Roadrunners,Huston Tillotson Rams,espn
 401911194,2026-12-23,2026-12-24T00:00:00+00:00,cbb,2168,2545,,,False,Dayton Flyers,SE Louisiana Lions,espn
 401917589,2026-12-23,2026-12-23T23:00:00+00:00,cbb,204,2541,,,True,Oregon State Beavers,Santa Clara Broncos,espn
 401920576,2026-12-23,2026-12-23T23:00:00+00:00,cbb,2086,269,,,False,Butler Bulldogs,Marquette Golden Eagles,espn
 401920577,2026-12-23,2026-12-24T01:00:00+00:00,cbb,2550,2599,,,False,Seton Hall Pirates,St. John's Red Storm,espn
 401920578,2026-12-23,2026-12-23T20:00:00+00:00,cbb,41,46,,,False,UConn Huskies,Georgetown Hoyas,espn
 401920863,2026-12-23,2026-12-24T00:00:00+00:00,cbb,276,2706,,,False,Marshall Thundering Herd,WVU Tech Golden Bears,espn
-401920874,2026-12-23,2026-12-23T18:00:00+00:00,cbb,2681,2885,,,False,Wagner Seahawks,NJIT Highlanders,espn
 401921738,2026-12-23,2026-12-24T01:00:00+00:00,cbb,9,70,,,False,Arizona State Sun Devils,Idaho Vandals,espn
 401928827,2026-12-23,2026-12-23T19:00:00+00:00,cbb,2523,195,,,False,Robert Morris Colonials,Ohio Bobcats,espn
 401929173,2026-12-23,2026-12-23T20:30:00+00:00,cbb,68,167,,,True,Boise State Broncos,New Mexico Lobos,espn
@@ -9052,6 +9080,7 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401922216,2026-12-28,2026-12-28T19:00:00+00:00,cbb,526,53,,,False,Florida Gulf Coast Eagles,Florida Tech Panthers,espn
 401922258,2026-12-28,2026-12-29T01:00:00+00:00,cbb,2627,2697,,,False,Tarleton State Texans,West Florida Argonauts,espn
 401922289,2026-12-28,2026-12-28T19:00:00+00:00,cbb,2908,3229,,,False,South Carolina Upstate Spartans,Virginia Lynchburg Dragons,espn
+401922521,2026-12-28,2026-12-29T05:00:00+00:00,cbb,282,2181,,,False,Indiana State Sycamores,Drake Bulldogs,espn
 401923267,2026-12-28,2026-12-28T18:00:00+00:00,cbb,2226,606,,,False,Florida Atlantic Owls,St. Thomas (FL) Bobcats,espn
 401923398,2026-12-28,2026-12-29T01:00:00+00:00,cbb,88,2855,,,False,Southern Indiana Screaming Eagles,Brescia Bearcats,espn
 401924726,2026-12-28,2026-12-29T03:00:00+00:00,cbb,264,172,,,False,Washington Huskies,Cornell Big Red,espn
@@ -9067,3 +9096,80 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401928803,2026-12-28,2026-12-29T00:30:00+00:00,cbb,98,2064,,,False,Western Kentucky Hilltoppers,Bethel (TN) Wildcats,espn
 401929454,2026-12-28,2026-12-29T00:00:00+00:00,cbb,256,128342,,,False,James Madison Dukes,Notre Dame (MD) Gators,espn
 401930569,2026-12-28,2026-12-29T01:00:00+00:00,cbb,6,2920,,,False,South Alabama Jaguars,Mobile Rams,espn
+401906768,2026-12-29,2026-12-30T03:00:00+00:00,cbb,333,2535,,,False,Alabama Crimson Tide,Samford Bulldogs,espn
+401906778,2026-12-29,2026-12-29T23:00:00+00:00,cbb,57,112358,,,False,Florida Gators,Long Island University Sharks,espn
+401906790,2026-12-29,2026-12-30T00:00:00+00:00,cbb,61,2454,,,False,Georgia Bulldogs,North Florida Ospreys,espn
+401906859,2026-12-29,2026-12-30T00:00:00+00:00,cbb,2633,2450,,,False,Tennessee Volunteers,Norfolk State Spartans,espn
+401906875,2026-12-29,2026-12-30T01:00:00+00:00,cbb,251,2837,,,False,Texas Longhorns,East Texas A&M Lions,espn
+401909758,2026-12-29,2026-12-30T00:00:00+00:00,cbb,239,2400,,,False,Baylor Bears,Mississippi Valley State Delta Devils,espn
+401909770,2026-12-29,2026-12-30T01:00:00+00:00,cbb,38,2172,,,False,Colorado Buffaloes,Denver Pioneers,espn
+401909782,2026-12-29,2026-12-30T01:00:00+00:00,cbb,66,160,,,False,Iowa State Cyclones,New Hampshire Wildcats,espn
+401909795,2026-12-29,2026-12-30T01:00:00+00:00,cbb,2305,2443,,,False,Kansas Jayhawks,LSU New Orleans Privateers,espn
+401909806,2026-12-29,2026-12-30T01:00:00+00:00,cbb,2306,2437,,,False,Kansas State Wildcats,Omaha Mavericks,espn
+401911065,2026-12-29,2026-12-29T23:00:00+00:00,cbb,189,486,,,False,Bowling Green Falcons,Aquinas Saints,espn
+401911066,2026-12-29,2026-12-30T00:00:00+00:00,cbb,2050,3107,,,False,Ball State Cardinals,East West Phantoms,espn
+401911067,2026-12-29,2026-12-30T00:00:00+00:00,cbb,113,2006,,,False,Massachusetts Minutemen,Akron Zips,espn
+401911068,2026-12-29,2026-12-29T20:30:00+00:00,cbb,2117,2391,,,False,Central Michigan Chippewas,Michigan Dearborn Wolves,espn
+401911285,2026-12-29,2026-12-29T23:00:00+00:00,cbb,2066,2374,,,False,Binghamton Bearcats,Marywood Pacers,espn
+401911318,2026-12-29,2026-12-29T23:00:00+00:00,cbb,225,311,,,False,Brown Bears,Maine Black Bears,espn
+401911344,2026-12-29,2026-12-30T03:00:00+00:00,cbb,254,2005,,,False,Utah Utes,Air Force Falcons,espn
+401911355,2026-12-29,2026-12-30T01:00:00+00:00,cbb,2253,130183,,,False,Grand Canyon Lopes,Justice Lions,espn
+401911464,2026-12-29,2026-12-30T03:00:00+00:00,cbb,2440,2571,,,False,Nevada Wolf Pack,South Dakota State Jackrabbits,espn
+401911479,2026-12-29,2026-12-30T00:30:00+00:00,cbb,23,124946,,,False,San José State Spartans,Lincoln (CA) Oaklanders,espn
+401913534,2026-12-29,2026-12-30T00:00:00+00:00,cbb,356,2547,,,False,Illinois Fighting Illini,Seattle U Redhawks,espn
+401916302,2026-12-29,2026-12-29T23:30:00+00:00,cbb,120,2515,,,False,Maryland Terrapins,Radford Highlanders,espn
+401916312,2026-12-29,2026-12-30T01:00:00+00:00,cbb,135,2636,,,False,Minnesota Golden Gophers,UTSA Roadrunners,espn
+401917591,2026-12-29,2026-12-30T03:00:00+00:00,cbb,2608,163,,,False,Saint Mary's Gaels,Princeton Tigers,espn
+401917592,2026-12-29,2026-12-30T02:00:00+00:00,cbb,328,279,,,False,Utah State Aggies,Pacific Tigers,espn
+401917593,2026-12-29,2026-12-30T01:00:00+00:00,cbb,2541,2957,,,False,Santa Clara Broncos,Dominican (CA) Penguins,espn
+401917594,2026-12-29,2026-12-30T03:00:00+00:00,cbb,2351,2492,,,False,Loyola Marymount Lions,Pepperdine Waves,espn
+401918093,2026-12-29,2026-12-29T23:00:00+00:00,cbb,52,183,,,False,Florida State Seminoles,Syracuse Orange,espn
+401918094,2026-12-29,2026-12-30T01:00:00+00:00,cbb,2390,152,,,False,Miami Hurricanes,NC State Wolfpack,espn
+401918095,2026-12-29,2026-12-29T17:00:00+00:00,cbb,228,258,,,False,Clemson Tigers,Virginia Cavaliers,espn
+401919046,2026-12-29,2026-12-29T19:00:00+00:00,cbb,197,2277,,,False,Oklahoma State Cowboys,Houston Christian Huskies,espn
+401919055,2026-12-29,2026-12-30T01:00:00+00:00,cbb,2628,198,,,False,TCU Horned Frogs,Oral Roberts Golden Eagles,espn
+401919743,2026-12-29,2026-12-30T01:00:00+00:00,cbb,77,2130,,,False,Northwestern Wildcats,Chicago State Cougars,espn
+401919792,2026-12-29,2026-12-30T00:00:00+00:00,cbb,2330,131649,,,False,Le Moyne Dolphins,SUNY ESF Mighty Oaks,espn
+401919855,2026-12-29,2026-12-29T19:00:00+00:00,cbb,159,284,,,False,Dartmouth Big Green,Stonehill Skyhawks,espn
+401920361,2026-12-29,2026-12-29T19:00:00+00:00,cbb,2803,108,,,False,Bryant Bulldogs,Harvard Crimson,espn
+401920700,2026-12-29,2026-12-30T00:00:00+00:00,cbb,261,7933,,,False,Vermont Catamounts,Western New England Golden Bears,espn
+401920731,2026-12-29,2026-12-30T01:30:00+00:00,cbb,2294,233,,,False,Iowa Hawkeyes,South Dakota Coyotes,espn
+401920805,2026-12-29,2026-12-30T01:30:00+00:00,cbb,2,2415,,,False,Auburn Tigers,Morgan State Bears,espn
+401920815,2026-12-29,2026-12-30T01:00:00+00:00,cbb,245,2504,,,False,Texas A&M Aggies,Prairie View A&M Panthers,espn
+401920875,2026-12-29,2026-12-29T19:00:00+00:00,cbb,2885,66786,,,False,NJIT Highlanders,Saint Elizabeth Eagles,espn
+401920911,2026-12-29,2026-12-29T19:00:00+00:00,cbb,48,111179,,,False,Delaware Blue Hens,Georgian Court Lions,espn
+401920929,2026-12-29,2026-12-30T00:00:00+00:00,cbb,116,2368,,,False,Mount St. Mary's Mountaineers,Marist Red Foxes,espn
+401920958,2026-12-29,2026-12-30T02:00:00+00:00,cbb,9,79,,,False,Arizona State Sun Devils,Southern Illinois Salukis,espn
+401921070,2026-12-29,2026-12-30T03:00:00+00:00,cbb,2539,43,,,False,San Francisco Dons,Yale Bulldogs,espn
+401921092,2026-12-29,2026-12-29T23:00:00+00:00,cbb,2378,2154,,,False,UMBC Retrievers,Coppin State Eagles,espn
+401921190,2026-12-29,2026-12-30T01:00:00+00:00,cbb,127,219,,,False,Michigan State Spartans,Pennsylvania Quakers,espn
+401921196,2026-12-29,2026-12-30T00:00:00+00:00,cbb,2771,314,,,False,Merrimack Warriors,Iona Gaels,espn
+401921752,2026-12-29,2026-12-29T22:00:00+00:00,cbb,2132,2065,,,False,Cincinnati Bearcats,Bethune-Cookman Wildcats,espn
+401921824,2026-12-29,2026-12-29T23:00:00+00:00,cbb,2579,2569,,,False,South Carolina Gamecocks,South Carolina State Bulldogs,espn
+401921830,2026-12-29,2026-12-30T01:00:00+00:00,cbb,238,2016,,,False,Vanderbilt Commodores,Alcorn State Braves,espn
+401922295,2026-12-29,2026-12-29T19:00:00+00:00,cbb,2427,130241,,,False,UNC Asheville Bulldogs,Spartanburg Methodist Pioneers,espn
+401922522,2026-12-29,2026-12-30T01:00:00+00:00,cbb,339,2287,,,False,Evansville Purple Aces,Illinois State Redbirds,espn
+401922523,2026-12-29,2026-12-30T01:00:00+00:00,cbb,93,82,,,False,Murray State Racers,UIC Flames,espn
+401922524,2026-12-29,2026-12-30T00:00:00+00:00,cbb,2057,2460,,,False,Belmont Bruins,Northern Iowa Panthers,espn
+401922525,2026-12-29,2026-12-30T02:00:00+00:00,cbb,71,2674,,,False,Bradley Braves,Valparaiso Beacons,espn
+401923321,2026-12-29,2026-12-29T23:30:00+00:00,cbb,399,171,,,False,UAlbany Great Danes,Columbia Lions,espn
+401923451,2026-12-29,2026-12-29T19:00:00+00:00,cbb,2349,108842,,,False,UMass Lowell River Hawks,Emerson Lions,espn
+401924767,2026-12-29,2026-12-30T00:00:00+00:00,cbb,2217,2561,,,False,Fairfield Stags,Siena Saints,espn
+401924864,2026-12-29,2026-12-30T00:00:00+00:00,cbb,2520,2514,,,False,Rider Broncs,Quinnipiac Bobcats,espn
+401924916,2026-12-29,2026-12-30T00:00:00+00:00,cbb,2439,224,,,False,UNLV Rebels,Westminster (UT) Griffins,espn
+401925019,2026-12-29,2026-12-30T02:00:00+00:00,cbb,68,2320,,,False,Boise State Broncos,Lamar Cardinals,espn
+401925070,2026-12-29,2026-12-29T23:30:00+00:00,cbb,2447,128256,,,False,Nicholls Colonels,College of Biblical Studies Ambassadors,espn
+401925082,2026-12-29,2026-12-30T00:30:00+00:00,cbb,2617,2466,,,False,Stephen F. Austin Lumberjacks,Northwestern State Demons,espn
+401925102,2026-12-29,2026-12-29T19:00:00+00:00,cbb,248,357,,,False,Houston Cougars,Texas A&M-Corpus Christi Islanders,espn
+401925111,2026-12-29,2026-12-30T01:00:00+00:00,cbb,8,292,,,False,Arkansas Razorbacks,UT Rio Grande Valley Vaqueros,espn
+401925753,2026-12-29,2026-12-30T00:00:00+00:00,cbb,2115,111948,,,False,Central Connecticut Blue Devils,Elms Blazers,espn
+401926137,2026-12-29,2026-12-29T23:00:00+00:00,cbb,164,2169,,,False,Rutgers Scarlet Knights,Delaware State Hornets,espn
+401926140,2026-12-29,2026-12-30T03:00:00+00:00,cbb,26,21,,,False,UCLA Bruins,San Diego State Aztecs,espn
+401926831,2026-12-29,2026-12-30T00:00:00+00:00,cbb,2275,2404,,,False,Hofstra Pride,Molloy Lions,espn
+401928839,2026-12-29,2026-12-30T00:00:00+00:00,cbb,222,161,,,False,Villanova Wildcats,Fairleigh Dickinson Knights,espn
+401928844,2026-12-29,2026-12-30T00:00:00+00:00,cbb,193,2841,,,False,Miami (OH) RedHawks,Union Commonwealth (KY) Bulldogs,espn
+401928847,2026-12-29,2026-12-29T20:00:00+00:00,cbb,195,131761,,,False,Ohio Bobcats,Bryant & Stratton (OH) Bobcats,espn
+401929183,2026-12-29,2026-12-30T02:00:00+00:00,cbb,300,278,,,False,UC Irvine Anteaters,Fresno State Bulldogs,espn
+401929416,2026-12-29,2026-12-29T22:00:00+00:00,cbb,2640,130174,,,False,Texas Southern Tigers,Texas A&M-San Antonio Jaguars,espn
+401929618,2026-12-29,2026-12-30T02:00:00+00:00,cbb,2638,2424,,,False,UTEP Miners,New Mexico Highlands Cowboys,espn
+401944365,2026-12-29,2026-12-30T02:00:00+00:00,cbb,167,3141,,,False,New Mexico Lobos,Northern New Mexico Eagles,espn

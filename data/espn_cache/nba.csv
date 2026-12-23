@@ -1840,8 +1840,8 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401910112,2026-12-14,2026-12-15T02:00:00+00:00,nba,21,1,124.0,106.0,False,Phoenix Suns,Atlanta Hawks,espn
 401910113,2026-12-14,2026-12-15T02:00:00+00:00,nba,26,16,115.0,119.0,False,Utah Jazz,Minnesota Timberwolves,espn
 401910114,2026-12-14,2026-12-15T03:00:00+00:00,nba,13,3,111.0,103.0,False,Los Angeles Lakers,New Orleans Pelicans,espn
-401910115,2026-12-15,2026-12-16T01:00:00+00:00,nba,5,24,113,117,False,Cleveland Cavaliers,San Antonio Spurs,espn
-401910116,2026-12-15,2026-12-16T04:00:00+00:00,nba,22,7,111,120,False,Portland Trail Blazers,Denver Nuggets,espn
+401910115,2026-12-15,2026-12-16T01:00:00+00:00,nba,5,24,113.0,117.0,False,Cleveland Cavaliers,San Antonio Spurs,espn
+401910116,2026-12-15,2026-12-16T04:00:00+00:00,nba,22,7,111.0,120.0,False,Portland Trail Blazers,Denver Nuggets,espn
 401910117,2026-12-16,2026-12-17T00:00:00+00:00,nba,2,27,119,114,False,Boston Celtics,Washington Wizards,espn
 401910118,2026-12-16,2026-12-17T00:00:00+00:00,nba,30,12,109,86,False,Charlotte Hornets,LA Clippers,espn
 401910119,2026-12-16,2026-12-17T00:00:00+00:00,nba,8,21,108,120,False,Detroit Pistons,Phoenix Suns,espn
@@ -1894,8 +1894,9 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401910166,2026-12-21,2026-12-22T01:00:00+00:00,nba,24,15,118,103,False,San Antonio Spurs,Milwaukee Bucks,espn
 401910167,2026-12-21,2026-12-22T03:00:00+00:00,nba,13,11,109,108,False,Los Angeles Lakers,Indiana Pacers,espn
 401910168,2026-12-21,2026-12-22T03:30:00+00:00,nba,12,7,88,126,False,LA Clippers,Denver Nuggets,espn
-401910170,2026-12-22,2026-12-23T01:00:00+00:00,nba,25,8,,,False,Oklahoma City Thunder,Detroit Pistons,espn
-401910171,2026-12-22,2026-12-23T03:30:00+00:00,nba,9,6,,,False,Golden State Warriors,Dallas Mavericks,espn
+401910169,2026-12-22,2026-12-23T00:00:00+00:00,nba,27,28,109,102,False,Washington Wizards,Toronto Raptors,espn
+401910170,2026-12-22,2026-12-23T01:00:00+00:00,nba,25,8,117,127,False,Oklahoma City Thunder,Detroit Pistons,espn
+401910171,2026-12-22,2026-12-23T03:30:00+00:00,nba,9,6,118,128,False,Golden State Warriors,Dallas Mavericks,espn
 401910172,2026-12-23,2026-12-24T00:00:00+00:00,nba,1,8,,,False,Atlanta Hawks,Detroit Pistons,espn
 401910173,2026-12-23,2026-12-24T00:00:00+00:00,nba,19,30,,,False,Orlando Magic,Charlotte Hornets,espn
 401910174,2026-12-23,2026-12-24T00:00:00+00:00,nba,27,5,,,False,Washington Wizards,Cleveland Cavaliers,espn
@@ -1940,3 +1941,12 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401910208,2026-12-28,2026-12-29T01:00:00+00:00,nba,2,5,,,False,Boston Celtics,Cleveland Cavaliers,espn
 401910209,2026-12-28,2026-12-29T02:00:00+00:00,nba,21,9,,,False,Phoenix Suns,Golden State Warriors,espn
 401910210,2026-12-28,2026-12-29T03:30:00+00:00,nba,7,16,,,False,Denver Nuggets,Minnesota Timberwolves,espn
+401910211,2026-12-29,2026-12-30T00:00:00+00:00,nba,1,4,,,False,Atlanta Hawks,Chicago Bulls,espn
+401910212,2026-12-29,2026-12-30T00:00:00+00:00,nba,30,19,,,False,Charlotte Hornets,Orlando Magic,espn
+401910213,2026-12-29,2026-12-30T00:00:00+00:00,nba,11,12,,,False,Indiana Pacers,LA Clippers,espn
+401910214,2026-12-29,2026-12-30T01:00:00+00:00,nba,6,14,,,False,Dallas Mavericks,Miami Heat,espn
+401910215,2026-12-29,2026-12-30T01:00:00+00:00,nba,29,24,,,False,Memphis Grizzlies,San Antonio Spurs,espn
+401910216,2026-12-29,2026-12-30T01:00:00+00:00,nba,25,15,,,False,Oklahoma City Thunder,Milwaukee Bucks,espn
+401910217,2026-12-29,2026-12-30T03:00:00+00:00,nba,22,17,,,False,Portland Trail Blazers,Brooklyn Nets,espn
+401910218,2026-12-29,2026-12-30T03:00:00+00:00,nba,23,20,,,False,Sacramento Kings,Philadelphia 76ers,espn
+401910219,2026-12-29,2026-12-30T03:30:00+00:00,nba,13,10,,,False,Los Angeles Lakers,Houston Rockets,espn

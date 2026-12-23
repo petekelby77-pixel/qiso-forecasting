@@ -499,3 +499,6 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401878735,2026-12-27,2026-12-27T19:00:00+00:00,soccer,384,359,,,False,Crystal Palace,Arsenal,espn
 401878736,2026-12-27,2026-12-27T14:00:00+00:00,soccer,388,363,,,False,Coventry City,Chelsea,espn
 401879195,2026-12-27,2026-12-27T16:30:00+00:00,soccer,360,393,,,False,Manchester United,Nottingham Forest,espn
+401879186,2026-12-29,2026-12-29T19:30:00+00:00,soccer,367,331,,,False,Tottenham Hotspur,Brighton & Hove Albion,espn
+401879190,2026-12-29,2026-12-29T19:30:00+00:00,soccer,306,357,,,False,Hull City,Leeds United,espn
+401879192,2026-12-29,2026-12-29T20:15:00+00:00,soccer,368,382,,,False,Everton,Manchester City,espn
