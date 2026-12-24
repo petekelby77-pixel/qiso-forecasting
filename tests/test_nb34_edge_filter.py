@@ -18,7 +18,11 @@ def test_settled_edges_use_no_vig_and_stats_are_real():
     assert all(r['edge'] >= 3.0 for r in sel)
     # ledger edge = committed model probability for the picked side - no-vig pick-time probability
     led = [r for r in rows if r['src'] == 'ledger']
-    assert led and all(r['edge'] is not None for r in led)
+    assert led
+    # NB-42: /record rows are graded ledger picks. Those with a stored no-vig market probability
+    # have an edge; picks with no stored market probability legitimately have none.
+    with_close = [r for r in led if r['clv'] is not None]
+    assert with_close and all(r['edge'] is not None for r in with_close)
 
 
 def test_record_page_has_edge_toggle_and_filtered_stats():

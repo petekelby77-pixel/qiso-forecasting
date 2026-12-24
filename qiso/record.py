@@ -1,13 +1,16 @@
-"""NB-31: Live Win-Loss Tracker (/record) for Rock City Read / QISO.
+"""NB-31 / NB-42: Live Win-Loss Tracker (/record) for Rock City Read / QISO.
 
-Research & tracking only. Every number is computed from the committed, verified
-data/clv_summary.json (qiso.clv_badges.load_history), so local and Render production
-render exactly the same real settled stats.
+Research & tracking only. NB-42: the headline record is rebuilt from the graded prospective
+ledger (data/ledger/prospective.db, settled from ESPN finals every daily run) through the latest
+settled date, instead of the one-time CLV summary (data/clv_summary.json, Nov 28 - Dec 18) that
+froze the page at Dec 18. See qiso.record_rebuild.
 
-  * Overall settled record   -> every settled pick in the verified summary (winner + totals picks)
-  * Straight-up accuracy     -> winner picks only (did QISO's picked team win the game?)
+  * Overall settled record   -> every settled prospective-ledger winner pick (straight-up)
+  * Straight-up accuracy     -> same ledger winner picks (did QISO's picked team win the game?)
   * Market / closing value   -> CLV vs the verified public close, classified exactly like the
-                                CLV Tracker (rounded to 1 decimal: >0 beat, <0 missed, else matched)
+                                CLV Tracker (rounded to 1 decimal: >0 beat, <0 missed, else matched);
+                                only ledger picks with a verified close (Nov 28 - Dec 18) have CLV
+  * Other records panel      -> the CLV summary record and the graded picks log, labeled
 """
 from __future__ import annotations
 
@@ -35,13 +38,30 @@ def _clv_state(v: Any) -> Optional[str]:
     return 'beat' if s > 0 else ('miss' if s < 0 else 'match')
 
 
-def settled_records() -> List[Dict[str, Any]]:
-    """All real settled picks from the committed verified CLV summary, chronological."""
+def _ledger_rows() -> List[Dict[str, Any]]:
+    """Settled ledger winner picks, rebuilt from the ledger at request time (snapshot only if the ledger is unreadable)."""
+    from qiso import record_rebuild as RB
+    live = RB.build_ledger_records()['records']
+    if live:
+        return live
     try:
-        from qiso.clv_badges import load_history
-        recs = list(load_history())
+        return json.loads(RB.OUT.read_text()).get('records', [])
+    except Exception:
+        return []
+
+
+def settled_records() -> List[Dict[str, Any]]:
+    """All settled prospective-ledger winner picks, chronological (falls back to the CLV summary)."""
+    try:
+        recs = _ledger_rows()
     except Exception:
         recs = []
+    if not recs:
+        try:
+            from qiso.clv_badges import load_history
+            recs = list(load_history())
+        except Exception:
+            recs = []
     out = []
     for i, c in enumerate(recs):
         res = str(c.get('result') or '').lower()
@@ -52,13 +72,16 @@ def settled_records() -> List[Dict[str, Any]]:
             clv = None if c.get('clv') is None else round(float(c['clv']), 2)
         except Exception:
             clv = None
-        out.append({
+        row = {
             'i': i, 'src': c.get('src'), 'id': str(c.get('id')), 'sport': _sport(c.get('sport')),
             'date': str(c.get('date') or ''), 'game': str(c.get('game') or ''), 'pick': str(c.get('pick') or ''),
             'type': str(c.get('type') or ''), 'market': str(c.get('market') or ''), 'result': res,
             'clv': clv, 'unit': c.get('unit') or 'pts', 'clv_state': _clv_state(c.get('clv')),
             'close_src': c.get('close_src') or '',
-        })
+        }
+        if c.get('src') == 'ledger' and 'edge' in c:
+            row['ledger_edge'] = c.get('edge')
+        out.append(row)
     out.sort(key=lambda r: (r['date'], r['i']))
     return out
 
@@ -263,6 +286,41 @@ RECORD_JS = r'''<script id="rcr-record-js">
 </script>'''
 
 
+def _other_records_html() -> str:
+    """Other record sources, each labeled with exactly what it counts."""
+    try:
+        from qiso import record_rebuild as RB
+        clv = RB.clv_summary_record()
+        log = RB.picks_log_record()
+    except Exception:
+        return ''
+    e = html.escape
+
+    def rec(x: Optional[Dict[str, Any]]) -> str:
+        if not x:
+            return '—'
+        return f"{x['w']}–{x['l']}" + (f"–{x['p']}" if x.get('p') else '')
+
+    cells = []
+    if clv:
+        cells.append(f'''<div class="rec-kpi"><div class="l">CLV Summary Record</div><div class="n">{rec(clv)}</div>
+<div class="s">{_pct(clv.get('pct'))} &middot; {clv['n']:,} settled picks &middot; {e(clv['first'])} → {e(clv['last'])}</div>
+<p class="rec-note" style="margin-top:8px">The old /record number. Counts every settled pick that had a <b>verified public closing line</b>: ledger picks plus daily-board and Notion picks, <b>winner picks ({rec(clv['winner'])}) and over/under totals picks ({rec(clv['total'])})</b>. The same game is counted again when it appears in more than one source or market ({clv['n']:,} rows = {clv['unique_game_pick_types']:,} distinct game + pick-type pairs). Built once on Dec 19, so it stops at Dec 18.</p></div>''')
+    if log and log.get('all'):
+        a = log['all']
+        sp = ' &middot; '.join(f"{e(k)} {rec(v)}" for k, v in (log.get('sports') or {}).items() if v)
+        cells.append(f'''<div class="rec-kpi"><div class="l">Graded Picks Log</div><div class="n">{rec(a)}</div>
+<div class="s">{_pct(a.get('pct'))} &middot; {a['n']:,} graded picks</div>
+<p class="rec-note" style="margin-top:8px">Separate hand-graded predictions log of selected NFL, NBA and CFB games: <b>winner picks ({rec(log.get('winner'))})</b> plus <b>over/under totals picks ({rec(log.get('ou'))})</b>, two picks per game. By sport: {sp}. By confidence: High {rec(log['by_confidence'].get('High'))}, Med {rec(log['by_confidence'].get('Med'))}, Low {rec(log['by_confidence'].get('Low'))}. Last graded through the Dec 19 games.</p></div>''')
+    if not cells:
+        return ''
+    return ('<section class="rec-kpis" id="rec-other" aria-label="Other record sources" style="grid-template-columns:repeat(2,minmax(0,1fr))">'
+            + ''.join(cells) + '</section>'
+            '<p class="rec-note" style="margin:-8px 0 16px"><b>Why these differ:</b> the headline above counts every settled ledger game once, straight up (did the picked team win?). '
+            'The CLV summary counts closing-line-verified picks including totals and repeats across sources. The graded picks log counts a smaller hand-picked set of games, winner plus totals. '
+            'Straight-up winner records run high because the picked team is usually the favorite.</p>')
+
+
 def render_record_page() -> str:
     from qiso import tools_pages as T
     st = record_stats()
@@ -276,10 +334,10 @@ def render_record_page() -> str:
     avg_txt = '\u2014' if avg is None else ('+' if avg > 0 else ('\u2212' if avg < 0 else '')) + f'{abs(avg):.2f}'
 
     kpis = f'''<section class="rec-kpis" aria-label="Overall settled record">
-<div class="rec-kpi main"><div class="l">Overall Settled Record</div><div class="n">{_rec(o)}</div><div class="s">{o['n']:,} settled picks &middot; {span}</div></div>
+<div class="rec-kpi main"><div class="l">Overall Settled Record</div><div class="n">{_rec(o)}</div><div class="s">Ledger winner picks, straight-up &middot; {o['n']:,} settled games &middot; {span}</div></div>
 <div class="rec-kpi green"><div class="l">Wins</div><div class="n">{o['w']:,}</div><div class="s">settled wins</div></div>
 <div class="rec-kpi red"><div class="l">Losses</div><div class="n">{o['l']:,}</div><div class="s">settled losses</div></div>
-<div class="rec-kpi gold"><div class="l">Win %</div><div class="n">{_pct(o['pct'])}</div><div class="s">all settled pick types</div></div>
+<div class="rec-kpi gold"><div class="l">Win %</div><div class="n">{_pct(o['pct'])}</div><div class="s">picked team won the game</div></div>
 <div class="rec-kpi {'green' if kind == 'W' else 'red'}"><div class="l">Current Streak</div><div class="n">{streak_txt}</div>
 <div class="s">Last 10: <b>{stk['l10_w']}\u2013{stk['l10_l']}</b> (oldest \u2192 newest)</div><div class="rec-dots" aria-label="Last 10 results">{dots}</div></div>
 </section>'''
@@ -296,7 +354,7 @@ def render_record_page() -> str:
 <div class="lens-bar" aria-label="Beat, matched and missed close"><i class="beat" style="width:{cp['beat_pct'] or 0}%"></i><i class="match" style="width:{cp['match_pct'] or 0}%"></i><i class="miss" style="width:{cp['miss_pct'] or 0}%"></i></div>
 <div class="lens-legend"><span><b>{cp['beat']:,}</b> beat close ({_pct(cp['beat_pct'])})</span><span><b>{cp['match']:,}</b> matched ({_pct(cp['match_pct'])})</span><span><b>{cp['miss']:,}</b> missed ({_pct(cp['miss_pct'])})</span></div>
 <div class="lens-grid"><div><b>{_pct(cp['beat_pct'])}</b><span>Beat close %</span></div><div><b>{_pct(cp['match_pct'])}</b><span>Matched close %</span></div><div><b>{_pct(cp['miss_pct'])}</b><span>Missed close %</span></div></div>
-<p class="rec-note">Across {cp['n']:,} settled picks with a verified public closing line (Kalshi / DraftKings via ESPN), classified the same way as the CLV Tracker. Positive CLV = the line moved toward QISO's pick before close. Average CLV {avg_txt} (mixed units: probability points and spread/total points).</p></div>
+<p class="rec-note">Across {cp['n']:,} settled ledger picks with a verified public closing line (Kalshi / DraftKings via ESPN), classified the same way as the CLV Tracker. Positive CLV = the line moved toward QISO's pick before close. Average CLV {avg_txt} (mixed units: probability points and spread/total points).</p></div>
 </section>
 <p class="rec-honest"><b>Two different questions:</b> straight-up winner accuracy ({_pct(win['pct'])} on {win['n']:,} winner picks) measures how often QISO picked the team that won. Closing line value ({_pct(cp['beat_pct'])} beat the close) measures whether QISO's number was better than the market's final line. A model can pick winners often and still not beat the close. Research &amp; tracking only \u2014 not betting advice.</p>'''
 
@@ -326,7 +384,7 @@ def render_record_page() -> str:
 <div class="tp-table-wrap"><table class="tp-table"><thead><tr><th>Date</th><th>Sport</th><th>Matchup</th><th>QISO Pick</th><th>Market</th><th>Result</th><th>vs Close</th></tr></thead>
 <tbody id="rec-rows"></tbody></table></div>
 <p><button type="button" id="rec-more">Show all matching picks</button></p>
-<p class="rec-note">Newest first, grouped by settlement date with each day's real W\u2013L. Source: committed verified CLV summary (data/clv_summary.json). Research &amp; tracking only.</p></section>'''
+<p class="rec-note">Newest first, grouped by game date (Pacific) with each day's real W\u2013L. Source: graded prospective ledger (data/ledger/prospective.db), settled from ESPN finals and rebuilt on every daily refresh. "No close" = no verified closing line stored for that pick (closing lines were verified through Dec 18). Research &amp; tracking only.</p></section>'''
 
     from qiso.recap_card import RECAP_CSS, recap_bar_html, recap_script
     edge_html, edge_css, edge_js = '', '', ''
@@ -338,7 +396,8 @@ def render_record_page() -> str:
     except Exception:
         pass
     body = (f'<div class="rec-head"><div><div class="rec-kicker">QISO &middot; Live Settled Results</div><h1>Live Win-Loss Tracker</h1></div>'
-            f'<div class="rec-note">Verified settled picks {span} &middot; Research &amp; tracking only</div></div>'
+            f'<div class="rec-note">Graded ledger winner picks {span} &middot; Research &amp; tracking only</div></div>'
+            + _other_records_html()
             + recap_bar_html('record') + edge_html + kpis + lens + sports_html + log)
     recap_data = {
         'overall_record': _rec(o),

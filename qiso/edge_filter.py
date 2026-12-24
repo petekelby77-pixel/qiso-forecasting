@@ -277,7 +277,8 @@ RECORD_EDGE_JS = r'''<script id="qiso-edge3-record-js">
 def add_record_edges(rows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     edges = settled_edges()
     for r in rows:
-        r['edge'] = edges.get(r['i'])
+        # NB-42: /record rows now come from the graded ledger and carry their own no-vig edge
+        r['edge'] = r['ledger_edge'] if 'ledger_edge' in r else edges.get(r['i'])
     return rows
 
 

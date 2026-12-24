@@ -26,6 +26,15 @@ SPORTS="nfl nba cfb" DAYS=2 PORT=8742 ./run_daily.sh
 
 A full run takes about 45 seconds once the cache exists (the first cache bootstrap takes about 1–2 minutes per sport). Logs go to `logs/run_daily-<date>.log`, and the exit code is non-zero if any step failed. Run it once a day in the morning Pacific. Re-running is safe: the ledger keeps the *first* pregame forecast per event, and settlement is idempotent. Run it again after the evening games to settle them sooner.
 
+**Win-Loss record (/record), NB-42:** right after settlement, `run_daily.sh` rebuilds the Win-Loss record from the graded prospective ledger:
+
+```
+.venv/bin/python -m qiso.record_rebuild          # writes data/record_ledger.json, prints ledger / CLV-summary / picks-log records
+.venv/bin/python -m qiso.record_rebuild --check  # exit 1 if data/record_ledger.json is behind the ledger
+```
+
+/record rebuilds from `data/ledger/prospective.db` when the page is requested, so it stays current as long as the settled ledger is committed and deployed. `data/record_ledger.json` is the committed snapshot, and `data/graded_picks_log_record.csv` is a copy of the separate hand-graded picks log (`/workspace/predictions/record.csv`) that /record shows as a labeled comparison. Before this change, /record read `data/clv_summary.json`, a closing-line file built once on Dec 19 (Nov 28 - Dec 18), which is why the page stopped at Dec 18.
+
 **Scheduling:** this box has no cron. Use one of these:
 - the bot's daily routine, which runs `/workspace/uploaded-system/run_daily.sh` and reads `reports/daily/picks/picks-<date>.csv`;
 - `.github/workflows/qiso-daily.yml` after uploading to a GitHub repo (not done; nothing was pushed);

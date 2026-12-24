@@ -36,24 +36,40 @@ def test_record_route_ok_with_real_stats():
     assert re.search(r'nav-link active(?: wl-tab)?" href="/record"', doc)
 
 
-def test_record_numbers_match_committed_summary():
+def test_record_numbers_match_graded_ledger():
+    """NB-42: /record is rebuilt from the graded prospective ledger, not the frozen CLV summary."""
+    import sqlite3
     from qiso.record import record_stats
-    recs = json.loads((ROOT / 'data/clv_summary.json').read_text())['records']
-    settled = [r for r in recs if r['result'] in ('win', 'loss', 'push')]
+    from qiso.record_rebuild import build_ledger_records
+    live = build_ledger_records()['records']
     st = record_stats()
-    assert st['overall']['n'] == len(settled) > 0
-    assert st['overall']['w'] == sum(r['result'] == 'win' for r in settled)
-    assert st['overall']['l'] == sum(r['result'] == 'loss' for r in settled)
-    winners = [r for r in settled if r['type'] == 'winner']
-    assert st['winner']['n'] == len(winners)
-    assert st['winner']['w'] == sum(r['result'] == 'win' for r in winners)
-    c = st['clv']
-    assert c['beat'] + c['match'] + c['miss'] == c['n'] == len(settled)
-    from qiso.clv_badges import get_dashboard_clv_summary
-    o = get_dashboard_clv_summary()['overall']
-    assert (c['beat'], c['match'], c['miss']) == (o['beat'], o['matched_close'], o['missed'])
-    assert {s['sport'] for s in st['sports']} == {r['sport'] for r in settled}
-    assert sum(s['all']['n'] for s in st['sports']) == len(settled)
+    assert st['overall']['n'] == len(live) > 0
+    assert st['overall']['w'] == sum(r['result'] == 'win' for r in live)
+    assert st['overall']['l'] == sum(r['result'] == 'loss' for r in live)
+    c = sqlite3.connect(f'file:{ROOT / "data/ledger/prospective.db"}?mode=ro', uri=True)
+    n_settled = c.execute('select count(*) from forecasts f join settlements s on s.sport=f.sport and s.event=f.event').fetchone()[0]
+    c.close()
+    assert st['overall']['n'] == n_settled
+    winners = [r for r in st['rows'] if r['type'] == 'winner']
+    assert st['winner']['n'] == len(winners) == len(live)
+    cp = st['clv']
+    assert cp['beat'] + cp['match'] + cp['miss'] == cp['n'] == sum(r['clv'] is not None for r in live)
+    assert {s['sport'] for s in st['sports']} == {r['sport'] for r in live}
+    assert sum(s['all']['n'] for s in st['sports']) == len(live)
+
+
+def test_record_page_runs_through_latest_settled_ledger_date_and_labels_other_records():
+    from qiso.record import record_stats
+    from qiso.record_rebuild import build_ledger_records, clv_summary_record, picks_log_record
+    live = build_ledger_records()['records']
+    st = record_stats()
+    assert st['last'] == max(r['date'] for r in live) >= '2026-12-22'
+    _, doc = _get('/record')
+    assert st['last'] in doc
+    clv, log = clv_summary_record(), picks_log_record()
+    assert 'CLV Summary Record' in doc and f"{clv['w']}–{clv['l']}" in doc
+    assert 'Graded Picks Log' in doc and f"{log['all']['w']}–{log['all']['l']}" in doc
+    assert 'graded prospective ledger' in doc
 
 
 def test_record_identical_without_gitignored_history(monkeypatch, tmp_path):

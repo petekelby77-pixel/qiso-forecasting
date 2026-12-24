@@ -44,6 +44,9 @@ if [ "$ONLINE" = 1 ]; then
   run "$PY" settle_prospective.py > "$AUD/prospective-settlement-$DAY.json"
 fi
 
+step "rebuild Win-Loss record (/record) from the graded prospective ledger"
+run "$PY" -m qiso.record_rebuild > "$AUD/record-rebuild-$DAY.json"
+
 if [ "$ONLINE" = 1 ]; then
   step "live feeds: ESPN odds + game status + injuries (optional The Odds API)"
   # shellcheck disable=SC2086
