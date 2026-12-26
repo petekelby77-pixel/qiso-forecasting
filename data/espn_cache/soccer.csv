@@ -489,16 +489,20 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401879198,2026-12-20,2026-12-20T14:00:00+00:00,soccer,393,368,2,1,False,Nottingham Forest,Everton,espn
 401879204,2026-12-20,2026-12-20T16:30:00+00:00,soccer,359,360,3,2,False,Arsenal,Manchester United,espn
 401879202,2026-12-21,2026-12-21T20:00:00+00:00,soccer,363,362,0,2,False,Chelsea,Aston Villa,espn
-401878731,2026-12-26,2026-12-26T15:00:00+00:00,soccer,367,349,,,False,Tottenham Hotspur,AFC Bournemouth,espn
 401878732,2026-12-26,2026-12-26T20:00:00+00:00,soccer,361,382,,,False,Newcastle United,Manchester City,espn
 401878733,2026-12-26,2026-12-26T17:30:00+00:00,soccer,306,364,,,False,Hull City,Liverpool,espn
-401878734,2026-12-26,2026-12-26T15:00:00+00:00,soccer,370,331,,,False,Fulham,Brighton & Hove Albion,espn
-401878737,2026-12-26,2026-12-26T12:30:00+00:00,soccer,362,357,,,False,Aston Villa,Leeds United,espn
-401879196,2026-12-26,2026-12-26T15:00:00+00:00,soccer,373,337,,,False,Ipswich Town,Brentford,espn
-401879197,2026-12-26,2026-12-26T15:00:00+00:00,soccer,368,366,,,False,Everton,Sunderland,espn
+401878737,2026-12-26,2026-12-26T12:30:00+00:00,soccer,362,357,2.0,0.0,False,Aston Villa,Leeds United,espn
 401878735,2026-12-27,2026-12-27T19:00:00+00:00,soccer,384,359,,,False,Crystal Palace,Arsenal,espn
 401878736,2026-12-27,2026-12-27T14:00:00+00:00,soccer,388,363,,,False,Coventry City,Chelsea,espn
 401879195,2026-12-27,2026-12-27T16:30:00+00:00,soccer,360,393,,,False,Manchester United,Nottingham Forest,espn
 401879186,2026-12-29,2026-12-29T19:30:00+00:00,soccer,367,331,,,False,Tottenham Hotspur,Brighton & Hove Albion,espn
 401879190,2026-12-29,2026-12-29T19:30:00+00:00,soccer,306,357,,,False,Hull City,Leeds United,espn
 401879192,2026-12-29,2026-12-29T20:15:00+00:00,soccer,368,382,,,False,Everton,Manchester City,espn
+401878730,2026-12-30,2026-12-30T19:30:00+00:00,soccer,388,337,,,False,Coventry City,Brentford,espn
+401879187,2026-12-30,2026-12-30T19:30:00+00:00,soccer,361,393,,,False,Newcastle United,Nottingham Forest,espn
+401879188,2026-12-30,2026-12-30T19:30:00+00:00,soccer,360,366,,,False,Manchester United,Sunderland,espn
+401879189,2026-12-30,2026-12-30T20:15:00+00:00,soccer,373,363,,,False,Ipswich Town,Chelsea,espn
+401879191,2026-12-30,2026-12-30T19:30:00+00:00,soccer,370,359,,,False,Fulham,Arsenal,espn
+401879193,2026-12-30,2026-12-30T19:30:00+00:00,soccer,384,349,,,False,Crystal Palace,AFC Bournemouth,espn
+401879194,2026-12-30,2026-12-30T20:15:00+00:00,soccer,362,364,,,False,Aston Villa,Liverpool,espn
+401879182,2027-01-01,2027-01-01T20:00:00+00:00,soccer,357,368,,,False,Leeds United,Everton,espn

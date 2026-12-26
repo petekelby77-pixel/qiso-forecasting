@@ -1842,34 +1842,34 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401910114,2026-12-14,2026-12-15T03:00:00+00:00,nba,13,3,111.0,103.0,False,Los Angeles Lakers,New Orleans Pelicans,espn
 401910115,2026-12-15,2026-12-16T01:00:00+00:00,nba,5,24,113.0,117.0,False,Cleveland Cavaliers,San Antonio Spurs,espn
 401910116,2026-12-15,2026-12-16T04:00:00+00:00,nba,22,7,111.0,120.0,False,Portland Trail Blazers,Denver Nuggets,espn
-401910117,2026-12-16,2026-12-17T00:00:00+00:00,nba,2,27,119,114,False,Boston Celtics,Washington Wizards,espn
-401910118,2026-12-16,2026-12-17T00:00:00+00:00,nba,30,12,109,86,False,Charlotte Hornets,LA Clippers,espn
-401910119,2026-12-16,2026-12-17T00:00:00+00:00,nba,8,21,108,120,False,Detroit Pistons,Phoenix Suns,espn
-401910120,2026-12-16,2026-12-17T00:00:00+00:00,nba,11,9,129,106,False,Indiana Pacers,Golden State Warriors,espn
-401910121,2026-12-16,2026-12-17T00:00:00+00:00,nba,19,5,112,130,False,Orlando Magic,Cleveland Cavaliers,espn
-401910122,2026-12-16,2026-12-17T00:30:00+00:00,nba,17,6,118,124,False,Brooklyn Nets,Dallas Mavericks,espn
-401910123,2026-12-16,2026-12-17T00:30:00+00:00,nba,28,24,93,106,False,Toronto Raptors,San Antonio Spurs,espn
-401910124,2026-12-16,2026-12-17T01:00:00+00:00,nba,4,26,131,96,False,Chicago Bulls,Utah Jazz,espn
-401910125,2026-12-16,2026-12-17T01:00:00+00:00,nba,29,14,113,106,False,Memphis Grizzlies,Miami Heat,espn
-401910126,2026-12-16,2026-12-17T01:00:00+00:00,nba,3,18,113,114,False,New Orleans Pelicans,New York Knicks,espn
-401910127,2026-12-16,2026-12-17T01:00:00+00:00,nba,25,23,113,102,False,Oklahoma City Thunder,Sacramento Kings,espn
-401910128,2026-12-16,2026-12-17T01:30:00+00:00,nba,10,15,122,111,False,Houston Rockets,Milwaukee Bucks,espn
-401910129,2026-12-16,2026-12-17T02:47:00+00:00,nba,16,13,118,121,False,Minnesota Timberwolves,Los Angeles Lakers,espn
-401910130,2026-12-17,2026-12-18T00:00:00+00:00,nba,11,22,100,108,False,Indiana Pacers,Portland Trail Blazers,espn
-401910131,2026-12-17,2026-12-18T00:00:00+00:00,nba,20,6,111,108,False,Philadelphia 76ers,Dallas Mavericks,espn
-401910132,2026-12-17,2026-12-18T02:00:00+00:00,nba,7,1,115,122,False,Denver Nuggets,Atlanta Hawks,espn
-401910133,2026-12-18,2026-12-19T00:00:00+00:00,nba,30,25,121,109,False,Charlotte Hornets,Oklahoma City Thunder,espn
-401910134,2026-12-18,2026-12-19T01:00:00+00:00,nba,14,12,117,106,False,Miami Heat,LA Clippers,espn
-401910135,2026-12-18,2026-12-19T00:00:00+00:00,nba,27,18,108,105,False,Washington Wizards,New York Knicks,espn
-401910136,2026-12-18,2026-12-19T00:30:00+00:00,nba,2,26,144,129,False,Boston Celtics,Utah Jazz,espn
-401910137,2026-12-18,2026-12-19T00:30:00+00:00,nba,17,19,97,101,False,Brooklyn Nets,Orlando Magic,espn
-401910138,2026-12-18,2026-12-19T00:30:00+00:00,nba,8,5,118,109,False,Detroit Pistons,Cleveland Cavaliers,espn
-401910139,2026-12-18,2026-12-19T00:00:00+00:00,nba,28,9,115,112,False,Toronto Raptors,Golden State Warriors,espn
-401910140,2026-12-18,2026-12-19T01:00:00+00:00,nba,29,10,104,131,False,Memphis Grizzlies,Houston Rockets,espn
-401910141,2026-12-18,2026-12-19T01:00:00+00:00,nba,15,21,113,119,False,Milwaukee Bucks,Phoenix Suns,espn
-401910142,2026-12-18,2026-12-19T01:00:00+00:00,nba,16,13,116,131,False,Minnesota Timberwolves,Los Angeles Lakers,espn
-401910143,2026-12-18,2026-12-19T01:00:00+00:00,nba,3,23,112,123,False,New Orleans Pelicans,Sacramento Kings,espn
-401910144,2026-12-18,2026-12-19T01:00:00+00:00,nba,24,4,107,111,False,San Antonio Spurs,Chicago Bulls,espn
+401910117,2026-12-16,2026-12-17T00:00:00+00:00,nba,2,27,119.0,114.0,False,Boston Celtics,Washington Wizards,espn
+401910118,2026-12-16,2026-12-17T00:00:00+00:00,nba,30,12,109.0,86.0,False,Charlotte Hornets,LA Clippers,espn
+401910119,2026-12-16,2026-12-17T00:00:00+00:00,nba,8,21,108.0,120.0,False,Detroit Pistons,Phoenix Suns,espn
+401910120,2026-12-16,2026-12-17T00:00:00+00:00,nba,11,9,129.0,106.0,False,Indiana Pacers,Golden State Warriors,espn
+401910121,2026-12-16,2026-12-17T00:00:00+00:00,nba,19,5,112.0,130.0,False,Orlando Magic,Cleveland Cavaliers,espn
+401910122,2026-12-16,2026-12-17T00:30:00+00:00,nba,17,6,118.0,124.0,False,Brooklyn Nets,Dallas Mavericks,espn
+401910123,2026-12-16,2026-12-17T00:30:00+00:00,nba,28,24,93.0,106.0,False,Toronto Raptors,San Antonio Spurs,espn
+401910124,2026-12-16,2026-12-17T01:00:00+00:00,nba,4,26,131.0,96.0,False,Chicago Bulls,Utah Jazz,espn
+401910125,2026-12-16,2026-12-17T01:00:00+00:00,nba,29,14,113.0,106.0,False,Memphis Grizzlies,Miami Heat,espn
+401910126,2026-12-16,2026-12-17T01:00:00+00:00,nba,3,18,113.0,114.0,False,New Orleans Pelicans,New York Knicks,espn
+401910127,2026-12-16,2026-12-17T01:00:00+00:00,nba,25,23,113.0,102.0,False,Oklahoma City Thunder,Sacramento Kings,espn
+401910128,2026-12-16,2026-12-17T01:30:00+00:00,nba,10,15,122.0,111.0,False,Houston Rockets,Milwaukee Bucks,espn
+401910129,2026-12-16,2026-12-17T02:47:00+00:00,nba,16,13,118.0,121.0,False,Minnesota Timberwolves,Los Angeles Lakers,espn
+401910130,2026-12-17,2026-12-18T00:00:00+00:00,nba,11,22,100.0,108.0,False,Indiana Pacers,Portland Trail Blazers,espn
+401910131,2026-12-17,2026-12-18T00:00:00+00:00,nba,20,6,111.0,108.0,False,Philadelphia 76ers,Dallas Mavericks,espn
+401910132,2026-12-17,2026-12-18T02:00:00+00:00,nba,7,1,115.0,122.0,False,Denver Nuggets,Atlanta Hawks,espn
+401910133,2026-12-18,2026-12-19T00:00:00+00:00,nba,30,25,121.0,109.0,False,Charlotte Hornets,Oklahoma City Thunder,espn
+401910134,2026-12-18,2026-12-19T01:00:00+00:00,nba,14,12,117.0,106.0,False,Miami Heat,LA Clippers,espn
+401910135,2026-12-18,2026-12-19T00:00:00+00:00,nba,27,18,108.0,105.0,False,Washington Wizards,New York Knicks,espn
+401910136,2026-12-18,2026-12-19T00:30:00+00:00,nba,2,26,144.0,129.0,False,Boston Celtics,Utah Jazz,espn
+401910137,2026-12-18,2026-12-19T00:30:00+00:00,nba,17,19,97.0,101.0,False,Brooklyn Nets,Orlando Magic,espn
+401910138,2026-12-18,2026-12-19T00:30:00+00:00,nba,8,5,118.0,109.0,False,Detroit Pistons,Cleveland Cavaliers,espn
+401910139,2026-12-18,2026-12-19T00:00:00+00:00,nba,28,9,115.0,112.0,False,Toronto Raptors,Golden State Warriors,espn
+401910140,2026-12-18,2026-12-19T01:00:00+00:00,nba,29,10,104.0,131.0,False,Memphis Grizzlies,Houston Rockets,espn
+401910141,2026-12-18,2026-12-19T01:00:00+00:00,nba,15,21,113.0,119.0,False,Milwaukee Bucks,Phoenix Suns,espn
+401910142,2026-12-18,2026-12-19T01:00:00+00:00,nba,16,13,116.0,131.0,False,Minnesota Timberwolves,Los Angeles Lakers,espn
+401910143,2026-12-18,2026-12-19T01:00:00+00:00,nba,3,23,112.0,123.0,False,New Orleans Pelicans,Sacramento Kings,espn
+401910144,2026-12-18,2026-12-19T01:00:00+00:00,nba,24,4,107.0,111.0,False,San Antonio Spurs,Chicago Bulls,espn
 401910145,2026-12-19,2026-12-19T23:00:00+00:00,nba,30,22,108,119,False,Charlotte Hornets,Portland Trail Blazers,espn
 401910146,2026-12-19,2026-12-20T00:00:00+00:00,nba,1,19,99,91,False,Atlanta Hawks,Orlando Magic,espn
 401910147,2026-12-19,2026-12-20T01:00:00+00:00,nba,6,4,128,107,False,Dallas Mavericks,Chicago Bulls,espn
@@ -1897,26 +1897,26 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401910169,2026-12-22,2026-12-23T00:00:00+00:00,nba,27,28,109,102,False,Washington Wizards,Toronto Raptors,espn
 401910170,2026-12-22,2026-12-23T01:00:00+00:00,nba,25,8,117,127,False,Oklahoma City Thunder,Detroit Pistons,espn
 401910171,2026-12-22,2026-12-23T03:30:00+00:00,nba,9,6,118,128,False,Golden State Warriors,Dallas Mavericks,espn
-401910172,2026-12-23,2026-12-24T00:00:00+00:00,nba,1,8,,,False,Atlanta Hawks,Detroit Pistons,espn
-401910173,2026-12-23,2026-12-24T00:00:00+00:00,nba,19,30,,,False,Orlando Magic,Charlotte Hornets,espn
-401910174,2026-12-23,2026-12-24T00:00:00+00:00,nba,27,5,,,False,Washington Wizards,Cleveland Cavaliers,espn
-401910175,2026-12-23,2026-12-24T00:30:00+00:00,nba,2,22,,,False,Boston Celtics,Portland Trail Blazers,espn
-401910176,2026-12-23,2026-12-24T00:30:00+00:00,nba,17,24,,,False,Brooklyn Nets,San Antonio Spurs,espn
-401910177,2026-12-23,2026-12-24T00:30:00+00:00,nba,14,4,,,False,Miami Heat,Chicago Bulls,espn
-401910178,2026-12-23,2026-12-24T00:30:00+00:00,nba,18,26,,,False,New York Knicks,Utah Jazz,espn
-401910179,2026-12-23,2026-12-24T00:30:00+00:00,nba,20,10,,,False,Philadelphia 76ers,Houston Rockets,espn
-401910180,2026-12-23,2026-12-24T01:00:00+00:00,nba,29,28,,,False,Memphis Grizzlies,Toronto Raptors,espn
-401910181,2026-12-23,2026-12-24T01:00:00+00:00,nba,15,16,,,False,Milwaukee Bucks,Minnesota Timberwolves,espn
-401910182,2026-12-23,2026-12-24T01:00:00+00:00,nba,3,25,,,False,New Orleans Pelicans,Oklahoma City Thunder,espn
-401910183,2026-12-23,2026-12-24T02:00:00+00:00,nba,21,11,,,False,Phoenix Suns,Indiana Pacers,espn
-401910184,2026-12-23,2026-12-24T03:00:00+00:00,nba,13,7,,,False,Los Angeles Lakers,Denver Nuggets,espn
-401910185,2026-12-23,2026-12-24T03:00:00+00:00,nba,23,6,,,False,Sacramento Kings,Dallas Mavericks,espn
-401910186,2026-12-23,2026-12-24T03:30:00+00:00,nba,12,9,,,False,LA Clippers,Golden State Warriors,espn
-401909097,2026-12-25,2026-12-25T17:00:00+00:00,nba,18,24,,,False,New York Knicks,San Antonio Spurs,espn
-401909098,2026-12-25,2026-12-25T19:30:00+00:00,nba,2,14,,,False,Boston Celtics,Miami Heat,espn
-401909099,2026-12-25,2026-12-25T22:00:00+00:00,nba,13,20,,,False,Los Angeles Lakers,Philadelphia 76ers,espn
-401909100,2026-12-25,2026-12-26T01:00:00+00:00,nba,16,25,,,False,Minnesota Timberwolves,Oklahoma City Thunder,espn
-401909101,2026-12-25,2026-12-26T03:30:00+00:00,nba,9,7,,,False,Golden State Warriors,Denver Nuggets,espn
+401910172,2026-12-23,2026-12-24T00:00:00+00:00,nba,1,8,129,102,False,Atlanta Hawks,Detroit Pistons,espn
+401910173,2026-12-23,2026-12-24T00:00:00+00:00,nba,19,30,114,129,False,Orlando Magic,Charlotte Hornets,espn
+401910174,2026-12-23,2026-12-24T00:00:00+00:00,nba,27,5,112,125,False,Washington Wizards,Cleveland Cavaliers,espn
+401910175,2026-12-23,2026-12-24T00:30:00+00:00,nba,2,22,107,104,False,Boston Celtics,Portland Trail Blazers,espn
+401910176,2026-12-23,2026-12-24T00:30:00+00:00,nba,17,24,90,94,False,Brooklyn Nets,San Antonio Spurs,espn
+401910177,2026-12-23,2026-12-24T00:30:00+00:00,nba,14,4,110,143,False,Miami Heat,Chicago Bulls,espn
+401910178,2026-12-23,2026-12-24T00:30:00+00:00,nba,18,26,114,127,False,New York Knicks,Utah Jazz,espn
+401910179,2026-12-23,2026-12-24T00:30:00+00:00,nba,20,10,97,124,False,Philadelphia 76ers,Houston Rockets,espn
+401910180,2026-12-23,2026-12-24T01:00:00+00:00,nba,29,28,141,104,False,Memphis Grizzlies,Toronto Raptors,espn
+401910181,2026-12-23,2026-12-24T01:00:00+00:00,nba,15,16,96,104,False,Milwaukee Bucks,Minnesota Timberwolves,espn
+401910182,2026-12-23,2026-12-24T01:00:00+00:00,nba,3,25,98,108,False,New Orleans Pelicans,Oklahoma City Thunder,espn
+401910183,2026-12-23,2026-12-24T02:00:00+00:00,nba,21,11,82,111,False,Phoenix Suns,Indiana Pacers,espn
+401910184,2026-12-23,2026-12-24T03:00:00+00:00,nba,13,7,110,132,False,Los Angeles Lakers,Denver Nuggets,espn
+401910185,2026-12-23,2026-12-24T03:00:00+00:00,nba,23,6,111,117,False,Sacramento Kings,Dallas Mavericks,espn
+401910186,2026-12-23,2026-12-24T03:30:00+00:00,nba,12,9,114,109,False,LA Clippers,Golden State Warriors,espn
+401909097,2026-12-25,2026-12-25T17:00:00+00:00,nba,18,24,91,93,False,New York Knicks,San Antonio Spurs,espn
+401909098,2026-12-25,2026-12-25T19:30:00+00:00,nba,2,14,131,85,False,Boston Celtics,Miami Heat,espn
+401909099,2026-12-25,2026-12-25T22:00:00+00:00,nba,13,20,104,126,False,Los Angeles Lakers,Philadelphia 76ers,espn
+401909100,2026-12-25,2026-12-26T01:00:00+00:00,nba,16,25,107,114,False,Minnesota Timberwolves,Oklahoma City Thunder,espn
+401909101,2026-12-25,2026-12-26T03:30:00+00:00,nba,9,7,108,116,False,Golden State Warriors,Denver Nuggets,espn
 401910187,2026-12-26,2026-12-26T18:00:00+00:00,nba,27,22,,,False,Washington Wizards,Portland Trail Blazers,espn
 401910188,2026-12-26,2026-12-26T20:30:00+00:00,nba,1,30,,,False,Atlanta Hawks,Charlotte Hornets,espn
 401910189,2026-12-26,2026-12-26T22:00:00+00:00,nba,26,11,,,False,Utah Jazz,Indiana Pacers,espn
@@ -1950,3 +1950,24 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401910217,2026-12-29,2026-12-30T03:00:00+00:00,nba,22,17,,,False,Portland Trail Blazers,Brooklyn Nets,espn
 401910218,2026-12-29,2026-12-30T03:00:00+00:00,nba,23,20,,,False,Sacramento Kings,Philadelphia 76ers,espn
 401910219,2026-12-29,2026-12-30T03:30:00+00:00,nba,13,10,,,False,Los Angeles Lakers,Houston Rockets,espn
+401910220,2026-12-30,2026-12-31T00:00:00+00:00,nba,8,3,,,False,Detroit Pistons,New Orleans Pelicans,espn
+401910221,2026-12-30,2026-12-31T00:30:00+00:00,nba,28,27,,,False,Toronto Raptors,Washington Wizards,espn
+401910222,2026-12-30,2026-12-31T01:00:00+00:00,nba,4,2,,,False,Chicago Bulls,Boston Celtics,espn
+401910223,2026-12-30,2026-12-31T02:00:00+00:00,nba,21,20,,,False,Phoenix Suns,Philadelphia 76ers,espn
+401910224,2026-12-30,2026-12-31T02:00:00+00:00,nba,26,18,,,False,Utah Jazz,New York Knicks,espn
+401910225,2026-12-30,2026-12-31T03:00:00+00:00,nba,9,10,,,False,Golden State Warriors,Houston Rockets,espn
+401910226,2026-12-31,2026-12-31T18:00:00+00:00,nba,30,24,,,False,Charlotte Hornets,San Antonio Spurs,espn
+401910227,2026-12-31,2026-12-31T20:00:00+00:00,nba,1,15,,,False,Atlanta Hawks,Milwaukee Bucks,espn
+401910228,2026-12-31,2026-12-31T20:00:00+00:00,nba,5,12,,,False,Cleveland Cavaliers,LA Clippers,espn
+401910229,2026-12-31,2026-12-31T20:00:00+00:00,nba,11,19,,,False,Indiana Pacers,Orlando Magic,espn
+401910230,2026-12-31,2026-12-31T21:00:00+00:00,nba,16,7,,,False,Minnesota Timberwolves,Denver Nuggets,espn
+401910231,2026-12-31,2026-12-31T23:00:00+00:00,nba,23,17,,,False,Sacramento Kings,Brooklyn Nets,espn
+401910232,2026-12-31,2027-01-01T01:00:00+00:00,nba,3,13,,,False,New Orleans Pelicans,Los Angeles Lakers,espn
+401910233,2026-12-31,2027-01-01T01:00:00+00:00,nba,25,14,,,False,Oklahoma City Thunder,Miami Heat,espn
+401910234,2026-12-31,2027-01-01T02:00:00+00:00,nba,21,18,,,False,Phoenix Suns,New York Knicks,espn
+401910235,2027-01-01,2027-01-01T22:00:00+00:00,nba,27,24,,,False,Washington Wizards,San Antonio Spurs,espn
+401910236,2027-01-01,2027-01-02T00:30:00+00:00,nba,8,19,,,False,Detroit Pistons,Orlando Magic,espn
+401910237,2027-01-01,2027-01-02T00:30:00+00:00,nba,28,12,,,False,Toronto Raptors,LA Clippers,espn
+401910238,2027-01-01,2027-01-02T01:00:00+00:00,nba,15,20,,,False,Milwaukee Bucks,Philadelphia 76ers,espn
+401910239,2027-01-01,2027-01-02T01:30:00+00:00,nba,10,6,,,False,Houston Rockets,Dallas Mavericks,espn
+401910240,2027-01-01,2027-01-02T02:30:00+00:00,nba,26,2,,,False,Utah Jazz,Boston Celtics,espn
