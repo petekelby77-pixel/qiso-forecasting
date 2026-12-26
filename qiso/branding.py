@@ -542,6 +542,12 @@ def apply_hud(doc: str) -> str:
         doc = apply_intuition_nav(doc)
     except Exception:
         pass
+    try:
+        # NB-50: KALSHI BENCHMARK tab right after HUMAN INTUITION on every HUD page.
+        from qiso.kalshi_benchmark import apply_kalshi_benchmark_nav
+        doc = apply_kalshi_benchmark_nav(doc)
+    except Exception:
+        pass
     return doc
 
 

@@ -685,6 +685,23 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(503, 'Opening Line Report unavailable')
             return
 
+        if path == '/kalshi-benchmark':
+            try:
+                from qiso.kalshi_benchmark import render_kalshi_benchmark_page
+                self._send(render_kalshi_benchmark_page().encode('utf-8'), 'text/html; charset=utf-8')
+            except Exception:
+                self.send_error(503, 'Kalshi Benchmark unavailable')
+            return
+
+        if path == '/api/kalshi-benchmark':
+            try:
+                from qiso.kalshi_benchmark import api_payload
+                self._send(json.dumps(api_payload(), default=str, allow_nan=False).encode('utf-8'),
+                           'application/json; charset=utf-8')
+            except Exception:
+                self.send_error(503, 'Kalshi Benchmark unavailable')
+            return
+
         if path == '/intuition':
             try:
                 from qiso.intuition import render_intuition_page
