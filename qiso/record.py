@@ -395,10 +395,16 @@ def render_record_page() -> str:
         edge_css, edge_js = EF.EDGE_CSS, EF.RECORD_EDGE_JS
     except Exception:
         pass
+    gate_html, gate_css = '', ''
+    try:
+        from qiso import kalshi_gates as KG
+        gate_html, gate_css = KG.record_widget_html(), KG.GATE_CSS
+    except Exception:
+        pass
     body = (f'<div class="rec-head"><div><div class="rec-kicker">QISO &middot; Live Settled Results</div><h1>Live Win-Loss Tracker</h1></div>'
             f'<div class="rec-note">Graded ledger winner picks {span} &middot; Research &amp; tracking only</div></div>'
             + _other_records_html()
-            + recap_bar_html('record') + edge_html + kpis + lens + sports_html + log)
+            + recap_bar_html('record') + edge_html + kpis + lens + gate_html + sports_html + log)
     recap_data = {
         'overall_record': _rec(o),
         'overall_pct': _pct(o['pct']),
@@ -412,4 +418,4 @@ def render_record_page() -> str:
         'sports': [{'sport': s['sport'], 'rec': _rec(s['all']), 'pct': _pct(s['all']['pct'])} for s in st['sports'][:6]],
     }
     js = '<script>window.RCR_RECORD = ' + _json(rows) + ';</script>' + RECORD_JS + recap_script(recap_data)
-    return T._shell('Live Win-Loss Tracker', '/record', body, extra_css=RECORD_CSS + RECAP_CSS + edge_css, extra_js=js + edge_js)
+    return T._shell('Live Win-Loss Tracker', '/record', body, extra_css=RECORD_CSS + RECAP_CSS + edge_css + gate_css, extra_js=js + edge_js)

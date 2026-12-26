@@ -162,4 +162,23 @@ def build_parlay(
         'warnings': all_warnings,
         'valid': len(leg_warnings) == 0 and comb_dec > 0,
         'spoken_summary': spoken,
+        **_guardrail_fields(legs),
+    }
+
+
+def _guardrail_fields(legs: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """Kalshi Dec 26 combo expected-loss guardrail (paper/research). Additive fields only:
+    existing keys, warnings and 'valid' are unchanged; guardrail warnings live in their own list."""
+    try:
+        from qiso.kalshi_gates import expected_loss_guardrail
+        g = expected_loss_guardrail(legs)
+    except Exception:
+        return {}
+    return {
+        'expected_loss_guardrail': g,
+        'expected_losses': g['expected_losses'],
+        'within_expected_loss_cap': g['within_expected_loss_cap'],
+        'max_legs_soft_cap': g['max_legs_soft_cap'],
+        'leg_deltas': g['leg_deltas'],
+        'guardrail_warnings': g['warnings'],
     }

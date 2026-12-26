@@ -1,0 +1,111 @@
+{
+  "snapshot": "kalshi_gates_dec26",
+  "as_of": "2026-12-26",
+  "source": "/workspace/predictions/kalshi_tracker_handoff_2026-12-26.json (Kalshi Prediction Tracker, generated 2026-12-26T18:13:18Z)",
+  "paper_only": true,
+  "note": "Paper/research display only. Live tuning_v2 weights are not read or changed by this snapshot.",
+  "equations": {
+    "logit_update": "Delta logit(p) = logit(p_v2) - logit(p_mkt) = w * (logit(p_model) - logit(p_mkt))",
+    "p_v2": "p_v2 = sigmoid(logit(p_mkt) + Delta logit(p))",
+    "brier_gate": "Delta Brier(w) = (1/n) * sum[(p_i(w) - y_i)^2 - (p_mkt,i - y_i)^2]; raise w only when out-of-sample Delta Brier(w) < 0 with the 95% CI upper bound below 0",
+    "combo": "P_k = prod(p_j); Delta E[losses] per added leg = +(1 - p_k); E[losses] = sum(1 - p_j) <= 1.0; max 8 legs; one leg per game"
+  },
+  "reference_weights": [
+    {
+      "sport": "NFL",
+      "w": 0.05,
+      "mean_abs_dp": 0.0038,
+      "n_today": 2,
+      "status": "reference",
+      "note": "Saturday Dec 26 NFL moneylines"
+    },
+    {
+      "sport": "CFB",
+      "w": 0.1,
+      "mean_abs_dp": 0.0116,
+      "n_today": 4,
+      "status": "reference",
+      "note": "Saturday Dec 26 bowl moneylines"
+    },
+    {
+      "sport": "NBA",
+      "w": 1,
+      "mean_abs_dp": 0.074,
+      "n_today": 8,
+      "status": "unvalidated passthrough",
+      "note": "v2 = raw model; NBA not validated vs market"
+    }
+  ],
+  "brier_observations": [
+    {
+      "label": "NFL ML",
+      "sport": "NFL",
+      "delta_brier": 0.0005,
+      "brier_model": 0.1766,
+      "brier_market": 0.1761,
+      "n": 41,
+      "ci95": null,
+      "out_of_sample": true
+    },
+    {
+      "label": "CFB ML",
+      "sport": "CFB",
+      "delta_brier": 0.001,
+      "brier_model": 0.2245,
+      "brier_market": 0.2235,
+      "n": 22,
+      "ci95": null,
+      "out_of_sample": true
+    },
+    {
+      "label": "Walk-forward football backtest (Oct 7 - Dec 5, 2026)",
+      "sport": "NFL+CFB",
+      "delta_brier": 0.0001,
+      "brier_model": 0.1908,
+      "brier_market": 0.1907,
+      "n": 1025,
+      "ci95": [
+        -0.000369,
+        0.00056
+      ],
+      "ci_source": "elo_shrunk brier_vs_base in algorithm_backtest",
+      "out_of_sample": true
+    }
+  ],
+  "combo_guardrail": {
+    "max_expected_losses": 1,
+    "max_legs": 8,
+    "one_leg_per_game": true
+  },
+  "paper_example": {
+    "parlay_id": "paper-2026-12-26-4L-top4",
+    "legs": [
+      {
+        "pick": "Cincinnati Bengals",
+        "league": "NFL",
+        "event_id": "401873145",
+        "p": 0.7901
+      },
+      {
+        "pick": "Memphis Grizzlies",
+        "league": "NBA",
+        "event_id": "401910194",
+        "p": 0.7512
+      },
+      {
+        "pick": "Minnesota Vikings",
+        "league": "NFL",
+        "event_id": "401873147",
+        "p": 0.7451
+      },
+      {
+        "pick": "James Madison Dukes",
+        "league": "CFB",
+        "event_id": "401874418",
+        "p": 0.7335
+      }
+    ],
+    "p_market_product": 0.3244,
+    "sum_one_minus_p_market": 0.9801
+  }
+}

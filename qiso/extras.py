@@ -67,6 +67,11 @@ border-left:2px solid #ffb800;box-shadow:-10px 0 30px rgba(0,0,0,.6),-2px 0 18px
 .slip-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
 .slip-stats div{padding:8px 10px;border:1px solid rgba(255,184,0,.5);background:rgba(4,8,14,.7)}
 .slip-stats b{display:block;font-family:'JetBrains Mono',monospace;font-size:1.15rem;color:#ffe08a}
+.slip-guard{margin:10px 0;padding:8px 10px;border:1px solid rgba(0,212,255,.35);background:rgba(4,8,14,.7);font-size:.78rem;color:#cbd5e1}
+.slip-guard-head{display:flex;justify-content:space-between;gap:8px}
+.slip-guard-bar{height:6px;margin:6px 0;background:rgba(255,255,255,.08)}
+.slip-guard-bar i{display:block;height:100%}
+.slip-guard small{display:block;color:#a9c7d6}
 .slip-stats span{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:#cbd5e1}
 #slip-stake{width:100%;padding:8px;background:rgba(6,10,16,.95);color:#f1f5f9;border:1px solid rgba(0,212,255,.7)}
 .slip-actions{display:flex;gap:8px;margin-top:10px}
@@ -227,6 +232,7 @@ GLOBAL_JS = r'''<script id="qiso-global-extras-js">
     dr.innerHTML = '<h2>Parlay Builder · Research Slip</h2><p style="color:#a9c7d6;font-size:.82rem">Saved in this browser. Combined odds use the posted sportsbook moneyline when QISO has one for the pick, otherwise QISO fair odds from the pick win probability. Research / tracking only; not betting advice.</p>' +
       '<div id="slip-legs"></div><div class="slip-stats"><div><b id="slip-odds">—</b><span>Combined American odds</span></div><div><b id="slip-prob">—</b><span>QISO combined win %</span></div>' +
       '<div><b id="slip-payout">—</b><span>Hypothetical payout</span></div><div><b id="slip-profit">—</b><span>Hypothetical profit</span></div></div>' +
+      '<div id="slip-guard" class="slip-guard" aria-live="polite"></div>' +
       '<label style="font-size:.8rem">Stake ($)<input id="slip-stake" type="number" min="0" step="1" value="10"></label>' +
       '<div class="slip-actions"><button type="button" id="slip-clear">Clear slip</button><button type="button" id="slip-close">Close</button></div>';
     document.body.appendChild(dr);
@@ -262,6 +268,27 @@ GLOBAL_JS = r'''<script id="qiso-global-extras-js">
     document.getElementById('slip-prob').textContent = haveP ? (prob * 100).toFixed(2) + '%' : '—';
     document.getElementById('slip-payout').textContent = haveO ? '$' + (stake * d).toFixed(2) : '—';
     document.getElementById('slip-profit').textContent = haveO ? '$' + (stake * (d - 1)).toFixed(2) : '—';
+    renderGuard(a, info);
+  }
+  /* Kalshi Dec 26 combo expected-loss guardrail (paper/research): E[losses] = sum(1 - p_j) <= 1.0,
+     8-leg soft cap, one leg per game. Display only; does not block adding legs. */
+  function renderGuard(a, info){
+    var g = document.getElementById('slip-guard'); if (!g) return;
+    if (!a.length) { g.innerHTML = ''; return; }
+    var el = 0, miss = 0, seen = {}, dup = false;
+    a.forEach(function(l){ var f = info(l); var p = f.p;
+      if (p && p > 0 && p <= 1) el += (1 - p); else miss++;
+      var k = String(l.matchup || '').toLowerCase(); if (k) { if (seen[k]) dup = true; seen[k] = 1; } });
+    var warn = [];
+    if (miss) warn.push(miss + ' leg(s) missing a win probability');
+    if (!miss && el > 1.0 + 1e-9) warn.push('Expected losses ' + el.toFixed(2) + ' exceed the 1.0 combo cap');
+    if (a.length > 8) warn.push(a.length + ' legs exceeds the 8-leg soft cap');
+    if (dup) warn.push('More than one leg from the same game (one leg per game)');
+    var pct = miss ? 0 : Math.min(100, el * 100);
+    var ok = !warn.length;
+    g.innerHTML = '<div class="slip-guard-head"><span>Expected-loss guardrail &middot; &Sigma;(1 &minus; p) &le; 1.0</span><b style="color:' + (ok ? '#7dffbf' : '#ff8a9c') + '">' +
+      (miss ? '—' : el.toFixed(2) + ' / 1.00') + '</b></div><div class="slip-guard-bar"><i style="width:' + pct.toFixed(1) + '%;background:' + (ok ? '#00ff88' : '#ff3355') + '"></i></div>' +
+      '<small>' + a.length + ' leg(s) &middot; soft cap 8' + (warn.length ? ' &middot; ' + esc(warn.join(' · ')) : ' &middot; within guardrail') + '</small>';
   }
   function init(){ ensureUI(); addButtons(); renderSlip();
     var n = 0, iv = setInterval(function(){ addButtons(); if (++n > 6) clearInterval(iv); }, 700); }
