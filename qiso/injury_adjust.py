@@ -23,6 +23,7 @@ Research & tracking only - not betting advice.
 from __future__ import annotations
 
 import html
+import re
 import os
 import json
 import math
@@ -135,19 +136,52 @@ def load_injury_feed(sport: str, inj_dir: Path = INJ_DIR,
         # Pull the same public ESPN feed directly (short timeout) and cache it.
         fetch_espn_injuries(sport, Path(inj_dir))
     if not p.exists():
-        return None, 'ESPN injury file missing'
+        fb = cfb_fallback_feed(inj_dir, now) if sport == 'cfb' else None
+        return fb if fb is not None else (None, 'ESPN injury file missing')
     try:
         df = pd.read_csv(p, dtype={'team_id': str})
     except Exception as exc:
-        return None, f'ESPN injury file unreadable: {type(exc).__name__}'
+        fb = cfb_fallback_feed(inj_dir, now) if sport == 'cfb' else None
+        return fb if fb is not None else (None, f'ESPN injury file unreadable: {type(exc).__name__}')
     if df.empty:
-        return None, 'ESPN injury feed empty'
+        fb = cfb_fallback_feed(inj_dir, now) if sport == 'cfb' else None
+        return fb if fb is not None else (None, 'ESPN injury feed empty')
     upd = pd.to_datetime(df.get('updated'), utc=True, errors='coerce')
     newest = upd.max()
     now = now or datetime.now(timezone.utc)
     if pd.isna(newest) or (pd.Timestamp(now) - newest).days > STALE_DAYS:
+        if sport == 'cfb':
+            fb = cfb_fallback_feed(inj_dir, now)
+            if fb is not None:
+                return fb
         return None, f'ESPN {sport.upper()} injury feed stale'
     return df, 'ok'
+
+
+KOOGA_NOTE = 'ok (KOOGA bowl opt-out tracker)'
+
+
+def is_cfb_fallback(feed: Optional[pd.DataFrame]) -> bool:
+    """True when a CFB feed frame came from the KOOGA tracker (matched by team name, not ESPN id)."""
+    if feed is None or 'source' not in getattr(feed, 'columns', []):
+        return False
+    try:
+        return bool(feed['source'].astype(str).str.contains('KOOGA', case=False).any())
+    except Exception:
+        return False
+
+
+def cfb_fallback_feed(inj_dir: Path = INJ_DIR,
+                      now: Optional[datetime] = None) -> Optional[Tuple[pd.DataFrame, str]]:
+    """NB-49: fresh KOOGA CFB availability when ESPN's CFB injury feed is stale/empty/missing."""
+    try:
+        from qiso import cfb_availability as CFB
+        df, note, _ = CFB.load_cfb_fallback(Path(inj_dir), allow_fetch=True, now=now)
+    except Exception:
+        return None
+    if df is None or df.empty:
+        return None
+    return df, KOOGA_NOTE
 
 
 def _norm_team(v: Any) -> str:
@@ -157,7 +191,11 @@ def _norm_team(v: Any) -> str:
 
 
 def team_outs(feed: pd.DataFrame, sport: str, team_id: Any, team_name: Any = None) -> List[Dict[str, Any]]:
-    if team_id is None and team_name is not None and 'team' in feed.columns:
+    if team_name is not None and is_cfb_fallback(feed):
+        from qiso import cfb_availability as CFB
+        label = CFB.match_team(feed, team_name)
+        rows = feed[feed['team'].astype(str) == label] if label is not None else feed.iloc[0:0]
+    elif team_id is None and team_name is not None and 'team' in feed.columns:
         rows = feed[feed['team'].map(_norm_team) == _norm_team(team_name)]
     else:
         rows = feed[feed['team_id'].astype(str) == str(team_id)]
@@ -238,6 +276,16 @@ def adjust_frame(df: pd.DataFrame, day: str, ids: Optional[Dict[Tuple[str, str],
                                'inj_away_burden': None, 'inj_note': note}
         tids = ids.get((sport, str(r.get('event_id'))))
         by_name = False
+        kooga = feed is not None and sport == 'cfb' and is_cfb_fallback(feed)
+        if kooga:
+            # KOOGA rows carry team names (no ESPN ids): always match by normalized name prefix.
+            from qiso import cfb_availability as CFB
+            tids = None
+            by_name = CFB.team_listed(feed, r.get('home')) or CFB.team_listed(feed, r.get('away'))
+            if not by_name:
+                res['inj_note'] = 'teams not listed on KOOGA bowl opt-out tracker'
+                results.append(res)
+                continue
         if feed is not None and tids is None and 'team' in feed.columns:
             # Daily report JSON not deployed: match ESPN injury rows by team display name instead.
             names = {_norm_team(x) for x in feed['team'].dropna()}
@@ -256,7 +304,9 @@ def adjust_frame(df: pd.DataFrame, day: str, ids: Optional[Dict[Tuple[str, str],
             res.update(inj_status='ADJUSTED' if (h_outs or a_outs) else 'NO_INJURIES',
                        inj_spread_delta=d, inj_prob_delta=pshift, inj_home_out=_names(h_outs),
                        inj_away_out=_names(a_outs), inj_home_burden=hb, inj_away_burden=ab,
-                       inj_note=f'ESPN injuries: {len(a_outs)} away / {len(h_outs)} home confirmed out')
+                       inj_note=(f'KOOGA bowl opt-out tracker: {len(a_outs)} away / {len(h_outs)} home confirmed out'
+                                 if kooga else
+                                 f'ESPN injuries: {len(a_outs)} away / {len(h_outs)} home confirmed out'))
             if h_outs or a_outs:
                 flags = [f"{r.get('away')}: {o['player']} ({o['position']}) {o['status']}" for o in a_outs]
                 flags += [f"{r.get('home')}: {o['player']} ({o['position']}) {o['status']}" for o in h_outs]
@@ -352,3 +402,84 @@ def injury_badge_html(r: Dict[str, Any]) -> str:
     if st == 'UNAVAILABLE':
         return '<span class="inj-detail">Injury adjustment: unavailable</span>'
     return ''
+
+
+# ------------------------------------------------------------------ NB-49: /daily staleness flag
+STALE_BADGE_HTML = ('<span class="badge inj-stale" title="This league\'s injury feed is stale or missing, so the '
+                   'QISO projection and edge do not account for injury news.">&#9888; injury data stale</span>')
+_STALE_CSS = ('<style id="nb49-inj-stale-css">.badge.inj-stale{display:inline-block;padding:2px 7px;border-radius:4px;'
+              'font-weight:800;font-size:.66rem;background:rgba(255,184,0,.2);color:#ffe08a;'
+              'border:1px solid rgba(255,184,0,.85);margin-left:4px}</style>')
+_UNAVAILABLE_TXT = 'Injury adjustment: unavailable'
+
+
+def _kooga_cell_html(feed: pd.DataFrame, sport: str, away: str, home: str) -> str:
+    from qiso import cfb_availability as CFB
+    e = html.escape
+    a_outs, h_outs = team_outs(feed, sport, None, away), team_outs(feed, sport, None, home)
+    d = ''
+    try:
+        fd = CFB.feed_date(feed)
+        d = fd.isoformat() if fd else ''
+    except Exception:
+        d = ''
+    parts = [f'<span class="badge inj-adj">CFB availability &middot; {e(CFB.SOURCE_LABEL)}'
+             + (f' ({e(d)})' if d else '') + '</span>']
+    outs = []
+    if a_outs:
+        outs.append(f"{e(away)} out: {e(_short('; '.join(o['player'] + (' (' + o['position'] + ')' if o['position'] else '') for o in a_outs)))}")
+    if h_outs:
+        outs.append(f"{e(home)} out: {e(_short('; '.join(o['player'] + (' (' + o['position'] + ')' if o['position'] else '') for o in h_outs)))}")
+    if outs:
+        parts.append(f'<div class="inj-detail">{" | ".join(outs)}</div>')
+    else:
+        parts.append('<span class="inj-detail">no confirmed outs listed</span>')
+    return ''.join(parts)
+
+
+def inject_daily_injury_flags(doc: str, picks_dir: Path = PICKS_DIR, inj_dir: Path = INJ_DIR) -> str:
+    """NB-49: flag rows on /daily whose injury feed is UNAVAILABLE / stale.
+
+    /daily serves the stored live_board.html, so this runs at request time. Rows whose injury cell says
+    'Injury adjustment: unavailable' get a visible 'injury data stale' badge. CFB rows are first checked
+    against the fresh KOOGA bowl opt-out tracker; when it lists either team, the cell shows that
+    availability instead of the stale flag. Idempotent; returns the input unchanged on any error.
+    """
+    try:
+        if not doc or 'inj-cell' not in doc or 'nb49-inj' in doc:
+            return doc
+        kooga = None
+        try:
+            feed, note = load_injury_feed('cfb', Path(inj_dir))
+            if is_cfb_fallback(feed):
+                kooga = feed
+        except Exception:
+            kooga = None
+        from qiso import cfb_availability as CFB
+
+        def fix_row(m):
+            row = m.group(0)
+            if _UNAVAILABLE_TXT not in row:
+                return row
+            lg = re.search(r'data-league="([^"]+)"', row)
+            league = (lg.group(1) if lg else '').strip().lower()
+            if kooga is not None and league == 'cfb':
+                mm = re.search(r'<td>(?:(?!</td>).)*</td>\s*<td>(.*?) @ (.*?)</td>', row, re.S)
+                if mm:
+                    away, home = html.unescape(mm.group(1)).strip(), html.unescape(mm.group(2)).strip()
+                    if CFB.team_listed(kooga, away) or CFB.team_listed(kooga, home):
+                        return row.replace(f'<span class="inj-detail">{_UNAVAILABLE_TXT}</span>',
+                                           _kooga_cell_html(kooga, 'cfb', away, home), 1)
+            return row.replace(f'<span class="inj-detail">{_UNAVAILABLE_TXT}</span>',
+                               f'<span class="inj-detail">{_UNAVAILABLE_TXT}</span> ' + STALE_BADGE_HTML, 1)
+
+        out = re.sub(r'<tr data-league=.*?</tr>', fix_row, doc, flags=re.S)
+        if out != doc:
+            if '</head>' in out:
+                out = out.replace('</head>', _STALE_CSS + '</head>', 1)
+            else:
+                out = _STALE_CSS + out
+            out = out.replace('<div class="inj-cell">', '<div class="inj-cell" data-nb49="inj">', 1)
+        return out
+    except Exception:
+        return doc

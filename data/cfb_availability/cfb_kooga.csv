@@ -1,0 +1,427 @@
+sport,team_id,team,player,position,status,out,questionable,key_position,updated,note,source
+cfb,,Virginia,Ja'Maric Morris,DB,Out,True,False,False,2026-12-26T12:00Z,"opted out (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Jalen McNair,S,Out,True,False,False,2026-12-26T12:00Z,"opted out (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Jam Jackson,CB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Keke Adams,S,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Noah Vaughn,RB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Peyton Lewis,RB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Jason Hammond,DT,Out,True,False,False,2026-12-26T12:00Z,"injured (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Landon Danley,LB,Out,True,False,False,2026-12-26T12:00Z,"injured (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Maddox Marcellus,LB,Out,True,False,False,2026-12-26T12:00Z,"injured (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Myles Brown,LB,Out,True,False,False,2026-12-26T12:00Z,"injured (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Omillio Agard,CB,Out,True,False,False,2026-12-26T12:00Z,"injured (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Rico Flores Jr.,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Kervins Choute,DL,Questionable,False,True,False,2026-12-26T12:00Z,"first-half suspension (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Caleb Hardy,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia,Drake Metcalf,C,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Northwestern,Aidan Chiles,QB,Out,True,False,True,2026-12-26T12:00Z,"injured (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Northwestern,Ezomo Oratokhai,OL,Out,True,False,False,2026-12-26T12:00Z,"injured (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Northwestern,Robert Fitzgerald,S,Out,True,False,False,2026-12-26T12:00Z,"injured (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Northwestern,Josh Fussell,CB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Northwestern,Migo Jackson,DL,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Pinstripe Bowl, Sat Dec 26, 9:00 AM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,James Madison,JaKobe Campbell,OL,Out,True,False,False,2026-12-26T12:00Z,"left the team (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,James Madison,Arrion Concepcion,WR,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,James Madison,Gannon Weathersby,LB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,James Madison,Kylan Billiot,WR,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,James Madison,Michael Scott,WR/KR,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,James Madison,DJ Fox,LT,Out,True,False,False,2026-12-26T12:00Z,"injured (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,James Madison,George Pettaway,RB,Out,True,False,False,2026-12-26T12:00Z,"injured (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,James Madison,KD Mosley,TE,Out,True,False,False,2026-12-26T12:00Z,"injured (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,James Madison,Braeden Wisloski,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Pittsburgh,Ryan Baer,RT,Out,True,False,False,2026-12-26T12:00Z,"opted out (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Pittsburgh,BJ Williams,RG,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Pittsburgh,Bryce Yates,WR,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Pittsburgh,Cruce Brookins,S,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Pittsburgh,Isaiah Neal,DE,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Pittsburgh,Jaeden Moore,DE,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Pittsburgh,Jeremiah Marcelin,LB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Pittsburgh,Ryan Carretta,C,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Pittsburgh,Cameron Lindsey,LB,Out,True,False,False,2026-12-26T12:00Z,"injured (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Pittsburgh,Mason Heintschel,QB,Out,True,False,True,2026-12-26T12:00Z,"injured (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Pittsburgh,Damon Ferguson Jr.,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Pittsburgh,La'Vell Wright,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Pittsburgh,Sean FitzSimmons,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Fenway Bowl, Sat Dec 26, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,Illinois,Collin Dixon,WR,Out,True,False,False,2026-12-26T12:00Z,"opted out (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Illinois,Matthew Bailey,DB,Out,True,False,False,2026-12-26T12:00Z,"opted out (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Illinois,Xavier Scott,DB,Out,True,False,False,2026-12-26T12:00Z,"opted out (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Illinois,Brandon Hansen,OL,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Illinois,Christian Martin,OL,Questionable,False,True,False,2026-12-26T12:00Z,"transfer portal, undecided (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Illinois,Michael Clayton II,QB,Out,True,False,True,2026-12-26T12:00Z,"transfer portal (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Illinois,Will Holmes,DE,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Illinois,Ca'Lil Valentine,RB,Out,True,False,False,2026-12-26T12:00Z,"injured (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Illinois,Hudson Clement,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Illinois,Kaden Feagin,TE,Out,True,False,False,2026-12-26T12:00Z,"injured (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Illinois,Katin Houser,QB,Out,True,False,True,2026-12-26T12:00Z,"injured (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,North Carolina,Melkart Abou Jaoude,EDGE,Questionable,False,True,False,2026-12-26T12:00Z,"expected to opt out (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,North Carolina,Jakob Weatherspoon,S,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,North Carolina,Jaylen McGill,RB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,North Carolina,Jonathan Agumadu,LB,Out,True,False,False,2026-12-26T12:00Z,"injured (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,North Carolina,Tre Miller,CB,Out,True,False,False,2026-12-26T12:00Z,"injured (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,North Carolina,Billy Edwards Jr.,QB,Questionable,False,True,True,2026-12-26T12:00Z,"questionable (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,North Carolina,Jelani Thurman,TE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Duke's Mayo Bowl, Sat Dec 26, 12:30 PM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Marshall,Sam Krebs,K,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Marshall,Khalil Wilkins,QB,Out,True,False,True,2026-12-26T12:00Z,"injured (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Marshall,Adrian Norton,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Dasan Smith,OL,Out,True,False,False,2026-12-26T12:00Z,"opted out (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Jacob Booth,OL,Out,True,False,False,2026-12-26T12:00Z,"opted out (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Josiah Booker,WR,Out,True,False,False,2026-12-26T12:00Z,"opted out (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Nasir Williams,WR,Out,True,False,False,2026-12-26T12:00Z,"opted out (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Talon Smith,OL,Out,True,False,False,2026-12-26T12:00Z,"opted out (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Vaughn Blue,RB,Out,True,False,False,2026-12-26T12:00Z,"opted out (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Daniel Gomez,QB,Out,True,False,True,2026-12-26T12:00Z,"transfer portal (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Jadyn Glasser,QB,Out,True,False,True,2026-12-26T12:00Z,"transfer portal (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Langston Lewis,WR,Out,True,False,False,2026-12-26T12:00Z,"suspended (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Geno Seets,QB,Out,True,False,True,2026-12-26T12:00Z,"out (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Hunter Zirkle,DL,Out,True,False,False,2026-12-26T12:00Z,"injured (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,James Reinbold,DL,Out,True,False,False,2026-12-26T12:00Z,"injured (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Joey VanWetzinga,DL,Out,True,False,False,2026-12-26T12:00Z,"injured (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Korver Demma,DL,Out,True,False,False,2026-12-26T12:00Z,"injured (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Tommy McIntosh,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Victor Earl,LB,Out,True,False,False,2026-12-26T12:00Z,"injured (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Angel Flores,QB,Doubtful,False,False,True,2026-12-26T12:00Z,"doubtful (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Central Michigan,Xavier White,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (68 Ventures Bowl, Sat Dec 26, 2:30 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Minnesota,Anthony Smith,DE,Questionable,False,True,False,2026-12-26T12:00Z,"expected to opt out (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Minnesota,Greg Johnson,C/G,Questionable,False,True,False,2026-12-26T12:00Z,"expected to opt out (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Minnesota,John Nestor,CB,Questionable,False,True,False,2026-12-26T12:00Z,"expected to opt out (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Minnesota,Drake Lindsey,QB,Out,True,False,True,2026-12-26T12:00Z,"transfer portal (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Minnesota,A.J. Turner,RB,Out,True,False,False,2026-12-26T12:00Z,"not on the bowl roster (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Minnesota,Ashton Beers,C,Out,True,False,False,2026-12-26T12:00Z,"injured (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Minnesota,Dylan Wittke,QB,Out,True,False,True,2026-12-26T12:00Z,"not on the bowl roster (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Minnesota,Jacob Simpson,TE,Out,True,False,False,2026-12-26T12:00Z,"not on the bowl roster (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Minnesota,Zahir Rainer,DB,Out,True,False,False,2026-12-26T12:00Z,"not on the bowl roster (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Minnesota,Theorin Randle,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,UCF,Antione Jackson,CB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,UCF,Isaiah Nixon,EDGE,Out,True,False,False,2026-12-26T12:00Z,"suspended (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,UCF,Owen Spell,OL,Out,True,False,False,2026-12-26T12:00Z,"injured (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,UCF,Demari Henderson,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,UCF,RJ Jackson Jr.,DL,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,UCF,Tackett Curtis,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,UCF,Waden Charles,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Cactus Bowl, Sat Dec 26, 4:30 PM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Army,Kyle Kloska,LG,Out,True,False,False,2026-12-26T12:00Z,"injured (Military Bowl, Mon Dec 28, 11:00 AM PT · 12 listed)",KOOGA bowl opt-out tracker
+cfb,,Army,Carson Smith,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Military Bowl, Mon Dec 28, 11:00 AM PT · 12 listed)",KOOGA bowl opt-out tracker
+cfb,,Army,Paolo Gennarelli,RG,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Military Bowl, Mon Dec 28, 11:00 AM PT · 12 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia Tech,Kemari Copeland,DT,Out,True,False,False,2026-12-26T12:00Z,"opted out (Military Bowl, Mon Dec 28, 11:00 AM PT · 12 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia Tech,Ayden Greene,WR,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Military Bowl, Mon Dec 28, 11:00 AM PT · 12 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia Tech,Logan Howland,OL,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Military Bowl, Mon Dec 28, 11:00 AM PT · 12 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia Tech,Tyler Mason,RB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Military Bowl, Mon Dec 28, 11:00 AM PT · 12 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia Tech,Javion Hilson,DE,Out,True,False,False,2026-12-26T12:00Z,"out (Military Bowl, Mon Dec 28, 11:00 AM PT · 12 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia Tech,Jaquez White,CB,Questionable,False,True,False,2026-12-26T12:00Z,"first-half suspension (Military Bowl, Mon Dec 28, 11:00 AM PT · 12 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia Tech,Justin Terry,LT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Military Bowl, Mon Dec 28, 11:00 AM PT · 12 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia Tech,Marcellous Hawkins Jr.,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Military Bowl, Mon Dec 28, 11:00 AM PT · 12 listed)",KOOGA bowl opt-out tracker
+cfb,,Virginia Tech,Montavious Cunningham,RG,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Military Bowl, Mon Dec 28, 11:00 AM PT · 12 listed)",KOOGA bowl opt-out tracker
+cfb,,Duke,Cole Allen,OL,Out,True,False,False,2026-12-26T12:00Z,"injured (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Duke,Cosme Salas,K,Out,True,False,False,2026-12-26T12:00Z,"injured (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Duke,Elliott Schaper,LB,Out,True,False,False,2026-12-26T12:00Z,"injured (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Duke,Luke Mergott,LB,Out,True,False,False,2026-12-26T12:00Z,"injured (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Duke,Patrick Smith-Young,S,Out,True,False,False,2026-12-26T12:00Z,"injured (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Duke,Roman Fina,OL,Out,True,False,False,2026-12-26T12:00Z,"injured (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Duke,David Anderson,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Duke,Kobe Smith,DE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Duke,Kyon Loud,CB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Duke,Tyshon Reed Jr.,DE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Arizona,Daylen Austin,S,Out,True,False,False,2026-12-26T12:00Z,"injured (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Arizona,R.J. Mosley,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Arizona,Tre Spivey,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Arizona,Rodney Gallagher III,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Arizona,Tyler Powell,TE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Arizona,Wesley Yarbrough,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Holiday Bowl, Mon Dec 28, 2:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,East Carolina,Emory Williams,QB,Out,True,False,True,2026-12-26T12:00Z,"opted out (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,East Carolina,David Coleman Jr.,DB,Out,True,False,False,2026-12-26T12:00Z,"injured (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,East Carolina,Ayden Duncanson,DB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,East Carolina,DeMarius Hines,DB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,East Carolina,Jeremiah Melvin,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,East Carolina,Tomas O'Halloran,P,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,South Carolina,Dylan Stewart,EDGE,Out,True,False,False,2026-12-26T12:00Z,"opted out (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,South Carolina,Fred Johnson,LB,Out,True,False,False,2026-12-26T12:00Z,"opted out (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,South Carolina,Jacarrius Peak,LT,Out,True,False,False,2026-12-26T12:00Z,"opted out (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,South Carolina,Vicari Swain,DB/RS,Out,True,False,False,2026-12-26T12:00Z,"opted out (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,South Carolina,Jayden Gibson,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,South Carolina,Jayden Sellers,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,South Carolina,Matt Fuller,RB,Out,True,False,False,2026-12-26T12:00Z,"injured (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,South Carolina,Nyck Harbor,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Birmingham Bowl, Tue Dec 29, 11:00 AM PT · 14 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,Drew Mestemaker,QB,Out,True,False,True,2026-12-26T12:00Z,"opted out (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,Rashod Bradley,DE,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,Jacob Sexton,LT,Out,True,False,False,2026-12-26T12:00Z,"injured (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,Jakobe Sanders,OL,Out,True,False,False,2026-12-26T12:00Z,"not on the bowl roster (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,Javen Hall,RB,Out,True,False,False,2026-12-26T12:00Z,"not on the bowl roster (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,Jeremy Cook Jr.,S,Out,True,False,False,2026-12-26T12:00Z,"not on the bowl roster (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,Lachie Pozzobon,P,Out,True,False,False,2026-12-26T12:00Z,"not on the bowl roster (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,Mose Phillips III,S,Out,True,False,False,2026-12-26T12:00Z,"injured (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,Tre Page III,RB,Out,True,False,False,2026-12-26T12:00Z,"not on the bowl roster (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,Carson Kolb,TE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,DJ Jackson Jr.,DE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,Jaleel Johnson,DE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,Landon Dean,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma State,Tate Romney,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Ashton Hampton,CB,Out,True,False,False,2026-12-26T12:00Z,"opted out (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Will Heldt,DE,Out,True,False,False,2026-12-26T12:00Z,"opted out (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Peyton Streko,RB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Ronan O'Connell,OL,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Brayden Jacobs,OL,Out,True,False,False,2026-12-26T12:00Z,"injured (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Champ Thompson,DT,Out,True,False,False,2026-12-26T12:00Z,"injured (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Corian Gipson,DB,Out,True,False,False,2026-12-26T12:00Z,"injured (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,David Eziomume,RB,Out,True,False,False,2026-12-26T12:00Z,"injured (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Donovan Starr,CB,Out,True,False,False,2026-12-26T12:00Z,"injured (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Jarvis Green,RB,Out,True,False,False,2026-12-26T12:00Z,"injured (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Myles Oliver,DB,Out,True,False,False,2026-12-26T12:00Z,"injured (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Tait Reynolds,QB,Out,True,False,True,2026-12-26T12:00Z,"injured (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Tristan Smith,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Kourtney Kelly,DL,Questionable,False,True,False,2026-12-26T12:00Z,"first-half suspension (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,London Merritt,DL,Questionable,False,True,False,2026-12-26T12:00Z,"first-half suspension (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Christopher Vizzina,QB,Questionable,False,True,True,2026-12-26T12:00Z,"questionable (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,T.J. Moore,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Clemson,Tyler Brown,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Pop-Tarts Bowl, Tue Dec 29, 2:30 PM PT · 32 listed)",KOOGA bowl opt-out tracker
+cfb,,Houston,Carmycah Glass,LB,Out,True,False,False,2026-12-26T12:00Z,"injured (Alamo Bowl, Tue Dec 29, 6:00 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Houston,Conner Weigman,QB,Questionable,False,True,True,2026-12-26T12:00Z,"questionable (Alamo Bowl, Tue Dec 29, 6:00 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Houston,Khalil Laufau,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Alamo Bowl, Tue Dec 29, 6:00 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Oregon,Dante Moore,QB,Out,True,False,True,2026-12-26T12:00Z,"injured (Alamo Bowl, Tue Dec 29, 6:00 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Oregon,Dave Iuli,RG,Out,True,False,False,2026-12-26T12:00Z,"injured (Alamo Bowl, Tue Dec 29, 6:00 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Oregon,Teitum Tuioti,OLB,Out,True,False,False,2026-12-26T12:00Z,"injured (Alamo Bowl, Tue Dec 29, 6:00 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Oregon,Trent Ferguson,OL,Out,True,False,False,2026-12-26T12:00Z,"injured (Alamo Bowl, Tue Dec 29, 6:00 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Oregon,Aaron Flowers,S,Doubtful,False,False,False,2026-12-26T12:00Z,"doubtful (Alamo Bowl, Tue Dec 29, 6:00 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Oregon,Brayden Platt,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Alamo Bowl, Tue Dec 29, 6:00 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Oregon,D'Antre Robinson,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Alamo Bowl, Tue Dec 29, 6:00 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Oregon,Dierre Hill Jr.,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Alamo Bowl, Tue Dec 29, 6:00 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Oregon,Jordon Davison,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Alamo Bowl, Tue Dec 29, 6:00 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Oregon,Matthew Johnson,DL,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Alamo Bowl, Tue Dec 29, 6:00 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisville,Ben Perry,LB,Out,True,False,False,2026-12-26T12:00Z,"opted out (Gator Bowl, Wed Dec 30, 8:30 AM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisville,Clev Lubin,EDGE,Out,True,False,False,2026-12-26T12:00Z,"opted out (Gator Bowl, Wed Dec 30, 8:30 AM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisville,Eryx Daugherty,OG,Out,True,False,False,2026-12-26T12:00Z,"opted out (Gator Bowl, Wed Dec 30, 8:30 AM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisville,Tayon Holloway,CB,Out,True,False,False,2026-12-26T12:00Z,"opted out (Gator Bowl, Wed Dec 30, 8:30 AM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisville,Tre Richardson,WR,Out,True,False,False,2026-12-26T12:00Z,"opted out (Gator Bowl, Wed Dec 30, 8:30 AM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisville,Antonio Watts,DB,Out,True,False,False,2026-12-26T12:00Z,"injured (Gator Bowl, Wed Dec 30, 8:30 AM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisville,Isaac Brown,RB,Out,True,False,False,2026-12-26T12:00Z,"injured (Gator Bowl, Wed Dec 30, 8:30 AM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisville,Jaleel Skinner,TE,Out,True,False,False,2026-12-26T12:00Z,"injured (Gator Bowl, Wed Dec 30, 8:30 AM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisville,Lincoln Kienholz,QB,Out,True,False,True,2026-12-26T12:00Z,"injured (Gator Bowl, Wed Dec 30, 8:30 AM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Auburn,Xavier Atkins,LB,Out,True,False,False,2026-12-26T12:00Z,"left the team (Gator Bowl, Wed Dec 30, 8:30 AM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Auburn,Connor Gibbs,K,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Gator Bowl, Wed Dec 30, 8:30 AM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Auburn,Bryce Deas,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Gator Bowl, Wed Dec 30, 8:30 AM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Auburn,Bryson Washington,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Gator Bowl, Wed Dec 30, 8:30 AM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Andrew Rappleyea,TE,Out,True,False,False,2026-12-26T12:00Z,"opted out (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Anthony Donkoh,OT,Questionable,False,True,False,2026-12-26T12:00Z,"expected to opt out (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Audavion Collins,CB,Out,True,False,False,2026-12-26T12:00Z,"opted out (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Tony Rojas,LB,Out,True,False,False,2026-12-26T12:00Z,"opted out (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Brock Riker,C,Out,True,False,False,2026-12-26T12:00Z,"injured (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Cooper Cousins,RG,Out,True,False,False,2026-12-26T12:00Z,"injured (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Koby Howard,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Max Granville,DE,Out,True,False,False,2026-12-26T12:00Z,"injured (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Caleb Bacon,EDGE,Doubtful,False,False,False,2026-12-26T12:00Z,"doubtful (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,James Peoples,RB,Doubtful,False,False,False,2026-12-26T12:00Z,"doubtful (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Zion Tracy,DB,Doubtful,False,False,False,2026-12-26T12:00Z,"doubtful (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Brett Eskildsen,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Cam Wallace,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Carson Hansen,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Chase Sowell,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Penn State,Ibn McDaniels,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Kentucky,Jaden Smith,CB,Out,True,False,False,2026-12-26T12:00Z,"injured (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Kentucky,Antwan Smith,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Kentucky,CJ Baxter,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Kentucky,Malachi Wood,RT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Kentucky,Tavion Gadson,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Music City Bowl, Wed Dec 30, 12:00 PM PT · 21 listed)",KOOGA bowl opt-out tracker
+cfb,,Miami,Jackson Cantwell,OL,Out,True,False,False,2026-12-26T12:00Z,"left the team (Fiesta Bowl, Wed Dec 30, 4:30 PM PT · 9 listed)",KOOGA bowl opt-out tracker
+cfb,,Miami,CharMar Brown,RB,Out,True,False,False,2026-12-26T12:00Z,"injured (Fiesta Bowl, Wed Dec 30, 4:30 PM PT · 9 listed)",KOOGA bowl opt-out tracker
+cfb,,Miami,Girard Pringle Jr.,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Fiesta Bowl, Wed Dec 30, 4:30 PM PT · 9 listed)",KOOGA bowl opt-out tracker
+cfb,,Miami,Javian Mallory,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Fiesta Bowl, Wed Dec 30, 4:30 PM PT · 9 listed)",KOOGA bowl opt-out tracker
+cfb,,Miami,Josh Moore,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Fiesta Bowl, Wed Dec 30, 4:30 PM PT · 9 listed)",KOOGA bowl opt-out tracker
+cfb,,Miami,OJ Frederique Jr.,CB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Fiesta Bowl, Wed Dec 30, 4:30 PM PT · 9 listed)",KOOGA bowl opt-out tracker
+cfb,,Utah,Kelvin Obot,OT,Out,True,False,False,2026-12-26T12:00Z,"injured (Fiesta Bowl, Wed Dec 30, 4:30 PM PT · 9 listed)",KOOGA bowl opt-out tracker
+cfb,,Utah,Marcus Wimberly,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Fiesta Bowl, Wed Dec 30, 4:30 PM PT · 9 listed)",KOOGA bowl opt-out tracker
+cfb,,Utah,Reece Parmenter,OL,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Fiesta Bowl, Wed Dec 30, 4:30 PM PT · 9 listed)",KOOGA bowl opt-out tracker
+cfb,,Florida,Jadan Baugh,RB,Questionable,False,True,False,2026-12-26T12:00Z,"expected to opt out (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Florida,Vernell Brown III,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Florida,Caden Jones,OT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Florida,DJ Coleman,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Florida,Dijon Johnson,CB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Florida,Emeka Ugorji,RT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Florida,Jaden Robinson,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Florida,Lacota Dippre,TE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Florida,TJ Abrams,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Nebraska,Owen Chambliss,LB,Out,True,False,False,2026-12-26T12:00Z,"opted out (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Nebraska,Andrew Marshall,CB,Out,True,False,False,2026-12-26T12:00Z,"injured (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Nebraska,Jahsear Whittington,DT,Out,True,False,False,2026-12-26T12:00Z,"injured (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Nebraska,Jacory Barney Jr.,WR,Doubtful,False,False,False,2026-12-26T12:00Z,"doubtful (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Nebraska,Anthony Jones Jr.,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Nebraska,Blye Hill,CB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Nebraska,Riley Van Poppel,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,Nebraska,TJ Lateef,QB,Questionable,False,True,True,2026-12-26T12:00Z,"questionable (ReliaQuest Bowl, Thu Dec 31, 9:00 AM PT · 17 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Theo Melin Öhrström,TE,Out,True,False,False,2026-12-26T12:00Z,"opted out (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Jimmy Wyrick,S,Out,True,False,False,2026-12-26T12:00Z,"injured (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Jarvis Lee,DB,Doubtful,False,False,False,2026-12-26T12:00Z,"doubtful (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Joshua Bates,C,Doubtful,False,False,False,2026-12-26T12:00Z,"doubtful (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Kendrick Raphael,RB,Doubtful,False,False,False,2026-12-26T12:00Z,"doubtful (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Addison Nichols,RG,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Alex Woods,OG,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Daylon Singleton,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Jahkai Lang,DE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Jaylen Moses,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Kevin Jennings,QB,Questionable,False,True,True,2026-12-26T12:00Z,"questionable (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Tyren Polley Jr.,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Yannick Smith,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,SMU,Zadian Gentry,CB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,UCLA,LaRue Zamorano III,CB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,UCLA,Malaki Soliai-Tui,LB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,UCLA,Mikey Matthews,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,UCLA,Nico Iamaleava,QB,Out,True,False,True,2026-12-26T12:00Z,"injured (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,UCLA,Cole Martin,DB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,UCLA,Colton Gumino,QB,Questionable,False,True,True,2026-12-26T12:00Z,"questionable (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,UCLA,Hall Schmidt,RT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,UCLA,Jalen Woods,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Sun Bowl, Thu Dec 31, 11:00 AM PT · 22 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Elijah Paige,LT,Out,True,False,False,2026-12-26T12:00Z,"opted out (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Jide Abasiri,DT,Out,True,False,False,2026-12-26T12:00Z,"opted out (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Jontez Williams,CB,Out,True,False,False,2026-12-26T12:00Z,"opted out (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Braeden Jones,DL,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Braylan Shelby,EDGE,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Cash Jacobsen,OL,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Chasen Johnson,CB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Elijah Vaikona,OL,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Floyd Boucard,DL,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Isaiah Rubin,CB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Jamaal Jarrett,DT,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Kameryn Crawford,EDGE,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Marcelles Williams,CB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Romero Ison,WR,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Ryon Sayeri,K,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Ta'Mere Robinson,LB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Zacharyus Williams,WR/PR,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Corey Simms,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Elbert Hill IV,CB,Out,True,False,False,2026-12-26T12:00Z,"injured (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Hayden Treter,LG,Out,True,False,False,2026-12-26T12:00Z,"injured (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Kilian O'Connor,C,Out,True,False,False,2026-12-26T12:00Z,"injured (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Terrell Anderson,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,USC,Trestin Castro,S,Out,True,False,False,2026-12-26T12:00Z,"injured (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,Ole Miss,Connor Howes,RT,Out,True,False,False,2026-12-26T12:00Z,"left the team (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,Ole Miss,Enoch Wangoy,OL,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,Ole Miss,JaMichael Garrett,LB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,Ole Miss,Jalan Chapman,OL,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,Ole Miss,Makhi Frazier,RB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,Ole Miss,Kewan Lacy,RB,Out,True,False,False,2026-12-26T12:00Z,"injured (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,Ole Miss,Traylon Ray,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,Ole Miss,Edwin Joseph,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,Ole Miss,Keaton Thomas,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,Ole Miss,Patrick Kutas,OL,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,Ole Miss,Will Echoles,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Las Vegas Bowl, Thu Dec 31, 12:45 PM PT · 34 listed)",KOOGA bowl opt-out tracker
+cfb,,Baylor,DJ Lagway,QB,Out,True,False,True,2026-12-26T12:00Z,"transfer portal (Texas Bowl, Thu Dec 31, 4:30 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Baylor,Garrick Ponder,EDGE,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Texas Bowl, Thu Dec 31, 4:30 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Baylor,Devonte Tezino,DL,Doubtful,False,False,False,2026-12-26T12:00Z,"doubtful (Texas Bowl, Thu Dec 31, 4:30 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Missouri,Austin Simmons,QB,Out,True,False,True,2026-12-26T12:00Z,"opted out (Texas Bowl, Thu Dec 31, 4:30 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Missouri,Cayden Green,OT,Out,True,False,False,2026-12-26T12:00Z,"opted out (Texas Bowl, Thu Dec 31, 4:30 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Missouri,Chris Graves Jr.,CB,Out,True,False,False,2026-12-26T12:00Z,"opted out (Texas Bowl, Thu Dec 31, 4:30 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Missouri,Darris Smith,EDGE,Out,True,False,False,2026-12-26T12:00Z,"opted out (Texas Bowl, Thu Dec 31, 4:30 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Missouri,Cameron Keys,CB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Texas Bowl, Thu Dec 31, 4:30 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Missouri,Langden Kitchen,EDGE,Out,True,False,False,2026-12-26T12:00Z,"injured (Texas Bowl, Thu Dec 31, 4:30 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Missouri,Malae Fonoti,RB,Out,True,False,False,2026-12-26T12:00Z,"injured (Texas Bowl, Thu Dec 31, 4:30 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Missouri,Jamal Roberts,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Texas Bowl, Thu Dec 31, 4:30 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Iowa,Kamari Moulton,RB,Out,True,False,False,2026-12-26T12:00Z,"injured (Cotton Bowl, Fri Jan 1, 9:00 AM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Iowa,Tyler Brown,DB,Out,True,False,False,2026-12-26T12:00Z,"injured (Cotton Bowl, Fri Jan 1, 9:00 AM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Iowa,Deshaun Lee,DB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Cotton Bowl, Fri Jan 1, 9:00 AM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Iowa,KJ Parker,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Cotton Bowl, Fri Jan 1, 9:00 AM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Notre Dame,Cam Herron,OL,Out,True,False,False,2026-12-26T12:00Z,"injured (Cotton Bowl, Fri Jan 1, 9:00 AM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Notre Dame,Chaz Smith,CB,Out,True,False,False,2026-12-26T12:00Z,"injured (Cotton Bowl, Fri Jan 1, 9:00 AM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Notre Dame,Luke Talich,S,Out,True,False,False,2026-12-26T12:00Z,"injured (Cotton Bowl, Fri Jan 1, 9:00 AM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Notre Dame,Madden Faraimo,LB,Out,True,False,False,2026-12-26T12:00Z,"injured (Cotton Bowl, Fri Jan 1, 9:00 AM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Notre Dame,Owen Strebig,OL,Out,True,False,False,2026-12-26T12:00Z,"injured (Cotton Bowl, Fri Jan 1, 9:00 AM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Notre Dame,Quincy Porter,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Cotton Bowl, Fri Jan 1, 9:00 AM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Notre Dame,Ty Washington,TE,Out,True,False,False,2026-12-26T12:00Z,"injured (Cotton Bowl, Fri Jan 1, 9:00 AM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,BYU,Bott Mulitalo,OT,Doubtful,False,False,False,2026-12-26T12:00Z,"doubtful (Peach Bowl, Fri Jan 1, 1:00 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,BYU,Bodie Schoonover,DE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Peach Bowl, Fri Jan 1, 1:00 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,BYU,Roger Saleapaga II,TE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Peach Bowl, Fri Jan 1, 1:00 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,BYU,Sione Moa,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Peach Bowl, Fri Jan 1, 1:00 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,BYU,Vincent Tautua,DE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Peach Bowl, Fri Jan 1, 1:00 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Georgia,AJ Kruah,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Peach Bowl, Fri Jan 1, 1:00 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Georgia,Amaris Williams,OLB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Peach Bowl, Fri Jan 1, 1:00 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Georgia,Chauncey Bowens,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Peach Bowl, Fri Jan 1, 1:00 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Georgia,Kyron Jones,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Peach Bowl, Fri Jan 1, 1:00 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Georgia,Landon Roldan,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Peach Bowl, Fri Jan 1, 1:00 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Georgia,Nate Frazier,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Peach Bowl, Fri Jan 1, 1:00 PM PT · 11 listed)",KOOGA bowl opt-out tracker
+cfb,,Texas,Hayward Howard Jr.,CB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Texas,Wardell Mack,CB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Texas,Kobe Black,S,Out,True,False,False,2026-12-26T12:00Z,"injured (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Texas,Nick Townsend,TE,Out,True,False,False,2026-12-26T12:00Z,"injured (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Texas,Trevor Goosby,LT,Out,True,False,False,2026-12-26T12:00Z,"injured (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Texas,Hero Kanu,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Texas,Hollywood Smothers,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Texas,Laurence Seymore III,OL,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Texas,Ryan Wingo,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Wake Forest,Rushaun Tongue,DB,Out,True,False,False,2026-12-26T12:00Z,"injured (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Wake Forest,Ty Clark III,RB,Out,True,False,False,2026-12-26T12:00Z,"injured (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Wake Forest,Dalton DeBoer,OL,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Wake Forest,Devin Cook,DB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Wake Forest,Dylan Durbin,OL,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Wake Forest,Landon Morris,TE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Wake Forest,Sydir Mitchell,DL,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Rose Bowl, Fri Jan 1, 5:00 PM PT · 16 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma,Peyton Bowen,S,Out,True,False,False,2026-12-26T12:00Z,"opted out (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma,Jeremiah Newcombe,DB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma,Tory Blaylock,RB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma,Trent Wilson,DT,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma,Xavier Robinson,RB,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma,Trell Harris,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma,Hayden Hansen,TE,Doubtful,False,False,False,2026-12-26T12:00Z,"doubtful (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma,David Stone,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma,E'Marion Harris,RT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma,Gabe Sawchuk,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Oklahoma,Reggie Powers III,DB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Wisconsin,Sebastian Cheeks,OLB,Out,True,False,False,2026-12-26T12:00Z,"opted out (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Wisconsin,Kevin Heywood,LT,Out,True,False,False,2026-12-26T12:00Z,"injured (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Wisconsin,Matthew Jung,S,Out,True,False,False,2026-12-26T12:00Z,"injured (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Wisconsin,Dillan Johnson,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Wisconsin,Javan Robinson,CB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Wisconsin,Jon Jon Kamara,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Wisconsin,Matthew Traynor,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Citrus Bowl, Sat Jan 2, 9:00 AM PT · 18 listed)",KOOGA bowl opt-out tracker
+cfb,,Memphis,Marcus Stokes,QB,Out,True,False,True,2026-12-26T12:00Z,"transfer portal (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Memphis,Aaron Karas,RT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Memphis,Ahmere Foster,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Memphis,Beni Mwamba,DB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Memphis,Brady Kluse,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Memphis,Dylan Smith,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Memphis,Hunter Tipton,TE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Memphis,JJ Clayton,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Memphis,Stonka Burnside,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Eli Finley,TE,Out,True,False,False,2026-12-26T12:00Z,"opted out (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Jalen Mickens,WR,Out,True,False,False,2026-12-26T12:00Z,"opted out (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Lolo Mataele,RB,Out,True,False,False,2026-12-26T12:00Z,"opted out (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Blake Baker,QB,Out,True,False,True,2026-12-26T12:00Z,"transfer portal (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Trey Kukuk,QB,Out,True,False,True,2026-12-26T12:00Z,"transfer portal (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Alonzo Jackson Jr.,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Hayden Christman,LT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Janard Lockhardt,CB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Jordan McRae,CB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Kaleb Coleman,DE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Kam Franklin,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Roy Brackins,C,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Sam Fongang,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Talyn Shettron,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Troy Smith,RT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Louisiana Tech,Zheric Hill,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (First Responder Bowl, Sat Jan 2, 12:30 PM PT · 25 listed)",KOOGA bowl opt-out tracker
+cfb,,Ohio,DJ Walker,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Arizona Bowl, Sat Jan 2, 1:30 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Ohio,Jarian Shelby,LT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Arizona Bowl, Sat Jan 2, 1:30 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Ohio,Kendall Bannister,CB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Arizona Bowl, Sat Jan 2, 1:30 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Ohio,Michael Molnar,LB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Arizona Bowl, Sat Jan 2, 1:30 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Ohio,Nick Poulos,QB,Questionable,False,True,True,2026-12-26T12:00Z,"questionable (Arizona Bowl, Sat Jan 2, 1:30 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,North Dakota State,Reis Kessel,TE,Doubtful,False,False,False,2026-12-26T12:00Z,"doubtful (Arizona Bowl, Sat Jan 2, 1:30 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,North Dakota State,DJ Scott,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Arizona Bowl, Sat Jan 2, 1:30 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,North Dakota State,DJ Voltz,CB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Arizona Bowl, Sat Jan 2, 1:30 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,North Dakota State,Jaylin Crumby,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Arizona Bowl, Sat Jan 2, 1:30 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,North Dakota State,Keenan Wilson,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Arizona Bowl, Sat Jan 2, 1:30 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,North Dakota State,Marion Moore,CB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Arizona Bowl, Sat Jan 2, 1:30 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,North Dakota State,Matthew Stenbroten,DE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Arizona Bowl, Sat Jan 2, 1:30 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,North Dakota State,Mikahle Ford,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Arizona Bowl, Sat Jan 2, 1:30 PM PT · 13 listed)",KOOGA bowl opt-out tracker
+cfb,,Iowa State,Carter Pabst,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Iowa State,Cody Jackson,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Iowa State,Dominic Overby,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Iowa State,Evan Boyd,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Iowa State,Jordyn Bailey,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Iowa State,Braden Smith,C,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Iowa State,Isaac Terrell,DE,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,Iowa State,Zaimir Hawk,DT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,LSU,Trey'Dez Green,TE,Out,True,False,False,2026-12-26T12:00Z,"opted out (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,LSU,Whit Weeks,LB,Out,True,False,False,2026-12-26T12:00Z,"opted out (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,LSU,Jhase Thomas,S,Out,True,False,False,2026-12-26T12:00Z,"transfer portal (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,LSU,Charles Ross II,LB,Out,True,False,False,2026-12-26T12:00Z,"injured (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,LSU,Dashawn Spears,S,Out,True,False,False,2026-12-26T12:00Z,"injured (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,LSU,Phillip Wright III,WR,Out,True,False,False,2026-12-26T12:00Z,"injured (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,LSU,Harlem Berry,RB,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,LSU,Jayce Brown,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,LSU,Landen Clark,QB,Questionable,False,True,True,2026-12-26T12:00Z,"questionable (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,LSU,Solomon Thomas,OT,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,LSU,Ty Benefield,S,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker
+cfb,,LSU,Winston Watkins,WR,Questionable,False,True,False,2026-12-26T12:00Z,"questionable (Liberty Bowl, Sat Jan 2, 4:30 PM PT · 20 listed)",KOOGA bowl opt-out tracker

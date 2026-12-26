@@ -495,6 +495,14 @@ class Handler(BaseHTTPRequestHandler):
                         body = doc.encode('utf-8')
                     except Exception:
                         pass
+                    try:
+                        # NB-49: 'injury data stale' flag on rows whose injury feed is unavailable;
+                        # CFB rows show the fresh KOOGA bowl availability when ESPN's CFB feed is stale.
+                        from qiso.injury_adjust import inject_daily_injury_flags
+                        doc = inject_daily_injury_flags(doc)
+                        body = doc.encode('utf-8')
+                    except Exception:
+                        pass
             except Exception:
                 pass
             if target != board:

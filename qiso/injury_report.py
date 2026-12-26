@@ -108,19 +108,52 @@ def _read_feed_local(sport: str, inj_dir: Path) -> Tuple[Optional[pd.DataFrame],
         return None, 'No live ESPN injury feed for this league', None
     p = Path(inj_dir) / f'{sport}.csv'
     if not p.exists():
+        if sport == 'cfb':
+            fb = _cfb_fallback_local(inj_dir)
+            if fb is not None:
+                return fb
         return None, 'ESPN injury feed not cached yet (background refresh pending)', None
     try:
         df = pd.read_csv(p, dtype={'team_id': str})
     except Exception as exc:
+        if sport == 'cfb':
+            fb = _cfb_fallback_local(inj_dir)
+            if fb is not None:
+                return fb
         return None, f'ESPN injury file unreadable: {type(exc).__name__}', None
     if df.empty:
+        if sport == 'cfb':
+            fb = _cfb_fallback_local(inj_dir)
+            if fb is not None:
+                return fb
         return None, 'ESPN injury feed empty', None
     upd = pd.to_datetime(df.get('updated'), utc=True, errors='coerce')
     newest = upd.max()
     if pd.isna(newest) or (pd.Timestamp(datetime.now(timezone.utc)) - newest).days > IA.STALE_DAYS:
+        if sport == 'cfb':
+            fb = _cfb_fallback_local(inj_dir)
+            if fb is not None:
+                return fb
         return None, f'ESPN {sport.upper()} injury feed stale (no current reports)', None
     mtime = datetime.fromtimestamp(p.stat().st_mtime, tz=timezone.utc)
     return df, 'ok', mtime
+
+
+def _cfb_fallback_local(inj_dir: Path) -> Optional[Tuple[pd.DataFrame, str, Optional[datetime]]]:
+    """NB-49: fresh KOOGA bowl availability for CFB (no network on the request path)."""
+    try:
+        from qiso import cfb_availability as CFB
+        df, note, mt = CFB.load_cfb_fallback(Path(inj_dir), allow_fetch=False)
+    except Exception:
+        return None
+    if df is None or df.empty:
+        return None
+    if mt is None:
+        d = CFB.feed_date(df)
+        mt = datetime(d.year, d.month, d.day, 12, 0, tzinfo=timezone.utc) if d else None
+    d = CFB.feed_date(df)
+    label = f'{CFB.SOURCE_LABEL} (updated {d.isoformat()})' if d else CFB.SOURCE_LABEL
+    return df, label, mt
 
 
 def _team_players(feed: pd.DataFrame, team: str) -> List[Dict[str, Any]]:
@@ -136,6 +169,14 @@ def _team_players(feed: pd.DataFrame, team: str) -> List[Dict[str, Any]]:
     order = {'out': 0, 'doubt': 1, 'dtd': 2, 'other': 3}
     out.sort(key=lambda x: (order[x['cls']], x['player']))
     return out
+
+
+def _team_players_kooga(feed: pd.DataFrame, team: str) -> List[Dict[str, Any]]:
+    from qiso import cfb_availability as CFB
+    label = CFB.match_team(feed, team)
+    if label is None:
+        return []
+    return _team_players(feed, label)
 
 
 def _fallback_outs(names: Any) -> List[Dict[str, Any]]:
@@ -186,6 +227,15 @@ def build_report(picks_dir: Path = IA.PICKS_DIR, inj_dir: Path = IA.INJ_DIR) -> 
             continue
         feed, note, _ = feeds.get(sport, (None, 'No live ESPN injury feed for this league', None))
         inj_status = _s(r.get('inj_status')) or 'UNAVAILABLE'
+        kooga = sport == 'cfb' and IA.is_cfb_fallback(feed)
+        kooga_listed = False
+        if kooga:
+            from qiso import cfb_availability as CFB
+            kooga_listed = CFB.team_listed(feed, _s(r.get('away'))) or CFB.team_listed(feed, _s(r.get('home')))
+            if kooga_listed and inj_status not in ('ADJUSTED', 'NO_INJURIES'):
+                # Picks file predates the KOOGA fallback (e.g. fresh deploy before the background
+                # refresh re-ran the adjustment): show the fresh availability list anyway.
+                inj_status = 'LISTED'
         g: Dict[str, Any] = {
             'sport': sport, 'event_id': _s(r.get('event_id')), 'away': _s(r.get('away')), 'home': _s(r.get('home')),
             'start_pt': _pt_label(r.get('start_pt')), 'start_sort': _s(r.get('start_pt')),
@@ -196,7 +246,14 @@ def build_report(picks_dir: Path = IA.PICKS_DIR, inj_dir: Path = IA.INJ_DIR) -> 
             'inj_status': inj_status, 'inj_delta': _num(r.get('inj_spread_delta')) or 0.0,
             'inj_note': _s(r.get('inj_note')) or note, 'feed_live': feed is not None, 'source': '',
         }
-        if feed is not None and inj_status in ('ADJUSTED', 'NO_INJURIES'):
+        if kooga and kooga_listed and inj_status in ('ADJUSTED', 'NO_INJURIES', 'LISTED'):
+            g['away_players'] = _team_players_kooga(feed, g['away'])
+            g['home_players'] = _team_players_kooga(feed, g['home'])
+            g['source'] = note
+            g['feed_live'] = True
+            if inj_status == 'LISTED':
+                g['inj_note'] = note
+        elif feed is not None and inj_status in ('ADJUSTED', 'NO_INJURIES'):
             g['away_players'] = _team_players(feed, g['away'])
             g['home_players'] = _team_players(feed, g['home'])
             g['source'] = 'ESPN live injury feed'
@@ -319,6 +376,9 @@ def _card(g: Dict[str, Any]) -> str:
         model = (f'<span><b>QISO spread</b> {_spread_txt(g, g["raw_spread"])} &rarr; '
                  f'<b>Injury-adjusted</b> {_spread_txt(g, g["adj_spread"])} '
                  f'<span class="badge inj-adj">Adj: {g["inj_delta"]:+.1f} pts</span></span>')
+    elif g['has_data'] and g['inj_status'] == 'LISTED':
+        model = (f'<span><b>QISO spread</b> {_spread_txt(g, g["adj_spread"])} '
+                 f'<span class="ir-na">availability listed (KOOGA); adjustment applies on the next refresh</span></span>')
     elif g['has_data']:
         model = f'<span><b>QISO spread</b> {_spread_txt(g, g["adj_spread"])} <span class="ir-na">no confirmed outs</span></span>'
     else:
@@ -328,7 +388,7 @@ def _card(g: Dict[str, Any]) -> str:
         team = g['home'] if fav_home else g['away']
         p = g['p_home'] if fav_home else 1 - g['p_home']
         model += f'<span><b>QISO win prob</b> {e(team)} {p * 100:.1f}%</span>'
-    src = f'<div class="ir-src">{e(g["source"])}</div>' if g['source'] and 'saved' in g['source'] else ''
+    src = f'<div class="ir-src">{e(g["source"])}</div>' if g['source'] and ('saved' in g['source'] or 'KOOGA' in g['source']) else ''
     note = ''
     if not g['has_data']:
         note = f'<div class="ir-nofeed">{e(g["inj_note"] or "No live ESPN injury feed")}</div>'

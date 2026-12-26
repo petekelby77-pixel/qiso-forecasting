@@ -94,8 +94,35 @@ def update(sports, days, live=LIVE, snapshot=SNAPSHOT, fetch=get_json):
                 pd.DataFrame(inj, columns=['sport', 'team_id', 'team', 'player', 'position', 'status', 'out', 'questionable',
                                            'key_position', 'updated', 'note']).to_csv(live / 'injuries' / f'{sport}.csv', index=False)
                 feed['espn_injuries'] = f'ok ({len(inj)} players)'
+                if sport == 'cfb':
+                    # NB-49: ESPN's CFB injury endpoint only returns leftover 2020-2022 rows. When the
+                    # newest ESPN CFB report is stale, refresh the KOOGA bowl opt-out tracker fallback.
+                    try:
+                        upd = pd.to_datetime(pd.Series([r.get('updated') for r in inj]), utc=True, errors='coerce')
+                        newest = upd.max()
+                        stale = pd.isna(newest) or (pd.Timestamp.now(tz='UTC') - newest).days > 21
+                    except Exception:
+                        stale = True
+                    if stale:
+                        try:
+                            from qiso import cfb_availability as CFB
+                            kdf, knote = CFB.refresh_kooga(live / 'injuries')
+                            feed['cfb_kooga_fallback'] = (f'ok ({len(kdf)} players, tracker {CFB.feed_date(kdf)})'
+                                                          if kdf is not None else knote)
+                        except Exception as exc:
+                            feed['cfb_kooga_fallback'] = f'failed: {type(exc).__name__}: {exc}'
+                    else:
+                        feed['espn_injuries'] += ' (current)'
             except Exception as exc:
                 feed['espn_injuries'] = f'failed: {type(exc).__name__}: {exc}'
+                if sport == 'cfb':
+                    try:
+                        from qiso import cfb_availability as CFB
+                        kdf, knote = CFB.refresh_kooga(live / 'injuries')
+                        feed['cfb_kooga_fallback'] = (f'ok ({len(kdf)} players, tracker {CFB.feed_date(kdf)})'
+                                                      if kdf is not None else knote)
+                    except Exception as exc2:
+                        feed['cfb_kooga_fallback'] = f'failed: {type(exc2).__name__}: {exc2}'
         else:
             feed['espn_injuries'] = 'not published by ESPN for this league'
     # odds history -> snapshot
