@@ -241,3 +241,106 @@ def test_intuition_picks_research_signals():
         if p['pattern'].startswith('Plus-Money'):
             assert 'ML +' in p['intuition_pick']
     assert '20 of 24' in doc or 'plus-money' in doc
+
+
+def test_combo_guardrail_uses_live_odds_and_skips_missing():
+    from qiso.intuition import intuition_picks
+    picks = intuition_picks()['picks']
+    priced = [p for p in picks if p.get('odds') is not None]
+    unders = [p for p in picks if p.get('odds') is None]
+    assert len(priced) >= 2
+    status, body = _req('POST', '/api/intuition/combo', {'event_ids': [priced[0]['event_id'], priced[1]['event_id']]})
+    assert status == 200, body
+    d = json.loads(body)
+    assert d['priced_legs'] == 2
+    assert d['combined_implied_probability'] is not None
+    assert d['expected_losses'] is not None
+    assert d['status'] in ('green', 'amber', 'red')
+    assert d['max_expected_losses'] == 1.0
+    assert d['isolated_from_tuning_v2'] is True
+
+    status, body = _req('POST', '/api/intuition/combo', {'event_ids': [priced[0]['event_id']]})
+    assert status == 400
+
+    if unders:
+        status, body = _req('POST', '/api/intuition/combo', {'event_ids': [priced[0]['event_id'], unders[0]['event_id']]})
+        assert status == 200
+        d = json.loads(body)
+        assert d['skipped']
+        assert d['status'] == 'amber'
+
+
+def test_log_top_picks_deduped(temp_log):
+    from qiso.intuition import intuition_picks
+    ids = [p['event_id'] for p in intuition_picks()['picks'][:3]]
+    status, body = _req('POST', '/api/intuition/log-picks', {'event_ids': ids})
+    assert status == 200, body
+    first = json.loads(body)
+    assert first['added'] == len(ids)
+    status, body = _req('POST', '/api/intuition/log-picks', {'event_ids': ids})
+    second = json.loads(body)
+    assert second['added'] == 0
+    assert second['skipped'] == len(ids)
+    logged = json.loads(_req('GET', '/api/intuition')[1])['entries']
+    assert len(logged) == len(ids)
+
+
+def test_export_import_roundtrip(temp_log):
+    status, body = _req('POST', '/api/intuition', {
+        'matchup': 'Away @ Home', 'sport': 'NFL', 'market': 'moneyline', 'model_pick': 'Home',
+        'intuition_pick': 'Away ML +150', 'action': 'OVERRIDE', 'conviction': 3, 'factor': 'Pure Gut'})
+    assert status == 201
+    status, body = _req('GET', '/api/intuition/export')
+    assert status == 200
+    backup = json.loads(body)
+    assert backup['kind'] == 'qiso-human-intuition-backup'
+    assert backup['count'] == 1
+    # wipe by importing into same log is duplicate; delete then restore
+    eid = backup['entries'][0]['id']
+    assert _req('DELETE', f'/api/intuition/{eid}')[0] == 200
+    assert json.loads(_req('GET', '/api/intuition')[1])['summary']['logged'] == 0
+    status, body = _req('POST', '/api/intuition/import', backup)
+    assert status == 200, body
+    assert json.loads(body)['imported'] == 1
+    status, body = _req('POST', '/api/intuition/import', backup)
+    assert json.loads(body)['imported'] == 0
+    assert json.loads(body)['skipped_duplicates'] == 1
+    restored = json.loads(_req('GET', '/api/intuition')[1])['entries']
+    assert len(restored) == 1
+    assert restored[0]['matchup'] == 'Away @ Home'
+
+
+def test_auto_grade_uses_settled_scores(temp_log, tmp_path, monkeypatch):
+    scores = tmp_path / 'scores'
+    scores.mkdir()
+    (scores / 'nfl.csv').write_text(
+        'event_id,date,sport,home_name,away_name,home_score,away_score\n'
+        'evt-final,2026-12-20,nfl,Home Team,Away Team,17,24\n'
+        'evt-open,2026-12-26,nfl,Open Home,Open Away,,\n'
+    )
+    monkeypatch.setenv('QISO_INTUITION_SCORES', str(scores))
+    status, body = _req('POST', '/api/intuition', {
+        'matchup': 'Away Team @ Home Team', 'sport': 'NFL', 'market': 'moneyline',
+        'model_pick': 'Home Team -3', 'intuition_pick': 'Away Team ML +150',
+        'action': 'OVERRIDE', 'conviction': 3, 'factor': 'Pure Gut', 'event_id': 'evt-final'})
+    assert status == 201, body
+    status, body = _req('POST', '/api/intuition', {
+        'matchup': 'Open Away @ Open Home', 'sport': 'NFL', 'market': 'moneyline',
+        'model_pick': 'Open Home', 'intuition_pick': 'Open Away ML +120',
+        'action': 'OVERRIDE', 'conviction': 2, 'factor': 'Pure Gut', 'event_id': 'evt-open'})
+    assert status == 201
+    status, body = _req('POST', '/api/intuition/auto-grade', {})
+    assert status == 200, body
+    d = json.loads(body)
+    assert d['graded_count'] == 1
+    assert d['graded'][0]['grade'] == 'WIN'
+    assert '24' in d['graded'][0]['final_score']
+    assert any(x['matchup'] == 'Open Away @ Open Home' for x in d['unsettled'])
+    api = json.loads(_req('GET', '/api/intuition')[1])
+    assert api['head_to_head']['live']['human_intuition_wins'] == 1
+    assert 'pattern_breakdown' in api
+    page = _req('GET', '/intuition')[1]
+    assert 'Pattern-Level Performance' in page
+    assert 'Auto-Grade Settled Games' in page
+    assert 'Export JSON' in page
+    assert 'Check Intuition Combo' in page

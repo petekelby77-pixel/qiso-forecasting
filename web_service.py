@@ -685,6 +685,21 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(503, 'Human Intuition unavailable')
             return
 
+
+        if path == '/api/intuition/export':
+            try:
+                from qiso.intuition import export_backup
+                body = json.dumps(export_backup(), default=str).encode()
+                self.send_response(200)
+                self.send_header('Content-Type', 'application/json')
+                self.send_header('Content-Disposition', 'attachment; filename="human_intuition_backup.json"')
+                self.send_header('Content-Length', str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+            except Exception:
+                self.send_error(503, 'Human Intuition unavailable')
+            return
+
         if path == '/api/intuition':
             try:
                 from qiso.intuition import api_payload
@@ -852,6 +867,49 @@ class Handler(BaseHTTPRequestHandler):
                 _LOOP_SESSIONS[sid] = PredictionLoop(slate)
             res = _LOOP_SESSIONS[sid].handle_utterance(str(payload.get('utterance') or payload.get('command') or ''))
             self._send(json.dumps(res).encode(), 'application/json')
+            return
+
+
+        if path == '/api/intuition/combo':
+            try:
+                from qiso.intuition import combo_guardrail
+                ids = payload.get('event_ids') if isinstance(payload, dict) else None
+                res, err = combo_guardrail(ids)
+                if err:
+                    self._send(json.dumps({'ok': False, 'error': err}).encode(), 'application/json', 400)
+                    return
+                self._send(json.dumps(res, default=str).encode(), 'application/json')
+            except Exception:
+                self.send_error(503, 'Human Intuition unavailable')
+            return
+
+        if path == '/api/intuition/auto-grade':
+            try:
+                from qiso.intuition import auto_grade
+                self._send(json.dumps(auto_grade(), default=str).encode(), 'application/json')
+            except Exception:
+                self.send_error(503, 'Human Intuition unavailable')
+            return
+
+        if path == '/api/intuition/import':
+            try:
+                from qiso.intuition import import_backup
+                res, err = import_backup(payload if isinstance(payload, dict) else {})
+                if err:
+                    self._send(json.dumps({'ok': False, 'error': err}).encode(), 'application/json', 400)
+                    return
+                self._send(json.dumps(res, default=str).encode(), 'application/json')
+            except Exception:
+                self.send_error(503, 'Human Intuition unavailable')
+            return
+
+        if path == '/api/intuition/log-picks':
+            try:
+                from qiso.intuition import log_top_picks
+                ids = payload.get('event_ids') if isinstance(payload, dict) else None
+                self._send(json.dumps(log_top_picks(ids), default=str).encode(), 'application/json')
+            except Exception:
+                self.send_error(503, 'Human Intuition unavailable')
             return
 
         if path == '/api/intuition':

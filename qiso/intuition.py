@@ -243,6 +243,7 @@ def api_payload() -> Dict[str, Any]:
         'kalshi_video_combos': kalshi_video_profile(),
         'head_to_head': head_to_head(entries),
         'intuition_picks': intuition_picks(),
+        'pattern_breakdown': pattern_breakdown(),
         'entries': sorted(entries, key=lambda e: str(e.get('logged_at') or ''), reverse=True),
         'board': board_games(),
         'options': {'actions': list(ACTIONS), 'factors': list(FACTORS), 'markets': list(MARKETS), 'grades': list(GRADES)},
@@ -591,6 +592,9 @@ def intuition_picks(limit: int = 10) -> Dict[str, Any]:
                 'reason': reason,
                 'odds_source': MARKET_ODDS_REL if snap else None,
                 'ml_observed': snap.get('latest_seen_utc'),
+                'odds': price,
+                'pick_team': team,
+                'game_date': _game_date(g.get('start')),
             })
 
         under_supported = total is not None and (ou.startswith('Under') or (model_total is not None and model_total < total))
@@ -614,6 +618,9 @@ def intuition_picks(limit: int = 10) -> Dict[str, Any]:
                 'reason': reason,
                 'odds_source': None,
                 'ml_observed': None,
+                'odds': None,
+                'total_line': total,
+                'game_date': _game_date(g.get('start')),
             })
 
     # One row per game: keep the highest-fit pattern, then reserve room so all three patterns can appear.
@@ -728,6 +735,7 @@ def render_picks_section() -> str:
             'event_id': p.get('event_id'), 'note': p.get('reason'),
         }), quote=True)
         cards.append(f'''<article class="hi-pick" data-pick="{i}">
+  <label class="hi-check"><input type="checkbox" class="hi-combo-leg" value="{_e(p.get('event_id'))}"> Include in combo</label>
   <div class="hi-kicker">{_e(p["sport"])} · {_e(p.get("start") or "")} · {_e(p["pattern"])}</div>
   <h3>{_e(p["matchup"])}</h3>
   <p class="hi-muted">{_e(p["line"])}</p>
@@ -746,7 +754,453 @@ def render_picks_section() -> str:
   <p class="hi-warn"><b>{_e(PICKS_LABEL)}</b></p>
   <p class="hi-muted">Scanned {data["lined_games_scanned"]} lined games on the { _e(data["slate"] or "latest") } board. Showing {data["count"]}, sorted by pattern fit. {_e(data["odds_note"])}</p>
   <div class="hi-picks">{body}</div>
+  {render_combo_panel()}
 </section>'''
+
+
+
+
+# ------------------------------------------------------------------ v2: combo guardrail, auto-grade, backup, pattern breakdown
+PATTERN_ROWS = (
+    ('nfl_dog', 'Plus-money NFL dog'),
+    ('cfb_dog', 'Plus-money CFB dog'),
+    ('under', 'Under spot'),
+    ('other_dog', 'Other dog'),
+    ('manual', 'Manual override'),
+)
+SCORE_DIRS = ('data/espn_cache', 'data/espn_recent', 'data/qiso_history')
+
+
+def pattern_key(entry: Dict[str, Any]) -> str:
+    stored = str(entry.get('pattern_key') or '')
+    if stored in {k for k, _ in PATTERN_ROWS}:
+        return stored
+    pat = str(entry.get('pattern') or '')
+    sport = str(entry.get('sport') or '').upper()
+    if pat == 'Under Spot' or str(entry.get('market')) == 'total':
+        return 'under'
+    if pat == 'Plus-Money NFL/Football Underdog':
+        return 'cfb_dog' if sport == 'CFB' else 'nfl_dog'
+    if pat == 'Plus-Money / Live Dog Value':
+        return 'other_dog'
+    return 'manual'
+
+
+def _game_date(start: Any) -> str:
+    s = str(start or '')
+    return s[:10]
+
+
+def combo_guardrail(event_ids: Any) -> Tuple[Optional[Dict[str, Any]], Optional[str]]:
+    """Read-only reuse of qiso.kalshi_gates.expected_loss_guardrail on selected intuition-style picks."""
+    from qiso import kalshi_gates as KG
+    if not isinstance(event_ids, list):
+        return None, 'event_ids must be a list'
+    ids = []
+    for x in event_ids:
+        s = str(x).strip()
+        if s and s not in ids:
+            ids.append(s)
+    if not 2 <= len(ids) <= 8:
+        return None, 'select between 2 and 8 intuition-style picks'
+    picks = {str(p.get('event_id')): p for p in intuition_picks(limit=40).get('picks', [])}
+    # allow any scanned candidate? surfaced picks only, which is what the page shows.
+    legs = []
+    skipped = []
+    used = []
+    for eid in ids:
+        p = picks.get(eid)
+        if not p:
+            skipped.append({'event_id': eid, 'reason': 'not on today\'s intuition-style picks'})
+            continue
+        odds = p.get('odds')
+        if p.get('market') != 'moneyline' or odds is None:
+            skipped.append({'event_id': eid, 'matchup': p.get('matchup'), 'pick': p.get('intuition_pick'),
+                            'reason': 'no live odds on the loaded slate for this pick'})
+            continue
+        legs.append({'event_id': eid, 'pick': p.get('intuition_pick'), 'matchup': p.get('matchup'), 'odds': odds})
+        used.append(eid)
+    guard = KG.expected_loss_guardrail(legs)
+    if len(legs) < 2:
+        status = 'amber'
+        status_label = 'AMBER — fewer than 2 selected picks have live odds, so the combo cannot be priced'
+    elif guard.get('passes'):
+        status = 'green'
+        status_label = 'GREEN — within the Kalshi expected-loss cap'
+    elif guard.get('within_expected_loss_cap') is False or guard.get('over_soft_leg_cap') or not guard.get('one_leg_per_game'):
+        status = 'red'
+        status_label = 'RED — outside the Kalshi expected-loss guardrail'
+    else:
+        status = 'amber'
+        status_label = 'AMBER — guardrail incomplete'
+    if skipped and status == 'green':
+        status = 'amber'
+        status_label = 'AMBER — priced legs are within the cap, but some selected legs had no odds and were skipped'
+    kv = kalshi_video_profile()
+    seed_t = seed_profile().get('tendencies') or {}
+    return {
+        'ok': True,
+        'selected': ids,
+        'priced_legs': len(legs),
+        'skipped': skipped,
+        'combined_implied_probability': guard.get('combined_probability'),
+        'expected_losses': guard.get('expected_losses'),
+        'max_expected_losses': guard.get('max_expected_losses'),
+        'status': status,
+        'status_label': status_label,
+        'guardrail': guard,
+        'rule': guard.get('rule'),
+        'history_note': (
+            f"Archive context: {seed_t.get('parlays_6plus_legs', 0)} of {seed_t.get('parlays', 0)} slip parlays had 6 or more legs"
+            f" (largest {seed_t.get('max_parlay_legs', 0)}). Kalshi video archive: {kv.get('deduplicated_combos', 0)} combos"
+            f" from {kv.get('min_markets', '?')} to {kv.get('max_markets', '?')} markets, {kv.get('wins', 0)} wins."
+        ),
+        'odds_note': 'Implied probability uses the live American moneyline on each priced leg, including vig. Legs without odds are skipped, not estimated.',
+        'isolated_from_tuning_v2': True,
+    }, None
+
+
+def log_top_picks(event_ids: Any = None) -> Dict[str, Any]:
+    picks = intuition_picks().get('picks', [])
+    if isinstance(event_ids, list) and event_ids:
+        want = {str(x) for x in event_ids}
+        picks = [p for p in picks if str(p.get('event_id')) in want]
+    added, skipped = [], []
+    with _LOCK:
+        entries = load_entries()
+        seen = {(str(e.get('event_id') or ''), str(e.get('game_date') or ''), str(e.get('matchup') or '')) for e in entries}
+        seen_match = {(str(e.get('matchup') or ''), str(e.get('game_date') or '')) for e in entries if e.get('game_date')}
+        for p in picks:
+            gd = _game_date(p.get('start'))
+            key_id = (str(p.get('event_id') or ''), gd, str(p.get('matchup') or ''))
+            key_m = (str(p.get('matchup') or ''), gd)
+            if key_id in seen or key_m in seen_match:
+                skipped.append({'event_id': p.get('event_id'), 'matchup': p.get('matchup'), 'reason': 'already logged for this game and date'})
+                continue
+            payload = {
+                'matchup': p.get('matchup'), 'sport': p.get('sport'), 'market': p.get('market'),
+                'model_pick': p.get('qiso_pick'), 'model_prob': p.get('qiso_prob'),
+                'intuition_pick': p.get('intuition_pick'), 'action': p.get('action') or 'OVERRIDE',
+                'conviction': 3, 'factor': 'Line/Market Feel',
+                'note': ('Intuition-style pick: ' + str(p.get('pattern') or '') + '. ' + str(p.get('reason') or ''))[:500],
+                'event_id': p.get('event_id'),
+            }
+            entry, err = validate_entry(payload)
+            if err or entry is None:
+                skipped.append({'event_id': p.get('event_id'), 'matchup': p.get('matchup'), 'reason': err or 'invalid'})
+                continue
+            entry['game_date'] = gd
+            entry['pattern'] = p.get('pattern')
+            entry['pattern_key'] = pattern_key({'pattern': p.get('pattern'), 'sport': p.get('sport'), 'market': p.get('market')})
+            entry['source'] = 'intuition_picks'
+            entry['odds'] = p.get('odds')
+            entry['line'] = p.get('line')
+            entries.append(entry)
+            seen.add(key_id)
+            seen_match.add(key_m)
+            added.append(entry)
+        if added:
+            _save_entries(entries)
+    return {'ok': True, 'added': len(added), 'skipped': len(skipped), 'entries': added, 'skipped_detail': skipped}
+
+
+def _score_index() -> Dict[str, Dict[str, Any]]:
+    import csv
+    override = os.environ.get('QISO_INTUITION_SCORES')
+    files: List[Path] = []
+    if override:
+        p = Path(override)
+        files = sorted(p.glob('*.csv')) if p.is_dir() else ([p] if p.is_file() else [])
+    else:
+        for d in SCORE_DIRS:
+            files.extend(sorted((ROOT / d).glob('*.csv')))
+    out: Dict[str, Dict[str, Any]] = {}
+    by_name: Dict[str, Dict[str, Any]] = {}
+    for f in files:
+        try:
+            with f.open(newline='', encoding='utf-8') as fh:
+                for row in csv.DictReader(fh):
+                    hs, aws = _num(row.get('home_score')), _num(row.get('away_score'))
+                    if hs is None or aws is None:
+                        continue
+                    rec = {
+                        'event_id': str(row.get('event_id') or ''),
+                        'home': str(row.get('home_name') or ''),
+                        'away': str(row.get('away_name') or ''),
+                        'home_score': hs, 'away_score': aws,
+                        'date': str(row.get('date') or ''),
+                        'source': str(f.relative_to(ROOT)) if str(f).startswith(str(ROOT)) else str(f),
+                    }
+                    if rec['event_id']:
+                        out[rec['event_id']] = rec
+                    if rec['away'] and rec['home']:
+                        by_name[f"{rec['away']} @ {rec['home']}".lower()] = rec
+        except Exception:
+            continue
+    out['__by_name__'] = by_name  # type: ignore[assignment]
+    return out
+
+
+def _find_score(entry: Dict[str, Any], index: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+    eid = str(entry.get('event_id') or '')
+    if eid and eid in index and eid != '__by_name__':
+        return index[eid]
+    names = index.get('__by_name__') or {}
+    return names.get(str(entry.get('matchup') or '').strip().lower())
+
+
+def _team_side(pick: str, score: Dict[str, Any]) -> Optional[str]:
+    text = str(pick or '').lower()
+    home, away = str(score.get('home') or '').lower(), str(score.get('away') or '').lower()
+    if home and home in text:
+        return 'home'
+    if away and away in text:
+        return 'away'
+    # last token nickname
+    for side, name in (('home', home), ('away', away)):
+        nick = name.split()[-1] if name else ''
+        if nick and len(nick) > 3 and nick in text:
+            return side
+    return None
+
+
+def _grade_pick(pick: str, market: str, score: Dict[str, Any], line_text: str = '') -> Optional[str]:
+    hs, aws = float(score['home_score']), float(score['away_score'])
+    market = (market or '').lower()
+    pl = str(pick or '')
+    if market == 'total' or pl.lower().startswith(('under', 'over')):
+        m = re.search(r'(\d+(?:\.\d+)?)', pl)
+        if not m:
+            return None
+        total_line = float(m.group(1))
+        total = hs + aws
+        if abs(total - total_line) < 1e-9:
+            return 'PUSH'
+        went_under = total < total_line
+        if pl.lower().startswith('under'):
+            return 'WIN' if went_under else 'LOSS'
+        if pl.lower().startswith('over'):
+            return 'WIN' if not went_under else 'LOSS'
+        return None
+    side = _team_side(pl, score)
+    if side is None:
+        return None
+    if market == 'spread' or re.search(r'[+-]\d', pl):
+        m = re.search(r'([+-]\d+(?:\.\d+)?)\s*$', pl.strip())
+        if m and market != 'moneyline':
+            spread = float(m.group(1))
+            margin = (hs - aws) if side == 'home' else (aws - hs)
+            adj = margin + spread
+            if abs(adj) < 1e-9:
+                return 'PUSH'
+            return 'WIN' if adj > 0 else 'LOSS'
+    if hs == aws:
+        return 'PUSH'
+    home_won = hs > aws
+    won = home_won if side == 'home' else (not home_won)
+    return 'WIN' if won else 'LOSS'
+
+
+def auto_grade() -> Dict[str, Any]:
+    index = _score_index()
+    graded, still_pending, unmatched = [], [], []
+    with _LOCK:
+        entries = load_entries()
+        for e in entries:
+            if e.get('grade', 'PENDING') != 'PENDING':
+                continue
+            if e.get('action') == 'PASS':
+                still_pending.append({'id': e.get('id'), 'matchup': e.get('matchup'), 'reason': 'pass is not graded'})
+                continue
+            score = _find_score(e, index)
+            if not score:
+                unmatched.append({'id': e.get('id'), 'matchup': e.get('matchup'), 'reason': 'no settled score found'})
+                continue
+            g = _grade_pick(str(e.get('intuition_pick') or ''), str(e.get('market') or ''), score)
+            if g is None:
+                unmatched.append({'id': e.get('id'), 'matchup': e.get('matchup'), 'reason': 'could not read the logged pick against the final score'})
+                continue
+            mg = _grade_pick(str(e.get('model_pick') or ''), 'total' if str(e.get('market')) == 'total' else str(e.get('market') or ''), score)
+            e['grade'] = g
+            e['graded_at'] = _now().isoformat()
+            e['grade_source'] = score.get('source')
+            e['final_score'] = f"{score.get('away')} {score.get('away_score'):g}, {score.get('home')} {score.get('home_score'):g}"
+            if mg:
+                e['model_grade'] = mg
+            graded.append({'id': e.get('id'), 'matchup': e.get('matchup'), 'grade': g, 'model_grade': mg,
+                           'final_score': e['final_score'], 'source': score.get('source')})
+        snapshot = {
+            'ran_at': _now().isoformat(),
+            'graded': len(graded),
+            'still_unsettled': len(unmatched),
+            'sources': list(SCORE_DIRS) if not os.environ.get('QISO_INTUITION_SCORES') else [os.environ.get('QISO_INTUITION_SCORES')],
+        }
+        if graded:
+            _save_entries(entries, meta={'last_auto_grade': snapshot})
+        else:
+            _save_entries_meta_only(snapshot)
+    return {
+        'ok': True,
+        'graded': graded,
+        'graded_count': len(graded),
+        'unsettled': unmatched,
+        'skipped': still_pending,
+        'snapshot': snapshot,
+        'head_to_head': head_to_head(),
+        'pattern_breakdown': pattern_breakdown(),
+    }
+
+
+def _load_log_doc() -> Dict[str, Any]:
+    p = log_path()
+    if not p.is_file():
+        return {'version': 1, 'entries': []}
+    try:
+        data = json.loads(p.read_text(encoding='utf-8'))
+    except Exception:
+        return {'version': 1, 'entries': []}
+    if isinstance(data, list):
+        return {'version': 1, 'entries': data}
+    return data if isinstance(data, dict) else {'version': 1, 'entries': []}
+
+
+def _save_entries(entries: List[Dict[str, Any]], meta: Optional[Dict[str, Any]] = None) -> None:  # noqa: F811
+    p = log_path()
+    p.parent.mkdir(parents=True, exist_ok=True)
+    doc = _load_log_doc()
+    doc['version'] = 1
+    doc['entries'] = entries
+    if meta:
+        doc.update(meta)
+    tmp = p.with_suffix(p.suffix + '.tmp')
+    tmp.write_text(json.dumps(doc, indent=2, ensure_ascii=False), encoding='utf-8')
+    os.replace(tmp, p)
+
+
+def _save_entries_meta_only(snapshot: Dict[str, Any]) -> None:
+    with_entries = load_entries()
+    _save_entries(with_entries, meta={'last_auto_grade': snapshot})
+
+
+def export_backup() -> Dict[str, Any]:
+    doc = _load_log_doc()
+    entries = load_entries()
+    return {
+        'kind': 'qiso-human-intuition-backup',
+        'version': 1,
+        'exported_at': _now().isoformat(),
+        'entries': entries,
+        'last_auto_grade': doc.get('last_auto_grade'),
+        'count': len(entries),
+    }
+
+
+def import_backup(payload: Any) -> Tuple[Optional[Dict[str, Any]], Optional[str]]:
+    if not isinstance(payload, dict):
+        return None, 'JSON object required'
+    incoming = payload.get('entries')
+    if not isinstance(incoming, list):
+        return None, 'entries list required'
+    added, skipped = 0, 0
+    with _LOCK:
+        entries = load_entries()
+        ids = {str(e.get('id')) for e in entries}
+        keys = {(str(e.get('event_id') or ''), str(e.get('game_date') or ''), str(e.get('matchup') or ''), str(e.get('intuition_pick') or '')) for e in entries}
+        for raw in incoming:
+            if not isinstance(raw, dict):
+                skipped += 1
+                continue
+            eid = str(raw.get('id') or '')
+            key = (str(raw.get('event_id') or ''), str(raw.get('game_date') or ''), str(raw.get('matchup') or ''), str(raw.get('intuition_pick') or ''))
+            if (eid and eid in ids) or (key[2] and key in keys and key[0]):
+                skipped += 1
+                continue
+            entry = dict(raw)
+            if not entry.get('id'):
+                entry['id'] = uuid.uuid4().hex[:12]
+            if entry.get('grade') not in GRADES:
+                entry['grade'] = 'PENDING'
+            entries.append(entry)
+            ids.add(str(entry['id']))
+            keys.add(key)
+            added += 1
+        if added:
+            meta = {}
+            if isinstance(payload.get('last_auto_grade'), dict):
+                meta['last_auto_grade'] = payload['last_auto_grade']
+            _save_entries(entries, meta=meta or None)
+    return {'ok': True, 'imported': added, 'skipped_duplicates': skipped, 'count': len(load_entries())}, None
+
+
+def pattern_breakdown() -> Dict[str, Any]:
+    entries = load_entries()
+    rows = []
+    for key, label in PATTERN_ROWS:
+        group = [e for e in entries if pattern_key(e) == key]
+        graded = [e for e in group if e.get('grade') in ('WIN', 'LOSS', 'PUSH')]
+        w = sum(1 for e in graded if e.get('grade') == 'WIN')
+        l = sum(1 for e in graded if e.get('grade') == 'LOSS')
+        p = sum(1 for e in graded if e.get('grade') == 'PUSH')
+        # H2H: disagreements only. Prefer stored model_grade; else override WIN means intuition beat QISO, override LOSS means QISO won.
+        hi = qiso = 0
+        for e in graded:
+            if e.get('action') != 'OVERRIDE':
+                continue
+            if e.get('model_grade') in ('WIN', 'LOSS'):
+                if e.get('grade') == 'WIN' and e.get('model_grade') == 'LOSS':
+                    hi += 1
+                elif e.get('grade') == 'LOSS' and e.get('model_grade') == 'WIN':
+                    qiso += 1
+            else:
+                if e.get('grade') == 'WIN':
+                    hi += 1
+                elif e.get('grade') == 'LOSS':
+                    qiso += 1
+        rows.append({
+            'key': key, 'pattern': label, 'logged': len(group),
+            'wins': w, 'losses': l, 'pushes': p,
+            'record': f'{w}–{l}' + (f'–{p}' if p else ''),
+            'h2h_intuition': hi, 'h2h_qiso': qiso,
+            'h2h': f'{hi}–{qiso}',
+            'pending': sum(1 for e in group if e.get('grade', 'PENDING') == 'PENDING'),
+        })
+    doc = _load_log_doc()
+    return {'rows': rows, 'last_auto_grade': doc.get('last_auto_grade')}
+
+
+def render_pattern_section() -> str:
+    pb = pattern_breakdown()
+    rows = ''.join(
+        f'<tr><td>{_e(r["pattern"])}</td><td>{r["logged"]}</td><td>{_e(r["record"])}</td><td>{_e(r["h2h"])}</td><td>{r["pending"]}</td></tr>'
+        for r in pb['rows'])
+    last = pb.get('last_auto_grade') or {}
+    last_line = (f'Last auto-grade: {_e(last.get("ran_at"))}, graded {last.get("graded", 0)}.' if last else 'Auto-grade has not been run yet.')
+    return f'''
+<section class="hi-card" id="hi-patterns">
+  <h2>Pattern-Level Performance</h2>
+  <p class="hi-muted">Live graded W-L and Intuition-vs-QISO head-to-head by pattern. Starts at 0–0 until games finish and are graded. {_e(last_line)}</p>
+  <div class="hi-scroll"><table class="hi-table" id="hi-pattern-table"><thead><tr>
+    <th>Pattern</th><th>Logged</th><th>Graded W-L</th><th>Intuition vs QISO</th><th>Pending</th>
+  </tr></thead><tbody>{rows}</tbody></table></div>
+  <div style="margin-top:10px">
+    <button type="button" class="hi-btn" id="hi-auto-grade">Auto-Grade Settled Games</button>
+    <a class="hi-btn" id="hi-export" href="/api/intuition/export">Export JSON</a>
+    <label class="hi-btn" for="hi-import-file" style="display:inline-block">Import JSON</label>
+    <input type="file" id="hi-import-file" accept="application/json,.json" hidden>
+    <span id="hi-v2-msg" class="hi-muted"></span>
+  </div>
+</section>'''
+
+
+def render_combo_panel() -> str:
+    return '''
+  <div id="hi-combo" class="hi-combo">
+    <h3 class="hi-sub">Check Intuition Combo</h3>
+    <p class="hi-muted">Check 2–8 picks above, then run the existing Kalshi expected-loss guardrail. Read-only: it does not change live math.</p>
+    <button type="button" class="hi-btn" id="hi-combo-btn">Check Intuition Combo</button>
+    <button type="button" class="hi-btn" id="hi-log-top">Log Top Intuition Picks</button>
+    <div id="hi-combo-out" class="hi-muted">No combo checked yet.</div>
+  </div>'''
 
 
 # ------------------------------------------------------------------ nav
@@ -812,6 +1266,13 @@ background:linear-gradient(135deg,rgba(6,10,16,.9),rgba(20,16,8,.75))}
 .hi-warn{border-left:3px solid #f0b849;padding:6px 10px;background:rgba(240,184,73,.08);color:#ffe2a3}
 .hi-sub{font-family:'Orbitron',system-ui,sans-serif;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#ffd98a;margin:14px 0 6px}
 .hi-tend li{margin:4px 0}
+.hi-check{display:flex;gap:6px;align-items:center;font-size:.75rem;color:#ffd98a;margin-bottom:6px}
+.hi-combo{margin-top:14px;border-top:1px solid rgba(240,184,73,.3);padding-top:10px}
+.hi-combo-status{display:inline-block;padding:4px 10px;border-radius:8px;font-weight:700;margin:8px 0}
+.hi-combo-status.green{background:rgba(0,255,136,.15);color:#8bffc6;border:1px solid #00ff88}
+.hi-combo-status.amber{background:rgba(240,184,73,.15);color:#ffd98a;border:1px solid #f0b849}
+.hi-combo-status.red{background:rgba(255,51,85,.15);color:#ff8a9a;border:1px solid #ff3355}
+
 .hi-picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
 .hi-pick{border:1px solid rgba(240,184,73,.35);padding:12px;background:rgba(8,12,18,.7)}
 .hi-pick h3{margin:4px 0;color:#fff;font-size:1rem}
@@ -902,6 +1363,58 @@ PAGE_JS = r'''<script id="rcr-nb48-intuition-js">
       if (gid) api('POST', '/api/intuition/' + gid + '/grade', {grade: t.getAttribute('data-grade')}).then(refresh);
       if (did && confirm('Delete this intuition read?')) api('DELETE', '/api/intuition/' + did).then(refresh);
     });
+
+    function v2msg(t, bad){ var m = $('hi-v2-msg'); if (m) { m.textContent = t; m.style.color = bad ? '#ff8a9a' : '#8bffc6'; } }
+    function checkedLegs(){
+      return Array.prototype.slice.call(document.querySelectorAll('.hi-combo-leg:checked')).map(function(x){ return x.value; });
+    }
+    var comboBtn = $('hi-combo-btn');
+    if (comboBtn) comboBtn.addEventListener('click', function(){
+      var ids = checkedLegs();
+      var out = $('hi-combo-out');
+      api('POST', '/api/intuition/combo', {event_ids: ids}).then(function(r){
+        if (!r.ok) { out.textContent = (r.body && r.body.error) || 'Combo check failed'; return; }
+        var b = r.body;
+        var pct = b.combined_implied_probability == null ? 'n/a' : (Math.round(b.combined_implied_probability * 1000) / 10) + '%';
+        var el = b.expected_losses == null ? 'n/a' : b.expected_losses;
+        var skipped = (b.skipped || []).map(function(x){ return esc(x.matchup || x.event_id) + ': ' + esc(x.reason); }).join('<br>');
+        out.innerHTML = '<div class="hi-combo-status ' + esc(b.status) + '">' + esc(b.status_label) + '</div>'
+          + '<p>Priced legs: ' + esc(b.priced_legs) + '. Combined implied probability: <b>' + esc(pct) + '</b>. Expected losses: <b>' + esc(el) + '</b> (cap ' + esc(b.max_expected_losses) + ').</p>'
+          + '<p class="hi-muted">' + esc(b.odds_note) + '</p>'
+          + '<p class="hi-muted">' + esc(b.history_note) + '</p>'
+          + (skipped ? '<p class="hi-muted">Skipped:<br>' + skipped + '</p>' : '');
+      }).catch(function(){ out.textContent = 'Network error'; });
+    });
+    var logTop = $('hi-log-top');
+    if (logTop) logTop.addEventListener('click', function(){
+      var ids = checkedLegs();
+      api('POST', '/api/intuition/log-picks', {event_ids: ids}).then(function(r){
+        if (!r.ok) { v2msg((r.body && r.body.error) || 'Could not log picks', true); return; }
+        v2msg('Logged ' + r.body.added + ' pick(s); skipped ' + r.body.skipped + ' duplicate(s).');
+        refresh();
+        location.reload();
+      });
+    });
+    var ag = $('hi-auto-grade');
+    if (ag) ag.addEventListener('click', function(){
+      api('POST', '/api/intuition/auto-grade', {}).then(function(r){
+        if (!r.ok) { v2msg('Auto-grade failed', true); return; }
+        v2msg('Auto-grade checked settled scores: graded ' + r.body.graded_count + ', still unsettled ' + (r.body.unsettled || []).length + '.');
+        location.reload();
+      });
+    });
+    var imp = $('hi-import-file');
+    if (imp) imp.addEventListener('change', function(){
+      var f = imp.files && imp.files[0]; if (!f) return;
+      f.text().then(function(t){
+        var body; try { body = JSON.parse(t); } catch (e) { v2msg('Import file is not valid JSON', true); return; }
+        return api('POST', '/api/intuition/import', body).then(function(r){
+          if (!r.ok) { v2msg((r.body && r.body.error) || 'Import failed', true); return; }
+          v2msg('Imported ' + r.body.imported + ', skipped ' + r.body.skipped_duplicates + ' duplicate(s).');
+          location.reload();
+        });
+      });
+    });
     refresh();
   });
 })();
@@ -989,6 +1502,8 @@ def render_intuition_page() -> str:
     <div class="wide"><button class="hi-btn" type="submit">LOG INTUITION READ</button><div id="hi-msg"></div></div>
   </form>
 </section>
+
+{render_pattern_section()}
 
 <section class="hi-card" id="hi-scorecard">
   <h2>Model vs. Intuition Scorecard</h2>
