@@ -536,6 +536,12 @@ def apply_hud(doc: str) -> str:
         doc = apply_nb41_ticker(doc)
     except Exception:
         pass
+    try:
+        # NB-48: HUMAN INTUITION tab right after INJURY REPORT on every HUD page.
+        from qiso.intuition import apply_intuition_nav
+        doc = apply_intuition_nav(doc)
+    except Exception:
+        pass
     return doc
 
 

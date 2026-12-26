@@ -1,5 +1,6 @@
 """Read-only deployment surface + voice/alert/archive/drift/parlay/share-card APIs."""
 import html
+import re
 import json
 import os
 import sqlite3
@@ -396,6 +397,10 @@ def live_json():
     return out
 
 
+_INTUITION_ENTRY_RE = re.compile(r'^/api/intuition/([A-Za-z0-9_-]+)$')
+_INTUITION_GRADE_RE = re.compile(r'^/api/intuition/([A-Za-z0-9_-]+)/grade$')
+
+
 class Handler(BaseHTTPRequestHandler):
     def _send(self, body, ctype, code=200):
         # NB-32: official Rock City Read Open Graph / Twitter link-preview tags on every HTML page.
@@ -672,6 +677,22 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(503, 'Opening Line Report unavailable')
             return
 
+        if path == '/intuition':
+            try:
+                from qiso.intuition import render_intuition_page
+                self._send(render_intuition_page().encode('utf-8'), 'text/html; charset=utf-8')
+            except Exception:
+                self.send_error(503, 'Human Intuition unavailable')
+            return
+
+        if path == '/api/intuition':
+            try:
+                from qiso.intuition import api_payload
+                self._send(json.dumps(api_payload(), default=str).encode(), 'application/json')
+            except Exception:
+                self.send_error(503, 'Human Intuition unavailable')
+            return
+
         if path in ('/bankroll', '/lab', '/history', '/versus'):
             try:
                 from qiso import tools_pages
@@ -738,6 +759,41 @@ class Handler(BaseHTTPRequestHandler):
         body = json.dumps({'ok': True} if path == '/healthz' else s).encode()
         self._send(body, 'text/html; charset=utf-8' if path == '/' else 'application/json')
 
+    def _intuition_grade(self, entry_id, payload):
+        try:
+            from qiso.intuition import grade_entry
+            grade = payload.get('grade') if isinstance(payload, dict) else None
+            entry, err, code = grade_entry(entry_id, grade)
+            if err:
+                self._send(json.dumps({'ok': False, 'error': err}).encode(), 'application/json', code)
+                return
+            self._send(json.dumps({'ok': True, 'entry': entry}, default=str).encode(), 'application/json')
+        except Exception:
+            self.send_error(503, 'Human Intuition unavailable')
+
+    def do_PATCH(self):
+        path = urlparse(self.path).path
+        m = _INTUITION_ENTRY_RE.match(path)
+        if not m:
+            self.send_error(404)
+            return
+        self._intuition_grade(m.group(1), self._read_json_body())
+
+    def do_DELETE(self):
+        path = urlparse(self.path).path
+        m = _INTUITION_ENTRY_RE.match(path)
+        if not m:
+            self.send_error(404)
+            return
+        try:
+            from qiso.intuition import delete_entry
+            if not delete_entry(m.group(1)):
+                self._send(json.dumps({'ok': False, 'error': 'entry not found'}).encode(), 'application/json', 404)
+                return
+            self._send(json.dumps({'ok': True, 'deleted': m.group(1)}).encode(), 'application/json')
+        except Exception:
+            self.send_error(503, 'Human Intuition unavailable')
+
     def do_POST(self):
         path = urlparse(self.path).path
         payload = self._read_json_body()
@@ -796,6 +852,24 @@ class Handler(BaseHTTPRequestHandler):
                 _LOOP_SESSIONS[sid] = PredictionLoop(slate)
             res = _LOOP_SESSIONS[sid].handle_utterance(str(payload.get('utterance') or payload.get('command') or ''))
             self._send(json.dumps(res).encode(), 'application/json')
+            return
+
+        if path == '/api/intuition':
+            try:
+                from qiso.intuition import add_entry, api_payload
+                entry, err = add_entry(payload if isinstance(payload, dict) else {})
+                if err:
+                    self._send(json.dumps({'ok': False, 'error': err}).encode(), 'application/json', 400)
+                    return
+                self._send(json.dumps({'ok': True, 'entry': entry, 'summary': api_payload()['summary']}, default=str).encode(),
+                           'application/json', 201)
+            except Exception:
+                self.send_error(503, 'Human Intuition unavailable')
+            return
+
+        m = _INTUITION_GRADE_RE.match(path)
+        if m:
+            self._intuition_grade(m.group(1), payload)
             return
 
         if path == '/api/bet-log/record':

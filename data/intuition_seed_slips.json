@@ -1,0 +1,1674 @@
+{
+  "version": 1,
+  "source": "Peter bet-slip screenshots sent in chat Dec 26, 2026; transcribed by viewing each screenshot",
+  "screenshots_ingested": 20,
+  "screenshots": [
+    {
+      "n": 1,
+      "file": "slip_01_766d7ba26cdc.png"
+    },
+    {
+      "n": 2,
+      "file": "slip_02_4c314471e347.png"
+    },
+    {
+      "n": 3,
+      "file": "slip_03_95101049ff70.png"
+    },
+    {
+      "n": 4,
+      "file": "slip_04_392ac2d2ac40.png"
+    },
+    {
+      "n": 5,
+      "file": "slip_05_c478852ed8f6.jpg"
+    },
+    {
+      "n": 6,
+      "file": "slip_06_5b8dc0df0c26.png"
+    },
+    {
+      "n": 7,
+      "file": "slip_07_86fe6f53a4a7.png"
+    },
+    {
+      "n": 8,
+      "file": "slip_08_604bab73d17b.png"
+    },
+    {
+      "n": 9,
+      "file": "slip_09_ad296ff34a70.png"
+    },
+    {
+      "n": 10,
+      "file": "slip_10_e9aaab9a1a16.png"
+    },
+    {
+      "n": 11,
+      "file": "slip_11_cb59d9e94171.png"
+    },
+    {
+      "n": 12,
+      "file": "slip_12_d4674d886954.jpg"
+    },
+    {
+      "n": 13,
+      "file": "slip_13_0aca9db68d1b.png"
+    },
+    {
+      "n": 14,
+      "file": "slip_14_01e4e9960d2c.png"
+    },
+    {
+      "n": 15,
+      "file": "slip_15_4e66b9a6c2d5.png"
+    },
+    {
+      "n": 16,
+      "file": "slip_16_261501bc1d16.png"
+    },
+    {
+      "n": 17,
+      "file": "slip_17_5392a5758186.png"
+    },
+    {
+      "n": 18,
+      "file": "slip_18_261b9208d5db.png"
+    },
+    {
+      "n": 19,
+      "file": "slip_19_a2227a3d7f2b.png"
+    },
+    {
+      "n": 20,
+      "file": "slip_20_b85d7d550b51.png"
+    }
+  ],
+  "deduplicated_tickets": 25,
+  "parsed_legs": 103,
+  "duplicate_snapshots": [
+    {
+      "transaction": "587923909",
+      "screenshots": [
+        5,
+        6
+      ]
+    },
+    {
+      "transaction": "586903567",
+      "screenshots": [
+        12,
+        20
+      ]
+    },
+    {
+      "transaction": "358535643",
+      "screenshots": [
+        15,
+        16
+      ],
+      "note": "Same 7th-score Field Goal live bet appears at the top of #15 and the bottom of #16."
+    }
+  ],
+  "uncounted_fragments": [
+    "Screenshot #18 top edge shows the tail of another ticket (Risk/Win $25/$511, Win/Loss -$25, i.e. a loss) with no description or transaction id visible; not counted as a ticket."
+  ],
+  "caveat": "Sample screenshots captured at different times: a mix of settled winners and slips pending at capture. NOT a complete profit/loss ledger; do not read win rates from it (survivorship bias).",
+  "tickets": [
+    {
+      "ticket_id": "Ref 656977027",
+      "id_type": "reference",
+      "book": "getdown247",
+      "date": null,
+      "date_note": "No date shown on slip; phone clock 10:47",
+      "bet_type": "Straight",
+      "category": "Straight Under",
+      "sports": [
+        "Soccer"
+      ],
+      "risk": 35,
+      "to_win": 54.25,
+      "status_at_capture": "Wager accepted",
+      "screenshots": [
+        "slip_01_766d7ba26cdc.png"
+      ],
+      "legs": [
+        {
+          "pick": "Under 0.5",
+          "sport": "Soccer",
+          "odds": "+155",
+          "market": "2nd Half Totals",
+          "event": "Egypt vs Nigeria"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Ref 656974699",
+      "id_type": "reference",
+      "book": "getdown247",
+      "date": null,
+      "date_note": "No date shown on slip; phone clock 7:30",
+      "bet_type": "Straight",
+      "category": "Straight Under",
+      "sports": [
+        "Turkey TBL"
+      ],
+      "risk": 15,
+      "to_win": 40.5,
+      "status_at_capture": "Wager accepted",
+      "screenshots": [
+        "slip_02_4c314471e347.png"
+      ],
+      "legs": [
+        {
+          "pick": "iLab Team Total Under 69.5",
+          "sport": "Turkey TBL",
+          "odds": "+270",
+          "market": "Team Total",
+          "event": "Ormanspor vs iLab"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Ref 656974535",
+      "id_type": "reference",
+      "book": "getdown247",
+      "date": null,
+      "date_note": "No date shown on slip; phone clock 7:11",
+      "bet_type": "Straight",
+      "category": "Straight Under",
+      "sports": [
+        "KHL"
+      ],
+      "risk": 10,
+      "to_win": 26.4,
+      "status_at_capture": "Wager accepted",
+      "screenshots": [
+        "slip_03_95101049ff70.png"
+      ],
+      "legs": [
+        {
+          "pick": "Avtomobilist Yekaterinburg Under 0.5",
+          "sport": "KHL",
+          "odds": "+264",
+          "market": "Under/Over 3rd Period",
+          "event": "Avtomobilist Yekaterinburg vs Barys"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Oct-12-2025 7-Team Parlay",
+      "id_type": "none shown",
+      "book": "getdown247",
+      "date": "2025-10-12",
+      "date_note": "Game date on legs; confirm-password screen, no transaction id shown",
+      "bet_type": "Parlay (7 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL"
+      ],
+      "risk": 50,
+      "to_win": 3000,
+      "status_at_capture": "Confirm screen (not yet shown as accepted)",
+      "screenshots": [
+        "slip_04_392ac2d2ac40.png"
+      ],
+      "legs": [
+        {
+          "pick": "DEN Broncos -7",
+          "sport": "NFL",
+          "odds": "-105",
+          "market": "Spread",
+          "game_date": "Oct-12-2025"
+        },
+        {
+          "pick": "LA Rams -7",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "game_date": "Oct-12-2025"
+        },
+        {
+          "pick": "JAC Jaguars PK",
+          "sport": "NFL",
+          "odds": "-105",
+          "market": "Spread",
+          "game_date": "Oct-12-2025"
+        },
+        {
+          "pick": "DAL Cowboys -3",
+          "sport": "NFL",
+          "odds": "-105",
+          "market": "Spread",
+          "game_date": "Oct-12-2025"
+        },
+        {
+          "pick": "Total o41.5 (TEN Titans vs LV Raiders)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "game_date": "Oct-12-2025"
+        },
+        {
+          "pick": "LV Raiders -4",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "game_date": "Oct-12-2025"
+        },
+        {
+          "pick": "DET Lions +2.5",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "game_date": "Oct-12-2025"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 587923909",
+      "id_type": "transaction",
+      "book": "getdown247",
+      "date": "2025-09-21",
+      "date_note": "Game date on legs",
+      "bet_type": "Parlay (8 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL",
+        "MLB"
+      ],
+      "risk": null,
+      "to_win": null,
+      "risk_note": "Risk/win not visible in either snapshot",
+      "status_at_capture": "Pending (1 leg Won in later snapshot #5)",
+      "screenshots": [
+        "slip_05_c478852ed8f6.jpg",
+        "slip_06_5b8dc0df0c26.png"
+      ],
+      "dedupe_note": "Screenshots #5 and #6 are two snapshots of the same transaction; #6 shows SFO Giants +190 Pending, #5 shows it Won (1-3). Later snapshot used.",
+      "legs": [
+        {
+          "pick": "Total o50 (DAL Cowboys vs CHI Bears)",
+          "sport": "NFL",
+          "odds": "-105",
+          "market": "Total",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "CHI Bears +105",
+          "sport": "NFL",
+          "odds": "+105",
+          "market": "Moneyline",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "ARI Cardinals +105",
+          "sport": "NFL",
+          "odds": "+105",
+          "market": "Moneyline",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "Total u44.5 (ARI Cardinals vs SFO 49ers)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "NY Giants +6",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "Total u44.5 (KC Chiefs vs NY Giants)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "SFO Giants +190 (Action)",
+          "sport": "MLB",
+          "odds": "+190",
+          "market": "Moneyline",
+          "status_at_capture": "Won",
+          "score_at_capture": "1-3"
+        },
+        {
+          "pick": "Total u8 (SEA Mariners vs HOU Astros)",
+          "sport": "MLB",
+          "odds": "+100",
+          "market": "Total",
+          "status_at_capture": "Pending"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 587920315",
+      "id_type": "transaction",
+      "book": "getdown247",
+      "date": "2025-09-21",
+      "date_note": "Date placed Sep-21-2025 03:59 PM",
+      "bet_type": "Parlay (8 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL",
+        "MLB"
+      ],
+      "risk": 5,
+      "to_win": 969,
+      "status_at_capture": "Pending",
+      "screenshots": [
+        "slip_07_86fe6f53a4a7.png"
+      ],
+      "legs": [
+        {
+          "pick": "Total o50 (DAL Cowboys vs CHI Bears)",
+          "sport": "NFL",
+          "odds": "-105",
+          "market": "Total",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "CHI Bears +1.5",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "Total u44.5 (ARI Cardinals vs SFO 49ers)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "NY Giants +6",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "Total u44.5 (KC Chiefs vs NY Giants)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "Total o9 (SFO Giants vs LA Dodgers)",
+          "sport": "MLB",
+          "odds": "-120",
+          "market": "Total",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "ARI D'Backs +105 (Action)",
+          "sport": "MLB",
+          "odds": "+105",
+          "market": "Moneyline",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "Total u8 (SEA Mariners vs HOU Astros)",
+          "sport": "MLB",
+          "odds": "+100",
+          "market": "Total",
+          "status_at_capture": "Pending"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 587846155",
+      "id_type": "transaction",
+      "book": "getdown247",
+      "date": "2025-09-21",
+      "date_note": "Date placed Sep-21-2025 10:27 AM",
+      "bet_type": "Parlay (8 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL"
+      ],
+      "risk": 5,
+      "to_win": 1639,
+      "status_at_capture": "Pending",
+      "screenshots": [
+        "slip_08_604bab73d17b.png"
+      ],
+      "legs": [
+        {
+          "pick": "TEN Titans +6",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "CAR Panthers +195",
+          "sport": "NFL",
+          "odds": "+195",
+          "market": "Moneyline",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "LV Raiders +130",
+          "sport": "NFL",
+          "odds": "+130",
+          "market": "Moneyline",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "CLE Browns +7.5",
+          "sport": "NFL",
+          "odds": "-115",
+          "market": "Spread",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "NE Patriots +1",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "NO Saints +7",
+          "sport": "NFL",
+          "odds": "-105",
+          "market": "Spread",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "Total o50 (DAL Cowboys vs CHI Bears)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "ARI Cardinals +1.5",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Pending"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 587857012",
+      "id_type": "transaction",
+      "book": "getdown247",
+      "date": "2025-09-21",
+      "date_note": "Date placed Sep-21-2025 12:50 PM",
+      "bet_type": "Parlay (8 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL"
+      ],
+      "risk": 5,
+      "to_win": 1861,
+      "status_at_capture": "Pending",
+      "screenshots": [
+        "slip_09_ad296ff34a70.png"
+      ],
+      "legs": [
+        {
+          "pick": "TEN Titans +220",
+          "sport": "NFL",
+          "odds": "+220",
+          "market": "Moneyline",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "Total o44 (LV Raiders vs WAS Commanders)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "LV Raiders +130",
+          "sport": "NFL",
+          "odds": "+130",
+          "market": "Moneyline",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "Total u42.5 (CIN Bengals vs MIN Vikings)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "Total o45.5 (LA Rams vs PHI Eagles)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "NE Patriots +1",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "DEN Broncos +2.5",
+          "sport": "NFL",
+          "odds": "EV",
+          "market": "Spread",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "NY Giants +6",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Pending"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Sep-21-2025 8-Team Parlay (11:45)",
+      "id_type": "none shown",
+      "book": "getdown247",
+      "date": "2025-09-21",
+      "date_note": "Game date on legs; phone clock 11:45; transaction id not visible",
+      "bet_type": "Parlay (8 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL"
+      ],
+      "risk": 5,
+      "to_win": 1015,
+      "status_at_capture": "Pending",
+      "screenshots": [
+        "slip_10_e9aaab9a1a16.png"
+      ],
+      "legs": [
+        {
+          "pick": "IND Colts -6",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "ATL Falcons -4.5",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "LV Raiders +130",
+          "sport": "NFL",
+          "odds": "+130",
+          "market": "Moneyline",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "CLE Browns +7.5",
+          "sport": "NFL",
+          "odds": "-120",
+          "market": "Spread",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "Total o45.5 (DEN Broncos vs LA Chargers)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "Total o41.5 (NO Saints vs SEA Seahawks)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "Total o50 (DAL Cowboys vs CHI Bears)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "NY Giants +6",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Pending"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Sep-20/21-2025 8-Team Parlay",
+      "id_type": "none shown",
+      "book": "getdown247",
+      "date": "2025-09-21",
+      "date_note": "Game dates Sep-20 (CFB) and Sep-21 (NFL); placed-bet screen, no transaction id or status shown",
+      "bet_type": "Parlay (8 legs)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL",
+        "CFB"
+      ],
+      "risk": 5,
+      "to_win": 1164,
+      "status_at_capture": "Placed (status not shown)",
+      "screenshots": [
+        "slip_11_cb59d9e94171.png"
+      ],
+      "legs": [
+        {
+          "pick": "CAR Panthers +5.5",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "game_date": "Sep-21-2025"
+        },
+        {
+          "pick": "LV Raiders +130",
+          "sport": "NFL",
+          "odds": "+130",
+          "market": "Moneyline",
+          "game_date": "Sep-21-2025"
+        },
+        {
+          "pick": "NE Patriots +110",
+          "sport": "NFL",
+          "odds": "+110",
+          "market": "Moneyline",
+          "game_date": "Sep-21-2025"
+        },
+        {
+          "pick": "HOU Texans +1.5",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "game_date": "Sep-21-2025"
+        },
+        {
+          "pick": "CHI Bears +1",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "game_date": "Sep-21-2025"
+        },
+        {
+          "pick": "NY Giants +6",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "game_date": "Sep-21-2025"
+        },
+        {
+          "pick": "BYU -6.5",
+          "sport": "CFB",
+          "odds": "-110",
+          "market": "Spread",
+          "game_date": "Sep-20-2025"
+        },
+        {
+          "pick": "South Alabama -15.5",
+          "sport": "CFB",
+          "odds": "-110",
+          "market": "Spread",
+          "game_date": "Sep-20-2025"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Sep-15-2025 4-Team Parlay",
+      "id_type": "none shown",
+      "book": "getdown247",
+      "date": "2025-09-14",
+      "date_note": "Date placed Sep-14-2025 09:50 PM; legs Sep-15-2025; transaction id cut off above",
+      "bet_type": "Parlay (4 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL"
+      ],
+      "risk": 50,
+      "to_win": 835,
+      "status_at_capture": "Pending",
+      "screenshots": [
+        "slip_20_b85d7d550b51.png"
+      ],
+      "legs": [
+        {
+          "pick": "HOU Texans -2.5",
+          "sport": "NFL",
+          "odds": "-120",
+          "market": "Spread",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "Total u42.5 (TB Buccaneers vs HOU Texans)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "Total o46.5 (LA Chargers vs LV Raiders)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending"
+        },
+        {
+          "pick": "LV Raiders +165",
+          "sport": "NFL",
+          "odds": "+165",
+          "market": "Moneyline",
+          "status_at_capture": "Pending"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 586903567",
+      "id_type": "transaction",
+      "book": "getdown247",
+      "date": "2025-09-14",
+      "date_note": "Placed Sep-14-2025 (from #20)",
+      "bet_type": "Parlay (3 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL"
+      ],
+      "risk": 33,
+      "to_win": 747,
+      "status_at_capture": "Pending (1 leg Won)",
+      "screenshots": [
+        "slip_12_d4674d886954.jpg",
+        "slip_20_b85d7d550b51.png"
+      ],
+      "dedupe_note": "Screenshots #12 and #20 both show this transaction.",
+      "legs": [
+        {
+          "pick": "LV Raiders +160",
+          "sport": "NFL",
+          "odds": "+160",
+          "market": "Moneyline",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0",
+          "game_date": "Sep-15-2025"
+        },
+        {
+          "pick": "LV Raiders +250",
+          "sport": "NFL",
+          "odds": "+250",
+          "market": "Moneyline",
+          "status_at_capture": "Pending",
+          "game_date": "Sep-21-2025"
+        },
+        {
+          "pick": "2H ATL Falcons +160",
+          "sport": "NFL",
+          "odds": "+160",
+          "market": "2nd Half Moneyline",
+          "status_at_capture": "Won",
+          "score_at_capture": "0-13",
+          "game_date": "Sep-14-2025"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 353434674",
+      "id_type": "transaction",
+      "book": null,
+      "date": "2021-09-16",
+      "date_note": "Date placed Sep-16-2021 06:13 PM",
+      "bet_type": "Parlay (5 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL",
+        "CFB"
+      ],
+      "risk": 25,
+      "to_win": 439,
+      "win_loss": 439,
+      "status_at_capture": "Won",
+      "screenshots": [
+        "slip_13_0aca9db68d1b.png"
+      ],
+      "legs": [
+        {
+          "pick": "CAR Panthers +3.5",
+          "sport": "NFL",
+          "odds": "-120",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "26-7"
+        },
+        {
+          "pick": "IND Colts +3.5",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "24-27"
+        },
+        {
+          "pick": "ARI Cardinals -193",
+          "sport": "NFL",
+          "odds": "-193",
+          "market": "Moneyline",
+          "status_at_capture": "Won",
+          "score_at_capture": "34-33"
+        },
+        {
+          "pick": "DAL Cowboys +3.5",
+          "sport": "NFL",
+          "odds": "-120",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "17-20"
+        },
+        {
+          "pick": "Kansas State +1.5",
+          "sport": "CFB",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "38-17"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 353251558",
+      "id_type": "transaction",
+      "book": null,
+      "date": "2021-09",
+      "date_note": "Legs dated Sep-16 and Sep-19-2021; ticket status and risk cut off at bottom of screenshot",
+      "bet_type": "Parlay (7 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL"
+      ],
+      "risk": null,
+      "to_win": null,
+      "status_at_capture": "Not visible (cut off); CLE Browns -12.5 leg Lost",
+      "partial": true,
+      "partial_note": "7-team parlay, only 5 legs visible before the screenshot cuts off.",
+      "screenshots": [
+        "slip_13_0aca9db68d1b.png"
+      ],
+      "legs": [
+        {
+          "pick": "WAS Football Team -193",
+          "sport": "NFL",
+          "odds": "-193",
+          "market": "Moneyline",
+          "status_at_capture": "Won",
+          "score_at_capture": "30-29"
+        },
+        {
+          "pick": "CAR Panthers +3.5",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "CLE Browns -12.5",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Lost",
+          "score_at_capture": "31-21"
+        },
+        {
+          "pick": "Total o47 (LV Raiders vs PIT Steelers)",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        },
+        {
+          "pick": "LV Raiders +230",
+          "sport": "NFL",
+          "odds": "+230",
+          "market": "Moneyline",
+          "status_at_capture": "Pending",
+          "score_at_capture": "0-0"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 357422140",
+      "id_type": "transaction",
+      "book": "anysport247",
+      "date": "2021-10-07",
+      "date_note": "Date placed Oct-07-2021 08:19 PM",
+      "bet_type": "Parlay (4 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL"
+      ],
+      "risk": 25,
+      "to_win": 227,
+      "status_at_capture": "Pending (ticket status field), all 4 legs marked Won",
+      "screenshots": [
+        "slip_14_01e4e9960d2c.png"
+      ],
+      "legs": [
+        {
+          "pick": "LA Rams -2.5",
+          "sport": "NFL",
+          "odds": "-115",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "17-26"
+        },
+        {
+          "pick": "ATL Falcons -2.5",
+          "sport": "NFL",
+          "odds": "-120",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "27-20"
+        },
+        {
+          "pick": "NO Saints -2",
+          "sport": "NFL",
+          "odds": "-115",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "22-33"
+        },
+        {
+          "pick": "TEN Titans -4.5",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "19-37"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 358535643",
+      "id_type": "transaction",
+      "book": null,
+      "date": "2021-10-11",
+      "date_note": "Date placed Oct-11-2021",
+      "bet_type": "Live Bet",
+      "category": "Live In-Game",
+      "sports": [
+        "NFL"
+      ],
+      "risk": 100,
+      "to_win": 150,
+      "win_loss": 150,
+      "status_at_capture": "Won",
+      "screenshots": [
+        "slip_15_4e66b9a6c2d5.png",
+        "slip_16_261501bc1d16.png"
+      ],
+      "dedupe_note": "Screenshots #15 (top) and #16 (bottom) both show this 7th-score Field Goal bet.",
+      "legs": [
+        {
+          "pick": "7th Score of Game 3-Way: Field Goal",
+          "sport": "NFL",
+          "odds": "+150",
+          "market": "Live prop",
+          "status_at_capture": "Won",
+          "event": "IND @ BAL"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 358533637",
+      "id_type": "transaction",
+      "book": null,
+      "date": "2021-10-11",
+      "date_note": "Date placed Oct-11-2021 10:01 PM",
+      "bet_type": "Live Bet",
+      "category": "Live In-Game",
+      "sports": [
+        "NFL"
+      ],
+      "risk": 100,
+      "to_win": 100,
+      "win_loss": 100,
+      "status_at_capture": "Won",
+      "screenshots": [
+        "slip_15_4e66b9a6c2d5.png"
+      ],
+      "legs": [
+        {
+          "pick": "5th Score of Game 3-Way: Touchdown",
+          "sport": "NFL",
+          "odds": "+100",
+          "market": "Live prop",
+          "status_at_capture": "Won",
+          "event": "IND @ BAL"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 358531475",
+      "id_type": "transaction",
+      "book": null,
+      "date": "2021-10-11",
+      "date_note": "Placed Oct-11-2021",
+      "bet_type": "Live Bet",
+      "category": "Live In-Game",
+      "sports": [
+        "NFL"
+      ],
+      "risk": 100,
+      "to_win": 175,
+      "status_at_capture": "Won (status partly covered by thumbnail strip)",
+      "screenshots": [
+        "slip_15_4e66b9a6c2d5.png"
+      ],
+      "legs": [
+        {
+          "pick": "Team to Make 5th Score: Colts",
+          "sport": "NFL",
+          "odds": "+175",
+          "market": "Live prop",
+          "event": "IND @ BAL"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Oct-11-2021 Live ML #1 (BAL +925)",
+      "id_type": "none shown",
+      "book": null,
+      "date": "2021-10-11",
+      "date_note": "Date placed Oct-11-2021 10:51 PM; transaction id not visible",
+      "bet_type": "Live Bet",
+      "category": "Live In-Game",
+      "sports": [
+        "NFL"
+      ],
+      "risk": 50,
+      "to_win": 462.5,
+      "win_loss": 462.5,
+      "status_at_capture": "Won",
+      "screenshots": [
+        "slip_16_261501bc1d16.png"
+      ],
+      "legs": [
+        {
+          "pick": "BAL Ravens ML",
+          "sport": "NFL",
+          "odds": "+925",
+          "market": "Live Moneyline",
+          "status_at_capture": "Won",
+          "event": "IND @ BAL"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 358538948",
+      "id_type": "transaction",
+      "book": null,
+      "date": "2021-10-11",
+      "date_note": "Date placed Oct-11-2021 10:30 PM",
+      "bet_type": "Live Bet",
+      "category": "Live In-Game",
+      "sports": [
+        "NFL"
+      ],
+      "risk": 50,
+      "to_win": 160,
+      "win_loss": 160,
+      "status_at_capture": "Won",
+      "screenshots": [
+        "slip_16_261501bc1d16.png"
+      ],
+      "legs": [
+        {
+          "pick": "BAL Ravens ML",
+          "sport": "NFL",
+          "odds": "+320",
+          "market": "Live Moneyline",
+          "status_at_capture": "Won",
+          "event": "IND @ BAL"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Jan-30-2022 Live ML (DET +160)",
+      "id_type": "none shown",
+      "book": null,
+      "date": "2022-01-30",
+      "date_note": "Date placed Jan-30-2022 04:02 PM; labeled live by the supplied notes, slip text shows money line only; transaction id not visible",
+      "bet_type": "Moneyline (live per supplied notes)",
+      "category": "Live In-Game",
+      "sports": [
+        "NBA"
+      ],
+      "risk": 5,
+      "to_win": 8,
+      "win_loss": 8,
+      "status_at_capture": "Won",
+      "screenshots": [
+        "slip_17_5392a5758186.png"
+      ],
+      "legs": [
+        {
+          "pick": "DET Pistons ML",
+          "sport": "NBA",
+          "odds": "+160",
+          "market": "Moneyline",
+          "status_at_capture": "Won",
+          "event": "CLE @ DET"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 384187198",
+      "id_type": "transaction",
+      "book": null,
+      "date": "2022-01-30",
+      "date_note": "Date placed Jan-30-2022 03:08 PM",
+      "bet_type": "Parlay (6 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL",
+        "NBA"
+      ],
+      "risk": 30,
+      "to_win": 1173,
+      "win_loss": 1173,
+      "status_at_capture": "Won",
+      "screenshots": [
+        "slip_17_5392a5758186.png"
+      ],
+      "legs": [
+        {
+          "pick": "LA Rams -183",
+          "sport": "NFL",
+          "odds": "-183",
+          "market": "Moneyline",
+          "status_at_capture": "Won",
+          "score_at_capture": "20-17"
+        },
+        {
+          "pick": "Total o207 (CLE Cavaliers vs DET Pistons)",
+          "sport": "NBA",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Won",
+          "score_at_capture": "115-105"
+        },
+        {
+          "pick": "DET Pistons +7.5",
+          "sport": "NBA",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "115-105"
+        },
+        {
+          "pick": "DEN Nuggets +6.5",
+          "sport": "NBA",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "100-136"
+        },
+        {
+          "pick": "ORL Magic +5",
+          "sport": "NBA",
+          "odds": "-105",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "110-108"
+        },
+        {
+          "pick": "MIN Timberwolves -2",
+          "sport": "NBA",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "126-106"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 370001553",
+      "id_type": "transaction",
+      "book": "anysport247",
+      "date": "2021-11-28",
+      "date_note": "Date placed Nov-28-2021 07:43 PM",
+      "bet_type": "Parlay (7 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL",
+        "NBA",
+        "CBB"
+      ],
+      "risk": 25,
+      "to_win": 1572,
+      "win_loss": 1572,
+      "status_at_capture": "Won",
+      "screenshots": [
+        "slip_18_261b9208d5db.png"
+      ],
+      "legs": [
+        {
+          "pick": "BAL Ravens -3",
+          "sport": "NFL",
+          "odds": "-110",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "16-10"
+        },
+        {
+          "pick": "WAS Football Team +1",
+          "sport": "NFL",
+          "odds": "-115",
+          "market": "Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "17-15"
+        },
+        {
+          "pick": "DAL Cowboys -220",
+          "sport": "NFL",
+          "odds": "-220",
+          "market": "Moneyline",
+          "status_at_capture": "Won",
+          "score_at_capture": "17-27"
+        },
+        {
+          "pick": "1H DET Pistons +6",
+          "sport": "NBA",
+          "odds": "-110",
+          "market": "1st Half Spread",
+          "status_at_capture": "Won",
+          "score_at_capture": "51-48"
+        },
+        {
+          "pick": "Total u108 (1H DET Pistons vs 1H LA Lakers)",
+          "sport": "NBA",
+          "odds": "-110",
+          "market": "1st Half Total",
+          "status_at_capture": "Won",
+          "score_at_capture": "51-48"
+        },
+        {
+          "pick": "Total o121 (Fresno State vs California)",
+          "sport": "CBB",
+          "odds": "-110",
+          "market": "Total",
+          "status_at_capture": "Won",
+          "score_at_capture": "65-57"
+        },
+        {
+          "pick": "California -130",
+          "sport": "CBB",
+          "odds": "-130",
+          "market": "Moneyline",
+          "status_at_capture": "Won",
+          "score_at_capture": "65-57"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 369665024",
+      "id_type": "transaction",
+      "book": null,
+      "date": "2021-11-27",
+      "date_note": "Date placed Nov-27-2021 11:10 PM",
+      "bet_type": "Parlay (4 teams)",
+      "category": "Multi-leg Parlay",
+      "sports": [
+        "NFL"
+      ],
+      "risk": 100,
+      "to_win": 2762,
+      "win_loss": 2762,
+      "status_at_capture": "Won",
+      "screenshots": [
+        "slip_19_a2227a3d7f2b.png"
+      ],
+      "legs": [
+        {
+          "pick": "NY J... +120 (team name cut off at left edge)",
+          "sport": "NFL",
+          "odds": "+120",
+          "market": "Moneyline",
+          "status_at_capture": "Won",
+          "score_at_capture": "14-21"
+        },
+        {
+          "pick": "NY Giants +169",
+          "sport": "NFL",
+          "odds": "+169",
+          "market": "Moneyline",
+          "status_at_capture": "Won",
+          "score_at_capture": "13-7"
+        },
+        {
+          "pick": "MIA Dolphins +115",
+          "sport": "NFL",
+          "odds": "+115",
+          "market": "Moneyline",
+          "status_at_capture": "Won",
+          "score_at_capture": "33-10"
+        },
+        {
+          "pick": "DEN Broncos +125",
+          "sport": "NFL",
+          "odds": "+125",
+          "market": "Moneyline",
+          "status_at_capture": "Won",
+          "score_at_capture": "28-13"
+        }
+      ]
+    },
+    {
+      "ticket_id": "Tx 369656518",
+      "id_type": "transaction",
+      "book": null,
+      "date": "2021-11-27",
+      "date_note": "Date placed Nov-27-2021 10:27 PM",
+      "bet_type": "Live Bet",
+      "category": "Live In-Game",
+      "sports": [
+        "CFB"
+      ],
+      "risk": 100,
+      "to_win": 120,
+      "win_loss": 120,
+      "status_at_capture": "Won",
+      "screenshots": [
+        "slip_19_a2227a3d7f2b.png"
+      ],
+      "legs": [
+        {
+          "pick": "Clemson -26.5",
+          "sport": "CFB",
+          "odds": "+120",
+          "market": "Live Spread",
+          "status_at_capture": "Won",
+          "event": "Clemson @ South Carolina"
+        }
+      ]
+    }
+  ],
+  "kalshi_video_combos": {
+    "source": "Peter video, 19m40s screen recording; frames sampled from 0:00 through 5:15",
+    "window": "0:00-5:15",
+    "method": "ffmpeg 1 fps frames, contact sheets, visual read of Kalshi closed-position cards. No OCR engine was available. Only amounts readable on screen are stored.",
+    "deduplicated_combos": 16,
+    "min_markets": 7,
+    "max_markets": 93,
+    "wins": 2,
+    "losses_payout_zero": 12,
+    "other_results": 2,
+    "known_costs": [
+      10.0,
+      4.98,
+      2.99,
+      4.81,
+      11.92
+    ],
+    "known_cost_total": 34.7,
+    "known_cost_note": "Cost is stored only where the detail header labeled COST. List-card dollar amounts are stored separately and are not treated as cost.",
+    "combos": [
+      {
+        "id": "K01",
+        "markets": 16,
+        "list_value": 4.03,
+        "list_pnl": -7.97,
+        "cost": null,
+        "payout": null,
+        "result": "negative P&L shown; payout not $0 on the list card",
+        "categories": [
+          "Financials",
+          "Crypto",
+          "Commodities"
+        ],
+        "notes": "Opening detail (about 0:00) matches this card's AUD/USD 0.66288 and EUR/USD 1.09706. Legs seen include 5-year Treasury, AUD/USD, EUR/USD, GBP/USD, S&P, BNB, BTC, DOGE, ETH, HYPE, SOL, Brent, Gold, Palladium."
+      },
+      {
+        "id": "K02",
+        "markets": 7,
+        "list_value": 0,
+        "list_pnl": -9.99,
+        "cost": null,
+        "payout": 0,
+        "result": "loss",
+        "categories": [
+          "Crypto",
+          "Commodities"
+        ],
+        "notes": "List card: BTC, SOL, ZEC No-target legs and Copper. Distinct from the winning 7-market combo."
+      },
+      {
+        "id": "K03",
+        "markets": 27,
+        "list_value": 0,
+        "list_pnl": -3.92,
+        "cost": null,
+        "payout": 0,
+        "result": "loss",
+        "categories": [
+          "Tennis"
+        ],
+        "notes": "M25 Vale do Lobo, M15 Alcal\u00e1 de Henares, M15 Orlando FL."
+      },
+      {
+        "id": "K04",
+        "markets": 7,
+        "list_value": 18.52,
+        "list_pnl": 8.52,
+        "cost": 10.0,
+        "payout": 18.52,
+        "result": "win",
+        "categories": [
+          "Crypto",
+          "Commodities"
+        ],
+        "notes": "Detail header COST $10.00 PAYOUT $18.52. BNB, BTC, HYPE No-target; Gold and Natural Gas No-target."
+      },
+      {
+        "id": "K05",
+        "markets": 26,
+        "list_value": 0,
+        "list_pnl": -10.84,
+        "cost": null,
+        "payout": 0,
+        "result": "loss",
+        "categories": [
+          "Tennis"
+        ],
+        "notes": "Seen in the closed-position history scroll."
+      },
+      {
+        "id": "K06",
+        "markets": 29,
+        "list_value": 0,
+        "list_pnl": -7.2,
+        "cost": null,
+        "payout": 0,
+        "result": "loss",
+        "categories": [
+          "Tennis"
+        ],
+        "notes": "Detail max payout $739.79. W15 Paris, W15 Sharm ElSheikh, W50 Funchal, W50 Heraklion."
+      },
+      {
+        "id": "K07",
+        "markets": 17,
+        "list_value": 0,
+        "list_pnl": -14.92,
+        "cost": null,
+        "payout": 0,
+        "result": "loss",
+        "categories": [
+          "Tennis"
+        ],
+        "notes": "M15 Sharm ElSheikh, M25 Heraklion, M15 Alcal\u00e1 de Henares."
+      },
+      {
+        "id": "K08",
+        "markets": 19,
+        "list_value": 0,
+        "list_pnl": -3.7,
+        "cost": null,
+        "payout": 0,
+        "result": "loss",
+        "categories": [
+          "Tennis"
+        ],
+        "notes": "M15 Sharm ElSheikh shown on the list card."
+      },
+      {
+        "id": "K09",
+        "markets": 37,
+        "list_value": 0,
+        "list_pnl": -0.8,
+        "cost": null,
+        "payout": 0,
+        "result": "loss",
+        "categories": [
+          "Tennis"
+        ],
+        "notes": "M25 Bhubaneswar, M15 Sharm ElSheikh."
+      },
+      {
+        "id": "K10",
+        "markets": 28,
+        "list_value": 0,
+        "list_pnl": -3.89,
+        "cost": null,
+        "payout": 0,
+        "result": "loss",
+        "categories": [
+          "Tennis",
+          "Crypto",
+          "Commodities",
+          "Financials",
+          "College Basketball"
+        ],
+        "notes": "ATP Challenger Kobe/Sydney, BNB/BTC/ETH, Copper, Gold, EUR/USD, USD/CAD, college basketball. Detail max payout $3,636.36."
+      },
+      {
+        "id": "K11",
+        "markets": 39,
+        "list_value": 0,
+        "list_pnl": -19.91,
+        "cost": null,
+        "payout": 0,
+        "result": "loss",
+        "categories": [
+          "Financials",
+          "Crypto"
+        ],
+        "notes": "AUD/USD, EUR/USD, GBP/USD, BNB."
+      },
+      {
+        "id": "K12",
+        "markets": 17,
+        "list_value": 0,
+        "list_pnl": -4.98,
+        "cost": 4.98,
+        "payout": 0.0,
+        "result": "loss",
+        "categories": [
+          "NBA",
+          "College Basketball"
+        ],
+        "notes": "Detail COST $4.98 PAYOUT $0.00. Grizzlies, Knicks, Trail Blazers, Spurs spread."
+      },
+      {
+        "id": "K13",
+        "markets": 17,
+        "list_value": 0,
+        "list_pnl": -2.99,
+        "cost": 2.99,
+        "payout": 0.0,
+        "result": "loss",
+        "categories": [
+          "NBA",
+          "NCAA Football",
+          "College Basketball",
+          "NFL",
+          "NHL"
+        ],
+        "notes": "Detail COST $2.99 PAYOUT $0.00. Max payout $508.47."
+      },
+      {
+        "id": "K14",
+        "markets": 12,
+        "list_value": 10.6,
+        "list_pnl": 5.79,
+        "cost": 4.81,
+        "payout": 10.6,
+        "result": "win",
+        "categories": [
+          "Tennis",
+          "College Basketball"
+        ],
+        "notes": "Detail COST $4.81 PAYOUT $10.60. Profit $5.79 (+120.46%)."
+      },
+      {
+        "id": "K15",
+        "markets": 10,
+        "list_value": 9.83,
+        "list_pnl": -5.17,
+        "cost": null,
+        "payout": null,
+        "result": "loss shown as -$5.17 (-34.48%); remaining value $9.83",
+        "categories": [
+          "Tennis",
+          "NBA"
+        ],
+        "notes": "Not a $0 closed payout."
+      },
+      {
+        "id": "K16",
+        "markets": 93,
+        "list_value": null,
+        "list_pnl": null,
+        "cost": 11.92,
+        "payout": 0.0,
+        "result": "loss",
+        "categories": [
+          "NBA player props"
+        ],
+        "notes": "Detail COST $11.92 PAYOUT $0.00. No-made 5+ threes legs. Max payout $1,224.40."
+      }
+    ]
+  }
+}
