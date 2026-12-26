@@ -123,8 +123,10 @@ def test_api_roundtrip_uses_temp_log(temp_log):
 def test_page_shows_zero_screenshots_honestly(temp_log):
     status, doc = _req('GET', '/intuition')
     assert status == 200
-    assert '0 local screenshots ingested yet' in doc
-    assert 'data/intuition_screenshots/' in doc
+    # Image files are not deployed; the verified seed still records the 20 ingested screenshots.
+    assert '20 screenshots ingested' in doc
+    assert '0 local screenshots ingested yet' not in doc
+    assert 'data/intuition_seed_slips.json' in doc
 
 
 def test_tuning_v2_untouched(temp_log):

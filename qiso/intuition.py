@@ -357,7 +357,10 @@ def render_seed_section() -> str:
     if not sp['seed_loaded']:
         return '<p class="hi-muted">No seed slip file found at <code>data/intuition_seed_slips.json</code>.</p>'
     ss = screenshot_status()
-    head = (f'<p id="hi-seed-count"><b>{ss["screenshot_count"]} screenshots ingested</b> from <code>{INGEST_DIR_REL}</code>, '
+    seed_n = int(sp.get("screenshots_ingested") or 0)
+    shown = ss["screenshot_count"] or seed_n
+    where = INGEST_DIR_REL if ss["screenshot_count"] else SEED_REL
+    head = (f'<p id="hi-seed-count"><b>{shown} screenshots ingested</b> from <code>{where}</code>, '
             f'spanning <b>{sp["deduplicated_tickets"]} deduplicated tickets</b> and <b>{sp["parsed_legs"]} parsed legs</b> '
             f'in <code>{SEED_REL}</code>.</p>')
     dup = '; '.join(f'Tx {_e(d.get("transaction"))} appears in screenshots ' + ' &amp; '.join(f'#{n}' for n in d.get('screenshots', []))
@@ -918,8 +921,12 @@ def render_intuition_page() -> str:
     seed_html = render_seed_section()
 
     n = ss['screenshot_count']
+    seed_n = int((seed_profile() or {}).get('screenshots_ingested') or 0)
     if n:
         shot_line = f'<p><b>{n}</b> screenshot file{"s" if n != 1 else ""} found in <code>{INGEST_DIR_REL}</code>.</p>'
+    elif seed_n:
+        shot_line = (f'<p><b>{seed_n} screenshots ingested</b> and transcribed into <code>{SEED_REL}</code>. '
+                     f'The image files themselves are not in this deployment.</p>')
     else:
         shot_line = (f'<p><b>0 local screenshots ingested yet.</b> Drop past-pick screenshots into '
                      f'<code>{INGEST_DIR_REL}</code> and this card will count them.</p>')
