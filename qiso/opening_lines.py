@@ -350,6 +350,11 @@ def render_opening_lines_page(report_path: Path = REPORT_PATH, picks_dir: Path =
         for c in YOUTUBE_CHANNELS
     )
 
+    try:
+        from qiso.opening_snapshots import render_snapshot_section
+        snapshot_section = render_snapshot_section()
+    except Exception:
+        snapshot_section = ''
     body = f'''
 <section class="ol-hero" id="opening-lines-hero">
   <h1>Opening Line Report &middot; NFL Week 15 &amp; Teddy Covers Commentary</h1>
@@ -360,6 +365,8 @@ def render_opening_lines_page(report_path: Path = REPORT_PATH, picks_dir: Path =
     <a href="/pros-picks">Open Pros Picks (76 Verified) &rarr;</a>
   </div>
 </section>
+
+{snapshot_section}
 
 <section class="tp-panel">
   <h2 style="margin-top:0">Opening vs. Current vs. QISO Model Lines (NFL Week 15)</h2>

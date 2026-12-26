@@ -85,6 +85,13 @@ if [ ! -f data/models/totals_v2.json ] || [ -n "$(find data/models/totals_v2.jso
 fi
 run "$PY" totals_forecast.py > "$AUD/totals-forecast-$DAY.json"
 
+step "multi-day opening-line snapshots (lock first-seen openers, update current lines)"
+if [ "$ONLINE" = 1 ]; then
+  run "$PY" -m qiso.opening_snapshots > "$AUD/opening-snapshots-$DAY.json"
+else
+  echo "offline mode: opening-line snapshots skipped (needs live ESPN odds)"
+fi
+
 step "export picks + Notion-ready rows (with read-only Kalshi asks when reachable)"
 [ "$ONLINE" = 1 ] && run "$PY" propose_kalshi_contracts.py > "$AUD/kalshi-proposals-$DAY.json"
 run "$PY" export_picks.py
