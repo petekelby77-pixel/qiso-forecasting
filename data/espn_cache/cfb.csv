@@ -2830,11 +2830,11 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401874295,2026-12-18,2026-12-19T01:00:00+00:00,cfb,252,84,31.0,21.0,False,BYU Cougars,Indiana Hoosiers,espn
 401874405,2026-12-18,2026-12-18T16:00:00+00:00,cfb,2226,41,17.0,42.0,False,Florida Atlantic Owls,UConn Huskies,espn
 401874406,2026-12-18,2026-12-18T19:30:00+00:00,cfb,333,2132,37.0,27.0,True,Alabama Crimson Tide,Cincinnati Bearcats,espn
-401874296,2026-12-19,2026-12-19T17:00:00+00:00,cfb,2633,2294,24,25,False,Tennessee Volunteers,Iowa Hawkeyes,espn
-401874297,2026-12-19,2026-12-19T20:30:00+00:00,cfb,251,68,44,18,False,Texas Longhorns,Boise State Broncos,espn
-401874298,2026-12-19,2026-12-20T00:30:00+00:00,cfb,2390,2641,35,33,False,Miami Hurricanes,Texas Tech Red Raiders,espn
-401935634,2026-12-19,2026-12-19T21:00:00+00:00,cfb,2571,233,38,14,False,South Dakota State Jackrabbits,South Dakota Coyotes,espn
-401935635,2026-12-19,2026-12-20T01:00:00+00:00,cfb,147,2617,32,20,False,Montana State Bobcats,Stephen F. Austin Lumberjacks,espn
+401874296,2026-12-19,2026-12-19T17:00:00+00:00,cfb,2633,2294,24.0,25.0,False,Tennessee Volunteers,Iowa Hawkeyes,espn
+401874297,2026-12-19,2026-12-19T20:30:00+00:00,cfb,251,68,44.0,18.0,False,Texas Longhorns,Boise State Broncos,espn
+401874298,2026-12-19,2026-12-20T00:30:00+00:00,cfb,2390,2641,35.0,33.0,False,Miami Hurricanes,Texas Tech Red Raiders,espn
+401935634,2026-12-19,2026-12-19T21:00:00+00:00,cfb,2571,233,38.0,14.0,False,South Dakota State Jackrabbits,South Dakota Coyotes,espn
+401935635,2026-12-19,2026-12-20T01:00:00+00:00,cfb,147,2617,32.0,20.0,False,Montana State Bobcats,Stephen F. Austin Lumberjacks,espn
 401874407,2026-12-21,2026-12-21T16:00:00+00:00,cfb,2393,2026,10,45,True,Middle Tennessee Blue Raiders,App State Mountaineers,espn
 401874408,2026-12-21,2026-12-21T19:30:00+00:00,cfb,326,2711,65,17,True,Texas State Bobcats,Western Michigan Broncos,espn
 401874409,2026-12-22,2026-12-22T18:30:00+00:00,cfb,193,48,28,9,True,Miami (OH) RedHawks,Delaware Blue Hens,espn
@@ -2846,11 +2846,11 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401915245,2026-12-23,2026-12-24T00:30:00+00:00,cfb,204,24,35,50,True,Oregon State Beavers,Stanford Cardinal,espn
 401874415,2026-12-24,2026-12-24T19:30:00+00:00,cfb,2655,2751,26,34,True,Tulane Green Wave,Wyoming Cowboys,espn
 401874416,2026-12-24,2026-12-25T00:00:00+00:00,cfb,2439,21,47,25,True,UNLV Rebels,San Diego State Aztecs,espn
-401874417,2026-12-26,2026-12-26T17:00:00+00:00,cfb,77,258,,,True,Northwestern Wildcats,Virginia Cavaliers,espn
-401874418,2026-12-26,2026-12-26T19:00:00+00:00,cfb,221,256,,,True,Pittsburgh Panthers,James Madison Dukes,espn
-401874419,2026-12-26,2026-12-26T20:30:00+00:00,cfb,153,356,,,True,North Carolina Tar Heels,Illinois Fighting Illini,espn
-401874420,2026-12-26,2026-12-26T22:30:00+00:00,cfb,2117,276,,,True,Central Michigan Chippewas,Marshall Thundering Herd,espn
-401874422,2026-12-26,2026-12-27T00:30:00+00:00,cfb,2116,135,,,True,UCF Knights,Minnesota Golden Gophers,espn
+401874417,2026-12-26,2026-12-26T17:00:00+00:00,cfb,77,258,20,14,True,Northwestern Wildcats,Virginia Cavaliers,espn
+401874418,2026-12-26,2026-12-26T19:00:00+00:00,cfb,221,256,17,31,True,Pittsburgh Panthers,James Madison Dukes,espn
+401874419,2026-12-26,2026-12-26T20:30:00+00:00,cfb,153,356,14,35,True,North Carolina Tar Heels,Illinois Fighting Illini,espn
+401874420,2026-12-26,2026-12-26T22:30:00+00:00,cfb,2117,276,24,41,True,Central Michigan Chippewas,Marshall Thundering Herd,espn
+401874422,2026-12-26,2026-12-27T00:30:00+00:00,cfb,2116,135,24,3,True,UCF Knights,Minnesota Golden Gophers,espn
 401874423,2026-12-28,2026-12-28T19:00:00+00:00,cfb,259,349,,,True,Virginia Tech Hokies,Army Black Knights,espn
 401915453,2026-12-28,2026-12-28T22:00:00+00:00,cfb,12,150,,,True,Arizona Wildcats,Duke Blue Devils,espn
 401874424,2026-12-29,2026-12-29T19:00:00+00:00,cfb,2579,151,,,True,South Carolina Gamecocks,East Carolina Pirates,espn
@@ -2866,3 +2866,7 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401874320,2027-01-01,2027-01-01T17:00:00+00:00,cfb,87,2294,,,True,Notre Dame Fighting Irish,Iowa Hawkeyes,espn
 401874321,2027-01-01,2027-01-02T01:00:00+00:00,cfb,154,251,,,True,Wake Forest Demon Deacons,Texas Longhorns,espn
 401874342,2027-01-01,2027-01-01T21:00:00+00:00,cfb,61,252,,,True,Georgia Bulldogs,BYU Cougars,espn
+401874395,2027-01-02,2027-01-03T00:30:00+00:00,cfb,99,66,,,True,LSU Tigers,Iowa State Cyclones,espn
+401874432,2027-01-02,2027-01-02T17:00:00+00:00,cfb,275,201,,,True,Wisconsin Badgers,Oklahoma Sooners,espn
+401874433,2027-01-02,2027-01-02T20:30:00+00:00,cfb,2348,235,,,True,Louisiana Tech Bulldogs,Memphis Tigers,espn
+401923399,2027-01-02,2027-01-02T21:30:00+00:00,cfb,2449,195,,,True,North Dakota State Bison,Ohio Bobcats,espn
