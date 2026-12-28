@@ -94,7 +94,7 @@ def test_win_loss_links_on_all_pages_and_sidebar():
         code, doc = _get(p)
         assert code == 200, p
         assert 'href="/record"' in doc, p
-    _, home = _get('/')
+    _, home = _get('/classic')
     assert '<a class="tool-tab" href="/record">' in home
     assert 'Win-Loss</span></a>' in home
 
@@ -103,11 +103,14 @@ def test_brand_box_without_leading_r():
     for p in PAGES:
         _, doc = _get(p)
         assert 'R · Rock City Read' not in doc, p
+        if p == '/':
+            assert '<span class="wm-rock">ROCK CITY</span>' in doc
+            continue
         assert '<div class="brand"><strong>Rock City Read</strong>' in doc, p
 
 
 def test_home_sport_folders_cyan_css():
-    _, home = _get('/')
+    _, home = _get('/classic')
     assert 'id="rcr-nb31-css"' in home
     assert '#home-sports .home-sport-btn' in home
     assert home.count('class="home-sport-btn"') == 6

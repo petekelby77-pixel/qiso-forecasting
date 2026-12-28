@@ -744,6 +744,29 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(503, 'Tool page unavailable')
             return
 
+        if path == '/api/kalshi-quote':
+            try:
+                from qiso.command_center import kalshi_quote
+                data, code = kalshi_quote(qs)
+            except Exception:
+                data, code = {'ok': False, 'error': 'Kalshi quote is temporarily unavailable.'}, 503
+            self._send(json.dumps(data, allow_nan=False).encode('utf-8'), 'application/json; charset=utf-8', code)
+            return
+
+        if path == '/' and (qs.get('view') or [''])[0] != 'classic':
+            try:
+                from qiso.command_center import render as render_command_center
+                doc = render_command_center(daily=DAILY, live=LIVE)
+                self._send(doc.encode('utf-8'), 'text/html; charset=utf-8')
+                return
+            except Exception:
+                import traceback
+                traceback.print_exc()
+                # Preserve access to the original homepage if the new view fails.
+
+        if path == '/classic':
+            path = '/'
+
         if path not in ('/', '/healthz', '/api/status'):
             self.send_error(404)
             return

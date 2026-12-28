@@ -36,7 +36,7 @@ def test_versus_games_are_real_lined_games():
 
 
 def test_home_has_versus_tab_and_folds():
-    code, doc = _get('/')
+    code, doc = _get('/classic')
     assert code == 200
     assert 'href="/versus"' in doc
     assert 'How CLV works' in doc

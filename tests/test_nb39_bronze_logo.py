@@ -41,6 +41,15 @@ def test_pages_have_top_right_bronze_chip_and_original_hero(path):
         code, _, page = _get(server, path)
         assert code == 200, path
         text = page.decode('utf-8')
+        if path == '/':
+            assert '<a class="rcr-corner-chip" href="/"' in text
+            header = text.split('<header class="header">', 1)[1].split('</header>', 1)[0]
+            assert header.count('class="rcr-corner-chip"') == 1
+            assert 'src="/static/rcr-bronze-logo.jpg"' in header
+            assert 'https://qiso-forecasting.onrender.com/static/rcr-qiso-logo.jpg' in text
+            code, _, page = _get(server, '/classic')
+            assert code == 200
+            text = page.decode('utf-8')
         import re
         navs = re.findall(r'<nav class="topbar">(.*?)</nav>', text, re.S)
         assert navs, path

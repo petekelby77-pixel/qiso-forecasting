@@ -52,6 +52,13 @@ def test_injury_nav_tab_on_shared_pages(path):
         code, _, body = _get(server, path)
         html = body.decode('utf-8')
         assert code == 200
+        if path == '/':
+            assert html.count('href="/injuries"') >= 2
+            assert 'Open full Injury Report' in html
+            nav = html.split('<div class="nav-links">', 1)[1].split('</div>', 1)[0]
+            assert 'nav-link inj-tab' in nav and 'INJURY REPORT' in nav
+            assert 'class="inj-cross"' in nav and 'fill="#ef4444"' in nav
+            return
         assert html.count('href="/injuries"') == 1
         assert 'nav-link inj-tab' in html and 'INJURY REPORT' in html
         assert 'class="inj-cross"' in html

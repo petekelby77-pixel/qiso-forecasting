@@ -67,7 +67,7 @@ def test_versus_quick_custom_logger_and_grading():
 
 def test_blue_ticker_replaces_rainbow_on_shared_header():
     from qiso.branding import apply_hud
-    for path in ('/', '/versus', '/daily', '/record', '/injuries'):
+    for path in ('/classic', '/versus', '/daily', '/record', '/injuries'):
         code, doc = _get(path)
         assert code == 200, path
         assert doc.count('class="rcr-ticker"') == 1, path
