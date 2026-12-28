@@ -73,6 +73,77 @@
           "result": "total 35"
         }
       ]
+    },
+    {
+      "id": "7a42e94aaa24",
+      "logged_at": "2026-12-28T22:28:07.102707+00:00",
+      "matchup": "Dec 27 Kalshi 6-Pick NFL Combo ($99.99 -> $522.46)",
+      "event_id": "",
+      "sport": "NFL",
+      "market": "spread",
+      "model_pick": "QISO Dec 27 NFL slate (TEN, SF, JAC)",
+      "model_prob": null,
+      "intuition_pick": "LV ML & U57.5 / No KC -3.5 & U57.5 / JAC ML / DET ML",
+      "action": "OVERRIDE",
+      "conviction": 3,
+      "factor": "Pure Gut",
+      "note": "Result: LOSS, 4 of 6 legs won, 1 lost, 1 unresolved at capture. LV Raiders ML Won 16-10; TEN/LV U57.5 Won total 26; No - KC Chiefs win by over 3.5 points Lost (KC 20-9); SF/KC U57.5 Won total 29; JAC Jaguars ML Won 30-24; DET Lions ML (Dec 28) unresolved at capture and irrelevant because the combo already lost. Kalshi 6-market NFL combo C682D842494: Cost $99.99, Max payout $522.46, Payout $0.00, Net -$99.99. Closed position.",
+      "grade": "LOSS",
+      "graded_at": "2026-12-28T22:28:07.102Z",
+      "game_date": "2026-12-27",
+      "cost": 99.99,
+      "max_payout": 522.46,
+      "legs_won": 4,
+      "legs_total": 6,
+      "legs": [
+        {
+          "pick": "LV Raiders ML",
+          "market": "moneyline",
+          "event": "TEN @ LV",
+          "grade": "WIN",
+          "result": "LV 16-10"
+        },
+        {
+          "pick": "TEN/LV U57.5",
+          "market": "total",
+          "event": "TEN @ LV",
+          "grade": "WIN",
+          "result": "total 26"
+        },
+        {
+          "pick": "No - KC Chiefs win by over 3.5 points",
+          "market": "spread",
+          "event": "SF @ KC",
+          "grade": "LOSS",
+          "result": "KC 20-9"
+        },
+        {
+          "pick": "SF/KC U57.5",
+          "market": "total",
+          "event": "SF @ KC",
+          "grade": "WIN",
+          "result": "total 29"
+        },
+        {
+          "pick": "JAC Jaguars ML",
+          "market": "moneyline",
+          "event": "JAC @ DAL",
+          "grade": "WIN",
+          "result": "JAC 30-24"
+        },
+        {
+          "pick": "DET Lions ML",
+          "market": "moneyline",
+          "event": "NYG @ DET",
+          "grade": "PENDING",
+          "result": "Unresolved at capture (Dec 28, 5:15 PM PT; Kalshi 74%); irrelevant because combo already lost"
+        }
+      ],
+      "payout": 0.0,
+      "net": -99.99,
+      "kalshi_id": "C682D842494",
+      "kalshi_ticker": "KXMVECROSSCATEGORY-S2026A4SIU43E6A6NKKPH",
+      "source_url": "https://kalshi.com/s/m/KXMVECROSSCATEGORY-S2026A4SIU43E6A6NKKPH/GFKAVTRTO"
     }
   ]
 }
