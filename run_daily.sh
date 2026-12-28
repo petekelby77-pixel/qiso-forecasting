@@ -98,6 +98,11 @@ run "$PY" export_picks.py
 run "$PY" live_board.py
 run "$PY" refresh_nb38.py "$DAY" || echo "!!! NB-38 splits/injury refresh failed"
 
+if [ "$ONLINE" = 1 ]; then
+  step "sync Human Intuition log from live Render site"
+  run "$PY" scripts/sync_intuition_from_live.py
+fi
+
 step "static dashboard + local deployment preflight"
 run "$PY" static_dashboard.py reports/public
 run "$PY" deployment_preflight.py > "$AUD/preflight-$DAY.json"

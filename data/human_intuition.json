@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "9ab20bbec1e0",
+      "logged_at": "2026-12-27T20:45:30.904640+00:00",
+      "matchup": "Dec 27 Kalshi 7-Pick NFL Combo ($56.28 -> $214.72)",
+      "event_id": "",
+      "sport": "NFL",
+      "market": "spread",
+      "model_pick": "QISO Dec 27 NFL slate (NO, BAL, LAC, NYJ, TB)",
+      "model_prob": 26.2,
+      "intuition_pick": "NO -7.5 / BAL -5.5 / LAC -3.5 & U44.5 / NYJ -30.5 / TB -9.5 & U44.5",
+      "action": "OVERRIDE",
+      "conviction": 3,
+      "factor": "Pure Gut",
+      "note": "Result: LOSS, 5 of 7 legs won. NO -7.5 Won 41-16; BAL -5.5 Lost 23-20 OT; LAC -3.5 Lost 22-20; LAC/MIA U44.5 Won total 42; NYJ -30.5 Won 34-0; TB -9.5 Won 26-9; TB/ATL U44.5 Won total 35. Kalshi 7-pick NFL combo (Dec 27 12:39 PM PT video): Cost $56.28, Max payout $214.72, Value at capture $0.01 (-$56.27). Legs: NO -7.5, BAL -5.5, LAC -3.5, LAC/MIA U44.5, NYJ -30.5, TB -9.5, TB/ATL U44.5. Fails QISO gates (2 duplicate games: LAC/MIA and TB/ATL).",
+      "grade": "LOSS",
+      "graded_at": "2026-12-28T17:24:58.173Z",
+      "game_date": "2026-12-27",
+      "cost": 56.28,
+      "max_payout": 214.72,
+      "legs_won": 5,
+      "legs_total": 7,
+      "legs": [
+        {
+          "pick": "NO -7.5",
+          "market": "spread",
+          "event": "ARI @ NO",
+          "grade": "WIN",
+          "result": "NO 41-16"
+        },
+        {
+          "pick": "BAL -5.5",
+          "market": "spread",
+          "event": "CLE @ BAL",
+          "grade": "LOSS",
+          "result": "BAL 23-20 OT"
+        },
+        {
+          "pick": "LAC -3.5",
+          "market": "spread",
+          "event": "LAC @ MIA",
+          "grade": "LOSS",
+          "result": "LAC 22-20"
+        },
+        {
+          "pick": "LAC/MIA U44.5",
+          "market": "total",
+          "event": "LAC @ MIA",
+          "grade": "WIN",
+          "result": "total 42"
+        },
+        {
+          "pick": "NYJ -30.5",
+          "market": "spread",
+          "event": "NE @ NYJ",
+          "grade": "WIN",
+          "result": "NYJ 34-0"
+        },
+        {
+          "pick": "TB -9.5",
+          "market": "spread",
+          "event": "TB @ ATL",
+          "grade": "WIN",
+          "result": "TB 26-9"
+        },
+        {
+          "pick": "TB/ATL U44.5",
+          "market": "total",
+          "event": "TB @ ATL",
+          "grade": "WIN",
+          "result": "total 35"
+        }
+      ]
+    }
+  ]
+}
