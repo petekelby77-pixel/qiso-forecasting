@@ -517,7 +517,32 @@ class Handler(BaseHTTPRequestHandler):
                     body = doc.encode('utf-8')
                 except Exception:
                     pass
+            if target == board:
+                try:
+                    from qiso.sharp_totals import inject_daily
+                    body = inject_daily(body.decode('utf-8'), daily=DAILY).encode('utf-8')
+                except Exception:
+                    pass
             self._send(body, 'text/html; charset=utf-8')
+            return
+
+        if path == '/api/sharp-totals':
+            try:
+                from qiso import sharp_totals
+                since = (qs.get('since') or [None])[0]
+                if since:
+                    from datetime import date
+                    since = date.fromisoformat(since).isoformat()
+                history = sharp_totals.load_history(since=since)
+                if (qs.get('history') or [''])[0] == '1':
+                    data = {'snapshots': history}
+                else:
+                    data = {'games': sharp_totals.latest_games(history),
+                            'last_capture': history[-1].get('captured_at_utc') if history else None,
+                            'status': history[-1].get('status') if history else {}}
+                self._send(json.dumps(data, ensure_ascii=False).encode('utf-8'), 'application/json; charset=utf-8')
+            except Exception:
+                self._send(json.dumps({'error': 'Sharp Totals unavailable'}).encode(), 'application/json', 503)
             return
 
         if path == '/api/clv':
@@ -1044,4 +1069,9 @@ if __name__ == '__main__':
 
     if os.environ.get('QISO_BACKGROUND_REFRESH', 'on').lower() not in ('off', '0', 'false'):
         threading.Thread(target=refresh_live_feeds, daemon=True, name='qiso-live-refresh').start()
+        try:
+            from qiso.sharp_totals import start_background
+            start_background()
+        except Exception as exc:
+            print(f'Sharp Totals background start failed: {type(exc).__name__}', flush=True)
     server.serve_forever()

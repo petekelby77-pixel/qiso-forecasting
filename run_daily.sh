@@ -103,6 +103,13 @@ if [ "$ONLINE" = 1 ]; then
   run "$PY" scripts/sync_intuition_from_live.py
 fi
 
+step "Sharp Totals: capture daily Over/Under bets and money splits (display only)"
+if [ "$ONLINE" = 1 ]; then
+  "$PY" -m qiso.sharp_totals --sync-live || echo "!!! Sharp Totals capture failed (QISO picks unchanged)"
+else
+  echo "offline mode: Sharp Totals capture skipped"
+fi
+
 step "static dashboard + local deployment preflight"
 run "$PY" static_dashboard.py reports/public
 run "$PY" deployment_preflight.py > "$AUD/preflight-$DAY.json"
