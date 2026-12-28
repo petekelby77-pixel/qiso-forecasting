@@ -2106,15 +2106,15 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401892967,2026-12-19,2026-12-20T00:00:00+00:00,nhl,30,10,3.0,4.0,False,Minnesota Wild,Montreal Canadiens,espn
 401892968,2026-12-19,2026-12-20T00:00:00+00:00,nhl,28,9,4.0,2.0,False,Winnipeg Jets,Dallas Stars,espn
 401892969,2026-12-19,2026-12-20T03:00:00+00:00,nhl,22,18,1.0,2.0,False,Vancouver Canucks,San Jose Sharks,espn
-401891811,2026-12-20,2026-12-20T13:00:00+00:00,nhl,4,14,2,5,True,Chicago Blackhawks,Ottawa Senators,espn
-401892970,2026-12-20,2026-12-20T18:00:00+00:00,nhl,1,15,1,4,False,Boston Bruins,Philadelphia Flyers,espn
-401892971,2026-12-20,2026-12-20T22:00:00+00:00,nhl,5,20,4,1,False,Detroit Red Wings,Tampa Bay Lightning,espn
-401892972,2026-12-20,2026-12-20T23:00:00+00:00,nhl,2,8,5,2,False,Buffalo Sabres,Los Angeles Kings,espn
-401892973,2026-12-20,2026-12-20T22:00:00+00:00,nhl,28,9,3,5,False,Winnipeg Jets,Dallas Stars,espn
-401892974,2026-12-20,2026-12-21T00:00:00+00:00,nhl,11,27,2,3,False,New Jersey Devils,Nashville Predators,espn
-401892975,2026-12-20,2026-12-21T00:00:00+00:00,nhl,12,13,4,3,False,New York Islanders,New York Rangers,espn
-401892976,2026-12-20,2026-12-21T00:00:00+00:00,nhl,6,25,3,2,False,Edmonton Oilers,Anaheim Ducks,espn
-401892977,2026-12-20,2026-12-21T01:00:00+00:00,nhl,17,124292,5,4,False,Colorado Avalanche,Seattle Kraken,espn
+401891811,2026-12-20,2026-12-20T13:00:00+00:00,nhl,4,14,2.0,5.0,True,Chicago Blackhawks,Ottawa Senators,espn
+401892970,2026-12-20,2026-12-20T18:00:00+00:00,nhl,1,15,1.0,4.0,False,Boston Bruins,Philadelphia Flyers,espn
+401892971,2026-12-20,2026-12-20T22:00:00+00:00,nhl,5,20,4.0,1.0,False,Detroit Red Wings,Tampa Bay Lightning,espn
+401892972,2026-12-20,2026-12-20T23:00:00+00:00,nhl,2,8,5.0,2.0,False,Buffalo Sabres,Los Angeles Kings,espn
+401892973,2026-12-20,2026-12-20T22:00:00+00:00,nhl,28,9,3.0,5.0,False,Winnipeg Jets,Dallas Stars,espn
+401892974,2026-12-20,2026-12-21T00:00:00+00:00,nhl,11,27,2.0,3.0,False,New Jersey Devils,Nashville Predators,espn
+401892975,2026-12-20,2026-12-21T00:00:00+00:00,nhl,12,13,4.0,3.0,False,New York Islanders,New York Rangers,espn
+401892976,2026-12-20,2026-12-21T00:00:00+00:00,nhl,6,25,3.0,2.0,False,Edmonton Oilers,Anaheim Ducks,espn
+401892977,2026-12-20,2026-12-21T01:00:00+00:00,nhl,17,124292,5.0,4.0,False,Colorado Avalanche,Seattle Kraken,espn
 401892978,2026-12-21,2026-12-21T19:00:00+00:00,nhl,21,23,0,3,False,Toronto Maple Leafs,Washington Capitals,espn
 401892979,2026-12-21,2026-12-22T00:00:00+00:00,nhl,26,19,5,7,False,Florida Panthers,St. Louis Blues,espn
 401892980,2026-12-21,2026-12-22T00:00:00+00:00,nhl,15,29,3,4,False,Philadelphia Flyers,Columbus Blue Jackets,espn
@@ -2142,13 +2142,13 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401893002,2026-12-26,2026-12-27T03:00:00+00:00,nhl,3,22,2,1,False,Calgary Flames,Vancouver Canucks,espn
 401893003,2026-12-26,2026-12-27T03:00:00+00:00,nhl,8,129764,4,0,False,Los Angeles Kings,Utah Mammoth,espn
 401893004,2026-12-26,2026-12-27T03:00:00+00:00,nhl,18,37,4,3,False,San Jose Sharks,Vegas Golden Knights,espn
-401893005,2026-12-27,2026-12-27T20:00:00+00:00,nhl,4,15,,,False,Chicago Blackhawks,Philadelphia Flyers,espn
-401893006,2026-12-27,2026-12-27T23:00:00+00:00,nhl,29,6,,,False,Columbus Blue Jackets,Edmonton Oilers,espn
-401893007,2026-12-27,2026-12-27T22:00:00+00:00,nhl,19,13,,,False,St. Louis Blues,New York Rangers,espn
-401893008,2026-12-27,2026-12-28T00:00:00+00:00,nhl,10,9,,,False,Montreal Canadiens,Dallas Stars,espn
-401893009,2026-12-27,2026-12-28T00:00:00+00:00,nhl,11,1,,,False,New Jersey Devils,Boston Bruins,espn
-401893010,2026-12-27,2026-12-28T00:00:00+00:00,nhl,12,14,,,False,New York Islanders,Ottawa Senators,espn
-401893011,2026-12-27,2026-12-28T01:00:00+00:00,nhl,25,17,,,False,Anaheim Ducks,Colorado Avalanche,espn
+401893005,2026-12-27,2026-12-27T20:00:00+00:00,nhl,4,15,3,1,False,Chicago Blackhawks,Philadelphia Flyers,espn
+401893006,2026-12-27,2026-12-27T23:00:00+00:00,nhl,29,6,3,4,False,Columbus Blue Jackets,Edmonton Oilers,espn
+401893007,2026-12-27,2026-12-27T22:00:00+00:00,nhl,19,13,2,4,False,St. Louis Blues,New York Rangers,espn
+401893008,2026-12-27,2026-12-28T00:00:00+00:00,nhl,10,9,3,2,False,Montreal Canadiens,Dallas Stars,espn
+401893009,2026-12-27,2026-12-28T00:00:00+00:00,nhl,11,1,1,4,False,New Jersey Devils,Boston Bruins,espn
+401893010,2026-12-27,2026-12-28T00:00:00+00:00,nhl,12,14,2,1,False,New York Islanders,Ottawa Senators,espn
+401893011,2026-12-27,2026-12-28T01:00:00+00:00,nhl,25,17,4,3,False,Anaheim Ducks,Colorado Avalanche,espn
 401893012,2026-12-28,2026-12-28T19:00:00+00:00,nhl,30,37,,,False,Minnesota Wild,Vegas Golden Knights,espn
 401893013,2026-12-28,2026-12-29T00:00:00+00:00,nhl,2,5,,,False,Buffalo Sabres,Detroit Red Wings,espn
 401893014,2026-12-28,2026-12-29T00:00:00+00:00,nhl,26,27,,,False,Florida Panthers,Nashville Predators,espn
@@ -2199,3 +2199,8 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401893058,2027-01-02,2027-01-03T03:00:00+00:00,nhl,129764,22,,,False,Utah Mammoth,Vancouver Canucks,espn
 401893059,2027-01-02,2027-01-03T03:00:00+00:00,nhl,37,17,,,False,Vegas Golden Knights,Colorado Avalanche,espn
 401893060,2027-01-02,2027-01-03T03:00:00+00:00,nhl,124292,12,,,False,Seattle Kraken,New York Islanders,espn
+401893061,2027-01-03,2027-01-03T20:00:00+00:00,nhl,16,6,,,False,Pittsburgh Penguins,Edmonton Oilers,espn
+401893062,2027-01-03,2027-01-03T23:00:00+00:00,nhl,13,29,,,False,New York Rangers,Columbus Blue Jackets,espn
+401893063,2027-01-03,2027-01-04T00:00:00+00:00,nhl,19,3,,,False,St. Louis Blues,Calgary Flames,espn
+401893064,2027-01-03,2027-01-04T01:00:00+00:00,nhl,25,15,,,False,Anaheim Ducks,Philadelphia Flyers,espn
+401893065,2027-01-03,2027-01-04T01:00:00+00:00,nhl,124292,22,,,False,Seattle Kraken,Vancouver Canucks,espn
