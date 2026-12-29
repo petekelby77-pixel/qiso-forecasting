@@ -144,6 +144,156 @@
       "kalshi_id": "C682D842494",
       "kalshi_ticker": "KXMVECROSSCATEGORY-S2026A4SIU43E6A6NKKPH",
       "source_url": "https://kalshi.com/s/m/KXMVECROSSCATEGORY-S2026A4SIU43E6A6NKKPH/GFKAVTRTO"
+    },
+    {
+      "id": "b7e4c19a2d08",
+      "logged_at": "2026-12-29T05:02:06.564203+00:00",
+      "matchup": "Dec 27-28 Kalshi 5-Pick Combo ($11.31 -> $147.45)",
+      "event_id": "",
+      "sport": "MULTI",
+      "market": "moneyline",
+      "model_pick": "",
+      "model_prob": null,
+      "intuition_pick": "JAC ML / LAL ML / Army ML / Arizona ML / Lions ML",
+      "action": "OVERRIDE",
+      "conviction": 3,
+      "factor": "Pure Gut",
+      "note": "Result: WIN, 5 of 5 legs won. Jacksonville Jaguars ML Won 30-24 (Dec 27); Los Angeles Lakers ML Won 110-98 vs Memphis (Dec 27); Army ML Won 34-18 vs Virginia Tech; Arizona ML Won 24-14 vs Duke (Holiday Bowl); Detroit Lions ML Won 17-10 vs NY Giants. Kalshi multi-market combo 9D9B23D6D13: Cost $11.31, Max payout $147.45, Payout $147.45, Net +$136.14. Recorded as held to settlement; no evidence found that it was cashed out earlier (morning bid was about 39.8 cents, about $55-56 net, around 9:52 AM PT).",
+      "grade": "WIN",
+      "graded_at": "2026-12-29T05:02:06.564203Z",
+      "game_date": "2026-12-28",
+      "cost": 11.31,
+      "max_payout": 147.45,
+      "legs_won": 5,
+      "legs_total": 5,
+      "legs": [
+        {
+          "pick": "Jacksonville Jaguars ML",
+          "market": "moneyline",
+          "event": "JAC vs DAL",
+          "grade": "WIN",
+          "result": "JAC 30-24"
+        },
+        {
+          "pick": "Los Angeles Lakers ML",
+          "market": "moneyline",
+          "event": "MEM @ LAL",
+          "grade": "WIN",
+          "result": "LAL 110-98"
+        },
+        {
+          "pick": "Army ML",
+          "market": "moneyline",
+          "event": "ARMY @ VT",
+          "grade": "WIN",
+          "result": "ARMY 34-18"
+        },
+        {
+          "pick": "Arizona ML",
+          "market": "moneyline",
+          "event": "DUKE @ ARIZ",
+          "grade": "WIN",
+          "result": "ARIZ 24-14"
+        },
+        {
+          "pick": "Detroit Lions ML",
+          "market": "moneyline",
+          "event": "NYG @ DET",
+          "grade": "WIN",
+          "result": "DET 17-10"
+        }
+      ],
+      "payout": 147.45,
+      "net": 136.14,
+      "kalshi_id": "9D9B23D6D13",
+      "kalshi_ticker": "KXMVECROSSCATEGORY-S2026DE36AXP4YLBPZXEK-WFW6OS2ZW",
+      "held_to_settlement": true
+    },
+    {
+      "id": "c3a91f0e6b44",
+      "logged_at": "2026-12-29T05:02:06.564203+00:00",
+      "matchup": "Dec 28 Kalshi 8-Pick Combo ($23.35 -> $607.59)",
+      "event_id": "",
+      "sport": "MULTI",
+      "market": "spread",
+      "model_pick": "QISO / live analysis aligned on all 8 legs",
+      "model_prob": null,
+      "intuition_pick": "NO Celtics -7.5 / NO Suns -15.5 / NO O221.5 GS-PHX / YES Nuggets -5.5 / YES O221.5 MIN-DEN / NO South Carolina -24.5 / YES Arizona -41.5 / YES Lions -7.5",
+      "action": "AGREE",
+      "conviction": 3,
+      "factor": "Line/Market Feel",
+      "note": "Result: LOSS, already dead, 2 of 8 legs won, 3 lost, 3 pending. NO Celtics win by over 7.5 Lost (BOS 134-120, won by 14); NO Suns win by over 15.5 Won (PHX 110-107, won by 3); NO Over 221.5 Warriors-Suns Won (total 217); YES Nuggets win by over 5.5 Pending (MIN 68-51, 11:06 left in 3rd); YES Over 221.5 Timberwolves-Nuggets Pending (same game); NO South Carolina wins by over 24.5 vs East Carolina Pending (Dec 29, 11 AM PT); YES Arizona wins by over 41.5 vs Incarnate Word Lost (ARIZ 91-61, won by 30); YES Lions win by over 7.5 Lost (DET 17-10, won by 7). Kalshi 8-market combo EF1B7B42B9B, placed Dec 28 7:09 PM PT: Cost $23.35, Max payout $607.59, Payout $0.00, Net -$23.35. Following QISO (all legs aligned with QISO/live analysis). Pending legs cannot change the result.",
+      "grade": "LOSS",
+      "graded_at": "2026-12-29T05:02:06.564203Z",
+      "game_date": "2026-12-28",
+      "cost": 23.35,
+      "max_payout": 607.59,
+      "legs_won": 2,
+      "legs_total": 8,
+      "legs": [
+        {
+          "pick": "NO Celtics win by over 7.5",
+          "market": "spread",
+          "event": "CLE @ BOS",
+          "grade": "LOSS",
+          "result": "BOS 134-120, Celtics won by 14"
+        },
+        {
+          "pick": "NO Suns win by over 15.5",
+          "market": "spread",
+          "event": "GS @ PHX",
+          "grade": "WIN",
+          "result": "PHX 110-107, Suns won by 3"
+        },
+        {
+          "pick": "NO Over 221.5",
+          "market": "total",
+          "event": "GS @ PHX",
+          "grade": "WIN",
+          "result": "total 217"
+        },
+        {
+          "pick": "YES Nuggets win by over 5.5",
+          "market": "spread",
+          "event": "MIN @ DEN",
+          "grade": "PENDING",
+          "result": "In progress: MIN 68-51, 11:06 left in 3rd; irrelevant because combo already lost"
+        },
+        {
+          "pick": "YES Over 221.5",
+          "market": "total",
+          "event": "MIN @ DEN",
+          "grade": "PENDING",
+          "result": "In progress: total 119, 11:06 left in 3rd; irrelevant because combo already lost"
+        },
+        {
+          "pick": "NO South Carolina wins by over 24.5",
+          "market": "spread",
+          "event": "ECU vs SC",
+          "grade": "PENDING",
+          "result": "Dec 29, 11 AM PT; irrelevant because combo already lost"
+        },
+        {
+          "pick": "YES Arizona wins by over 41.5",
+          "market": "spread",
+          "event": "UIW @ ARIZ",
+          "grade": "LOSS",
+          "result": "ARIZ 91-61, won by 30"
+        },
+        {
+          "pick": "YES Lions win by over 7.5",
+          "market": "spread",
+          "event": "NYG @ DET",
+          "grade": "LOSS",
+          "result": "DET 17-10, won by 7"
+        }
+      ],
+      "payout": 0.0,
+      "net": -23.35,
+      "kalshi_id": "EF1B7B42B9B",
+      "kalshi_ticker": "KXMVECROSSCATEGORY-S2026UGM3SXL7ILWETSW6",
+      "source_url": "https://kalshi.com/s/m/KXMVECROSSCATEGORY-S2026UGM3SXL7ILWETSW6/KWGPAJDBB",
+      "following_qiso": true
     }
   ]
 }
