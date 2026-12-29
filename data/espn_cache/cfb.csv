@@ -2835,8 +2835,8 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401874298,2026-12-19,2026-12-20T00:30:00+00:00,cfb,2390,2641,35.0,33.0,False,Miami Hurricanes,Texas Tech Red Raiders,espn
 401935634,2026-12-19,2026-12-19T21:00:00+00:00,cfb,2571,233,38.0,14.0,False,South Dakota State Jackrabbits,South Dakota Coyotes,espn
 401935635,2026-12-19,2026-12-20T01:00:00+00:00,cfb,147,2617,32.0,20.0,False,Montana State Bobcats,Stephen F. Austin Lumberjacks,espn
-401874407,2026-12-21,2026-12-21T16:00:00+00:00,cfb,2393,2026,10,45,True,Middle Tennessee Blue Raiders,App State Mountaineers,espn
-401874408,2026-12-21,2026-12-21T19:30:00+00:00,cfb,326,2711,65,17,True,Texas State Bobcats,Western Michigan Broncos,espn
+401874407,2026-12-21,2026-12-21T16:00:00+00:00,cfb,2393,2026,10.0,45.0,True,Middle Tennessee Blue Raiders,App State Mountaineers,espn
+401874408,2026-12-21,2026-12-21T19:30:00+00:00,cfb,326,2711,65.0,17.0,True,Texas State Bobcats,Western Michigan Broncos,espn
 401874409,2026-12-22,2026-12-22T18:30:00+00:00,cfb,193,48,28,9,True,Miami (OH) RedHawks,Delaware Blue Hens,espn
 401874410,2026-12-22,2026-12-22T22:00:00+00:00,cfb,290,2649,21,13,True,Georgia Southern Eagles,Toledo Rockets,espn
 401874411,2026-12-22,2026-12-23T01:40:00+00:00,cfb,264,9,41,23,True,Washington Huskies,Arizona State Sun Devils,espn
@@ -2851,8 +2851,8 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401874419,2026-12-26,2026-12-26T20:30:00+00:00,cfb,153,356,14,35,True,North Carolina Tar Heels,Illinois Fighting Illini,espn
 401874420,2026-12-26,2026-12-26T22:30:00+00:00,cfb,2117,276,24,41,True,Central Michigan Chippewas,Marshall Thundering Herd,espn
 401874422,2026-12-26,2026-12-27T00:30:00+00:00,cfb,2116,135,24,3,True,UCF Knights,Minnesota Golden Gophers,espn
-401874423,2026-12-28,2026-12-28T19:00:00+00:00,cfb,259,349,,,True,Virginia Tech Hokies,Army Black Knights,espn
-401915453,2026-12-28,2026-12-28T22:00:00+00:00,cfb,12,150,,,True,Arizona Wildcats,Duke Blue Devils,espn
+401874423,2026-12-28,2026-12-28T19:00:00+00:00,cfb,259,349,18,34,True,Virginia Tech Hokies,Army Black Knights,espn
+401915453,2026-12-28,2026-12-28T22:00:00+00:00,cfb,12,150,24,14,True,Arizona Wildcats,Duke Blue Devils,espn
 401874424,2026-12-29,2026-12-29T19:00:00+00:00,cfb,2579,151,,,True,South Carolina Gamecocks,East Carolina Pirates,espn
 401874425,2026-12-29,2026-12-29T22:30:00+00:00,cfb,228,197,,,True,Clemson Tigers,Oklahoma State Cowboys,espn
 401874426,2026-12-29,2026-12-30T02:00:00+00:00,cfb,2483,248,,,True,Oregon Ducks,Houston Cougars,espn

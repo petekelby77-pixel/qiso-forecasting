@@ -508,7 +508,7 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401873136,2026-12-20,2026-12-20T21:25:00+00:00,nfl,14,6,30.0,23.0,False,Los Angeles Rams,Dallas Cowboys,espn
 401873137,2026-12-20,2026-12-20T21:25:00+00:00,nfl,13,7,30.0,31.0,False,Las Vegas Raiders,Denver Broncos,espn
 401873138,2026-12-20,2026-12-21T01:20:00+00:00,nfl,16,8,24.0,27.0,False,Minnesota Vikings,Detroit Lions,espn
-401873139,2026-12-21,2026-12-22T01:15:00+00:00,nfl,12,17,20,23,False,Kansas City Chiefs,New England Patriots,espn
+401873139,2026-12-21,2026-12-22T01:15:00+00:00,nfl,12,17,20.0,23.0,False,Kansas City Chiefs,New England Patriots,espn
 401873140,2026-12-24,2026-12-25T01:15:00+00:00,nfl,21,34,13,17,False,Philadelphia Eagles,Houston Texans,espn
 401873141,2026-12-25,2026-12-25T18:00:00+00:00,nfl,3,9,21,19,False,Chicago Bears,Green Bay Packers,espn
 401873142,2026-12-25,2026-12-25T21:30:00+00:00,nfl,7,2,20,24,False,Denver Broncos,Buffalo Bills,espn
@@ -524,7 +524,7 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401873152,2026-12-27,2026-12-27T21:05:00+00:00,nfl,13,10,16,10,False,Las Vegas Raiders,Tennessee Titans,espn
 401873153,2026-12-27,2026-12-27T21:25:00+00:00,nfl,12,25,20,9,False,Kansas City Chiefs,San Francisco 49ers,espn
 401873154,2026-12-27,2026-12-28T01:20:00+00:00,nfl,6,30,24,30,False,Dallas Cowboys,Jacksonville Jaguars,espn
-401873155,2026-12-28,2026-12-29T01:15:00+00:00,nfl,8,19,,,False,Detroit Lions,New York Giants,espn
+401873155,2026-12-28,2026-12-29T01:15:00+00:00,nfl,8,19,17,10,False,Detroit Lions,New York Giants,espn
 401873156,2026-12-31,2027-01-01T01:15:00+00:00,nfl,4,33,,,False,Cincinnati Bengals,Baltimore Ravens,espn
 401873158,2027-01-02,2027-01-03T01:00:00+00:00,nfl,24,12,,,False,Los Angeles Chargers,Kansas City Chiefs,espn
 401873160,2027-01-02,2027-01-02T21:30:00+00:00,nfl,30,28,,,False,Jacksonville Jaguars,Washington Commanders,espn
@@ -540,3 +540,4 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401873168,2027-01-03,2027-01-03T21:05:00+00:00,nfl,22,13,,,False,Arizona Cardinals,Las Vegas Raiders,espn
 401873169,2027-01-03,2027-01-03T21:25:00+00:00,nfl,3,8,,,False,Chicago Bears,Detroit Lions,espn
 401873170,2027-01-03,2027-01-03T21:25:00+00:00,nfl,25,21,,,False,San Francisco 49ers,Philadelphia Eagles,espn
+401873171,2027-01-04,2027-01-05T01:15:00+00:00,nfl,9,34,,,False,Green Bay Packers,Houston Texans,espn
