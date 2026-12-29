@@ -93,6 +93,11 @@ def main() -> int:
     except Exception as exc:
         out['board'] = f'failed: {type(exc).__name__}: {exc}'
     try:
+        from qiso.sharp_tracker import run as track_sharp_signals
+        out['sharp_tracker'] = track_sharp_signals(day, source='refresh')
+    except Exception as exc:
+        out['sharp_tracker'] = f'failed: {type(exc).__name__}: {exc}'
+    try:
         from qiso.run_status import record_refresh
         out['run_status'] = record_refresh(day, out)
     except Exception as exc:

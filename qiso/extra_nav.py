@@ -6,7 +6,7 @@ def add_links(doc, path):
     def fix(m):
         inner = m.group(2)
         add = ''
-        for href, label in (('/history', 'History'), ('/about', 'About')):
+        for href, label in (('/history', 'History'), ('/about', 'About'), ('/sharp', 'Sharp Money')):
             if f'href="{href}"' not in inner:
                 active = ' active' if path == href else ''
                 add += f'<a class="nav-link{active}" href="{href}">{label}</a>'

@@ -113,6 +113,13 @@ else
   echo "offline mode: Sharp Totals capture skipped"
 fi
 
+step "Sharp Money Tracker: log and grade sharp signals (display only)"
+if [ "$ONLINE" = 1 ]; then
+  "$PY" -m qiso.sharp_tracker --day "$DAY" --sync-live || echo "!!! Sharp Money Tracker failed (QISO picks unchanged)"
+else
+  "$PY" -m qiso.sharp_tracker --day "$DAY" || echo "!!! Sharp Money Tracker failed (QISO picks unchanged)"
+fi
+
 step "static dashboard + local deployment preflight"
 run "$PY" static_dashboard.py reports/public
 run "$PY" deployment_preflight.py > "$AUD/preflight-$DAY.json"

@@ -94,6 +94,8 @@ def main() -> int:
     }
     if not hits or args.dry_run:
         check_edges(summary, day, write=not args.dry_run)
+        if not args.dry_run:
+            check_sharp(summary, day)
         print(json.dumps(summary, indent=2, default=str))
         print_edges(summary)
         return 0
@@ -116,6 +118,7 @@ def main() -> int:
     summary['phase1'] = annotate_phase1(day, PICKS_DIR)
 
     check_edges(summary, day, write=True)
+    check_sharp(summary, day)
 
     rb = subprocess.run([sys.executable, str(ROOT / 'live_board.py')], cwd=ROOT, capture_output=True, text=True, timeout=120)
     summary['live_board_rc'] = rb.returncode
@@ -134,6 +137,16 @@ def check_edges(summary, day, write=True):
         summary['edge_alerts'] = result['alerts']
     except Exception as exc:
         summary['edge_alerts_error'] = f'{type(exc).__name__}: {exc}'
+
+
+def check_sharp(summary, day):
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    try:
+        from qiso.sharp_tracker import run as track_sharp_signals
+        summary['sharp_tracker'] = track_sharp_signals(day, source='pregame_recheck', fetch=True, sync=True)
+    except Exception as exc:
+        summary['sharp_tracker'] = {'error': f'{type(exc).__name__}: {exc}'}
 
 
 def print_edges(summary):

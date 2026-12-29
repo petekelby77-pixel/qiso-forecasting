@@ -816,6 +816,21 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(503, 'Human Intuition unavailable')
             return
 
+        if path in ('/sharp', '/api/sharp-signals'):
+            try:
+                if path == '/sharp':
+                    from qiso.sharp_tracker_page import render as render_sharp
+                    self._send(render_sharp().encode('utf-8'), 'text/html; charset=utf-8')
+                else:
+                    from qiso.sharp_tracker import read_log as read_sharp_log
+                    self._send(json.dumps(read_sharp_log(), separators=(',', ':')).encode('utf-8'),
+                               'application/json; charset=utf-8')
+            except Exception:
+                import traceback
+                traceback.print_exc()
+                self.send_error(503, 'Sharp Money Tracker unavailable')
+            return
+
         if path in ('/about', '/history', '/history/journal', '/api/run-status'):
             try:
                 if path == '/about':
