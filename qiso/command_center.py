@@ -683,7 +683,7 @@ def render(daily=None, live=None, now=None, root=None):
                   for href, label, cls in nav_items)
     more = ''.join(f'<a href="{h}">{label}</a>' for h, label in [
         ('/daily/report', 'Full Model Report'), ('/versus', 'Human vs Model'), ('/simulator', 'Simulator'),
-        ('/bankroll', 'Bankroll'), ('/lab', 'Lab'), ('/history', 'History'), ('/classic', 'Classic Home')])
+        ('/bankroll', 'Bankroll'), ('/lab', 'Lab'), ('/history', 'History'), ('/crypto', 'Crypto'), ('/classic', 'Classic Home')])
 
     from qiso.branding import FONT_LINKS
     hero_html = ''.join(game_html(g) for g in hero) or '<p class="empty">No active games with market lines for today. <a href="/daily">Open the Daily Slate</a>.</p>'

@@ -140,6 +140,7 @@ def _shared_nav(active: str = 'home') -> str:
         ('report', '/daily/report', 'Full Model Report'),
         ('versus', '/versus', 'Human vs Model'),
         ('record', '/record', 'Win-Loss'),
+        ('crypto', '/crypto', 'Crypto'),
     ]
     links = []
     for key, href, label in items:
@@ -716,6 +717,14 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(render_kalshi_benchmark_page().encode('utf-8'), 'text/html; charset=utf-8')
             except Exception:
                 self.send_error(503, 'Kalshi Benchmark unavailable')
+            return
+
+        if path == '/crypto':
+            try:
+                from qiso.crypto_page import render_crypto_page
+                self._send(render_crypto_page().encode('utf-8'), 'text/html; charset=utf-8')
+            except Exception:
+                self.send_error(503, 'Crypto Forecast Tracker unavailable')
             return
 
         if path == '/api/kalshi-benchmark':

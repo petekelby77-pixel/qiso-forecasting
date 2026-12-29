@@ -263,7 +263,7 @@ def _shell(title: str, active: str, body: str, extra_css: str = '', extra_js: st
     from qiso.branding import logo_html, theme_css, apply_hud
     nav = [('Home', '/'), ("Today's Picks", '/daily'), ('Pros Picks', '/pros-picks'), ('Opening Lines', '/opening-lines'),
            ('QISO Simulator', '/simulator'), ('Bankroll', '/bankroll'), ('Model Lab', '/lab'), ('History', '/history'),
-           ('Human vs Model', '/versus'), ('Win-Loss', '/record'), ('Full Model Report', '/daily/report')]
+           ('Human vs Model', '/versus'), ('Win-Loss', '/record'), ('Crypto', '/crypto'), ('Full Model Report', '/daily/report')]
     links = ''.join(
         f'<a class="nav-link{" pros-glow" if href == "/pros-picks" else ""}{" active" if href == active else ""}" href="{href}">{html.escape(lbl)}</a>'
         for lbl, href in nav
