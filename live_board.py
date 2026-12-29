@@ -172,7 +172,12 @@ def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) 
     lined_upcoming = [r for r in upcoming if not is_unlined(r)]
     unlined_upcoming = sorted([r for r in upcoming if is_unlined(r)], key=_rank, reverse=True)
     from qiso.market_disagree import warning as market_warning
-    top_picks = sorted([r for r in lined_upcoming if not market_warning(r)[0]], key=_rank, reverse=True)[:4]
+    from qiso.phase1_rules import benched_segments, is_benched, evaluate_total
+    _benched = benched_segments()
+    top_picks = sorted(
+        [r for r in lined_upcoming if not market_warning(r)[0] and not is_benched(r.get('sport'), 'winner', _benched)[0]],
+        key=_rank, reverse=True
+    )[:4]
 
     top_cards = []
     for r in top_picks:
@@ -197,7 +202,8 @@ def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) 
         lg_key = 'EPL' if sp == 'SOCCER' else sp
         lbl, cls = _tier_badge(r.get('pick_prob'), str(r.get('bankroll_action', '')))
         is_top = '1' if lbl == 'High' or r.get('dk_kalshi_split_flagged') else '0'
-        ou_call = r.get('over_under_pick')
+        _, ou_disp, _ = evaluate_total(r)
+        ou_call = ou_disp or r.get('over_under_pick')
         ou_txt = '—' if not ou_call or str(ou_call) in ('nan', 'no market total') else html.escape(str(ou_call))
         mt = _fmt(r.get('market_total'))
         mod_t = _fmt(r.get('model_total'))

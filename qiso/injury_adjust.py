@@ -63,7 +63,7 @@ RAW_PAIRS = [('raw_model_home_spread', 'model_home_spread'), ('raw_p_home', 'p_h
              ('raw_p_home_v2', 'p_home_v2'), ('raw_pick', 'pick'), ('raw_pick_prob', 'pick_prob'),
              ('raw_v2_pick', 'v2_pick'), ('raw_v2_pick_prob', 'v2_pick_prob'), ('raw_ats_lean', 'ats_lean'),
              ('raw_ats_v2', 'ats_v2'), ('raw_edge_spread_info', 'edge_spread_info'),
-             ('raw_injury_flags', 'injury_flags')]
+             ('raw_injury_flags', 'injury_flags'), ('raw_model_total', 'model_total'), ('raw_injury_total_adj', 'injury_total_adj'), ('raw_injury_adj_reasons', 'injury_adj_reasons')]
 
 
 def _num(v: Any) -> Optional[float]:
@@ -325,6 +325,42 @@ def adjust_frame(df: pd.DataFrame, day: str, ids: Optional[Dict[Tuple[str, str],
                             df.at[idx, 'ats_v2'] = lean
                         if 'edge_spread_info' in df.columns:
                             df.at[idx, 'edge_spread_info'] = round(new_sp - mkt, 2)
+                # Phase 1 Item 4: QB / key-player-out downward total adjustment
+                if not is_v2 and 'model_total' in df.columns:
+                    tot_delta = 0.0
+                    tot_reasons = []
+                    if sport in ('cfb', 'nfl'):
+                        qb_pen = -3.0 if sport == 'cfb' else -1.5
+                        for side_name, outs_list in ((r.get('away'), a_outs), (r.get('home'), h_outs)):
+                            qbs = [o['player'] for o in outs_list if o.get('position') == 'QB' and o.get('player')]
+                            if qbs:
+                                tot_delta += qb_pen
+                                tot_reasons.append(f"QB out: {qbs[0]} ({side_name}) {qb_pen:+.1f}")
+                    elif sport == 'nba':
+                        kpo = str(r.get('key_player_out') or '').strip().lower() == 'true'
+                        if kpo:
+                            for side_name, outs_list in ((r.get('away'), a_outs), (r.get('home'), h_outs)):
+                                if outs_list:
+                                    tot_delta += -1.0
+                                    tot_reasons.append(f"Key player out: {outs_list[0]['player']} ({side_name}) -1.0")
+                    raw_mt = _num(r.get('raw_model_total'))
+                    if raw_mt is None:
+                        raw_mt = _num(r.get('model_total'))
+                    raw_ita = _num(r.get('raw_injury_total_adj')) or 0.0
+                    raw_iar = str(r.get('raw_injury_adj_reasons') or '')
+                    if raw_iar == 'nan':
+                        raw_iar = ''
+                    if tot_delta != 0.0 and raw_mt is not None:
+                        new_mt = round(raw_mt + tot_delta, 2)
+                        df.at[idx, 'model_total'] = new_mt
+                        if 'injury_total_adj' in df.columns:
+                            df.at[idx, 'injury_total_adj'] = round(raw_ita + tot_delta, 2)
+                        mkt_tot = _num(r.get('market_total'))
+                        if mkt_tot is not None and 'total_diff' in df.columns:
+                            df.at[idx, 'total_diff'] = round(new_mt - mkt_tot, 2)
+                        if 'injury_adj_reasons' in df.columns:
+                            joined = '; '.join([x for x in ([raw_iar] + tot_reasons) if x])
+                            df.at[idx, 'injury_adj_reasons'] = joined
                 if pshift != 0:
                     p = _num(r.get('p_home'))
                     if p is not None:
@@ -366,6 +402,8 @@ def adjust_day(day: str, picks_dir: Path = PICKS_DIR) -> Dict[str, Any]:
             annotate_v2(picks_dir / f'picks-{day}.csv', p)
         else:
             annotate_file(p)
+            from qiso.phase1_rules import annotate_file as annotate_phase1_file
+            annotate_phase1_file(p)
         summary['files'][name] = out['inj_status'].value_counts().to_dict()
     return summary
 

@@ -334,6 +334,9 @@ def collect(daily=None, live=None, now=None, root=None):
     snapshots = dic(dic(read_json(root / 'data/opening_line_snapshots.json')).get('games'))
 
     from qiso import sharp_splits as ss
+    from qiso.phase1_rules import load_v2_map, benched_segments, is_benched, row_edge_pts, MIN_EDGE_PTS
+    v2_map = load_v2_map(board_day, daily / 'picks') if board_day else {}
+    benched_map = benched_segments(root)
     games, today_all, seen = [], [], set()
     other_days = 0
     for r in rows:
@@ -361,19 +364,32 @@ def collect(daily=None, live=None, now=None, root=None):
         if not active:
             continue
 
-        prob = num(r.get('pick_prob'))
-        if prob is not None and not 0 <= prob <= 1:
-            prob = None
+        raw_prob = num(r.get('pick_prob'))
+        if raw_prob is not None and not 0 <= raw_prob <= 1:
+            raw_prob = None
+        v2_row = v2_map.get((sp.upper(), eid), {})
+        v2_pick = txt(v2_row.get('v2_pick'))
+        v2_prob = num(v2_row.get('v2_pick_prob'))
+        if v2_prob is not None and not 0 <= v2_prob <= 1:
+            v2_prob = None
+        raw_pick = txt(r.get('pick'))
+        headline_pick = v2_pick or raw_pick
+        prob = v2_prob if (v2_pick and v2_prob is not None) else raw_prob
         from qiso.market_disagree import warning as market_warning
         md_flag, md_reason = market_warning(r)
+        b_flag, b_info = is_benched(sp, 'winner', benched_map)
+        edge_pts = row_edge_pts(r)
+        strict_edge = (edge_pts is not None and edge_pts >= MIN_EDGE_PTS - 1e-9 and not md_flag and not b_flag)
         g = {
             'market_disagree_flag': md_flag, 'market_disagree_reason': md_reason,
+            'benched_flag': b_flag, 'benched_label': b_info['label'] if b_info else '',
+            'raw_pick': raw_pick, 'raw_prob': raw_prob, 'has_v2': bool(v2_pick),
             'sport': sp, 'id': eid, 'away': txt(r.get('away')), 'home': txt(r.get('home')),
-            'pick': txt(r.get('pick')), 'prob': prob, 'start': start, 'state': state,
+            'pick': headline_pick, 'prob': prob, 'start': start, 'state': state,
             'detail': txt(st.get('detail') or r.get('game_detail')),
             'lined': any(num(r.get(k)) is not None for k in ('market_ml_home', 'market_ml_away', 'market_home_spread', 'market_total')),
-            'edge': num(r.get('model_minus_novig')),
-            'edge_passed': txt(r.get('edge_gate_passed')).lower() == 'true' and not md_flag,
+            'edge': (edge_pts / 100.0) if edge_pts is not None else num(r.get('model_minus_novig')),
+            'edge_passed': strict_edge,
             'splits': [], 'signals': [], 'aligned': False, 'moves': [], 'move_size': 0.0,
             'inj_delta': num(r.get('inj_spread_delta')), 'inj_note': txt(r.get('inj_note')),
             'injury_flags': txt(r.get('injury_flags')), 'key_player_out': txt(r.get('key_player_out')).lower() == 'true',
@@ -476,10 +492,21 @@ def game_html(g):
     if g.get('market_disagree_flag'):
         from qiso.market_disagree import warning_html
         details.append(warning_html(g.get('market_disagree_reason') or ''))
+    if g.get('benched_flag'):
+        from qiso.phase1_rules import _benched_badge_html
+        details.append(_benched_badge_html(g.get('benched_label') or ''))
+    raw_note = ''
+    if g.get('has_v2'):
+        rp = pct(g.get('raw_prob'))
+        if g.get('raw_pick') and g.get('raw_pick') != g.get('pick'):
+            raw_note = f'<div class="v2-raw-note" style="font-size:.76rem;color:#94a3b8;margin-top:2px">Raw QISO: {e(g["raw_pick"])} ({rp})</div>'
+        else:
+            raw_note = f'<div class="v2-raw-note" style="font-size:.76rem;color:#94a3b8;margin-top:2px">Raw QISO: {rp}</div>'
     tag = '<span class="signal-tag">SHARP ALIGNED</span>' if g['aligned'] else ''
+    pick_lbl = 'QISO v2 pick:' if g.get('has_v2') else 'QISO pick:'
     return (f'<article class="game"><div class="game-meta">{badge(g["sport"])}<span>{when}</span>{tag}</div>'
             f'<div class="game-main"><div class="game-info"><h3>{matchup(g)}</h3>'
-            f'<div class="pick">QISO pick: <strong>{e(g["pick"]) or "—"}</strong></div></div>'
+            f'<div class="pick">{pick_lbl} <strong>{e(g["pick"]) or "—"}</strong>{raw_note}</div></div>'
             f'<div class="prob"><strong>{pct(p)}</strong><small>WIN PROB.</small></div></div>'
             f'{bar}<div class="details">{"".join(details)}</div></article>')
 
@@ -515,10 +542,12 @@ def render(daily=None, live=None, now=None, root=None):
 
     kpis = []
     if overall:
-        kpis.append(kpi('QISO RECORD', f'{overall["w"]:,}–{overall["l"]:,} <em>({rpct(overall)})</em>',
-                        f'Straight-up winners · through {e(d["ledger"].get("last") or "—")}', '/record'))
+        first_d = d["ledger"].get("first") or "2026-11-28"
+        last_d = d["ledger"].get("last") or "—"
+        kpis.append(kpi('OFFICIAL QISO RECORD', f'{overall["w"]:,}–{overall["l"]:,} <em>({rpct(overall)})</em>',
+                        f'Pre-game frozen straight-up winners ({overall["n"]:,} games) · {e(first_d)} to {e(last_d)} · other logs separate', '/record'))
     else:
-        kpis.append(kpi('QISO RECORD', '—', 'Record data unavailable', '/record'))
+        kpis.append(kpi('OFFICIAL QISO RECORD', '—', 'Record data unavailable', '/record'))
     if d['board_available']:
         live_n = sum(g['state'] == 'in' for g in games)
         kpis.append(kpi("TODAY'S ACTIVE SLATE", f'{len(games):,}',
@@ -528,8 +557,8 @@ def render(daily=None, live=None, now=None, root=None):
     hi = d['intuition']
     if hi is not None:
         rec = hi['record']
-        kpis.append(kpi('HUMAN INTUITION', f'{hi["logged"]:,} <em>logged</em>',
-                        f'<span class="win">{rec["win"]:,} W</span> · <span class="loss">{rec["loss"]:,} L</span> · {hi["pending"]:,} pending', '/intuition'))
+        kpis.append(kpi("PETER'S OWN SLIPS (SEPARATE LOG)", f'{rec["win"]:,}–{rec["loss"]:,} <em>({hi["logged"]:,} slips)</em>',
+                        f'Human Intuition · tracked separately from Official QISO Record · {hi["pending"]:,} pending', '/intuition'))
     else:
         kpis.append(kpi('HUMAN INTUITION', '—', 'Intuition log unavailable', '/intuition'))
     if d['board_available'] and d['splits']:

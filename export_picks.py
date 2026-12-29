@@ -242,6 +242,8 @@ def export(report_path, out_dir, db, live=LIVE, models=ROOT / 'data/models/total
     df_out = pd.DataFrame(rows)
     from qiso.market_disagree import apply_frame
     df_out = apply_frame(df_out)
+    from qiso.phase1_rules import apply_phase1_frame
+    df_out = apply_phase1_frame(df_out)
     if not df_out.empty and 'pick_weight' in df_out.columns:
         df_out['pick_rank'] = df_out['pick_weight'].rank(ascending=False, method='min').astype(int)
         df_out = df_out.sort_values(['sport', 'start_pt'])

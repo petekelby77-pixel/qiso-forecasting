@@ -529,6 +529,11 @@ class Handler(BaseHTTPRequestHandler):
                     body = inject_market_disagree(body.decode('utf-8'), daily=DAILY).encode('utf-8')
                 except Exception:
                     pass
+                try:
+                    from qiso.phase1_rules import inject_daily_phase1
+                    body = inject_daily_phase1(body.decode('utf-8'), daily=DAILY).encode('utf-8')
+                except Exception:
+                    pass
             self._send(body, 'text/html; charset=utf-8')
             return
 
@@ -695,7 +700,13 @@ class Handler(BaseHTTPRequestHandler):
         if path == '/record':
             try:
                 from qiso.record import render_record_page
-                self._send(render_record_page().encode('utf-8'), 'text/html; charset=utf-8')
+                doc = render_record_page()
+                try:
+                    from qiso.phase1_rules import inject_record_phase1
+                    doc = inject_record_phase1(doc)
+                except Exception:
+                    pass
+                self._send(doc.encode('utf-8'), 'text/html; charset=utf-8')
             except Exception:
                 self.send_error(503, 'Win-loss tracker unavailable')
             return
