@@ -524,6 +524,11 @@ class Handler(BaseHTTPRequestHandler):
                     body = inject_daily(body.decode('utf-8'), daily=DAILY).encode('utf-8')
                 except Exception:
                     pass
+                try:
+                    from qiso.market_disagree import inject_daily as inject_market_disagree
+                    body = inject_market_disagree(body.decode('utf-8'), daily=DAILY).encode('utf-8')
+                except Exception:
+                    pass
             self._send(body, 'text/html; charset=utf-8')
             return
 

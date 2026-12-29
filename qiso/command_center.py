@@ -364,13 +364,16 @@ def collect(daily=None, live=None, now=None, root=None):
         prob = num(r.get('pick_prob'))
         if prob is not None and not 0 <= prob <= 1:
             prob = None
+        from qiso.market_disagree import warning as market_warning
+        md_flag, md_reason = market_warning(r)
         g = {
+            'market_disagree_flag': md_flag, 'market_disagree_reason': md_reason,
             'sport': sp, 'id': eid, 'away': txt(r.get('away')), 'home': txt(r.get('home')),
             'pick': txt(r.get('pick')), 'prob': prob, 'start': start, 'state': state,
             'detail': txt(st.get('detail') or r.get('game_detail')),
             'lined': any(num(r.get(k)) is not None for k in ('market_ml_home', 'market_ml_away', 'market_home_spread', 'market_total')),
             'edge': num(r.get('model_minus_novig')),
-            'edge_passed': txt(r.get('edge_gate_passed')).lower() == 'true',
+            'edge_passed': txt(r.get('edge_gate_passed')).lower() == 'true' and not md_flag,
             'splits': [], 'signals': [], 'aligned': False, 'moves': [], 'move_size': 0.0,
             'inj_delta': num(r.get('inj_spread_delta')), 'inj_note': txt(r.get('inj_note')),
             'injury_flags': txt(r.get('injury_flags')), 'key_player_out': txt(r.get('key_player_out')).lower() == 'true',
@@ -470,6 +473,9 @@ def game_html(g):
     if g['moves']:
         details.append('<div class="detail"><span class="detail-label">LINE MOVE</span>' +
                        ' <span class="sep">·</span> '.join(e(x) for x in g['moves']) + '</div>')
+    if g.get('market_disagree_flag'):
+        from qiso.market_disagree import warning_html
+        details.append(warning_html(g.get('market_disagree_reason') or ''))
     tag = '<span class="signal-tag">SHARP ALIGNED</span>' if g['aligned'] else ''
     return (f'<article class="game"><div class="game-meta">{badge(g["sport"])}<span>{when}</span>{tag}</div>'
             f'<div class="game-main"><div class="game-info"><h3>{matchup(g)}</h3>'

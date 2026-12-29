@@ -361,6 +361,11 @@ def adjust_day(day: str, picks_dir: Path = PICKS_DIR) -> Dict[str, Any]:
         df = pd.read_csv(p, dtype={'event_id': str})
         out = adjust_frame(df, day, ids=ids, feeds=feeds, is_v2=v2)
         out.to_csv(p, index=False)
+        from qiso.market_disagree import annotate_file, annotate_v2
+        if v2:
+            annotate_v2(picks_dir / f'picks-{day}.csv', p)
+        else:
+            annotate_file(p)
         summary['files'][name] = out['inj_status'].value_counts().to_dict()
     return summary
 

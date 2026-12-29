@@ -240,6 +240,8 @@ def export(report_path, out_dir, db, live=LIVE, models=ROOT / 'data/models/total
     out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
     picks = out / f"picks-{r['as_of']}.csv"; notion_path = out / f"notion_qiso_runs-{r['as_of']}.csv"
     df_out = pd.DataFrame(rows)
+    from qiso.market_disagree import apply_frame
+    df_out = apply_frame(df_out)
     if not df_out.empty and 'pick_weight' in df_out.columns:
         df_out['pick_rank'] = df_out['pick_weight'].rank(ascending=False, method='min').astype(int)
         df_out = df_out.sort_values(['sport', 'start_pt'])

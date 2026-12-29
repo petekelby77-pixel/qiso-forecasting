@@ -57,6 +57,11 @@ def main() -> int:
     except Exception as exc:
         out['injury'] = f'failed: {type(exc).__name__}: {exc}'
     try:
+        from qiso.market_disagree import annotate_day
+        out['market_disagree'] = annotate_day(day, PICKS)
+    except Exception as exc:
+        out['market_disagree'] = f'failed: {type(exc).__name__}: {exc}'
+    try:
         subprocess.run([sys.executable, str(ROOT / 'live_board.py')], cwd=ROOT, check=True, timeout=120, capture_output=True)
         out['board'] = 'rendered'
     except Exception as exc:

@@ -171,7 +171,8 @@ def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) 
     # Top cards: only real lined games; unlined / non-D1 exhibitions stay accessible lower on the page.
     lined_upcoming = [r for r in upcoming if not is_unlined(r)]
     unlined_upcoming = sorted([r for r in upcoming if is_unlined(r)], key=_rank, reverse=True)
-    top_picks = sorted(lined_upcoming, key=_rank, reverse=True)[:4]
+    from qiso.market_disagree import warning as market_warning
+    top_picks = sorted([r for r in lined_upcoming if not market_warning(r)[0]], key=_rank, reverse=True)[:4]
 
     top_cards = []
     for r in top_picks:

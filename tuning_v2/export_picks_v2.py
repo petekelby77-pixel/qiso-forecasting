@@ -38,4 +38,8 @@ cols = ["as_of", "sport", "event_id", "start_pt", "away", "home", "v2_pick", "v2
 o = p[cols]
 dst = os.path.join(os.path.dirname(src), f"picks-v2-{day}.csv")
 o.to_csv(dst, index=False)
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
+from qiso.market_disagree import annotate_v2
+annotate_v2(src, dst)
 print("wrote", dst, len(o), "rows;", o.tuning_status.value_counts().to_dict())
