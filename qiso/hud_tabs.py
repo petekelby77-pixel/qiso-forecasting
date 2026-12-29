@@ -419,7 +419,14 @@ def _sharp_data(picks_dir: Path = PICKS_DIR) -> Dict[str, Any]:
                     if str(r.get('game_state', 'pre')).lower() in ('post', 'final'):
                         continue
                     try:
-                        e = float(r.get('model_minus_market'))
+                        from qiso.adjusted_edges import market_edge
+                        adjusted = market_edge(r, picks_dir=Path(picks_dir))
+                        if r.get('raw_pick_prob') not in (None, ''):
+                            if adjusted is None:
+                                continue
+                            e = adjusted
+                        else:
+                            e = float(r.get('model_minus_market'))
                     except (TypeError, ValueError):
                         continue
                     if e >= MODEL_EDGE_MIN:

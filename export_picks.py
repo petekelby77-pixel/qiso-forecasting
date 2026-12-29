@@ -240,6 +240,8 @@ def export(report_path, out_dir, db, live=LIVE, models=ROOT / 'data/models/total
     out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
     picks = out / f"picks-{r['as_of']}.csv"; notion_path = out / f"notion_qiso_runs-{r['as_of']}.csv"
     df_out = pd.DataFrame(rows)
+    from qiso.adjusted_edges import apply_frame as recompute_edges
+    df_out = recompute_edges(df_out, picks_dir=out)
     from qiso.market_disagree import apply_frame
     df_out = apply_frame(df_out)
     from qiso.phase1_rules import apply_phase1_frame

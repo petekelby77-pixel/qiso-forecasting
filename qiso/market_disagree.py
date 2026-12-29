@@ -60,6 +60,8 @@ def market_for_pick(r):
     """
     pick, home, away = _s(r.get('pick')), _s(r.get('home')), _s(r.get('away'))
     nv = _f(r.get('market_novig_pick'))
+    if 'raw_market_novig_pick' in r and nv is not None:
+        return nv
     soccer = _s(r.get('sport')).lower() in ('soccer', 'epl')
     if nv is None:
         mh = _f(r.get('p_mkt_home'))
@@ -119,6 +121,8 @@ def evaluate(r):
 
 def warning(r):
     """(flag, reason) to display, using stored flags or computing them for older CSVs."""
+    if 'raw_pick_prob' in r and 'market_novig_pick' in r:
+        return evaluate(r)
     if 'market_disagree_flag' in r:
         v = _s(r.get('market_disagree_flag')).strip().lower()
         if v in ('true', '1', '1.0'):
@@ -254,6 +258,13 @@ def _key(r):
     return _s(r.get('sport')).strip().lower(), e
 
 
+def _v2_home_market(b):
+    if _s(b.get('sport')).lower() in ('soccer', 'epl'):
+        return None
+    from qiso.adjusted_edges import home_market
+    return home_market(b)
+
+
 def annotate_v2(base_path, v2_path):
     """Carry the unshrunk QISO warning into v2, which otherwise drops these columns.
 
@@ -282,6 +293,26 @@ def annotate_v2(base_path, v2_path):
                 r[k] = r.get(k, '')
         if flag:
             r.update(GATE_VALUES)
+        if b is not None:
+            for k in ('market_novig_pick', 'model_minus_novig', 'model_minus_market', 'market_ask_pick'):
+                if k in b:
+                    r[k] = b[k]
+            mh, vp = _f(r.get('p_mkt_home')), _f(r.get('v2_pick_prob'))
+            aligned_home = _v2_home_market(b)
+            if aligned_home is not None:
+                mh = aligned_home
+                r['p_mkt_home'] = mh
+            vm = mh if _s(r.get('v2_pick')) == _s(r.get('home')) else (
+                1.0 - mh if mh is not None and _s(r.get('v2_pick')) == _s(r.get('away')) else None)
+            r['v2_model_minus_novig'] = round(vp - vm, 4) if vp is not None and vm is not None else ''
+    extra = ('market_novig_pick', 'model_minus_novig', 'model_minus_market', 'market_ask_pick', 'v2_model_minus_novig')
+    for c in list(extra):
+        if c not in fields and any(c in r for r in rows):
+            fields.append(c)
+    for r in rows:
+        for c in extra:
+            if c in fields:
+                r.setdefault(c, '')
     for c in ['market_disagree_flag', 'market_disagree_reason'] + list(GATE_VALUES):
         if c not in fields:
             fields.append(c)

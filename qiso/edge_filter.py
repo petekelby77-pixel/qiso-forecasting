@@ -303,7 +303,8 @@ def _daily_edge_lookup(day: str) -> Dict[str, Dict[str, Any]]:
                 probs = {'away': pp, 'home': 1 - pp}
         novig: Dict[str, float] = {}
         if b:
-            nv = _f(b.get('market_novig_pick'))
+            from qiso.market_disagree import market_for_pick
+            nv = market_for_pick(b)
             bpk = str(b.get('pick') or '').strip()
             if nv is not None:
                 if bpk == home:

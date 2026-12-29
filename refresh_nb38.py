@@ -57,6 +57,14 @@ def main() -> int:
     except Exception as exc:
         out['injury'] = f'failed: {type(exc).__name__}: {exc}'
     try:
+        from qiso.adjusted_edges import annotate_file as recompute_edges_file
+        base_path = PICKS / f'picks-{day}.csv'
+        if base_path.exists():
+            recompute_edges_file(base_path)
+        out['edges'] = 'recomputed'
+    except Exception as exc:
+        out['edges'] = f'failed: {type(exc).__name__}: {exc}'
+    try:
         from qiso.market_disagree import annotate_day
         out['market_disagree'] = annotate_day(day, PICKS)
     except Exception as exc:

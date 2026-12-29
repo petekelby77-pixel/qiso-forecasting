@@ -199,6 +199,13 @@ def _edge_for(df, matchup: str, pick: str) -> Optional[Dict[str, Any]]:
         p_pick = float(r['pick_prob'])
     except Exception:
         return None
+    try:
+        if pick.strip() == str(r.get('v2_pick', '')).strip():
+            vp = float(r.get('v2_pick_prob'))
+            if vp == vp:
+                p_pick = vp
+    except (TypeError, ValueError):
+        pass
     mkt_pick = p_home_mkt if pick_home else 1.0 - p_home_mkt
     return {'edge_pts': round((p_pick - mkt_pick) * 100, 1), 'model': round(p_pick * 100, 1), 'market': round(mkt_pick * 100, 1)}
 

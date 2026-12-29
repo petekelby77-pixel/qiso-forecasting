@@ -16,6 +16,14 @@ ex = lambda z: 1 / (1 + np.exp(-z))
 pick_is_home = p.pick == p.home
 p["p_mkt_home"] = np.where(pick_is_home, p.market_novig_pick, 1 - p.market_novig_pick)
 p["p_mkt_home"] = p.p_mkt_home.where(p.market_novig_pick.notna())
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
+from qiso.adjusted_edges import home_market
+for i, row in p.iterrows():
+    if str(row.get("sport")).lower() not in ("soccer", "epl"):
+        hm = home_market(row.to_dict())
+        if hm is not None:
+            p.at[i, "p_mkt_home"] = hm
 listed = p.injury_flags.fillna("").astype(str).str.len().gt(0)
 inj = p.key_player_out.fillna(False).astype(bool)
 w = p.sport.map(cfg["shrink_w_logit"])

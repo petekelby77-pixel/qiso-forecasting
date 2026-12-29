@@ -379,6 +379,11 @@ def collect(daily=None, live=None, now=None, root=None):
         md_flag, md_reason = market_warning(r)
         b_flag, b_info = is_benched(sp, 'winner', benched_map)
         edge_pts = row_edge_pts(r)
+        if md_flag:
+            # Display the same current-probability warning as the daily file.
+            from qiso.market_disagree import evaluate as evaluate_market
+            if 'raw_pick_prob' in r:
+                md_flag, md_reason = evaluate_market(r)
         strict_edge = (edge_pts is not None and edge_pts >= MIN_EDGE_PTS - 1e-9 and not md_flag and not b_flag)
         g = {
             'market_disagree_flag': md_flag, 'market_disagree_reason': md_reason,

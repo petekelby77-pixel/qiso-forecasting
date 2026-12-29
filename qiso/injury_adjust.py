@@ -382,6 +382,9 @@ def adjust_frame(df: pd.DataFrame, day: str, ids: Optional[Dict[Tuple[str, str],
         results.append(res)
     for c in NEW_COLS:
         df[c] = [x[c] for x in results]
+    if not is_v2:
+        from qiso.adjusted_edges import apply_frame as recompute_edges
+        df = recompute_edges(df)
     return df
 
 
@@ -397,6 +400,9 @@ def adjust_day(day: str, picks_dir: Path = PICKS_DIR) -> Dict[str, Any]:
         df = pd.read_csv(p, dtype={'event_id': str})
         out = adjust_frame(df, day, ids=ids, feeds=feeds, is_v2=v2)
         out.to_csv(p, index=False)
+        if not v2:
+            from qiso.adjusted_edges import annotate_file as recompute_edges_file
+            recompute_edges_file(p)
         from qiso.market_disagree import annotate_file, annotate_v2
         if v2:
             annotate_v2(picks_dir / f'picks-{day}.csv', p)

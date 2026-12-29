@@ -231,8 +231,14 @@ def row_edge_pts(row: Dict[str, Any]) -> Optional[float]:
 
 
 def apply_phase1_row(row: Dict[str, Any], segs: Optional[Dict[Tuple[str, str], Dict[str, Any]]] = None) -> Dict[str, Any]:
-    from qiso.market_disagree import warning as md_warning
+    from qiso.market_disagree import warning as md_warning, apply_row as md_apply
     out = dict(row)
+    if 'raw_pick_prob' in out or 'raw_model_minus_novig' in out:
+        from qiso.adjusted_edges import recompute_row
+        if 'raw_pick_prob' in out:
+            out = md_apply(recompute_row(out))
+        else:
+            out = recompute_row(out)
     raw_ou = _s(out.get('raw_over_under_pick') or out.get('over_under_pick')).strip()
     if raw_ou and not raw_ou.lower().startswith('no play'):
         out['raw_over_under_pick'] = raw_ou
@@ -272,6 +278,14 @@ def apply_phase1_row(row: Dict[str, Any], segs: Optional[Dict[Tuple[str, str], D
     return out
 
 
+from qiso.adjusted_edges import SAVE as _EDGE_SAVE, GATE as _EDGE_GATE
+EDGE_COLS = list(dict.fromkeys(
+    ['model_minus_novig', 'model_minus_market', 'market_novig_pick', 'market_ask_pick', 'kalshi_ticker',
+     'market_disagree_flag', 'market_disagree_reason', 'market_disagree_previous_gate']
+    + ['raw_' + c for c in _EDGE_SAVE]
+))
+
+
 def apply_phase1_frame(df: Any) -> Any:
     import pandas as pd
     if df.empty:
@@ -281,12 +295,13 @@ def apply_phase1_frame(df: Any) -> Any:
     res = df.copy()
     new_cols = [
         'raw_over_under_pick', 'over_under_pick', 'ou_proven',
+        *EDGE_COLS,
         'benched_segment', 'benched_reason', 'benched_total_segment',
         'edge_gate_passed', 'edge_gate_reason',
         'pick_weight', 'suggested_stake', 'bankroll_action', 'bankroll_reason',
     ]
     for c in new_cols:
-        if c in df.columns or c in ('raw_over_under_pick', 'ou_proven', 'benched_segment', 'benched_reason', 'benched_total_segment'):
+        if c in df.columns or c in ('raw_over_under_pick', 'ou_proven', 'benched_segment', 'benched_reason', 'benched_total_segment') or (c in EDGE_COLS and any(c in r for r in records)):
             res[c] = pd.Series([r.get(c) for r in records], index=df.index, dtype=object)
     for bc in ('ou_proven', 'benched_segment', 'benched_total_segment'):
         if bc in res.columns:
@@ -311,6 +326,14 @@ def annotate_file(path: Path, segs: Optional[Dict[Tuple[str, str], Dict[str, Any
     for c in ('raw_over_under_pick', 'ou_proven', 'benched_segment', 'benched_reason', 'benched_total_segment'):
         if c not in new_fields:
             new_fields.append(c)
+    for r in out_rows:
+        for c in EDGE_COLS:
+            if c in r and c not in new_fields:
+                new_fields.append(c)
+    for r in out_rows:
+        for c in EDGE_COLS:
+            if c in new_fields and r.get(c) is None:
+                r[c] = ''
     _write_csv(Path(path), new_fields, out_rows)
     return out_rows
 
@@ -327,6 +350,10 @@ def annotate_day(day: str, picks_dir: Path = PICKS_DIR) -> Dict[str, Any]:
             'benched_rows': sum(1 for r in rows if r.get('benched_segment')),
             'edge_passed': sum(1 for r in rows if r.get('edge_gate_passed') is True or _s(r.get('edge_gate_passed')).lower() == 'true'),
         }
+        v2 = d / f'picks-v2-{day}.csv'
+        if v2.exists():
+            from qiso.market_disagree import annotate_v2
+            annotate_v2(base, v2)
     return res
 
 
@@ -626,6 +653,8 @@ def inject_daily_phase1(doc: str, daily: Optional[Path] = None) -> str:
             'benched_t': b_t,
             'benched_t_label': b_t_info['label'] if b_t_info else '',
             'edge_ok': edge_ok,
+            'edge_pts': ep,
+            'md_flag': md_flag,
         }
 
     edge_counter = {'n': 0, 'total': 0}
@@ -657,6 +686,10 @@ def inject_daily_phase1(doc: str, daily: Optional[Path] = None) -> str:
                 pick_inner, count=1,
             )
             pick_inner += _v2_note_html(info['raw_pick'], info['raw_prob'], info['v2_pick'])
+        if not info['md_flag'] and not info['benched_w'] and info['edge_pts'] is not None:
+            from qiso.edge_filter import _badge
+            pick_inner = re.sub(r'<span class="edge3-badge[^"]*"[^>]*>.*?</span>',
+                                lambda _m: _badge(info['edge_pts']), pick_inner, flags=re.S)
         if info['benched_w'] and 'class="benched-badge"' not in pick_inner:
             pick_inner = re.sub(
                 r'<span class="edge3-badge[^"]*"[^>]*>.*?</span>',
@@ -718,6 +751,11 @@ def inject_daily_phase1(doc: str, daily: Optional[Path] = None) -> str:
             pm = re.search(r'(<div class="pick-call">.*?</div>)', card, re.S)
             if pm:
                 card = card[:pm.end()] + _v2_note_html(info['raw_pick'], info['raw_prob'], info['v2_pick']) + card[pm.end():]
+        if not info['md_flag'] and not info['benched_w'] and info['edge_pts'] is not None:
+            from qiso.edge_filter import _badge
+            card = re.sub(r'<span class="edge3-badge[^"]*"[^>]*>.*?</span>',
+                          lambda _m: _badge(info['edge_pts']), card, flags=re.S)
+            card = re.sub(r'data-edge3="[01]"', f'data-edge3="{1 if info["edge_ok"] else 0}"', card)
         if info['benched_w'] and 'class="benched-badge"' not in card:
             card = card.replace('data-edge3="1"', 'data-edge3="0"')
             pm = re.search(r'(<div class="pick-call">.*?</div>)', card, re.S)
