@@ -24,8 +24,10 @@ DAY="$(TZ=America/Los_Angeles date +%F)"
 AUD="reports/daily/audits"; mkdir -p "$AUD" logs data/ledger
 LOG="logs/run_daily-$DAY.log"
 STATUS=0
-step() { echo; echo "=== [$(date '+%F %T %Z')] $*"; }
-run() { "$@" || { echo "!!! step failed (exit $?): $*"; STATUS=1; return 1; }; }
+CURRENT_STEP="startup"
+step() { CURRENT_STEP="$*"; echo; echo "=== [$(date '+%F %T %Z')] $*"; }
+run() { "$@" || { echo "!!! step failed (exit $?): $*"; STATUS=1; "$PY" -m qiso.run_status fail "$CURRENT_STEP" --command "$*" || true; return 1; }; }
+export QISO_FULL_DAILY_RUN=1
 
 if [ ! -x "$PY" ]; then
   python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt
@@ -33,6 +35,7 @@ fi
 
 {
 echo "QISO daily run for Pacific date $DAY (sports: $SPORTS, days: $DAYS, online: $ONLINE)"
+"$PY" -m qiso.run_status start "$DAY" || true
 
 FRESH=""
 if [ "$ONLINE" = 1 ]; then
@@ -105,7 +108,7 @@ fi
 
 step "Sharp Totals: capture daily Over/Under bets and money splits (display only)"
 if [ "$ONLINE" = 1 ]; then
-  "$PY" -m qiso.sharp_totals --sync-live || echo "!!! Sharp Totals capture failed (QISO picks unchanged)"
+  "$PY" -m qiso.sharp_totals --sync-live || { echo "!!! Sharp Totals capture failed (QISO picks unchanged)"; "$PY" -m qiso.run_status warn "Sharp Totals feed unavailable" || true; }
 else
   echo "offline mode: Sharp Totals capture skipped"
 fi
@@ -118,6 +121,8 @@ if [ "$SERVE" = 1 ]; then
   step "web service on port $PORT"
   PORT="$PORT" run ./ensure_web.sh
 fi
+step "record daily run status"
+"$PY" -m qiso.run_status finish "$DAY" --exit-code "$STATUS" || true
 step "done (status=$STATUS)"
 exit "$STATUS"
 } 2>&1 | tee -a "$LOG"

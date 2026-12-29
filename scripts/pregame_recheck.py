@@ -93,7 +93,9 @@ def main() -> int:
         'dry_run': args.dry_run,
     }
     if not hits or args.dry_run:
-        print(json.dumps(summary, indent=2))
+        check_edges(summary, day, write=not args.dry_run)
+        print(json.dumps(summary, indent=2, default=str))
+        print_edges(summary)
         return 0
 
     if str(ROOT) not in sys.path:
@@ -113,11 +115,37 @@ def main() -> int:
     summary['market_disagree'] = annotate_md(day, PICKS_DIR)
     summary['phase1'] = annotate_phase1(day, PICKS_DIR)
 
+    check_edges(summary, day, write=True)
+
     rb = subprocess.run([sys.executable, str(ROOT / 'live_board.py')], cwd=ROOT, capture_output=True, text=True, timeout=120)
     summary['live_board_rc'] = rb.returncode
 
     print(json.dumps(summary, indent=2, default=str))
+    print_edges(summary)
     return 0
+
+
+def check_edges(summary, day, write=True):
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    try:
+        from qiso.daily_changes import update_edges
+        result = update_edges(day, write=write, source='pregame_recheck')
+        summary['edge_alerts'] = result['alerts']
+    except Exception as exc:
+        summary['edge_alerts_error'] = f'{type(exc).__name__}: {exc}'
+
+
+def print_edges(summary):
+    if summary.get('edge_alerts_error'):
+        print('EDGE MOVE ALERTS: ERROR - ' + summary['edge_alerts_error'])
+        return
+    from qiso.daily_changes import alert_text
+    alerts = summary.get('edge_alerts') or []
+    prefix = ' (dry run, saved data only)' if summary.get('dry_run') else ''
+    print(f'EDGE MOVE ALERTS (> 2.0 pts since posting){prefix}: {len(alerts)}')
+    for a in alerts:
+        print('- ' + alert_text(a))
 
 
 if __name__ == '__main__':

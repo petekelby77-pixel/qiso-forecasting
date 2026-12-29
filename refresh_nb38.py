@@ -76,13 +76,41 @@ def main() -> int:
     except Exception as exc:
         out['phase1'] = f'failed: {type(exc).__name__}: {exc}'
     try:
+        from qiso.daily_changes import generate as generate_changelog
+        out['changelog'] = generate_changelog(day)
+    except Exception as exc:
+        out['changelog'] = f'failed: {type(exc).__name__}: {exc}'
+    try:
+        from qiso.daily_changes import update_edges
+        edge_result = update_edges(day, source='refresh')
+        out['edge_alerts'] = edge_result['alerts']
+        out['edge_tracking'] = {'tracked': edge_result['tracked'], 'alerts': len(edge_result['alerts'])}
+    except Exception as exc:
+        out['edge_tracking'] = f'failed: {type(exc).__name__}: {exc}'
+    try:
         subprocess.run([sys.executable, str(ROOT / 'live_board.py')], cwd=ROOT, check=True, timeout=120, capture_output=True)
         out['board'] = 'rendered'
     except Exception as exc:
         out['board'] = f'failed: {type(exc).__name__}: {exc}'
+    try:
+        from qiso.run_status import record_refresh
+        out['run_status'] = record_refresh(day, out)
+    except Exception as exc:
+        out['run_status'] = f'failed: {type(exc).__name__}: {exc}'
     print(json.dumps(out, indent=1, default=str))
     return 0
 
 
 if __name__ == '__main__':
-    sys.exit(main())
+    try:
+        rc = main()
+    except Exception as exc:
+        try:
+            from qiso.run_status import record_refresh
+            args = [a for a in sys.argv[1:] if not a.startswith('--')]
+            failed_day = args[0] if args else datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
+            record_refresh(failed_day, {}, crash=f'{type(exc).__name__}: {exc}')
+        except Exception:
+            pass
+        raise
+    sys.exit(rc)

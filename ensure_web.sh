@@ -14,6 +14,6 @@ if ours; then echo "restarting web service (pid $(cat $PIDFILE))"; kill "$(cat $
 if curl -fsS -m 3 -o /dev/null "http://127.0.0.1:$PORT/" 2>/dev/null; then
   echo "port $PORT is held by a different service; set PORT to another port" >&2; exit 1
 fi
-PORT="$PORT" nohup "$PY" web_service.py >> logs/web_service.log 2>&1 &
+PORT="$PORT" QISO_FULL_DAILY_RUN=0 nohup "$PY" web_service.py >> logs/web_service.log 2>&1 &
 echo $! > "$PIDFILE"; sleep 2
 healthy && echo "web service started on $PORT (pid $(cat $PIDFILE))" || { echo "web service failed to start" >&2; exit 1; }

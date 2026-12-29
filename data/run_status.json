@@ -1,0 +1,23 @@
+{
+ "version": 1,
+ "day": "2026-12-29",
+ "source": "run_daily",
+ "started_at_utc": "2026-12-29T15:03:58+00:00",
+ "errors": [],
+ "warnings": [
+  "Corrupted odds history file was repaired before the successful retry",
+  "30 settlements skipped (start mismatch: 30)"
+ ],
+ "steps_failed": [],
+ "initialized_from": "logs/run_daily-2026-12-29.log and reports/daily/audits",
+ "daily_errors": [],
+ "daily_warnings": [
+  "Corrupted odds history file was repaired before the successful retry",
+  "30 settlements skipped (start mismatch: 30)"
+ ],
+ "status": "warning",
+ "success": true,
+ "finished_at_utc": "2026-12-29T15:04:50+00:00",
+ "finished_at_pt": "Dec 29, 7:04 AM PT",
+ "last_success_at_utc": "2026-12-29T15:04:50+00:00"
+}

@@ -402,8 +402,34 @@ _INTUITION_ENTRY_RE = re.compile(r'^/api/intuition/([A-Za-z0-9_-]+)$')
 _INTUITION_GRADE_RE = re.compile(r'^/api/intuition/([A-Za-z0-9_-]+)/grade$')
 
 
+def _add_home_changes(doc):
+    try:
+        from qiso.daily_changes_view import inject
+        doc = inject(doc, 'home')
+    except Exception:
+        import traceback
+        traceback.print_exc()
+    try:
+        from qiso.run_status import badge_html
+        if 'id="qiso-run-status"' not in doc:
+            badge = badge_html()
+            i = doc.rfind('</body>')
+            doc = doc[:i] + badge + doc[i:] if i >= 0 else doc + badge
+    except Exception:
+        import traceback
+        traceback.print_exc()
+    return doc
+
+
 class Handler(BaseHTTPRequestHandler):
     def _send(self, body, ctype, code=200):
+        # Add About and History links to the shared navigation.
+        if isinstance(body, (bytes, bytearray)) and 'html' in str(ctype).lower() and code == 200:
+            try:
+                from qiso.extra_nav import add_links
+                body = add_links(bytes(body).decode('utf-8'), urlparse(self.path).path).encode('utf-8')
+            except Exception:
+                pass
         # NB-32: official Rock City Read Open Graph / Twitter link-preview tags on every HTML page.
         if isinstance(body, (bytes, bytearray)) and 'html' in str(ctype).lower() and code == 200:
             try:
@@ -534,6 +560,13 @@ class Handler(BaseHTTPRequestHandler):
                     body = inject_daily_phase1(body.decode('utf-8'), daily=DAILY).encode('utf-8')
                 except Exception:
                     pass
+            if path == '/daily':
+                try:
+                    from qiso.daily_changes_view import inject as inject_daily_changes
+                    body = inject_daily_changes(body.decode('utf-8'), 'daily').encode('utf-8')
+                except Exception:
+                    import traceback
+                    traceback.print_exc()
             self._send(body, 'text/html; charset=utf-8')
             return
 
@@ -783,6 +816,28 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(503, 'Human Intuition unavailable')
             return
 
+        if path in ('/about', '/history', '/history/journal', '/api/run-status'):
+            try:
+                if path == '/about':
+                    from qiso.about_page import render as render_about
+                    doc = render_about()
+                elif path == '/history/journal':
+                    from qiso.tools_pages import render_history_page
+                    doc = render_history_page()
+                elif path == '/history':
+                    from qiso.pick_history import render as render_history
+                    doc = render_history(qs)
+                else:
+                    from qiso.run_status import evaluate
+                    self._send(json.dumps(evaluate()).encode('utf-8'), 'application/json; charset=utf-8')
+                    return
+                self._send(doc.encode('utf-8'), 'text/html; charset=utf-8')
+            except Exception:
+                import traceback
+                traceback.print_exc()
+                self.send_error(503, 'Page unavailable')
+            return
+
         if path in ('/bankroll', '/lab', '/history', '/versus'):
             try:
                 from qiso import tools_pages
@@ -807,6 +862,7 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 from qiso.command_center import render as render_command_center
                 doc = render_command_center(daily=DAILY, live=LIVE)
+                doc = _add_home_changes(doc)
                 self._send(doc.encode('utf-8'), 'text/html; charset=utf-8')
                 return
             except Exception:
@@ -867,6 +923,7 @@ class Handler(BaseHTTPRequestHandler):
                 doc = tighten_home(doc)
             except Exception:
                 pass
+            doc = _add_home_changes(doc)
             self._send(doc.encode(), 'text/html; charset=utf-8')
             return
         body = json.dumps({'ok': True} if path == '/healthz' else s).encode()
@@ -1008,6 +1065,19 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(json.dumps(log_top_picks(ids), default=str).encode(), 'application/json')
             except Exception:
                 self.send_error(503, 'Human Intuition unavailable')
+            return
+
+        if path == '/api/intuition/card':
+            try:
+                from qiso.card_intuition import add as add_card_entry
+                entry, err = add_card_entry(payload)
+                if err:
+                    self._send(json.dumps({'ok': False, 'error': err}).encode(), 'application/json', 400)
+                    return
+                self._send(json.dumps({'ok': True, 'entry': entry}, default=str).encode(), 'application/json', 201)
+            except Exception:
+                self._send(json.dumps({'ok': False, 'error': 'Human Intuition unavailable'}).encode(),
+                           'application/json', 503)
             return
 
         if path == '/api/intuition':
