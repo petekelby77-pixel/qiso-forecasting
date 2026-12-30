@@ -111,6 +111,13 @@ Acceptance:
 - A documented provider comparison and cost/coverage recommendation exists.
 - Existing ESPN behavior remains unchanged absent approval.
 
+Progress update (2026-12-30):
+- Existing odds path is ESPN scoreboard data, with an optional The Odds API adapter enabled only when `THE_ODDS_API_KEY` is configured. The adapter requests US-region h2h, spreads, and totals for NFL, NBA, CFB, CBB, NHL, and EPL; it writes raw payload envelopes with hashes and redacts the key in the stored URL.
+- The Odds API's published free tier is limited to 25 requests/day, NBA + MLB, and moneylines; its Professional tier is listed at $29/month for 20,000 requests/month, 25 sports, and h2h/spreads/totals. That free tier does not meet QISO's six-league/full-main-market adapter scope.
+- TheRundown advertises a $0 tier with five-minute-delayed pregame moneylines, spreads, and totals from DraftKings, FanDuel, and BetMGM, with 20,000 data points/day and 200,000/month. Its own pricing FAQ describes Free as for internal/personal use; public display rights therefore need separate confirmation or a paid license before use on the public QISO site.
+- SportsDataIO publishes no fixed price for its production odds feed; pricing is scoped to leagues, data, and use case. Its free trial uses scrambled data and is unsuitable for real forecasts or public display.
+- No provider has been connected, no key has been added, and no paid plan has been selected. ESPN remains the existing no-new-key baseline.
+
 ## Execution order
 
 1. Ledger verification and isolated persistence tests.
