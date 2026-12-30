@@ -163,7 +163,7 @@ def test_record_headline_is_current_ledger_record():
     # Informational: headline comes from the graded ledger and must be untouched by the widget.
     _, doc = _get('/record')
     assert f"<div class=\"n\">{_rec(o)}</div>" in doc and o['n'] == o['w'] + o['l']
-    assert _pct(o['pct']) == '71.1%'
+    assert _pct(o['pct']) in doc
 
 
 # ------------------------------------------------------------ parlay guardrail
