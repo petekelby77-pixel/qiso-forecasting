@@ -455,6 +455,7 @@ def sharp_panel_html(picks_dir: Path = PICKS_DIR) -> str:
     data = _sharp_data(picks_dir)
     splits, edges = data['splits'], data['edges']
     e = html.escape
+    badge = lambda actionable: '<span class="badge high">Model agrees</span>' if actionable else '<span class="badge low">Model does not clear vig</span>'
     parts = ['<section class="sharp-panel" id="sharp-panel" hidden aria-label="Sharp Action">',
              '<div class="sharp-head"><span class="sharp-bolt" aria-hidden="true">&#9889;</span>'
              '<h2 class="sharp-title">Sharp Action</h2>'
@@ -470,7 +471,7 @@ def sharp_panel_html(picks_dir: Path = PICKS_DIR) -> str:
             f'<td class="mono">{e(r["dk"])}</td><td class="mono">{e(r["kalshi"])}</td>'
             f'<td><span class="sharp-gap">{r["gap"]:.1f} pts</span></td>'
             f'<td class="mono">{_pct(r["model_pct"])}</td>'
-            f'<td>{"<span class=\"badge high\">Model agrees</span>" if r["actionable"] else "<span class=\"badge low\">Model does not clear vig</span>"}</td></tr>'
+            f'<td>{badge(r["actionable"])}</td></tr>'
             for r in splits)
         parts.append('<h3 class="sharp-sub">DraftKings vs Kalshi splits</h3><div class="table-wrap sharp-table"><table>'
                      '<thead><tr><th>League</th><th>Game</th><th>Market</th><th>Side</th><th>DraftKings</th><th>Kalshi</th>'
