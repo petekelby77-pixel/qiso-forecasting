@@ -707,6 +707,15 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(json.dumps(meta).encode(), 'application/json')
             return
 
+        if path == '/dashboard-preview':
+            try:
+                from qiso.dashboard_preview import render_dashboard_preview
+                self._send(render_dashboard_preview().encode('utf-8'), 'text/html; charset=utf-8')
+            except Exception:
+                logging.exception('Dashboard preview failed')
+                self.send_error(503, 'Dashboard preview unavailable')
+            return
+
         if path == '/simulator':
             try:
                 from qiso.simulator import render_simulator_page
