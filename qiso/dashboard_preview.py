@@ -112,7 +112,7 @@ background:linear-gradient(145deg,rgba(17,31,46,.96),rgba(5,10,17,.98));box-shad
 .metric small{{color:#7f96a8}}
 .footer{{margin-top:22px;padding:14px;text-align:center;color:#7d93a5;border-top:1px solid rgba(232,189,98,.35);font-size:.72rem;letter-spacing:.12em}}
 @media(max-width:1050px){{.departments{{grid-template-columns:repeat(3,minmax(0,1fr))}}}}
-@media(max-width:680px){{.wrap{{padding:10px 10px 28px}}.masthead{{padding:13px;gap:10px}}.crest{{width:54px;height:60px;flex-basis:54px}}.tagline{{display:none}}.nav{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}.nav a{{text-align:center;padding:10px 5px;font-size:.68rem}}.hero{{grid-template-columns:1fr;padding:22px 17px}}.orbit{{width:150px;grid-row:1}}.departments{{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}.tile{{min-height:168px;padding:13px 11px}}.tile strong{{font-size:.78rem}}.metrics{{grid-template-columns:1fr}}}
+@media(max-width:680px){{.wrap{{padding:10px 10px 28px}}.masthead{{padding:13px;gap:10px}}.crest{{width:54px;height:60px;flex-basis:54px}}.tagline{{display:none}}.nav{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}.nav a{{text-align:center;padding:10px 5px;font-size:.68rem}}.hero{{grid-template-columns:1fr;padding:22px 17px}}.orbit{{width:150px;grid-row:1}}.departments{{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}.tile{{min-height:168px;padding:13px 11px}}.tile strong{{font-size:.78rem}}.metrics{{grid-template-columns:1fr}}}}
 @media(prefers-reduced-motion:reduce){{*{{transition:none!important}}}}
 </style></head><body><div class="wrap">
 <header class="masthead">
