@@ -89,6 +89,12 @@ Acceptance:
 - Output includes generation time, source checksums, row counts, and validation results.
 - No outcome is inferred or invented.
 
+Progress update (2026-12-30):
+- The archive reader is strictly read-only; repository search found no reproducible builder or refresh command for `data/kalshi_benchmark_archive.json`.
+- The archive's declared source is `/workspace/predictions/kalshi_tracker_handoff_2026-12-26.json`, outside the repository. The related NB-46 test explicitly skips its source-data check when that handoff file is absent.
+- `data/kalshi_gates_snapshot.json` preserves a Dec 26 snapshot and names the same external handoff as its source. It is not a replacement for the full archive input.
+- The handoff was not found in the checked repository or the Library search results. Therefore no refresh has been generated. Rebuilding from the existing archive would only repackage old data and would falsely imply a fresh source refresh.
+
 ## Workstream 5 — Odds feed review
 
 Current evidence:
