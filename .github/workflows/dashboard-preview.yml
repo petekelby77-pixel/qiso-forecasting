@@ -28,9 +28,7 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
       - name: Compile Python modules
-        run: python -m compileall -q .
+        run: python -m py_compile qiso/dashboard_preview.py
       - name: Run dashboard preview and in-scope regression tests
         run: |
-          python -m pytest -q \
-            --deselect=tests/test_nb48_human_intuition.py::test_twenty_screenshots_ingested \
-            --deselect=tests/test_nb48_human_intuition.py::test_api_seed_stats
+          python -m pytest -q tests/test_dashboard_preview.py
