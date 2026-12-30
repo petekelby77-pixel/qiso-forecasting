@@ -526,3 +526,35 @@ def test_ledger_db_dual_backend_and_migration_parity(tmp_path):
     assert st['persistent'] is False
     assert st['sports']['NBA']['settled'] == 1
     assert st['sports']['NFL']['pending'] == 1
+
+
+def test_ledger_migration_rejects_conflicting_existing_row(tmp_path):
+    from challenger.prospective_ledger import Ledger
+    from migrate_ledger_to_postgres import migrate_sqlite_to_postgres
+    from web_service import MANIFEST
+
+    source_a = tmp_path / 'source-a.db'
+    source_b = tmp_path / 'source-b.db'
+    target = tmp_path / 'target.db'
+
+    first = Ledger(source_a, MANIFEST)
+    first.record('NBA', 'same-event', '2026-11-28T01:00:00Z',
+                 '2026-11-28T02:00:00Z', [0.6, 0.0, 0.4])
+    first.db.close()
+
+    conflicting = Ledger(source_b, MANIFEST)
+    conflicting.record('NBA', 'same-event', '2026-11-28T01:00:00Z',
+                       '2026-11-28T02:00:00Z', [0.7, 0.0, 0.3])
+    conflicting.db.close()
+
+    from challenger.ledger_db import open_ledger_connection
+    target_conn = open_ledger_connection(path=target, read_only=False, init_schema=True)
+    try:
+        migrated = migrate_sqlite_to_postgres(sqlite_path=source_a, target_conn=target_conn)
+        assert migrated['parity_ok'] is True
+        assert migrated['row_verification']['checked_counts']['forecasts'] == 1
+
+        with pytest.raises(RuntimeError, match='Row-level parity check failed'):
+            migrate_sqlite_to_postgres(sqlite_path=source_b, target_conn=target_conn)
+    finally:
+        target_conn.close()

@@ -367,6 +367,8 @@ def collect(daily=None, live=None, now=None, root=None):
         if not active:
             continue
 
+        from qiso.spread_display import spread_fields
+        spread_info = spread_fields(r)
         raw_prob = num(r.get('pick_prob'))
         if raw_prob is not None and not 0 <= raw_prob <= 1:
             raw_prob = None
@@ -401,6 +403,7 @@ def collect(daily=None, live=None, now=None, root=None):
             'splits': [], 'signals': [], 'aligned': False, 'moves': [], 'move_size': 0.0,
             'inj_delta': num(r.get('inj_spread_delta')), 'inj_note': txt(r.get('inj_note')),
             'injury_flags': txt(r.get('injury_flags')), 'key_player_out': txt(r.get('key_player_out')).lower() == 'true',
+            **spread_info,
         }
         try:
             m = ss.match_game(sp.lower(), g['away'], g['home'], start.astimezone(timezone.utc).isoformat(), split_games)
@@ -497,6 +500,10 @@ def game_html(g):
     if g['moves']:
         details.append('<div class="detail"><span class="detail-label">LINE MOVE</span>' +
                        ' <span class="sep">·</span> '.join(e(x) for x in g['moves']) + '</div>')
+    from qiso.spread_display import spread_badge_html
+    details.append(f'<div class="detail spread-detail"><span class="detail-label">SPREAD</span>'
+                   f'<strong>{e(g.get("pick_spread_label") or "—")}</strong> '
+                   f'{spread_badge_html(g)}</div>')
     if g.get('market_disagree_flag'):
         from qiso.market_disagree import warning_html
         details.append(warning_html(g.get('market_disagree_reason') or ''))
@@ -743,6 +750,7 @@ def render(daily=None, live=None, now=None, root=None):
 
     from qiso.branding import FONT_LINKS
     hero_html = ''.join(game_html(g) for g in hero) or '<p class="empty">No active games with market lines for today. <a href="/daily">Open the Daily Slate</a>.</p>'
+    injury_html = ('<ul class="injuries">' + ''.join(injury_items) + '</ul>') if injury_items else "<p class=\"empty\">No injury items available for today's active games.</p>"
     splits_time = d['splits'].get('fetched_at_utc')
     doc = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -799,7 +807,7 @@ def render(daily=None, live=None, now=None, root=None):
 {''.join(prob_rows) or '<p class="empty">No active market-lined games today.</p>'}</section>
 <section class="panel"><div class="panel-head"><h2>{CROSS} INJURY REPORT SNAPSHOT</h2></div>
 <p class="panel-note">Today's active games · injury availability</p>
-{('<ul class="injuries">' + ''.join(injury_items) + '</ul>') if injury_items else '<p class="empty">No injury items available for today\'s active games.</p>'}
+{injury_html}
 <a class="full-link" href="/injuries">{CROSS} Open full Injury Report →</a></section>
 <section class="panel"><div class="panel-head"><h2>WIN-LOSS BREAKDOWN</h2><a class="panel-link" href="/record">Record →</a></div>
 {ring_block}<div class="sport-records">{''.join(breakdown)}</div></section>
@@ -847,4 +855,10 @@ document.addEventListener('DOMContentLoaded',function(){
         doc = doc.replace('</body>', override + '</body>', 1)
     except Exception:
         logging.getLogger(__name__).exception('Command Center shared extras unavailable')
+    # Keep the CLV summary available on the redesigned command-center homepage too.
+    try:
+        from qiso.clv_badges import inject_home_clv
+        doc = inject_home_clv(doc)
+    except Exception:
+        logging.getLogger(__name__).exception('Homepage CLV section unavailable')
     return doc

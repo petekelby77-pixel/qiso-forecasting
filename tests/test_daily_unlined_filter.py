@@ -137,14 +137,18 @@ def test_logo_route_and_pages_reference_logo():
         assert _get(server, '/static/rcr-banner-alt.jpg')[0] == 200
         assert _get(server, '/static/../web_service.py')[0] == 404
         assert _get(server, '/static/nope.jpg')[0] == 404
-        for path in ('/', '/daily'):
-            code, _, page = _get(server, path)
-            assert code == 200
-            text = page.decode('utf-8')
-            assert 'src="/static/rcr-qiso-logo.jpg"' in text, path
-            assert 'alt="RCR Rock City Read — Powered by QISO"' in text, path
-        home = _get(server, '/')[2].decode('utf-8')
-        assert home.index('id="site-logo"') < home.index('id="first-screen"')
+        code, _, page = _get(server, '/')
+        assert code == 200
+        home = page.decode('utf-8')
+        # The current homepage uses the bronze chip wordmark in the command-center header.
+        assert 'src="/static/rcr-bronze-logo.jpg"' in home
+        assert 'Rock City Read' in home and 'POWERED BY QISO' in home
+        assert home.index('class="header"') < home.index('<main>')
+        code, _, page = _get(server, '/daily')
+        assert code == 200
+        daily = page.decode('utf-8')
+        assert 'src="/static/rcr-qiso-logo.jpg"' in daily
+        assert 'alt="RCR Rock City Read — Powered by QISO"' in daily
     finally:
         server.shutdown()
 

@@ -102,14 +102,14 @@ def _fmt_pt(ts: Optional[datetime]) -> str:
     return ts.astimezone(PT).strftime('%b %-d, %-I:%M %p PT')
 
 
-def _read_feed_local(sport: str, inj_dir: Path) -> Tuple[Optional[pd.DataFrame], str, Optional[datetime]]:
+def _read_feed_local(sport: str, inj_dir: Path, now: Optional[datetime] = None) -> Tuple[Optional[pd.DataFrame], str, Optional[datetime]]:
     """Local-only read of the cached ESPN feed (never fetches)."""
     if sport not in IA.FEED_SPORTS:
         return None, 'No live ESPN injury feed for this league', None
     p = Path(inj_dir) / f'{sport}.csv'
     if not p.exists():
         if sport == 'cfb':
-            fb = _cfb_fallback_local(inj_dir)
+            fb = _cfb_fallback_local(inj_dir, now)
             if fb is not None:
                 return fb
         return None, 'ESPN injury feed not cached yet (background refresh pending)', None
@@ -117,21 +117,21 @@ def _read_feed_local(sport: str, inj_dir: Path) -> Tuple[Optional[pd.DataFrame],
         df = pd.read_csv(p, dtype={'team_id': str})
     except Exception as exc:
         if sport == 'cfb':
-            fb = _cfb_fallback_local(inj_dir)
+            fb = _cfb_fallback_local(inj_dir, now)
             if fb is not None:
                 return fb
         return None, f'ESPN injury file unreadable: {type(exc).__name__}', None
     if df.empty:
         if sport == 'cfb':
-            fb = _cfb_fallback_local(inj_dir)
+            fb = _cfb_fallback_local(inj_dir, now)
             if fb is not None:
                 return fb
         return None, 'ESPN injury feed empty', None
     upd = pd.to_datetime(df.get('updated'), utc=True, errors='coerce')
     newest = upd.max()
-    if pd.isna(newest) or (pd.Timestamp(datetime.now(timezone.utc)) - newest).days > IA.STALE_DAYS:
+    if pd.isna(newest) or (pd.Timestamp(now or datetime.now(timezone.utc)) - newest).days > IA.STALE_DAYS:
         if sport == 'cfb':
-            fb = _cfb_fallback_local(inj_dir)
+            fb = _cfb_fallback_local(inj_dir, now)
             if fb is not None:
                 return fb
         return None, f'ESPN {sport.upper()} injury feed stale (no current reports)', None
@@ -139,11 +139,11 @@ def _read_feed_local(sport: str, inj_dir: Path) -> Tuple[Optional[pd.DataFrame],
     return df, 'ok', mtime
 
 
-def _cfb_fallback_local(inj_dir: Path) -> Optional[Tuple[pd.DataFrame, str, Optional[datetime]]]:
+def _cfb_fallback_local(inj_dir: Path, now: Optional[datetime] = None) -> Optional[Tuple[pd.DataFrame, str, Optional[datetime]]]:
     """NB-49: fresh KOOGA bowl availability for CFB (no network on the request path)."""
     try:
         from qiso import cfb_availability as CFB
-        df, note, mt = CFB.load_cfb_fallback(Path(inj_dir), allow_fetch=False)
+        df, note, mt = CFB.load_cfb_fallback(Path(inj_dir), allow_fetch=False, now=now)
     except Exception:
         return None
     if df is None or df.empty:
@@ -199,12 +199,13 @@ def _load_splits() -> Dict[str, Any]:
         return {}
 
 
-def build_report(picks_dir: Path = IA.PICKS_DIR, inj_dir: Path = IA.INJ_DIR) -> Dict[str, Any]:
+def build_report(picks_dir: Path = IA.PICKS_DIR, inj_dir: Path = IA.INJ_DIR,
+                 now: Optional[datetime] = None) -> Dict[str, Any]:
     path, day = latest_picks(picks_dir)
     report: Dict[str, Any] = {'day': day, 'games': [], 'coverage': {}, 'kpis': {}, 'splits_fetched_pt': ''}
     feeds: Dict[str, Tuple[Optional[pd.DataFrame], str, Optional[datetime]]] = {}
     for sp in SPORTS:
-        feeds[sp] = _read_feed_local(sp, inj_dir)
+        feeds[sp] = _read_feed_local(sp, inj_dir, now=now)
         feed, note, mt = feeds[sp]
         report['coverage'][sp] = {'live': feed is not None, 'note': note, 'refreshed_pt': _fmt_pt(mt) if mt else ''}
     if path is None:

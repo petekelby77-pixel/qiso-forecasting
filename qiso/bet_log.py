@@ -679,15 +679,16 @@ def backfill_from_ledger(
         g_dt, s_dt = _parse_ts(generated), _parse_ts(start)
         date = s_dt.astimezone(PT).strftime('%Y-%m-%d') if s_dt else str(start)[:10]
         label = _sport_label(sport_l)
+        pick_phrase = _the(pick) if pick != 'draw' else 'a draw'
         if sport_l in QUARANTINED_SPORTS:
             category, status = 'league_gate', 'followed'
-            sentence = f'The system recorded the {label} forecast for {_the(pick) if pick != 'draw' else 'a draw'} on {game} as paper-only under the quarantine, rule followed.'
+            sentence = f'The system recorded the {label} forecast for {pick_phrase} on {game} as paper-only under the quarantine, rule followed.'
         elif g_dt and s_dt and g_dt < s_dt:
             category, status = 'pregame_timing', 'followed'
-            sentence = f'The system recorded the {label} forecast for {_the(pick) if pick != 'draw' else 'a draw'} on {game} before {when}, rule followed.'
+            sentence = f'The system recorded the {label} forecast for {pick_phrase} on {game} before {when}, rule followed.'
         elif g_dt and s_dt:
             category, status = 'pregame_timing', 'broken'
-            sentence = f'The system recorded the {label} forecast for {_the(pick) if pick != 'draw' else 'a draw'} on {game} after {when}, rule broken.'
+            sentence = f'The system recorded the {label} forecast for {pick_phrase} on {game} after {when}, rule broken.'
         else:
             continue
         entry = {

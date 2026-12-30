@@ -146,7 +146,7 @@ def test_injury_report_cfb_live_with_kooga(tmp_path):
     inj.mkdir()
     (inj / 'cfb.csv').write_text(STALE_ESPN)
     _write_kooga(inj)
-    rep = IR.build_report(picks_dir=_picks_copy(tmp_path), inj_dir=inj)
+    rep = IR.build_report(picks_dir=_picks_copy(tmp_path), inj_dir=inj, now=NOW)
     cov = rep['coverage']['cfb']
     assert cov['live'] is True and 'KOOGA bowl opt-out tracker' in cov['note'] and '2026-12-26' in cov['note']
     fenway = [g for g in rep['games'] if g['sport'] == 'cfb' and 'Pittsburgh' in g['home']]
@@ -166,7 +166,7 @@ def test_injury_report_stale_kooga_not_live(tmp_path):
     old = _kooga_frame().copy()
     old['updated'] = '2026-12-01T12:00Z'
     _write_kooga(inj, old)
-    rep = IR.build_report(picks_dir=_picks_copy(tmp_path), inj_dir=inj)
+    rep = IR.build_report(picks_dir=_picks_copy(tmp_path), inj_dir=inj, now=NOW)
     assert rep['coverage']['cfb']['live'] is False
 
 
@@ -186,12 +186,12 @@ def test_daily_stale_badge_and_cfb_kooga_overlay(tmp_path):
     inj = tmp_path / 'inj'
     inj.mkdir()
     (inj / 'cfb.csv').write_text(STALE_ESPN)
-    out = ia.inject_daily_injury_flags(DAILY_ROWS, inj_dir=inj)
+    out = ia.inject_daily_injury_flags(DAILY_ROWS, inj_dir=inj, now=NOW)
     # no KOOGA available: both unavailable rows flagged stale, adjusted NBA row untouched
     assert out.count('injury data stale</span>') == 2
     _write_kooga(inj)
-    out = ia.inject_daily_injury_flags(DAILY_ROWS, inj_dir=inj)
+    out = ia.inject_daily_injury_flags(DAILY_ROWS, inj_dir=inj, now=NOW)
     assert out.count('injury data stale</span>') == 1  # CBB only
     assert 'CFB availability' in out and 'Mason Heintschel' in out or 'Pittsburgh Panthers out' in out
     assert 'Pittsburgh Panthers out' in out
-    assert ia.inject_daily_injury_flags(out, inj_dir=inj) == out  # idempotent
+    assert ia.inject_daily_injury_flags(out, inj_dir=inj, now=NOW) == out  # idempotent

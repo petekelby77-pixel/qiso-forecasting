@@ -68,7 +68,8 @@ def test_existing_pages_link_to_intuition_and_record_intact():
         assert 'HUMAN INTUITION' in doc, path
     status, rec = _req('GET', '/record')
     assert 'Brier-vs-Market Gate' in rec
-    assert '1117–454' in rec
+    from qiso.record import record_stats, _rec
+    assert _rec(record_stats()['overall']) in rec
     assert 'nav-link pros-glow' in rec
     assert 'INJURY REPORT' in rec
 
@@ -118,6 +119,21 @@ def test_api_roundtrip_uses_temp_log(temp_log):
     assert status == 404
     d = json.loads(_req('GET', '/api/intuition')[1])
     assert d['summary']['logged'] == 1
+
+
+def test_api_intuition_failure_logs_traceback(monkeypatch, caplog):
+    import qiso.intuition as intuition
+
+    def fail_payload():
+        raise RuntimeError('diagnostic sentinel')
+
+    monkeypatch.setattr(intuition, 'api_payload', fail_payload)
+    with caplog.at_level('ERROR'):
+        status, body = _req('GET', '/api/intuition')
+
+    assert status == 503
+    assert 'Human Intuition handler failed' in caplog.text
+    assert 'diagnostic sentinel' in caplog.text
 
 
 def test_page_shows_zero_screenshots_honestly(temp_log):

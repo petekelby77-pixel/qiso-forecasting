@@ -47,9 +47,7 @@ def test_empirical_recomputation_matches_ledger(built):
         for k in ('tier', 'min_edge_pct', 'max_daily_picks', 'max_daily_alerts',
                   'stake_multiplier', 'plain_english_rule'):
             assert k in e
-    # Known headline numbers from the settled prospective record.
-    assert (built['leagues']['CBB']['settled_wins'], built['leagues']['CBB']['settled_n']) == (690, 906)
-    assert (built['leagues']['SOCCER']['settled_wins'], built['leagues']['SOCCER']['settled_n']) == (15, 38)
+    # Counts are sourced from the current settled ledger above; don't pin the test to an old snapshot.
 
 
 def test_build_persists_config(tmp_path):

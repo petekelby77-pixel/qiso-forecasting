@@ -1,7 +1,7 @@
 """Idempotent migration script: SQLite prospective.db -> PostgreSQL (DATABASE_URL).
 
 Copies every table and every row from data/ledger/prospective.db into PostgreSQL
-using ON CONFLICT DO NOTHING and verifies exact row-count parity (0 data loss).
+using ON CONFLICT DO NOTHING and verifies exact row-level parity (including conflicts).
 
 Usage:
   DATABASE_URL="postgresql://..." python migrate_ledger_to_postgres.py
@@ -52,6 +52,37 @@ def read_sqlite_tables(sqlite_path: Path) -> Dict[str, list]:
         con.close()
 
 
+def verify_target_rows(conn: Any, src_data: Dict[str, list]) -> Dict[str, Any]:
+    """Compare every source row with its target row using the table primary key."""
+    checked: Dict[str, int] = {}
+    mismatches = []
+    for table, cols, pk_cols in TABLES:
+        select_sql = ", ".join(cols)
+        where_sql = " AND ".join(f"{key}=?" for key in pk_cols)
+        checked[table] = 0
+        for source_row in src_data[table]:
+            row = dict(zip(cols, source_row))
+            key_values = tuple(row[key] for key in pk_cols)
+            target = conn.execute(
+                f"SELECT {select_sql} FROM {table} WHERE {where_sql}", key_values
+            ).fetchone()
+            checked[table] += 1
+            if target is None:
+                mismatches.append({"table": table, "key": list(key_values), "reason": "missing"})
+                continue
+            target_values = tuple(target)
+            if target_values != tuple(source_row):
+                differing = [
+                    col for col, expected, actual in zip(cols, source_row, target_values)
+                    if expected != actual
+                ]
+                mismatches.append({
+                    "table": table, "key": list(key_values),
+                    "reason": "value_mismatch", "columns": differing,
+                })
+    return {"checked_counts": checked, "mismatches": mismatches, "exact_match": not mismatches}
+
+
 def migrate_sqlite_to_postgres(
     sqlite_path: Path = DEFAULT_SQLITE_PATH,
     database_url: Optional[str] = None,
@@ -61,7 +92,7 @@ def migrate_sqlite_to_postgres(
     """Copy all rows from SQLite prospective.db into PostgreSQL idempotently.
 
     Returns a summary dict with source_counts, target_counts, inserted_counts, and parity_ok.
-    Raises RuntimeError if target row counts are less than source row counts.
+    Raises RuntimeError if any source row is missing or differs in the target.
     """
     url = database_url if database_url is not None else get_database_url()
     if target_conn is None and not is_postgres_url(url):
@@ -83,13 +114,20 @@ def migrate_sqlite_to_postgres(
             existing_counts[table] = int(conn.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0])
 
         if only_if_empty and all(existing_counts[t] >= source_counts[t] and source_counts[t] > 0 for t, _, _ in TABLES):
+            verification = verify_target_rows(conn, src_data)
+            if not verification["exact_match"]:
+                raise RuntimeError(
+                    "Existing target contains conflicting or missing source rows: "
+                    + json.dumps(verification["mismatches"][:20], sort_keys=True)
+                )
             return {
                 "skipped": True,
-                "reason": "target_already_populated",
+                "reason": "target_already_populated_and_verified",
                 "backend": getattr(conn, "backend", "postgres"),
                 "source_counts": source_counts,
                 "target_counts": existing_counts,
                 "inserted_counts": {t: 0 for t, _, _ in TABLES},
+                "row_verification": verification,
                 "parity_ok": True,
             }
 
@@ -114,10 +152,12 @@ def migrate_sqlite_to_postgres(
             table: int(conn.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0])
             for table, _, _ in TABLES
         }
-        parity_ok = all(target_counts[t] >= source_counts[t] for t, _, _ in TABLES)
+        row_verification = verify_target_rows(conn, src_data)
+        parity_ok = row_verification["exact_match"]
         if not parity_ok:
             raise RuntimeError(
-                f"Row-count parity check failed: source={source_counts}, target={target_counts}"
+                "Row-level parity check failed: "
+                + json.dumps(row_verification["mismatches"][:20], sort_keys=True)
             )
 
         return {
@@ -126,6 +166,7 @@ def migrate_sqlite_to_postgres(
             "source_counts": source_counts,
             "target_counts": target_counts,
             "inserted_counts": inserted_counts,
+            "row_verification": row_verification,
             "parity_ok": parity_ok,
         }
     finally:

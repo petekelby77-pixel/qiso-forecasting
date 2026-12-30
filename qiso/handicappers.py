@@ -44,32 +44,32 @@ def _num(v: Any) -> Optional[float]:
 
 
 def qiso_games(picks_dir: Path = PICKS_DIR) -> List[Dict[str, Any]]:
-    """Real QISO picks per game from the latest picks-v2 CSV (fallback: latest picks-*.csv)."""
+    """Load dated QISO slates so historical external picks are compared to their own game date."""
     d = Path(picks_dir)
-    files = sorted(d.glob('picks-v2-*.csv')) or sorted(d.glob('picks-2026-*.csv'))
-    if not files:
-        return []
+    files = sorted(set(d.glob('picks-v2-*.csv')) | set(d.glob('picks-2026-*.csv')))
     out: List[Dict[str, Any]] = []
-    try:
-        with open(files[-1], newline='', encoding='utf-8') as fh:
-            for r in csv.DictReader(fh):
-                away, home = (r.get('away') or '').strip(), (r.get('home') or '').strip()
-                if not away or not home:
-                    continue
-                out.append({
-                    'sport': (r.get('sport') or '').lower(), 'date': (r.get('start_pt') or '')[:10],
-                    'away': away, 'home': home,
-                    'pick': (r.get('pick') or '').strip(),
-                    'pick_prob': _num(r.get('pick_prob')),
-                    'ats_lean': (r.get('ats_lean') or '').strip(),
-                    'ou': (r.get('over_under_pick') or '').strip(),
-                    'home_spread': _num(r.get('market_home_spread')),
-                    'total': _num(r.get('market_total')),
-                })
-    except Exception:
-        return []
+    seen = set()
+    for path in files:
+        try:
+            with open(path, newline='', encoding='utf-8') as fh:
+                for r in csv.DictReader(fh):
+                    away, home = (r.get('away') or '').strip(), (r.get('home') or '').strip()
+                    if not away or not home:
+                        continue
+                    row = {
+                        'sport': (r.get('sport') or '').lower(), 'date': (r.get('start_pt') or '')[:10],
+                        'away': away, 'home': home, 'pick': (r.get('pick') or '').strip(),
+                        'pick_prob': _num(r.get('pick_prob')), 'ats_lean': (r.get('ats_lean') or '').strip(),
+                        'ou': (r.get('over_under_pick') or '').strip(),
+                        'home_spread': _num(r.get('market_home_spread')), 'total': _num(r.get('market_total')),
+                    }
+                    key = (row['sport'], row['date'], _norm(away), _norm(home))
+                    if key not in seen:
+                        seen.add(key)
+                        out.append(row)
+        except (OSError, csv.Error, UnicodeError):
+            continue
     return out
-
 
 def _norm(s: str) -> str:
     return re.sub(r'[^a-z0-9]', '', str(s or '').lower())
@@ -86,11 +86,12 @@ def _split_matchup(m: str) -> List[str]:
     return [t.strip() for t in re.split(r'\s+(?:vs\.?|@|at)\s+', m or '', flags=re.I) if t.strip()]
 
 
-def find_game(matchup: str, games: List[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
+def find_game(matchup: str, games: List[Dict[str, Any]], date: str = '') -> Optional[Dict[str, Any]]:
     teams = _split_matchup(matchup)
     if len(teams) != 2:
         return None
-    for g in games:
+    candidates = [g for g in games if str(g.get('date') or '')[:10] == str(date)[:10]] if date else games
+    for g in candidates:
         sides = (g['away'], g['home'])
         if all(any(_same_team(t, s) for s in sides) for t in teams) and \
                 not (_same_team(teams[0], sides[0]) and _same_team(teams[1], sides[0])):
@@ -109,7 +110,7 @@ def _fmt_spread(v: float) -> str:
 def compare(row: Dict[str, str], games: List[Dict[str, Any]]) -> Dict[str, str]:
     """Return {'badge': AGREE|FADE|NO MATCH, 'qiso': text, 'market': text}."""
     pick = (row.get('pick') or '').strip()
-    g = find_game(row.get('matchup') or '', games)
+    g = find_game(row.get('matchup') or '', games, str(row.get('date_pt') or row.get('date') or '')[:10])
     if g is None:
         return {'badge': 'NO MATCH', 'qiso': 'No QISO pick on file for this game', 'market': ''}
     m = re.match(r'^(over|under)\b', pick, re.I)

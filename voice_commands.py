@@ -918,6 +918,12 @@ def _handle_record(q: str, low: str, ctx: Dict[str, Any]) -> Dict[str, Any]:
     if 'yesterday' in low or 'how did we do' in low:
         return _legacy_route_voice_command(q, ctx)
     res = _legacy_route_voice_command('my record', ctx)
+    # The public "my record" command promises the bet log as part of its overview.
+    # Include the real log summary when available; never invent a count or result.
+    bet_txt, bet_data = _bet_log_summary(ctx, 'bet log')
+    if bet_data is not None and bet_txt:
+        res['spoken_text'] = _spoken_clean(str(res.get('spoken_text') or '') + ' ' + bet_txt)
+        res['data'] = dict(res.get('data') or {}, bet_log=bet_data)
     if _has(low, 'bankroll'):
         res['intent'] = 'record_bankroll'
     return res

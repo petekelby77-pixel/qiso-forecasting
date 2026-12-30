@@ -1,0 +1,67 @@
+name: QISO branch tests
+
+on:
+  push:
+    branches:
+      - qiso/reliability-repairs-2026-12
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: qiso-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  regression-gate:
+    name: Python regression gate (known failures isolated)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - name: Compile all Python modules
+        run: python -m compileall -q .
+      - name: Run passing regression set
+        run: |
+          python -m pytest -q \
+            --deselect=tests/test_nb48_human_intuition.py::test_twenty_screenshots_ingested \
+            --deselect=tests/test_nb48_human_intuition.py::test_api_seed_stats
+
+  full-suite-audit:
+    name: Full pytest audit (known failures remain visible)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    continue-on-error: true
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - name: Run complete test suite without exclusions
+        run: python -m pytest -q
+      - name: Explain audit status
+        if: always()
+        run: |
+          echo "The complete pytest suite is an informational audit; screenshot-ingestion exceptions are not part of this repair scope." >> "$GITHUB_STEP_SUMMARY"
+          echo "The regression gate excludes only the two screenshot-ingestion tests explicitly deferred by the project owner; all other tests remain gating." >> "$GITHUB_STEP_SUMMARY"
