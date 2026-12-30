@@ -2,6 +2,7 @@
 import html
 import re
 import json
+import logging
 import os
 import sqlite3
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -790,6 +791,7 @@ class Handler(BaseHTTPRequestHandler):
                 from qiso.intuition import render_intuition_page
                 self._send(render_intuition_page().encode('utf-8'), 'text/html; charset=utf-8')
             except Exception:
+                logging.exception('Human Intuition handler failed')
                 self.send_error(503, 'Human Intuition unavailable')
             return
 
@@ -805,6 +807,7 @@ class Handler(BaseHTTPRequestHandler):
                 self.end_headers()
                 self.wfile.write(body)
             except Exception:
+                logging.exception('Human Intuition handler failed')
                 self.send_error(503, 'Human Intuition unavailable')
             return
 
@@ -813,6 +816,7 @@ class Handler(BaseHTTPRequestHandler):
                 from qiso.intuition import api_payload
                 self._send(json.dumps(api_payload(), default=str).encode(), 'application/json')
             except Exception:
+                logging.exception('Human Intuition handler failed')
                 self.send_error(503, 'Human Intuition unavailable')
             return
 
@@ -954,6 +958,7 @@ class Handler(BaseHTTPRequestHandler):
                 return
             self._send(json.dumps({'ok': True, 'entry': entry}, default=str).encode(), 'application/json')
         except Exception:
+            logging.exception('Human Intuition grade handler failed')
             self.send_error(503, 'Human Intuition unavailable')
 
     def do_PATCH(self):
@@ -977,6 +982,7 @@ class Handler(BaseHTTPRequestHandler):
                 return
             self._send(json.dumps({'ok': True, 'deleted': m.group(1)}).encode(), 'application/json')
         except Exception:
+            logging.exception('Human Intuition grade handler failed')
             self.send_error(503, 'Human Intuition unavailable')
 
     def do_POST(self):
@@ -1050,6 +1056,7 @@ class Handler(BaseHTTPRequestHandler):
                     return
                 self._send(json.dumps(res, default=str).encode(), 'application/json')
             except Exception:
+                logging.exception('Human Intuition handler failed')
                 self.send_error(503, 'Human Intuition unavailable')
             return
 
@@ -1058,6 +1065,7 @@ class Handler(BaseHTTPRequestHandler):
                 from qiso.intuition import auto_grade
                 self._send(json.dumps(auto_grade(), default=str).encode(), 'application/json')
             except Exception:
+                logging.exception('Human Intuition handler failed')
                 self.send_error(503, 'Human Intuition unavailable')
             return
 
@@ -1070,6 +1078,7 @@ class Handler(BaseHTTPRequestHandler):
                     return
                 self._send(json.dumps(res, default=str).encode(), 'application/json')
             except Exception:
+                logging.exception('Human Intuition handler failed')
                 self.send_error(503, 'Human Intuition unavailable')
             return
 
@@ -1079,6 +1088,7 @@ class Handler(BaseHTTPRequestHandler):
                 ids = payload.get('event_ids') if isinstance(payload, dict) else None
                 self._send(json.dumps(log_top_picks(ids), default=str).encode(), 'application/json')
             except Exception:
+                logging.exception('Human Intuition handler failed')
                 self.send_error(503, 'Human Intuition unavailable')
             return
 
@@ -1091,6 +1101,7 @@ class Handler(BaseHTTPRequestHandler):
                     return
                 self._send(json.dumps({'ok': True, 'entry': entry}, default=str).encode(), 'application/json', 201)
             except Exception:
+                logging.exception('Human Intuition card handler failed')
                 self._send(json.dumps({'ok': False, 'error': 'Human Intuition unavailable'}).encode(),
                            'application/json', 503)
             return
@@ -1105,6 +1116,7 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(json.dumps({'ok': True, 'entry': entry, 'summary': api_payload()['summary']}, default=str).encode(),
                            'application/json', 201)
             except Exception:
+                logging.exception('Human Intuition handler failed')
                 self.send_error(503, 'Human Intuition unavailable')
             return
 
