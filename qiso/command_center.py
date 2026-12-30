@@ -338,6 +338,7 @@ def collect(daily=None, live=None, now=None, root=None):
     v2_map = load_v2_map(board_day, daily / 'picks') if board_day else {}
     benched_map = benched_segments(root)
     games, today_all, seen = [], [], set()
+    live_now = []
     other_days = 0
     for r in rows:
         sp = sport_name(r.get('sport'))
@@ -361,6 +362,8 @@ def collect(daily=None, live=None, now=None, root=None):
                 other_days += 1
             continue
         today_all.append(r)
+        if state == 'in' or status in ('STATUS_IN_PROGRESS', 'STATUS_HALFTIME', 'STATUS_END_PERIOD'):
+            live_now.append(sp)
         if not active:
             continue
 
@@ -455,7 +458,7 @@ def collect(daily=None, live=None, now=None, root=None):
 
     return {
         'now': now, 'today': today, 'board_day': board_day, 'board_available': board_path is not None,
-        'games': games, 'today_all': today_all, 'other_days': other_days,
+        'games': games, 'today_all': today_all, 'live_now': live_now, 'other_days': other_days,
         'overall': overall, 'by_sport': by_sport, 'ledger': ledger, 'intuition': intuition_data,
         'feeds': feeds, 'splits': splits, 'injuries': injuries,
     }
@@ -701,11 +704,24 @@ def render(daily=None, live=None, now=None, root=None):
             breakdown.append(f'<div class="sport-record">{badge(sp)}<span class="muted">No settled record</span><span></span><b>—</b></div>')
 
     counts = Counter(g['sport'] for g in games)
+    day_counts = Counter(sport_name(r.get('sport')) for r in d.get('today_all') or [])
+    live_counts = Counter(d.get('live_now') or [])
     ticker = []
     for sp in SPORTS:
         r = d['by_sport'].get(sp)
         rec_txt = f'{rpct(r)} wins' if r else 'Record unavailable'
-        count_txt = f'{counts[sp]} active today' if d['board_available'] else 'Slate unavailable'
+        if not d['board_available']:
+            count_txt = 'Slate unavailable'
+        else:
+            n_today, n_live, n_left = day_counts[sp], live_counts[sp], counts[sp]
+            if not n_today:
+                count_txt = 'No games today'
+            elif n_live:
+                count_txt = f'{n_live} live now · {n_today} today'
+            elif n_left:
+                count_txt = f'{n_left} upcoming · {n_today} today'
+            else:
+                count_txt = f'{n_today} today · all final'
         href = '/daily?sport=' + ('EPL' if sp == 'SOCCER' else sp)
         ticker.append(f'<a href="{href}">{badge(sp)}<strong>{rec_txt}</strong><span>{count_txt}</span></a>')
 
