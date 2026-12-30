@@ -38,16 +38,8 @@ jobs:
       - name: Run passing regression set
         run: |
           python -m pytest -q \
-            --deselect=tests/test_clv_dashboard.py::test_daily_and_home_routes_have_clv_markup \
-            --deselect=tests/test_confidence_map.py::test_empirical_recomputation_matches_ledger \
-            --deselect=tests/test_daily_unlined_filter.py::test_logo_route_and_pages_reference_logo \
-            --deselect=tests/test_nb32_sharp_signals_preview.py::test_sharp_handicapper_panel_renders_inside_sharp_action \
-            --deselect=tests/test_nb32_sharp_signals_preview.py::test_signal_chips_and_performance_table_on_history \
-            --deselect=tests/test_nb46_kalshi_gates.py::test_record_headline_is_current_ledger_record \
-            --deselect=tests/test_nb48_human_intuition.py::test_existing_pages_link_to_intuition_and_record_intact \
             --deselect=tests/test_nb48_human_intuition.py::test_twenty_screenshots_ingested \
             --deselect=tests/test_nb48_human_intuition.py::test_api_seed_stats \
-            --deselect=tests/test_spread_dashboard.py::test_routes_render_spreads
 
   full-suite-audit:
     name: Full pytest audit (known failures remain visible)
