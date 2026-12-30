@@ -458,6 +458,17 @@ class Handler(BaseHTTPRequestHandler):
         path = parsed.path
         qs = parse_qs(parsed.query)
 
+        # Isolated preview service: serve the redesigned Command Center at the root URL.
+        # This branch is deployed to its own Render service; production main is unchanged.
+        if path == '/':
+            try:
+                from qiso.dashboard_preview import render_dashboard_preview
+                self._send(render_dashboard_preview().encode('utf-8'), 'text/html; charset=utf-8')
+            except Exception:
+                logging.exception('Dashboard preview failed')
+                self.send_error(503, 'Dashboard preview unavailable')
+            return
+
         if path.startswith('/static/'):
             name = path[len('/static/'):]
             target = (STATIC_DIR / name).resolve()
