@@ -166,7 +166,7 @@ def test_injury_report_stale_kooga_not_live(tmp_path):
     old = _kooga_frame().copy()
     old['updated'] = '2026-12-01T12:00Z'
     _write_kooga(inj, old)
-    rep = IR.build_report(picks_dir=_picks_copy(tmp_path), inj_dir=inj)
+    rep = IR.build_report(picks_dir=_picks_copy(tmp_path), inj_dir=inj, now=NOW)
     assert rep['coverage']['cfb']['live'] is False
 
 
@@ -190,7 +190,7 @@ def test_daily_stale_badge_and_cfb_kooga_overlay(tmp_path):
     # no KOOGA available: both unavailable rows flagged stale, adjusted NBA row untouched
     assert out.count('injury data stale</span>') == 2
     _write_kooga(inj)
-    out = ia.inject_daily_injury_flags(DAILY_ROWS, inj_dir=inj)
+    out = ia.inject_daily_injury_flags(DAILY_ROWS, inj_dir=inj, now=NOW)
     assert out.count('injury data stale</span>') == 1  # CBB only
     assert 'CFB availability' in out and 'Mason Heintschel' in out or 'Pittsburgh Panthers out' in out
     assert 'Pittsburgh Panthers out' in out
