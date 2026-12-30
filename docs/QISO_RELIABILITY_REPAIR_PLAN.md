@@ -49,6 +49,12 @@ Acceptance:
 - A failure produces a useful server-side traceback and a safe client response.
 - Regression tests cover the reproduced cause.
 
+Progress update (2026-12-30):
+- Added server-side traceback logging to the Human Intuition GET, POST, PATCH, and DELETE exception handlers while retaining the existing safe 503 responses.
+- Added a regression test that forces the API payload handler to raise and checks that the traceback reaches the test log. This test has been committed but has not yet been executed; no pass is claimed.
+- Repository inventory did not find a `data/intuition_screenshots/` directory in the checked branch or the main `data/` listing. The seed JSON is present, but that is not the original image archive. This establishes that the originals are not currently available at that repository path; it does not establish that no other backup exists.
+- The live endpoint's prior report of zero local images is consistent with the repository inventory. No screenshot originals have been recreated or overwritten.
+
 ## Workstream 3 — Screenshot preservation
 
 Current evidence:
