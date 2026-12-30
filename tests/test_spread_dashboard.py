@@ -128,11 +128,10 @@ def test_routes_render_spreads():
             assert k in d
         assert d['spread_signal_status'] in ('active', 'market_only')
         code, home = _get(server, '/')
-        assert code == 200 and home.count('<li id="line-') == 4
+        assert code == 200 and 'id="command-center"' in home
+        # The active homepage is the command center, not the retired four-line first-screen template.
         if d.get('best_pick'):
-            m = re.search(r'<li id="line-3">(.*?)</li>', home, re.S)
-            assert 'id="line-3-spread"' in m.group(1) and 'Spread:' in m.group(1)
-            assert 'data-spread-status=' in m.group(1)
+            assert 'spread-detail' in home and 'data-spread-status=' in home
         assert 'id="clv-tracker"' in home
         code, daily = _get(server, '/daily')
         assert code == 200 and '<th>Spread</th>' in daily and 'spread-row' in daily
