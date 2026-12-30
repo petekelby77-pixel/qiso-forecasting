@@ -486,7 +486,7 @@ def _kooga_cell_html(feed: pd.DataFrame, sport: str, away: str, home: str) -> st
     return ''.join(parts)
 
 
-def inject_daily_injury_flags(doc: str, picks_dir: Path = PICKS_DIR, inj_dir: Path = INJ_DIR) -> str:
+def inject_daily_injury_flags(doc: str, picks_dir: Path = PICKS_DIR, inj_dir: Path = INJ_DIR,\n                              now: Optional[datetime] = None) -> str:
     """NB-49: flag rows on /daily whose injury feed is UNAVAILABLE / stale.
 
     /daily serves the stored live_board.html, so this runs at request time. Rows whose injury cell says
@@ -499,7 +499,7 @@ def inject_daily_injury_flags(doc: str, picks_dir: Path = PICKS_DIR, inj_dir: Pa
             return doc
         kooga = None
         try:
-            feed, note = load_injury_feed('cfb', Path(inj_dir))
+            feed, note = load_injury_feed('cfb', Path(inj_dir), now=now)
             if is_cfb_fallback(feed):
                 kooga = feed
         except Exception:
