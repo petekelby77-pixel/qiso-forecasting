@@ -1,4 +1,4 @@
-"""Safe, read-only Command Center redesign preview for Rock City Read / QISO."""
+"""Safe, read-only Command Center dashboard for Rock City Read / QISO."""
 from __future__ import annotations
 
 import html
@@ -21,7 +21,7 @@ def _esc(value):
 
 
 def render_dashboard_preview(data=None):
-    """Render a non-production preview. Uses existing read-only command-center data."""
+    """Render the redesigned Command Center using existing read-only QISO data."""
     if data is None:
         from qiso.command_center import collect
         data = collect()
@@ -64,7 +64,7 @@ def render_dashboard_preview(data=None):
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#070a10">
-<title>Command Center Preview | Rock City Read — Powered by QISO</title>
+<title>Command Center | Rock City Read — Powered by QISO</title>
 <style>
 :root{{--gold:#e8bd62;--blue:#20b9ff;--cyan:#8de4ff;--green:#34e58a;--red:#ff5368;--ink:#070a10;--panel:rgba(8,15,25,.91);--line:rgba(65,190,255,.48)}}
 *{{box-sizing:border-box}} body{{margin:0;color:#f4f7fb;background:
@@ -127,7 +127,7 @@ background:linear-gradient(145deg,rgba(17,31,46,.96),rgba(5,10,17,.98));box-shad
 <path d="M50 12v-8M40 7V0M60 7V0" stroke="#e8bd62" stroke-width="2"/>
 </svg>
 <div class="brand"><h1>ROCK CITY READ</h1><div class="powered">POWERED BY QISO</div></div>
-<div class="tagline">INTELLIGENCE TODAY.<br>ADVANTAGE TOMORROW.<small>DESIGN PREVIEW · NOT LIVE</small></div>
+<div class="tagline">INTELLIGENCE TODAY.<br>ADVANTAGE TOMORROW.<small>SPORTS INTELLIGENCE · MARKET ANALYSIS</small></div>
 </header>
 <nav class="nav" aria-label="Main navigation">{nav}</nav>
 <section class="hero"><div><div class="eyebrow">QISO INTELLIGENCE PLATFORM</div><h2>ANALYZE.<em>PREDICT. SIMULATE.</em></h2>
