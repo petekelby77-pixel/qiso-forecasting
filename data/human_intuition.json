@@ -294,6 +294,418 @@
       "kalshi_ticker": "KXMVECROSSCATEGORY-S2026UGM3SXL7ILWETSW6",
       "source_url": "https://kalshi.com/s/m/KXMVECROSSCATEGORY-S2026UGM3SXL7ILWETSW6/KWGPAJDBB",
       "following_qiso": true
+    },
+    {
+      "id": "174f5ce0a235",
+      "logged_at": "2026-12-30T02:36:28.461973+00:00",
+      "matchup": "Dec 29 Kalshi 11-Pick Combo ($24.97 -> $531.91)",
+      "event_id": "",
+      "sport": "MULTI",
+      "market": "spread",
+      "model_pick": "Checked vs QISO live on call; most legs aligned (POR overpriced vs QISO 62%; NWST was against QISO pregame)",
+      "model_prob": null,
+      "intuition_pick": "YES Trail Blazers to win / YES Mavericks win by over 8.5 / YES Northwestern St. to win / YES UCLA to win / NO Utah wins by over 17.5 / YES Utah St. wins by over 18.5 / NO Alabama wins by over 30.5 / NO Nevada wins by over 20.5 / YES Over 137.5 / YES Kraken to win / YES Golden Knights +1.5 (per call; leg cut off in screenshot)",
+      "action": "AGREE",
+      "conviction": 3,
+      "factor": "Line/Market Feel",
+      "note": "Kalshi combo 0D3B0F50518, placed Dec 29 6:35 PM PT, open position. Cost $24.97, Max payout $531.91. | Cashed out early for $78.00 (net +$53.03), per voice call ~8:35 PM PT Dec 29.",
+      "grade": "CASHED_OUT",
+      "graded_at": "2026-12-30T04:35:27.406797+00:00",
+      "game_date": "2026-12-29",
+      "cost": 24.97,
+      "max_payout": 531.91,
+      "legs_won": 0,
+      "legs_total": 11,
+      "legs": [
+        {
+          "pick": "YES Trail Blazers to win",
+          "market": "moneyline",
+          "event": "BKN @ POR",
+          "price_pct": 77,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "YES Mavericks win by over 8.5",
+          "market": "spread",
+          "event": "MIA @ DAL",
+          "price_pct": 83,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "YES Northwestern St. to win",
+          "market": "moneyline",
+          "event": "NWST @ SFA",
+          "price_pct": 99,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "YES UCLA to win",
+          "market": "moneyline",
+          "event": "SDSU @ UCLA",
+          "price_pct": 81,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "NO Utah wins by over 17.5",
+          "market": "spread",
+          "event": "AF @ UTAH",
+          "price_pct": 71,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "YES Utah St. wins by over 18.5",
+          "market": "spread",
+          "event": "PAC @ USU",
+          "price_pct": 85,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "NO Alabama wins by over 30.5",
+          "market": "spread",
+          "event": "SAM @ ALA",
+          "price_pct": 66,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "NO Nevada wins by over 20.5",
+          "market": "spread",
+          "event": "SDST @ NEV",
+          "price_pct": 63,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "YES Over 137.5",
+          "market": "total",
+          "event": "PEPP @ LMU",
+          "price_pct": 69,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "YES Kraken to win",
+          "market": "moneyline",
+          "event": "PHI @ SEA",
+          "price_pct": 46,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "YES Golden Knights +1.5 (per call; leg cut off in screenshot)",
+          "market": "spread",
+          "event": "VGK @ CHI",
+          "price_pct": null,
+          "grade": "PENDING",
+          "result": ""
+        }
+      ],
+      "cashout": 78.0,
+      "net": 53.03
+    },
+    {
+      "id": "129c97a86a75",
+      "logged_at": "2026-12-30T02:50:58.273313+00:00",
+      "matchup": "Miami Hurricanes @ Utah Utes (CFB, Dec 30 4:30 PM PT)",
+      "event_id": "",
+      "sport": "CFB",
+      "market": "spread",
+      "model_pick": "Utah (QISO Utah by ~9.1, 64% win)",
+      "model_prob": 0.642,
+      "intuition_pick": "Utah +3.5 (alt)",
+      "action": "AGREE",
+      "conviction": 3,
+      "factor": "Line/Market Feel",
+      "note": "Single bet. Told on voice call Dec 29 6:50 PM PT: took Utah +3.5, stake $183 (heard on voice, payout not given). Market then: Utah -1.5, ML -110 (DK). QISO Utah by ~9, 64%.",
+      "grade": "PENDING",
+      "graded_at": null,
+      "game_date": "2026-12-30",
+      "cost": 183.0,
+      "max_payout": null
+    },
+    {
+      "id": "5186a0e55eee",
+      "logged_at": "2026-12-30T02:53:17.617449+00:00",
+      "matchup": "Dec 29 4-Leg Parlay ($10 -> $180)",
+      "event_id": "",
+      "sport": "MULTI",
+      "market": "spread",
+      "model_pick": "QISO aligned: PSU ML (58%), Louisville + points (QISO AUB by ~4), SEA ML (51%), Oregon -7.5 (QISO ORE by ~10.4, thin)",
+      "model_prob": null,
+      "intuition_pick": "Penn State ML / Louisville +17.5 / Seattle Kraken ML / Oregon -7.5",
+      "action": "AGREE",
+      "conviction": 3,
+      "factor": "Line/Market Feel",
+      "note": "Placed Dec 29 ~6:53 PM PT per voice call: $10 to win $180. Legs as relayed on the call.",
+      "grade": "PENDING",
+      "graded_at": null,
+      "game_date": "2026-12-30",
+      "cost": 10.0,
+      "max_payout": 180.0,
+      "legs_won": 0,
+      "legs_total": 4,
+      "legs": [
+        {
+          "pick": "Penn State ML",
+          "market": "moneyline",
+          "event": "PSU @ UK (Dec 30, 12 PM PT)",
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "Louisville +17.5",
+          "market": "spread",
+          "event": "LOU @ AUB (Dec 30, 8:30 AM PT)",
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "Seattle Kraken ML",
+          "market": "moneyline",
+          "event": "PHI @ SEA (Dec 29)",
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "Oregon -7.5",
+          "market": "spread",
+          "event": "HOU @ ORE (Dec 29)",
+          "grade": "PENDING",
+          "result": ""
+        }
+      ]
+    },
+    {
+      "id": "7d6b53c7901b",
+      "logged_at": "2026-12-30T03:03:47.990215+00:00",
+      "matchup": "Dec 29 Kalshi 12-Pick Combo ($10.07 -> $855.93)",
+      "event_id": "C8ECBD67754",
+      "sport": "MULTI",
+      "market": "combo",
+      "model_pick": "",
+      "model_prob": null,
+      "intuition_pick": "DAL Mavericks win by over 6.5 vs MIA / No - Over 235.5 MIA@DAL / OKC Thunder win by over 2.5 vs MIL / No - Over 225.5 MIL@OKC / No - Over 237.5 BKN@POR / No - Over 241.5 HOU@LAL / No - Over 245.5 PHI@SAC / Penn St. to win at Kentucky / Oregon wins by over 7.5 vs Houston / No - Auburn wins by over 17.5 vs Louisville / No - Miami (FL) wins by over 3.5 at Utah / PHI Flyers vs SEA Kraken (leg cut off in screenshot; likely SEA Kraken ML)",
+      "action": "AGREE",
+      "conviction": 3,
+      "factor": "Line/Market Feel",
+      "note": "Kalshi combo C8ECBD67754, placed Dec 29 7:02 PM PT, open position. Share link https://kalshi.com/s/m/KXMVECROSSCATEGORY-S20262YGTROQCRZRFGOXG/355UMWWBP . Kalshi % per leg at screenshot time. 12th leg (NHL PHI@SEA) cut off. | Cashed out ~8:40 PM PT Dec 29 for $130.00 (net +$119.93). At cash-out: OKC x2 and DAL x2 hit; POR-BKN U237.5 weak (~35c, 85-75 3Q); SEA up 2-0; ORE up 24-13 entering 4Q; LAL U241.5 ~82c; SAC U245.5 near-locked; PSU/LOU/MIA legs Dec 30.",
+      "grade": "CASHED_OUT",
+      "graded_at": "2026-12-30T04:40:56.439872+00:00",
+      "game_date": "2026-12-30",
+      "cost": 10.07,
+      "max_payout": 855.93,
+      "legs_won": 0,
+      "legs_total": 12,
+      "legs": [
+        {
+          "pick": "DAL Mavericks win by over 6.5 vs MIA",
+          "kalshi_pct": 71,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "No - Over 235.5 MIA@DAL",
+          "kalshi_pct": 80,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "OKC Thunder win by over 2.5 vs MIL",
+          "kalshi_pct": 93,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "No - Over 225.5 MIL@OKC",
+          "kalshi_pct": 81,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "No - Over 237.5 BKN@POR",
+          "kalshi_pct": 78,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "No - Over 241.5 HOU@LAL",
+          "kalshi_pct": 80,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "No - Over 245.5 PHI@SAC",
+          "kalshi_pct": 85,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "Penn St. to win at Kentucky",
+          "kalshi_pct": 48,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "Oregon wins by over 7.5 vs Houston",
+          "kalshi_pct": 52,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "No - Auburn wins by over 17.5 vs Louisville",
+          "kalshi_pct": 58,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "No - Miami (FL) wins by over 3.5 at Utah",
+          "kalshi_pct": 63,
+          "grade": "PENDING",
+          "result": ""
+        },
+        {
+          "pick": "PHI Flyers vs SEA Kraken (leg cut off in screenshot; likely SEA Kraken ML)",
+          "kalshi_pct": null,
+          "grade": "PENDING",
+          "result": ""
+        }
+      ],
+      "cashout": 130.0,
+      "net": 119.93
+    },
+    {
+      "id": "4f400608dee7",
+      "logged_at": "2026-12-30T04:49:05.219647+00:00",
+      "matchup": "Dec 29 Kalshi 14-Pick Combo ($11 -> $800)",
+      "event_id": "KXMVECROSSCATEGORY-S2026DF3HFPTTCHDOAEOK",
+      "sport": "MULTI",
+      "market": "combo",
+      "model_pick": "",
+      "model_prob": null,
+      "intuition_pick": "Oklahoma St. wins by over 13.5 at Clemson / CHI Bulls to win vs ATL / LA Clippers to win vs IND / OTT Senators to win vs DAL Stars / NYR Rangers to win vs DET / TB Lightning to win vs NSH / No - PIT Penguins win by over 1.5 vs CAR / DAL Mavericks to win vs MIA / SA Spurs to win vs MEM / No - CGY Flames win by over 1.5 vs SJ / No - NJ Devils win by over 2.5 vs UTA / No - PHI Flyers win by over 1.5 vs SEA / POR Trail Blazers to win vs BKN / LA Lakers to win vs HOU",
+      "action": "AGREE",
+      "conviction": 3,
+      "factor": "Line/Market Feel",
+      "note": "Kalshi combo, $11 stake (per voice), max payout $800. Position closed as a loss: 4 legs missed (Bulls 111-112, Clippers 118-120, Lightning, Flames -1.5). Share link https://kalshi.com/s/m/KXMVECROSSCATEGORY-S2026DF3HFPTTCHDOAEOK/TAENZENZO | Peter says count it 9 of 14 (7 confirmed hits plus Flyers and Portland legs likely; Lakers leg unresolved at logging).",
+      "grade": "LOSS",
+      "graded_at": "2026-12-30T04:49:05.219647+00:00",
+      "game_date": "2026-12-29",
+      "cost": 11.0,
+      "max_payout": 800.0,
+      "net": -11.0,
+      "legs_won": 9,
+      "legs_total": 14,
+      "legs": [
+        {
+          "pick": "Oklahoma St. wins by over 13.5 at Clemson",
+          "grade": "WIN"
+        },
+        {
+          "pick": "CHI Bulls to win vs ATL",
+          "grade": "LOSS"
+        },
+        {
+          "pick": "LA Clippers to win vs IND",
+          "grade": "LOSS"
+        },
+        {
+          "pick": "OTT Senators to win vs DAL Stars",
+          "grade": "WIN"
+        },
+        {
+          "pick": "NYR Rangers to win vs DET",
+          "grade": "WIN"
+        },
+        {
+          "pick": "TB Lightning to win vs NSH",
+          "grade": "LOSS"
+        },
+        {
+          "pick": "No - PIT Penguins win by over 1.5 vs CAR",
+          "grade": "WIN"
+        },
+        {
+          "pick": "DAL Mavericks to win vs MIA",
+          "grade": "WIN"
+        },
+        {
+          "pick": "SA Spurs to win vs MEM",
+          "grade": "WIN"
+        },
+        {
+          "pick": "No - CGY Flames win by over 1.5 vs SJ",
+          "grade": "LOSS"
+        },
+        {
+          "pick": "No - NJ Devils win by over 2.5 vs UTA",
+          "grade": "WIN"
+        },
+        {
+          "pick": "No - PHI Flyers win by over 1.5 vs SEA",
+          "grade": "PENDING"
+        },
+        {
+          "pick": "POR Trail Blazers to win vs BKN",
+          "grade": "PENDING"
+        },
+        {
+          "pick": "LA Lakers to win vs HOU",
+          "grade": "PENDING"
+        }
+      ]
+    },
+    {
+      "id": "8473c5bffc0f",
+      "logged_at": "2026-12-30T05:01:40.175219+00:00",
+      "matchup": "Dec 29 Kalshi 5-Pick Combo ($99.98 -> $405.51)",
+      "event_id": "KXMVECROSSCATEGORY-S2026DHPQGH7LQNTRTUJE",
+      "sport": "MULTI",
+      "market": "combo",
+      "model_pick": "",
+      "model_prob": null,
+      "intuition_pick": "Oregon to win vs Houston / Utah to win vs Air Force / UCLA to win vs San Diego St. / No - Pepperdine wins by over 4.5 at Loyola Marymount / San Francisco wins by over 13.5 vs Yale",
+      "action": "AGREE",
+      "conviction": 3,
+      "factor": "Line/Market Feel",
+      "note": "Kalshi combo CCF7E453AB1 placed 9:00 PM PT. Leg prices at entry 92/98/67/64/78. Share link https://kalshi.com/s/m/KXMVECROSSCATEGORY-S2026DHPQGH7LQNTRTUJE/3H67LTUBV | 9:03 PM PT: cash-out offer $50 declined, holding. Live then: Pepperdine up 4 (~2:30 left), UCLA tied 65-65 (~7:30 left), SF up 17 (0:42), Utah up 9, Oregon up 8 in Q4. | ~9:20 PM PT: CASHED OUT for $274.15 (profit $174.17, +174.2%). At cash-out: SF -13.5 WON (77-61); Oregon 99%, Utah 59% (led AF 80-78, 9 sec left), UCLA 93%, Pepperdine no-cover 99%.",
+      "grade": "CASHED_OUT",
+      "game_date": "2026-12-29",
+      "cost": 99.98,
+      "max_payout": 405.51,
+      "legs_total": 5,
+      "legs": [
+        {
+          "pick": "Oregon to win vs Houston",
+          "grade": "PENDING"
+        },
+        {
+          "pick": "Utah to win vs Air Force",
+          "grade": "PENDING"
+        },
+        {
+          "pick": "UCLA to win vs San Diego St.",
+          "grade": "PENDING"
+        },
+        {
+          "pick": "No - Pepperdine wins by over 4.5 at Loyola Marymount",
+          "grade": "PENDING"
+        },
+        {
+          "pick": "San Francisco wins by over 13.5 vs Yale",
+          "grade": "WIN",
+          "score": "SF 77, Yale 61"
+        }
+      ],
+      "cashout_offer_declined": 50.0,
+      "graded_at": "2026-12-30T05:22:16.003645+00:00",
+      "cashout": 274.15,
+      "net": 174.17
     }
   ]
 }
