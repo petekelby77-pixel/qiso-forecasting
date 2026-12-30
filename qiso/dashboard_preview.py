@@ -84,17 +84,33 @@ text-shadow:0 0 5px #20b9ff,0 0 13px #008bff,0 0 24px rgba(0,145,255,.8)}}
 .nav{{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 20px;padding:10px;background:rgba(3,8,14,.94);border:1px solid var(--line);box-shadow:0 0 14px rgba(32,185,255,.12)}}
 .nav a{{padding:10px 13px;border:1px solid rgba(75,145,185,.28);background:linear-gradient(#172432,#09111b);font-size:.76rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}}
 .nav a:hover,.nav a[aria-current=page]{{border-color:var(--gold);color:var(--gold);box-shadow:0 0 12px rgba(232,189,98,.2)}}
-.hero{{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(230px,.7fr);gap:20px;align-items:center;padding:clamp(20px,4vw,48px);
-border:1px solid rgba(32,185,255,.55);background:radial-gradient(ellipse at 85% 45%,rgba(0,143,255,.22),transparent 48%),linear-gradient(120deg,rgba(8,15,25,.98),rgba(8,20,34,.82));
-box-shadow:inset 0 0 34px rgba(0,147,255,.07),0 8px 28px rgba(0,0,0,.4)}}
-.eyebrow{{color:var(--blue);font-weight:900;letter-spacing:.2em;font-size:.76rem}} .hero h2{{margin:8px 0;font-size:clamp(2rem,5vw,4.3rem);line-height:1.02;text-transform:uppercase;font-style:italic}}
-.hero h2 em{{display:block;color:var(--gold);font-style:normal;text-shadow:0 0 16px rgba(232,189,98,.25)}}
-.hero p{{color:#b9c8d6;max-width:650px;margin:14px 0 0}} .orbit{{width:min(100%,300px);aspect-ratio:1;border-radius:50%;margin:auto;display:grid;place-items:center;
-background:radial-gradient(circle at 35% 32%,#315e7d,#0a1728 42%,#03070d 70%);border:2px solid rgba(32,185,255,.65);
-box-shadow:0 0 22px rgba(32,185,255,.45),inset 0 0 35px rgba(32,185,255,.24);position:relative}}
-.orbit:before,.orbit:after{{content:"";position:absolute;inset:13%;border:2px solid rgba(32,185,255,.7);border-radius:50%;transform:rotate(-28deg) scaleY(.35)}}
-.orbit:after{{transform:rotate(42deg) scaleY(.35);border-color:rgba(232,189,98,.6)}}
-.orbit span{{font-size:4rem;color:#dff7ff;text-shadow:0 0 22px #20b9ff}}
+.hero{{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,1fr) minmax(0,1fr);gap:18px;align-items:center;padding:clamp(18px,3vw,38px);
+border:1px solid rgba(32,185,255,.65);background:radial-gradient(ellipse at 50% 48%,rgba(0,143,255,.2),transparent 43%),linear-gradient(120deg,rgba(5,10,18,.99),rgba(8,20,34,.9) 52%,rgba(5,9,16,.99));
+box-shadow:inset 0 0 34px rgba(0,147,255,.1),0 8px 28px rgba(0,0,0,.45)}}
+.eyebrow{{color:var(--blue);font-weight:900;letter-spacing:.2em;font-size:.76rem}}
+.hero h2{{margin:8px 0;font-size:clamp(1.7rem,3.6vw,3.5rem);line-height:1.02;text-transform:uppercase;font-style:italic;text-shadow:0 2px 0 #77818d}}
+.hero h2 em{{display:block;color:var(--gold);font-style:normal;text-shadow:0 0 16px rgba(232,189,98,.35)}}
+.hero p{{color:#b9c8d6;max-width:440px;margin:14px 0 0}}
+.earth-wrap{{display:grid;place-items:center;position:relative;min-width:0}}
+.earth{{width:min(100%,310px);aspect-ratio:1;border-radius:50%;position:relative;overflow:hidden;
+background:radial-gradient(circle at 32% 27%,rgba(255,255,255,.92),rgba(132,207,238,.45) 7%,transparent 19%),radial-gradient(circle at 37% 38%,#3c9aaf 0 13%,#155879 35%,#082846 62%,#020b18 78%);
+border:1px solid rgba(120,221,255,.85);box-shadow:0 0 18px rgba(32,185,255,.55),0 0 58px rgba(0,145,255,.28),inset -24px -18px 36px rgba(0,0,0,.85),inset 8px 4px 22px rgba(191,241,255,.3)}}
+.earth:before{{content:"";position:absolute;inset:0;border-radius:50%;background:
+radial-gradient(ellipse at 35% 36%,#8fbf80 0 7%,transparent 7.8%),
+radial-gradient(ellipse at 56% 29%,#8bbd79 0 8%,transparent 8.8%),
+radial-gradient(ellipse at 63% 54%,#7ba86f 0 11%,transparent 12%),
+radial-gradient(ellipse at 30% 67%,#7ba86f 0 8%,transparent 9%),
+radial-gradient(ellipse at 47% 77%,#a0bd83 0 5%,transparent 6%),
+linear-gradient(115deg,transparent 28%,rgba(117,218,255,.24) 49%,transparent 66%);filter:saturate(.9)}}
+.earth:after{{content:"";position:absolute;inset:-4%;border-radius:50%;border:1px solid rgba(90,213,255,.7);box-shadow:inset -16px -5px 28px rgba(0,0,0,.75);background:repeating-linear-gradient(0deg,transparent 0 25px,rgba(91,204,255,.08) 26px 27px)}}
+.earth-orbit{{position:absolute;width:120%;height:37%;border:2px solid rgba(32,185,255,.65);border-radius:50%;transform:rotate(-24deg);box-shadow:0 0 12px rgba(32,185,255,.25)}}
+.clock-panel{{text-align:right;justify-self:end}}
+.clock-label{{color:#91a9bc;font-size:.72rem;font-weight:900;letter-spacing:.2em}}
+.live-clock{{display:block;font-variant-numeric:tabular-nums;font-weight:900;letter-spacing:-.045em;font-size:clamp(2.2rem,5vw,4.4rem);line-height:1.08;color:#f1f7ff;text-shadow:0 0 12px rgba(32,185,255,.55),0 2px 0 #5b6876;white-space:nowrap}}
+.live-date{{display:block;margin-top:9px;color:var(--gold);font-weight:800;letter-spacing:.08em;font-size:clamp(.85rem,1.6vw,1.1rem)}}
+.clock-zone{{display:block;color:#7f9bb0;font-size:.72rem;letter-spacing:.15em;margin-top:5px}}
+@media(max-width:850px){{.hero{{grid-template-columns:1fr 1fr}}.earth-wrap{{grid-column:1/-1;grid-row:1}}.clock-panel{{text-align:left;justify-self:start}}}}
+@media(max-width:520px){{.hero{{grid-template-columns:1fr;gap:14px}}.earth-wrap{{grid-column:auto;grid-row:auto}}.earth{{width:min(78vw,250px)}}.clock-panel{{text-align:center;justify-self:center}}}}
 .section-head{{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:24px 2px 12px}}
 .section-head h3{{margin:0;color:var(--gold);letter-spacing:.12em;font-size:1rem;text-transform:uppercase}}
 .section-head p{{margin:0;color:#8fa3b6;font-size:.82rem}}
@@ -130,9 +146,24 @@ background:linear-gradient(145deg,rgba(17,31,46,.96),rgba(5,10,17,.98));box-shad
 <div class="tagline">INTELLIGENCE TODAY.<br>ADVANTAGE TOMORROW.<small>SPORTS INTELLIGENCE · MARKET ANALYSIS</small></div>
 </header>
 <nav class="nav" aria-label="Main navigation">{nav}</nav>
-<section class="hero"><div><div class="eyebrow">QISO INTELLIGENCE PLATFORM</div><h2>ANALYZE.<em>PREDICT. SIMULATE.</em></h2>
-<p>One command center for sports intelligence, crypto research, model performance, and transparent Human vs AI comparisons. Paper-first. Evidence-led.</p></div>
-<div class="orbit" aria-hidden="true"><span>Q</span></div></section>
+<section class="hero" aria-label="Rock City Read QISO Command Center">
+<div><div class="eyebrow">GLOBAL INTELLIGENCE COMMAND</div><h2>ROCK CITY<em>COMMAND CENTER</em></h2>
+<p>Sports intelligence · Market analysis · Crypto research · Human vs AI. Paper-first. Evidence-led.</p></div>
+<div class="earth-wrap" aria-label="Earth globe centerpiece"><div class="earth-orbit" aria-hidden="true"></div><div class="earth" role="img" aria-label="Stylized illuminated Earth globe"></div></div>
+<div class="clock-panel"><span class="clock-label">LOCAL COMMAND TIME</span><time class="live-clock" id="qiso-clock">--:--:--</time><time class="live-date" id="qiso-date">Loading date…</time><span class="clock-zone">PACIFIC TIME · LIVE</span></div>
+</section>
+<script>
+(function(){{
+const clock=document.getElementById('qiso-clock');
+const date=document.getElementById('qiso-date');
+function tick(){{
+const now=new Date();
+clock.textContent=new Intl.DateTimeFormat('en-US',{{timeZone:'America/Los_Angeles',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true}}).format(now);
+date.textContent=new Intl.DateTimeFormat('en-US',{{timeZone:'America/Los_Angeles',weekday:'long',month:'long',day:'numeric',year:'numeric'}}).format(now);
+}}
+tick();setInterval(tick,1000);
+}})();
+</script>
 <div class="section-head"><h3>Platform Departments</h3><p>Choose a workspace</p></div>
 <section class="departments" aria-label="Platform departments">{tiles}</section>
 <section class="metrics" aria-label="Current QISO data">
