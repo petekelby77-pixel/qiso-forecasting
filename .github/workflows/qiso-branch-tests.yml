@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - qiso/reliability-repairs-2026-12
+      - qiso/dashboard-redesign-2026-12
   pull_request:
     branches:
       - main
