@@ -123,7 +123,7 @@ def _read_feed_local(sport: str, inj_dir: Path, now: Optional[datetime] = None) 
         return None, f'ESPN injury file unreadable: {type(exc).__name__}', None
     if df.empty:
         if sport == 'cfb':
-            fb = _cfb_fallback_local(inj_dir)
+            fb = _cfb_fallback_local(inj_dir, now)
             if fb is not None:
                 return fb
         return None, 'ESPN injury feed empty', None
@@ -131,7 +131,7 @@ def _read_feed_local(sport: str, inj_dir: Path, now: Optional[datetime] = None) 
     newest = upd.max()
     if pd.isna(newest) or (pd.Timestamp(now or datetime.now(timezone.utc)) - newest).days > IA.STALE_DAYS:
         if sport == 'cfb':
-            fb = _cfb_fallback_local(inj_dir)
+            fb = _cfb_fallback_local(inj_dir, now)
             if fb is not None:
                 return fb
         return None, f'ESPN {sport.upper()} injury feed stale (no current reports)', None
