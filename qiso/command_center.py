@@ -367,6 +367,8 @@ def collect(daily=None, live=None, now=None, root=None):
         if not active:
             continue
 
+        from qiso.spread_display import spread_fields
+        spread_info = spread_fields(r)
         raw_prob = num(r.get('pick_prob'))
         if raw_prob is not None and not 0 <= raw_prob <= 1:
             raw_prob = None
@@ -401,6 +403,7 @@ def collect(daily=None, live=None, now=None, root=None):
             'splits': [], 'signals': [], 'aligned': False, 'moves': [], 'move_size': 0.0,
             'inj_delta': num(r.get('inj_spread_delta')), 'inj_note': txt(r.get('inj_note')),
             'injury_flags': txt(r.get('injury_flags')), 'key_player_out': txt(r.get('key_player_out')).lower() == 'true',
+            **spread_info,
         }
         try:
             m = ss.match_game(sp.lower(), g['away'], g['home'], start.astimezone(timezone.utc).isoformat(), split_games)
@@ -497,6 +500,10 @@ def game_html(g):
     if g['moves']:
         details.append('<div class="detail"><span class="detail-label">LINE MOVE</span>' +
                        ' <span class="sep">·</span> '.join(e(x) for x in g['moves']) + '</div>')
+    from qiso.spread_display import spread_badge_html
+    details.append(f'<div class="detail spread-detail"><span class="detail-label">SPREAD</span>'
+                   f'<strong>{e(g.get("pick_spread_label") or "—")}</strong> '
+                   f'{spread_badge_html(g)}</div>')
     if g.get('market_disagree_flag'):
         from qiso.market_disagree import warning_html
         details.append(warning_html(g.get('market_disagree_reason') or ''))
