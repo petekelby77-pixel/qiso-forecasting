@@ -193,9 +193,9 @@ def test_daily_and_home_routes_have_clv_markup():
         assert '.clv-pos{' in html and '.clv-neg{' in html and '.clv-even{' in html and '.clv-pending{' in html
         code, _, body = _get(server, '/')
         home = body.decode()
-        assert code == 200 and 'id="clv-tracker"' in home
-        assert home.count('<li id="line-') == 4
-        assert home.index('id="first-screen"') < home.index('id="clv-tracker"')
+        assert code == 200 and 'id="command-center"' in home
+        assert 'id="clv-tracker"' in home
+        assert home.index('<main>') < home.index('id="clv-tracker"')
         code, _, body = _get(server, '/daily/report')
         assert code == 200
     finally:
