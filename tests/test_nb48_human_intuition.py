@@ -68,7 +68,8 @@ def test_existing_pages_link_to_intuition_and_record_intact():
         assert 'HUMAN INTUITION' in doc, path
     status, rec = _req('GET', '/record')
     assert 'Brier-vs-Market Gate' in rec
-    assert '1117–454' in rec
+    from qiso.record import record_stats, _rec
+    assert _rec(record_stats()['overall']) in rec
     assert 'nav-link pros-glow' in rec
     assert 'INJURY REPORT' in rec
 
