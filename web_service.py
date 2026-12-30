@@ -835,7 +835,7 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(503, 'Sharp Money Tracker unavailable')
             return
 
-        if path in ('/about', '/history', '/history/journal', '/api/run-status'):
+        if path in ('/about', '/history/journal', '/api/run-status'):
             try:
                 if path == '/about':
                     from qiso.about_page import render as render_about
