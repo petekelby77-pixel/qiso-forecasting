@@ -743,6 +743,7 @@ def render(daily=None, live=None, now=None, root=None):
 
     from qiso.branding import FONT_LINKS
     hero_html = ''.join(game_html(g) for g in hero) or '<p class="empty">No active games with market lines for today. <a href="/daily">Open the Daily Slate</a>.</p>'
+    injury_html = ('<ul class="injuries">' + ''.join(injury_items) + '</ul>') if injury_items else "<p class=\"empty\">No injury items available for today's active games.</p>"
     splits_time = d['splits'].get('fetched_at_utc')
     doc = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -799,7 +800,7 @@ def render(daily=None, live=None, now=None, root=None):
 {''.join(prob_rows) or '<p class="empty">No active market-lined games today.</p>'}</section>
 <section class="panel"><div class="panel-head"><h2>{CROSS} INJURY REPORT SNAPSHOT</h2></div>
 <p class="panel-note">Today's active games · injury availability</p>
-{('<ul class="injuries">' + ''.join(injury_items) + '</ul>') if injury_items else '<p class="empty">No injury items available for today\'s active games.</p>'}
+{injury_html}
 <a class="full-link" href="/injuries">{CROSS} Open full Injury Report →</a></section>
 <section class="panel"><div class="panel-head"><h2>WIN-LOSS BREAKDOWN</h2><a class="panel-link" href="/record">Record →</a></div>
 {ring_block}<div class="sport-records">{''.join(breakdown)}</div></section>
