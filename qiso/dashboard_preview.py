@@ -51,6 +51,8 @@ def render_dashboard_preview(data=None):
         ("/simulator", "QISO SIMULATOR", "Paper testing · Scenarios · Backtests", "sim"),
         ("/crypto", "CRYPTO DEPARTMENT", "Digital assets · Signals · Research", "crypto"),
         ("/versus", "HUMAN VS AI", "Compare selections · Decisions · Results", "versus"),
+        ("/record", "PERFORMANCE", "Verified results · Accuracy · Calibration", "performance"),
+        ("/lab", "RESEARCH LAB", "Experiments · Evidence · Model research", "research"),
     ]
     tiles = "".join(
         f'<a class="tile tile-{kind}" href="{href}"><span class="tile-mark" aria-hidden="true">{mark}</span>'
