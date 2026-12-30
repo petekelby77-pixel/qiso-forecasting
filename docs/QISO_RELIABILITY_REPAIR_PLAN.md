@@ -118,6 +118,11 @@ Progress update (2026-12-30):
 - SportsDataIO publishes no fixed price for its production odds feed; pricing is scoped to leagues, data, and use case. Its free trial uses scrambled data and is unsuitable for real forecasts or public display.
 - No provider has been connected, no key has been added, and no paid plan has been selected. ESPN remains the existing no-new-key baseline.
 
+Progress update (2026-12-30):
+- Added `.github/workflows/qiso-tests.yml` on the repair branch. It installs the repository requirements on Python 3.11 and runs `python -m pytest -q` for pushes to this branch and pull requests targeting `main`.
+- Workflow is read-only with `contents: read`; it has no deployment, secrets, or production credentials.
+- The workflow commit is `59b10e91aa85042d8bd76e5a2e8b22fb7a5f9a0c`. A run was not yet visible at the time of this check, so no test result is claimed.
+
 ## Execution order
 
 1. Ledger verification and isolated persistence tests.
