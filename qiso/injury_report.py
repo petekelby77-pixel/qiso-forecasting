@@ -199,7 +199,8 @@ def _load_splits() -> Dict[str, Any]:
         return {}
 
 
-def build_report(picks_dir: Path = IA.PICKS_DIR, inj_dir: Path = IA.INJ_DIR,\n                 now: Optional[datetime] = None) -> Dict[str, Any]:
+def build_report(picks_dir: Path = IA.PICKS_DIR, inj_dir: Path = IA.INJ_DIR,
+                 now: Optional[datetime] = None) -> Dict[str, Any]:
     path, day = latest_picks(picks_dir)
     report: Dict[str, Any] = {'day': day, 'games': [], 'coverage': {}, 'kpis': {}, 'splits_fetched_pt': ''}
     feeds: Dict[str, Tuple[Optional[pd.DataFrame], str, Optional[datetime]]] = {}
