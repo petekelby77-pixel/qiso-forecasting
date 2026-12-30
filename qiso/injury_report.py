@@ -117,7 +117,7 @@ def _read_feed_local(sport: str, inj_dir: Path, now: Optional[datetime] = None) 
         df = pd.read_csv(p, dtype={'team_id': str})
     except Exception as exc:
         if sport == 'cfb':
-            fb = _cfb_fallback_local(inj_dir)
+            fb = _cfb_fallback_local(inj_dir, now)
             if fb is not None:
                 return fb
         return None, f'ESPN injury file unreadable: {type(exc).__name__}', None
