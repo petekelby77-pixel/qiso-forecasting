@@ -120,6 +120,21 @@ def test_api_roundtrip_uses_temp_log(temp_log):
     assert d['summary']['logged'] == 1
 
 
+def test_api_intuition_failure_logs_traceback(monkeypatch, caplog):
+    import qiso.intuition as intuition
+
+    def fail_payload():
+        raise RuntimeError('diagnostic sentinel')
+
+    monkeypatch.setattr(intuition, 'api_payload', fail_payload)
+    with caplog.at_level('ERROR'):
+        status, body = _req('GET', '/api/intuition')
+
+    assert status == 503
+    assert 'Human Intuition handler failed' in caplog.text
+    assert 'diagnostic sentinel' in caplog.text
+
+
 def test_page_shows_zero_screenshots_honestly(temp_log):
     status, doc = _req('GET', '/intuition')
     assert status == 200
