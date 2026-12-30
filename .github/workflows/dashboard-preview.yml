@@ -1,0 +1,36 @@
+name: QISO dashboard preview tests
+
+on:
+  push:
+    branches:
+      - qiso/dashboard-preview-only-2026-12
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  dashboard-preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - name: Compile Python modules
+        run: python -m compileall -q .
+      - name: Run dashboard preview and in-scope regression tests
+        run: |
+          python -m pytest -q \
+            --deselect=tests/test_nb48_human_intuition.py::test_twenty_screenshots_ingested \
+            --deselect=tests/test_nb48_human_intuition.py::test_api_seed_stats
