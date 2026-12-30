@@ -848,4 +848,10 @@ document.addEventListener('DOMContentLoaded',function(){
         doc = doc.replace('</body>', override + '</body>', 1)
     except Exception:
         logging.getLogger(__name__).exception('Command Center shared extras unavailable')
+    # Keep the CLV summary available on the redesigned command-center homepage too.
+    try:
+        from qiso.clv_badges import inject_home_clv
+        doc = inject_home_clv(doc)
+    except Exception:
+        logging.getLogger(__name__).exception('Homepage CLV section unavailable')
     return doc
