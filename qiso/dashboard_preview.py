@@ -58,7 +58,7 @@ def render_dashboard_preview(data=None):
         f'<a class="tile tile-{kind}" href="{href}"><span class="tile-mark" aria-hidden="true">{mark}</span>'
         f'<strong>{title}</strong><span>{desc}</span><i>OPEN DEPARTMENT →</i></a>'
         for href, title, desc, kind in cards
-        for mark in [{"chart":"⌁","target":"◎","sim":"◈","crypto":"₿","versus":"⇄"}[kind]]
+        for mark in [{"chart":"⌁","target":"◎","sim":"◈","crypto":"₿","versus":"⇄","performance":"↗","research":"⌘"}[kind]]
     )
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
