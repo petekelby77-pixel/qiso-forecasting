@@ -1,0 +1,6090 @@
+{
+ "version": 1,
+ "day": "2026-12-30",
+ "previous_day": "2026-12-29",
+ "counts": {
+  "added": 69,
+  "dropped": 103,
+  "flipped": 3,
+  "gate_gained": 9,
+  "gate_lost": 0,
+  "line_moves": 3,
+  "flagged": 32
+ },
+ "changes": {
+  "added": [
+   {
+    "game": "Bowie State Bulldogs @ Howard Bison",
+    "sport": "CBB",
+    "event_id": "401932056",
+    "text": "Howard Bison"
+   },
+   {
+    "game": "Regent Regent Royals @ Hampton Pirates",
+    "sport": "CBB",
+    "event_id": "401926829",
+    "text": "Hampton Pirates"
+   },
+   {
+    "game": "Sarah Lawrence Gryphons @ Columbia Lions",
+    "sport": "CBB",
+    "event_id": "401924709",
+    "text": "Columbia Lions"
+   },
+   {
+    "game": "Southern Miss Golden Eagles @ Georgia State Panthers",
+    "sport": "CBB",
+    "event_id": "401911960",
+    "text": "Georgia State Panthers"
+   },
+   {
+    "game": "Troy Trojans @ App State Mountaineers",
+    "sport": "CBB",
+    "event_id": "401911957",
+    "text": "App State Mountaineers"
+   },
+   {
+    "game": "Monmouth Hawks @ Stony Brook Seawolves",
+    "sport": "CBB",
+    "event_id": "401905212",
+    "text": "Stony Brook Seawolves"
+   },
+   {
+    "game": "Florida Gulf Coast Eagles @ Central Arkansas Bears",
+    "sport": "CBB",
+    "event_id": "401917947",
+    "text": "Central Arkansas Bears"
+   },
+   {
+    "game": "Park University Gilbert Buccaneers @ Omaha Mavericks",
+    "sport": "CBB",
+    "event_id": "401929398",
+    "text": "Omaha Mavericks"
+   },
+   {
+    "game": "Concordia (NE) Clippers @ North Dakota State Bison",
+    "sport": "CBB",
+    "event_id": "401929393",
+    "text": "North Dakota State Bison"
+   },
+   {
+    "game": "North Alabama Lions @ Bellarmine Knights",
+    "sport": "CBB",
+    "event_id": "401921113",
+    "text": "Bellarmine Knights"
+   },
+   {
+    "game": "Austin Peay Governors @ Queens University Royals",
+    "sport": "CBB",
+    "event_id": "401917960",
+    "text": "Queens University Royals"
+   },
+   {
+    "game": "UL Monroe Warhawks @ Old Dominion Monarchs",
+    "sport": "CBB",
+    "event_id": "401911963",
+    "text": "Old Dominion Monarchs"
+   },
+   {
+    "game": "Arkansas State Red Wolves @ James Madison Dukes",
+    "sport": "CBB",
+    "event_id": "401911961",
+    "text": "James Madison Dukes"
+   },
+   {
+    "game": "Campbell Fighting Camels @ UNC Wilmington Seahawks",
+    "sport": "CBB",
+    "event_id": "401905215",
+    "text": "UNC Wilmington Seahawks"
+   },
+   {
+    "game": "North Carolina A&T Aggies @ Elon Phoenix",
+    "sport": "CBB",
+    "event_id": "401905214",
+    "text": "Elon Phoenix"
+   },
+   {
+    "game": "Drexel Dragons @ William & Mary Tribe",
+    "sport": "CBB",
+    "event_id": "401905213",
+    "text": "William & Mary Tribe"
+   },
+   {
+    "game": "Jacksonville Dolphins @ UT Arlington Mavericks",
+    "sport": "CBB",
+    "event_id": "401920885",
+    "text": "UT Arlington Mavericks"
+   },
+   {
+    "game": "West Georgia Wolves @ Lipscomb Bisons",
+    "sport": "CBB",
+    "event_id": "401917911",
+    "text": "Lipscomb Bisons"
+   },
+   {
+    "game": "Louisiana Ragin' Cajuns @ Georgia Southern Eagles",
+    "sport": "CBB",
+    "event_id": "401911959",
+    "text": "Georgia Southern Eagles"
+   },
+   {
+    "game": "Louisiana Tech Bulldogs @ Coastal Carolina Chanticleers",
+    "sport": "CBB",
+    "event_id": "401911958",
+    "text": "Coastal Carolina Chanticleers"
+   },
+   {
+    "game": "Missouri State Bears @ Sam Houston Bearkats",
+    "sport": "CBB",
+    "event_id": "401905606",
+    "text": "Sam Houston Bearkats"
+   },
+   {
+    "game": "Portland State Vikings @ Montana State Bobcats",
+    "sport": "CBB",
+    "event_id": "401913429",
+    "text": "Montana State Bobcats"
+   },
+   {
+    "game": "South Alabama Jaguars @ Marshall Thundering Herd",
+    "sport": "CBB",
+    "event_id": "401911962",
+    "text": "Marshall Thundering Herd"
+   },
+   {
+    "game": "Florida International Panthers @ New Mexico State Aggies",
+    "sport": "CBB",
+    "event_id": "401905603",
+    "text": "New Mexico State Aggies"
+   },
+   {
+    "game": "Northeastern Huskies @ Charleston Cougars",
+    "sport": "CBB",
+    "event_id": "401905211",
+    "text": "Charleston Cougars"
+   },
+   {
+    "game": "Northern Arizona Lumberjacks @ Weber State Wildcats",
+    "sport": "CBB",
+    "event_id": "401913430",
+    "text": "Northern Arizona Lumberjacks"
+   },
+   {
+    "game": "Cal State Bakersfield Roadrunners @ Utah Valley Wolverines",
+    "sport": "CBB",
+    "event_id": "401917390",
+    "text": "Utah Valley Wolverines"
+   },
+   {
+    "game": "Cal State Northridge Matadors @ Sacramento State Hornets",
+    "sport": "CBB",
+    "event_id": "401917391",
+    "text": "Cal State Northridge Matadors"
+   },
+   {
+    "game": "Eastern Kentucky Colonels @ West Florida Argonauts",
+    "sport": "CBB",
+    "event_id": "401922259",
+    "text": "West Florida Argonauts"
+   },
+   {
+    "game": "North Florida Ospreys @ Abilene Christian Wildcats",
+    "sport": "CBB",
+    "event_id": "401917975",
+    "text": "Abilene Christian Wildcats"
+   },
+   {
+    "game": "Southeast Missouri State Redhawks @ Eastern Illinois Panthers",
+    "sport": "CBB",
+    "event_id": "401911547",
+    "text": "Eastern Illinois Panthers"
+   },
+   {
+    "game": "UC San Diego Tritons @ Cal State Fullerton Titans",
+    "sport": "CBB",
+    "event_id": "401917387",
+    "text": "Cal State Fullerton Titans"
+   },
+   {
+    "game": "Life Pacific Warriors @ San Diego State Aztecs",
+    "sport": "CBB",
+    "event_id": "401929147",
+    "text": "San Diego State Aztecs"
+   },
+   {
+    "game": "Marquette Golden Eagles @ Creighton Bluejays",
+    "sport": "CBB",
+    "event_id": "401920582",
+    "text": "Creighton Bluejays"
+   },
+   {
+    "game": "Southern Utah Thunderbirds @ Eastern Washington Eagles",
+    "sport": "CBB",
+    "event_id": "401913426",
+    "text": "Eastern Washington Eagles"
+   },
+   {
+    "game": "Middle Tennessee Blue Raiders @ Jacksonville State Gamecocks",
+    "sport": "CBB",
+    "event_id": "401905604",
+    "text": "Jacksonville State Gamecocks"
+   },
+   {
+    "game": "Cal Poly Mustangs @ UC Riverside Highlanders",
+    "sport": "CBB",
+    "event_id": "401917386",
+    "text": "UC Riverside Highlanders"
+   },
+   {
+    "game": "Northern Colorado Bears @ Montana Grizzlies",
+    "sport": "CBB",
+    "event_id": "401913428",
+    "text": "Montana Grizzlies"
+   },
+   {
+    "game": "Charlotte 49ers @ Florida Atlantic Owls",
+    "sport": "CBB",
+    "event_id": "401927752",
+    "text": "Florida Atlantic Owls"
+   },
+   {
+    "game": "UC Irvine Anteaters @ Long Beach State Beach",
+    "sport": "CBB",
+    "event_id": "401917388",
+    "text": "UC Irvine Anteaters"
+   },
+   {
+    "game": "Western Kentucky Hilltoppers @ Kennesaw State Owls",
+    "sport": "CBB",
+    "event_id": "401905605",
+    "text": "Kennesaw State Owls"
+   },
+   {
+    "game": "UConn Huskies @ Butler Bulldogs",
+    "sport": "CBB",
+    "event_id": "401920583",
+    "text": "UConn Huskies"
+   },
+   {
+    "game": "North Texas Mean Green @ Wichita State Shockers",
+    "sport": "CBB",
+    "event_id": "401927753",
+    "text": "Wichita State Shockers"
+   },
+   {
+    "game": "Cornell Big Red @ Gonzaga Bulldogs",
+    "sport": "CBB",
+    "event_id": "401924727",
+    "text": "Gonzaga Bulldogs"
+   },
+   {
+    "game": "Tennessee State Tigers @ Southern Indiana Screaming Eagles",
+    "sport": "CBB",
+    "event_id": "401911711",
+    "text": "Southern Indiana Screaming Eagles"
+   },
+   {
+    "game": "UC Santa Barbara Gauchos @ California Baptist Lancers",
+    "sport": "CBB",
+    "event_id": "401917389",
+    "text": "California Baptist Lancers"
+   },
+   {
+    "game": "Utah Tech Trailblazers @ Idaho Vandals",
+    "sport": "CBB",
+    "event_id": "401913427",
+    "text": "Idaho Vandals"
+   },
+   {
+    "game": "Florida Gators @ Nebraska Cornhuskers",
+    "sport": "CFB",
+    "event_id": "401874429",
+    "text": "Florida Gators"
+   },
+   {
+    "game": "SMU Mustangs @ UCLA Bruins",
+    "sport": "CFB",
+    "event_id": "401874396",
+    "text": "UCLA Bruins"
+   },
+   {
+    "game": "USC Trojans @ Ole Miss Rebels",
+    "sport": "CFB",
+    "event_id": "401874430",
+    "text": "Ole Miss Rebels"
+   },
+   {
+    "game": "Baylor Bears @ Missouri Tigers",
+    "sport": "CFB",
+    "event_id": "401874431",
+    "text": "Missouri Tigers"
+   },
+   {
+    "game": "San Antonio Spurs @ Charlotte Hornets",
+    "sport": "NBA",
+    "event_id": "401910226",
+    "text": "San Antonio Spurs"
+   },
+   {
+    "game": "Milwaukee Bucks @ Atlanta Hawks",
+    "sport": "NBA",
+    "event_id": "401910227",
+    "text": "Atlanta Hawks"
+   },
+   {
+    "game": "LA Clippers @ Cleveland Cavaliers",
+    "sport": "NBA",
+    "event_id": "401910228",
+    "text": "Cleveland Cavaliers"
+   },
+   {
+    "game": "Orlando Magic @ Indiana Pacers",
+    "sport": "NBA",
+    "event_id": "401910229",
+    "text": "Orlando Magic"
+   },
+   {
+    "game": "Denver Nuggets @ Minnesota Timberwolves",
+    "sport": "NBA",
+    "event_id": "401910230",
+    "text": "Denver Nuggets"
+   },
+   {
+    "game": "Brooklyn Nets @ Sacramento Kings",
+    "sport": "NBA",
+    "event_id": "401910231",
+    "text": "Brooklyn Nets"
+   },
+   {
+    "game": "Miami Heat @ Oklahoma City Thunder",
+    "sport": "NBA",
+    "event_id": "401910233",
+    "text": "Oklahoma City Thunder"
+   },
+   {
+    "game": "Los Angeles Lakers @ New Orleans Pelicans",
+    "sport": "NBA",
+    "event_id": "401910232",
+    "text": "Los Angeles Lakers"
+   },
+   {
+    "game": "New York Knicks @ Phoenix Suns",
+    "sport": "NBA",
+    "event_id": "401910234",
+    "text": "New York Knicks"
+   },
+   {
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "sport": "NFL",
+    "event_id": "401873156",
+    "text": "Cincinnati Bengals"
+   },
+   {
+    "game": "Pittsburgh Penguins @ Ottawa Senators",
+    "sport": "NHL",
+    "event_id": "401893035",
+    "text": "Ottawa Senators"
+   },
+   {
+    "game": "Carolina Hurricanes @ Detroit Red Wings",
+    "sport": "NHL",
+    "event_id": "401893036",
+    "text": "Carolina Hurricanes"
+   },
+   {
+    "game": "Montreal Canadiens @ Tampa Bay Lightning",
+    "sport": "NHL",
+    "event_id": "401893037",
+    "text": "Montreal Canadiens"
+   },
+   {
+    "game": "Washington Capitals @ Columbus Blue Jackets",
+    "sport": "NHL",
+    "event_id": "401893038",
+    "text": "Washington Capitals"
+   },
+   {
+    "game": "St. Louis Blues @ Vegas Golden Knights",
+    "sport": "NHL",
+    "event_id": "401893039",
+    "text": "Vegas Golden Knights"
+   },
+   {
+    "game": "Colorado Avalanche @ Utah Mammoth",
+    "sport": "NHL",
+    "event_id": "401891812",
+    "text": "Utah Mammoth"
+   },
+   {
+    "game": "Winnipeg Jets @ Calgary Flames",
+    "sport": "NHL",
+    "event_id": "401893040",
+    "text": "Winnipeg Jets"
+   },
+   {
+    "game": "New York Rangers @ Dallas Stars",
+    "sport": "NHL",
+    "event_id": "401893041",
+    "text": "Dallas Stars"
+   }
+  ],
+  "dropped": [
+   {
+    "game": "Virginia Cavaliers @ Clemson Tigers",
+    "sport": "CBB",
+    "event_id": "401918095",
+    "text": "Virginia Cavaliers · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Houston Christian Huskies @ Oklahoma State Cowboys",
+    "sport": "CBB",
+    "event_id": "401919046",
+    "text": "Oklahoma State Cowboys · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Saint Elizabeth Eagles @ NJIT Highlanders",
+    "sport": "CBB",
+    "event_id": "401920875",
+    "text": "NJIT Highlanders · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Georgian Court Lions @ Delaware Blue Hens",
+    "sport": "CBB",
+    "event_id": "401920911",
+    "text": "Delaware Blue Hens · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Spartanburg Methodist Pioneers @ UNC Asheville Bulldogs",
+    "sport": "CBB",
+    "event_id": "401922295",
+    "text": "UNC Asheville Bulldogs · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Emerson Lions @ UMass Lowell River Hawks",
+    "sport": "CBB",
+    "event_id": "401923451",
+    "text": "UMass Lowell River Hawks · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Texas A&M-Corpus Christi Islanders @ Houston Cougars",
+    "sport": "CBB",
+    "event_id": "401925102",
+    "text": "Houston Cougars · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Stonehill Skyhawks @ Dartmouth Big Green",
+    "sport": "CBB",
+    "event_id": "401919855",
+    "text": "Dartmouth Big Green · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Harvard Crimson @ Bryant Bulldogs",
+    "sport": "CBB",
+    "event_id": "401920361",
+    "text": "Bryant Bulldogs · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Bryant & Stratton (OH) Bobcats @ Ohio Bobcats",
+    "sport": "CBB",
+    "event_id": "401928847",
+    "text": "Ohio Bobcats · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Michigan Dearborn Wolves @ Central Michigan Chippewas",
+    "sport": "CBB",
+    "event_id": "401911068",
+    "text": "Central Michigan Chippewas · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Bethune-Cookman Wildcats @ Cincinnati Bearcats",
+    "sport": "CBB",
+    "event_id": "401921752",
+    "text": "Cincinnati Bearcats · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Texas A&M-San Antonio Jaguars @ Texas Southern Tigers",
+    "sport": "CBB",
+    "event_id": "401929416",
+    "text": "Texas Southern Tigers · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "South Carolina State Bulldogs @ South Carolina Gamecocks",
+    "sport": "CBB",
+    "event_id": "401921824",
+    "text": "South Carolina Gamecocks · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Delaware State Hornets @ Rutgers Scarlet Knights",
+    "sport": "CBB",
+    "event_id": "401926137",
+    "text": "Rutgers Scarlet Knights · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Long Island University Sharks @ Florida Gators",
+    "sport": "CBB",
+    "event_id": "401906778",
+    "text": "Florida Gators · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Coppin State Eagles @ UMBC Retrievers",
+    "sport": "CBB",
+    "event_id": "401921092",
+    "text": "UMBC Retrievers · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Syracuse Orange @ Florida State Seminoles",
+    "sport": "CBB",
+    "event_id": "401918093",
+    "text": "Syracuse Orange · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Marywood Pacers @ Binghamton Bearcats",
+    "sport": "CBB",
+    "event_id": "401911285",
+    "text": "Binghamton Bearcats · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Maine Black Bears @ Brown Bears",
+    "sport": "CBB",
+    "event_id": "401911318",
+    "text": "Brown Bears · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Aquinas Saints @ Bowling Green Falcons",
+    "sport": "CBB",
+    "event_id": "401911065",
+    "text": "Bowling Green Falcons · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Radford Highlanders @ Maryland Terrapins",
+    "sport": "CBB",
+    "event_id": "401916302",
+    "text": "Maryland Terrapins · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Columbia Lions @ UAlbany Great Danes",
+    "sport": "CBB",
+    "event_id": "401923321",
+    "text": "UAlbany Great Danes · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "College of Biblical Studies Ambassadors @ Nicholls Colonels",
+    "sport": "CBB",
+    "event_id": "401925070",
+    "text": "Nicholls Colonels · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Mississippi Valley State Delta Devils @ Baylor Bears",
+    "sport": "CBB",
+    "event_id": "401909758",
+    "text": "Baylor Bears · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "North Florida Ospreys @ Georgia Bulldogs",
+    "sport": "CBB",
+    "event_id": "401906790",
+    "text": "Georgia Bulldogs · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "East West Phantoms @ Ball State Cardinals",
+    "sport": "CBB",
+    "event_id": "401911066",
+    "text": "Ball State Cardinals · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "SUNY ESF Mighty Oaks @ Le Moyne Dolphins",
+    "sport": "CBB",
+    "event_id": "401919792",
+    "text": "Le Moyne Dolphins · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Marist Red Foxes @ Mount St. Mary's Mountaineers",
+    "sport": "CBB",
+    "event_id": "401920929",
+    "text": "Mount St. Mary's Mountaineers · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Western New England Golden Bears @ Vermont Catamounts",
+    "sport": "CBB",
+    "event_id": "401920700",
+    "text": "Vermont Catamounts · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Iona Gaels @ Merrimack Warriors",
+    "sport": "CBB",
+    "event_id": "401921196",
+    "text": "Merrimack Warriors · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Drake Bulldogs @ Indiana State Sycamores",
+    "sport": "CBB",
+    "event_id": "401922521",
+    "text": "Indiana State Sycamores · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Northern Iowa Panthers @ Belmont Bruins",
+    "sport": "CBB",
+    "event_id": "401922524",
+    "text": "Belmont Bruins · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Quinnipiac Bobcats @ Rider Broncs",
+    "sport": "CBB",
+    "event_id": "401924864",
+    "text": "Rider Broncs · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Westminster (UT) Griffins @ UNLV Rebels",
+    "sport": "CBB",
+    "event_id": "401924916",
+    "text": "UNLV Rebels · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Elms Blazers @ Central Connecticut Blue Devils",
+    "sport": "CBB",
+    "event_id": "401925753",
+    "text": "Central Connecticut Blue Devils · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Molloy Lions @ Hofstra Pride",
+    "sport": "CBB",
+    "event_id": "401926831",
+    "text": "Hofstra Pride · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Siena Saints @ Fairfield Stags",
+    "sport": "CBB",
+    "event_id": "401924767",
+    "text": "Fairfield Stags · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Union Commonwealth (KY) Bulldogs @ Miami (OH) RedHawks",
+    "sport": "CBB",
+    "event_id": "401928844",
+    "text": "Miami (OH) RedHawks · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Norfolk State Spartans @ Tennessee Volunteers",
+    "sport": "CBB",
+    "event_id": "401906859",
+    "text": "Tennessee Volunteers · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Seattle U Redhawks @ Illinois Fighting Illini",
+    "sport": "CBB",
+    "event_id": "401913534",
+    "text": "Illinois Fighting Illini · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Fairleigh Dickinson Knights @ Villanova Wildcats",
+    "sport": "CBB",
+    "event_id": "401928839",
+    "text": "Villanova Wildcats · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Lincoln (CA) Oaklanders @ San José State Spartans",
+    "sport": "CBB",
+    "event_id": "401911479",
+    "text": "San José State Spartans · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Northwestern State Demons @ Stephen F. Austin Lumberjacks",
+    "sport": "CBB",
+    "event_id": "401925082",
+    "text": "Stephen F. Austin Lumberjacks · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Prairie View A&M Panthers @ Texas A&M Aggies",
+    "sport": "CBB",
+    "event_id": "401920815",
+    "text": "Texas A&M Aggies · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Oral Roberts Golden Eagles @ TCU Horned Frogs",
+    "sport": "CBB",
+    "event_id": "401919055",
+    "text": "TCU Horned Frogs · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Chicago State Cougars @ Northwestern Wildcats",
+    "sport": "CBB",
+    "event_id": "401919743",
+    "text": "Northwestern Wildcats · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Illinois State Redbirds @ Evansville Purple Aces",
+    "sport": "CBB",
+    "event_id": "401922522",
+    "text": "Evansville Purple Aces · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "UIC Flames @ Murray State Racers",
+    "sport": "CBB",
+    "event_id": "401922523",
+    "text": "Murray State Racers · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "UT Rio Grande Valley Vaqueros @ Arkansas Razorbacks",
+    "sport": "CBB",
+    "event_id": "401925111",
+    "text": "Arkansas Razorbacks · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "NC State Wolfpack @ Miami Hurricanes",
+    "sport": "CBB",
+    "event_id": "401918094",
+    "text": "Miami Hurricanes · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Alcorn State Braves @ Vanderbilt Commodores",
+    "sport": "CBB",
+    "event_id": "401921830",
+    "text": "Vanderbilt Commodores · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Pennsylvania Quakers @ Michigan State Spartans",
+    "sport": "CBB",
+    "event_id": "401921190",
+    "text": "Michigan State Spartans · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "East Texas A&M Lions @ Texas Longhorns",
+    "sport": "CBB",
+    "event_id": "401906875",
+    "text": "Texas Longhorns · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "UTSA Roadrunners @ Minnesota Golden Gophers",
+    "sport": "CBB",
+    "event_id": "401916312",
+    "text": "Minnesota Golden Gophers · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "LSU New Orleans Privateers @ Kansas Jayhawks",
+    "sport": "CBB",
+    "event_id": "401909795",
+    "text": "Kansas Jayhawks · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Justice Lions @ Grand Canyon Lopes",
+    "sport": "CBB",
+    "event_id": "401911355",
+    "text": "Grand Canyon Lopes · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "New Hampshire Wildcats @ Iowa State Cyclones",
+    "sport": "CBB",
+    "event_id": "401909782",
+    "text": "Iowa State Cyclones · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Denver Pioneers @ Colorado Buffaloes",
+    "sport": "CBB",
+    "event_id": "401909770",
+    "text": "Colorado Buffaloes · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Omaha Mavericks @ Kansas State Wildcats",
+    "sport": "CBB",
+    "event_id": "401909806",
+    "text": "Kansas State Wildcats · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Dominican (CA) Penguins @ Santa Clara Broncos",
+    "sport": "CBB",
+    "event_id": "401917593",
+    "text": "Santa Clara Broncos · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "South Dakota Coyotes @ Iowa Hawkeyes",
+    "sport": "CBB",
+    "event_id": "401920731",
+    "text": "Iowa Hawkeyes · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Morgan State Bears @ Auburn Tigers",
+    "sport": "CBB",
+    "event_id": "401920805",
+    "text": "Auburn Tigers · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "New Mexico Highlands Cowboys @ UTEP Miners",
+    "sport": "CBB",
+    "event_id": "401929618",
+    "text": "UTEP Miners · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Southern Illinois Salukis @ Arizona State Sun Devils",
+    "sport": "CBB",
+    "event_id": "401920958",
+    "text": "Arizona State Sun Devils · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Valparaiso Beacons @ Bradley Braves",
+    "sport": "CBB",
+    "event_id": "401922525",
+    "text": "Valparaiso Beacons · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Lamar Cardinals @ Boise State Broncos",
+    "sport": "CBB",
+    "event_id": "401925019",
+    "text": "Boise State Broncos · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Fresno State Bulldogs @ UC Irvine Anteaters",
+    "sport": "CBB",
+    "event_id": "401929183",
+    "text": "UC Irvine Anteaters · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Northern New Mexico Eagles @ New Mexico Lobos",
+    "sport": "CBB",
+    "event_id": "401944365",
+    "text": "New Mexico Lobos · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Pacific Tigers @ Utah State Aggies",
+    "sport": "CBB",
+    "event_id": "401917592",
+    "text": "Utah State Aggies · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Samford Bulldogs @ Alabama Crimson Tide",
+    "sport": "CBB",
+    "event_id": "401906768",
+    "text": "Alabama Crimson Tide · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Air Force Falcons @ Utah Utes",
+    "sport": "CBB",
+    "event_id": "401911344",
+    "text": "Utah Utes · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "South Dakota State Jackrabbits @ Nevada Wolf Pack",
+    "sport": "CBB",
+    "event_id": "401911464",
+    "text": "Nevada Wolf Pack · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Princeton Tigers @ Saint Mary's Gaels",
+    "sport": "CBB",
+    "event_id": "401917591",
+    "text": "Saint Mary's Gaels · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Pepperdine Waves @ Loyola Marymount Lions",
+    "sport": "CBB",
+    "event_id": "401917594",
+    "text": "Loyola Marymount Lions · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Yale Bulldogs @ San Francisco Dons",
+    "sport": "CBB",
+    "event_id": "401921070",
+    "text": "San Francisco Dons · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "San Diego State Aztecs @ UCLA Bruins",
+    "sport": "CBB",
+    "event_id": "401926140",
+    "text": "UCLA Bruins · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "East Carolina Pirates @ South Carolina Gamecocks",
+    "sport": "CFB",
+    "event_id": "401874424",
+    "text": "South Carolina Gamecocks · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Oklahoma State Cowboys @ Clemson Tigers",
+    "sport": "CFB",
+    "event_id": "401874425",
+    "text": "Clemson Tigers · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Houston Cougars @ Oregon Ducks",
+    "sport": "CFB",
+    "event_id": "401874426",
+    "text": "Oregon Ducks · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Chicago Bulls @ Atlanta Hawks",
+    "sport": "NBA",
+    "event_id": "401910211",
+    "text": "Atlanta Hawks · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Orlando Magic @ Charlotte Hornets",
+    "sport": "NBA",
+    "event_id": "401910212",
+    "text": "Orlando Magic · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "LA Clippers @ Indiana Pacers",
+    "sport": "NBA",
+    "event_id": "401910213",
+    "text": "Indiana Pacers · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Miami Heat @ Dallas Mavericks",
+    "sport": "NBA",
+    "event_id": "401910214",
+    "text": "Dallas Mavericks · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "San Antonio Spurs @ Memphis Grizzlies",
+    "sport": "NBA",
+    "event_id": "401910215",
+    "text": "San Antonio Spurs · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Milwaukee Bucks @ Oklahoma City Thunder",
+    "sport": "NBA",
+    "event_id": "401910216",
+    "text": "Oklahoma City Thunder · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Philadelphia 76ers @ Sacramento Kings",
+    "sport": "NBA",
+    "event_id": "401910218",
+    "text": "Philadelphia 76ers · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Brooklyn Nets @ Portland Trail Blazers",
+    "sport": "NBA",
+    "event_id": "401910217",
+    "text": "Portland Trail Blazers · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Houston Rockets @ Los Angeles Lakers",
+    "sport": "NBA",
+    "event_id": "401910219",
+    "text": "Houston Rockets · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Detroit Red Wings @ New York Rangers",
+    "sport": "NHL",
+    "event_id": "401893022",
+    "text": "Detroit Red Wings · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Nashville Predators @ Tampa Bay Lightning",
+    "sport": "NHL",
+    "event_id": "401893021",
+    "text": "Nashville Predators · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Dallas Stars @ Ottawa Senators",
+    "sport": "NHL",
+    "event_id": "401893020",
+    "text": "Ottawa Senators · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Columbus Blue Jackets @ Montreal Canadiens",
+    "sport": "NHL",
+    "event_id": "401893019",
+    "text": "Columbus Blue Jackets · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Carolina Hurricanes @ Pittsburgh Penguins",
+    "sport": "NHL",
+    "event_id": "401893023",
+    "text": "Carolina Hurricanes · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Vegas Golden Knights @ Chicago Blackhawks",
+    "sport": "NHL",
+    "event_id": "401893024",
+    "text": "Vegas Golden Knights · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "San Jose Sharks @ Calgary Flames",
+    "sport": "NHL",
+    "event_id": "401893025",
+    "text": "Calgary Flames · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "New Jersey Devils @ Utah Mammoth",
+    "sport": "NHL",
+    "event_id": "401893027",
+    "text": "New Jersey Devils · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "St. Louis Blues @ Colorado Avalanche",
+    "sport": "NHL",
+    "event_id": "401893026",
+    "text": "St. Louis Blues · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Philadelphia Flyers @ Seattle Kraken",
+    "sport": "NHL",
+    "event_id": "401893028",
+    "text": "Seattle Kraken · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Toronto Maple Leafs @ Anaheim Ducks",
+    "sport": "NHL",
+    "event_id": "401893029",
+    "text": "Anaheim Ducks · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Leeds United @ Hull City",
+    "sport": "EPL",
+    "event_id": "401879190",
+    "text": "Leeds United · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Brighton & Hove Albion @ Tottenham Hotspur",
+    "sport": "EPL",
+    "event_id": "401879186",
+    "text": "Brighton & Hove Albion · earlier game",
+    "earlier": true
+   },
+   {
+    "game": "Manchester City @ Everton",
+    "sport": "EPL",
+    "event_id": "401879192",
+    "text": "Manchester City · earlier game",
+    "earlier": true
+   }
+  ],
+  "flipped": [
+   {
+    "game": "Louisville Cardinals @ Auburn Tigers",
+    "sport": "CFB",
+    "event_id": "401874427",
+    "text": "Headline: Louisville Cardinals → Auburn Tigers"
+   },
+   {
+    "game": "Nottingham Forest @ Newcastle United",
+    "sport": "EPL",
+    "event_id": "401879187",
+    "text": "Headline: Nottingham Forest → Newcastle United"
+   },
+   {
+    "game": "AFC Bournemouth @ Crystal Palace",
+    "sport": "EPL",
+    "event_id": "401879193",
+    "text": "QISO: Crystal Palace → AFC Bournemouth"
+   }
+  ],
+  "gate_gained": [
+   {
+    "game": "Temple Owls @ Rice Owls",
+    "sport": "CBB",
+    "event_id": "401927750",
+    "text": "Rice Owls · edge n/a → +6.0"
+   },
+   {
+    "game": "Stanford Cardinal @ Notre Dame Fighting Irish",
+    "sport": "CBB",
+    "event_id": "401918097",
+    "text": "Notre Dame Fighting Irish · edge n/a → +6.7"
+   },
+   {
+    "game": "East Tennessee State Buccaneers @ Mercer Bears",
+    "sport": "CBB",
+    "event_id": "401911835",
+    "text": "Mercer Bears · edge n/a → +8.1"
+   },
+   {
+    "game": "Tulane Green Wave @ UAB Blazers",
+    "sport": "CBB",
+    "event_id": "401927748",
+    "text": "UAB Blazers · edge n/a → +6.9"
+   },
+   {
+    "game": "Lindenwood Lions @ SIU Edwardsville Cougars",
+    "sport": "CBB",
+    "event_id": "401911563",
+    "text": "SIU Edwardsville Cougars · edge n/a → +5.5"
+   },
+   {
+    "game": "Penn State Nittany Lions @ Kentucky Wildcats",
+    "sport": "CFB",
+    "event_id": "401874428",
+    "text": "Penn State Nittany Lions · edge +22.1 → +14.4"
+   },
+   {
+    "game": "New Orleans Pelicans @ Detroit Pistons",
+    "sport": "NBA",
+    "event_id": "401910220",
+    "text": "Detroit Pistons · edge n/a → +4.6"
+   },
+   {
+    "game": "New York Knicks @ Utah Jazz",
+    "sport": "NBA",
+    "event_id": "401910224",
+    "text": "New York Knicks · edge n/a → +4.5"
+   },
+   {
+    "game": "Edmonton Oilers @ Boston Bruins",
+    "sport": "NHL",
+    "event_id": "401893032",
+    "text": "Boston Bruins · edge n/a → +5.7"
+   }
+  ],
+  "gate_lost": [],
+  "line_moves": [
+   {
+    "game": "Louisville Cardinals @ Auburn Tigers",
+    "sport": "CFB",
+    "event_id": "401874427",
+    "text": "Home spread -12.5 → -14.5 (-2)"
+   },
+   {
+    "game": "Penn State Nittany Lions @ Kentucky Wildcats",
+    "sport": "CFB",
+    "event_id": "401874428",
+    "text": "Home spread -5.5 → -1.5 (+4); Total 44.5 → 42.5 (-2)"
+   },
+   {
+    "game": "Miami Hurricanes @ Utah Utes",
+    "sport": "CFB",
+    "event_id": "401874299",
+    "text": "Home spread +1.5 → -1.5 (-3); Total 60.5 → 62.5 (+2)"
+   }
+  ],
+  "flagged": [
+   {
+    "game": "Toledo Rockets @ Michigan Wolverines",
+    "sport": "CBB",
+    "event_id": "401925736",
+    "text": "Market disagrees (QISO 99% vs market 96% (+3 pts); spread gap 8.1)"
+   },
+   {
+    "game": "Army Black Knights @ Holy Cross Crusaders",
+    "sport": "CBB",
+    "event_id": "401921291",
+    "text": "Market disagrees (QISO 79% vs market 44% (+35 pts); spread gap 13.5)"
+   },
+   {
+    "game": "Boston University Terriers @ Loyola Maryland Greyhounds",
+    "sport": "CBB",
+    "event_id": "401921271",
+    "text": "Market disagrees (QISO 54% vs market 17% (+36 pts); spread gap 11.2)"
+   },
+   {
+    "game": "Lafayette Leopards @ Navy Midshipmen",
+    "sport": "CBB",
+    "event_id": "401921248",
+    "text": "Market disagrees (QISO 92% vs market 48% (+44 pts); spread gap 21.8)"
+   },
+   {
+    "game": "American University Eagles @ Lehigh Mountain Hawks",
+    "sport": "CBB",
+    "event_id": "401924926",
+    "text": "Market disagrees (QISO 88% vs market 47% (+42 pts); spread gap 18.4)"
+   },
+   {
+    "game": "Tennessee Tech Golden Eagles @ Wofford Terriers",
+    "sport": "CBB",
+    "event_id": "401911838",
+    "text": "Market disagrees (QISO 56% vs market 83% (−26 pts); spread gap 8.4)"
+   },
+   {
+    "game": "Northern Illinois Huskies @ Youngstown State Penguins",
+    "sport": "CBB",
+    "event_id": "401919216",
+    "text": "Market disagrees (QISO 91% vs market 48% (+43 pts); spread gap 20.4)"
+   },
+   {
+    "game": "USC Trojans @ Purdue Boilermakers",
+    "sport": "CBB",
+    "event_id": "401921892",
+    "text": "Market disagrees (QISO 76% vs market 56% (+19 pts); spread gap 7.0)"
+   },
+   {
+    "game": "The Citadel Bulldogs @ UNC Greensboro Spartans",
+    "sport": "CBB",
+    "event_id": "401911834",
+    "text": "Market disagrees (QISO 91% vs market 72% (+19 pts); spread gap 11.9)"
+   },
+   {
+    "game": "IU Indianapolis Jaguars @ Northern Kentucky Norse",
+    "sport": "CBB",
+    "event_id": "401919217",
+    "text": "Market disagrees (QISO 74% vs market 57% (+17 pts); spread gap 6.4)"
+   },
+   {
+    "game": "Milwaukee Panthers @ Detroit Mercy Titans",
+    "sport": "CBB",
+    "event_id": "401919215",
+    "text": "Market disagrees (QISO 93% vs market 43% (+50 pts); spread gap 23.2)"
+   },
+   {
+    "game": "Robert Morris Colonials @ Purdue Fort Wayne Mastodons",
+    "sport": "CBB",
+    "event_id": "401919219",
+    "text": "Market disagrees (QISO 86% vs market 52% (+34 pts); spread gap 14.2)"
+   },
+   {
+    "game": "Colgate Raiders @ Bucknell Bison",
+    "sport": "CBB",
+    "event_id": "401920780",
+    "text": "Market disagrees (QISO 75% vs market 41% (+34 pts); spread gap 12.7)"
+   },
+   {
+    "game": "Davidson Wildcats @ Duquesne Dukes",
+    "sport": "CBB",
+    "event_id": "401927334",
+    "text": "Market disagrees (QISO 68% vs market 40% (+29 pts); spread gap 9.8)"
+   },
+   {
+    "game": "Wright State Raiders @ Cleveland State Vikings",
+    "sport": "CBB",
+    "event_id": "401919218",
+    "text": "Market disagrees (QISO 69% vs market 84% (−15 pts); spread gap 3.0)"
+   },
+   {
+    "game": "Rhode Island Rams @ Saint Joseph's Hawks",
+    "sport": "CBB",
+    "event_id": "401927337",
+    "text": "Market disagrees (QISO 89% vs market 71% (+18 pts); spread gap 10.9)"
+   },
+   {
+    "game": "La Salle Explorers @ Dayton Flyers",
+    "sport": "CBB",
+    "event_id": "401927336",
+    "text": "Market disagrees (QISO 92% vs market 83% (+9 pts); spread gap 10.1)"
+   },
+   {
+    "game": "Richmond Spiders @ George Mason Patriots",
+    "sport": "CBB",
+    "event_id": "401927338",
+    "text": "Market disagrees (QISO 93% vs market 77% (+16 pts); spread gap 12.6)"
+   },
+   {
+    "game": "Duke Blue Devils @ Georgia Tech Yellow Jackets",
+    "sport": "CBB",
+    "event_id": "401918098",
+    "text": "Market disagrees (QISO 78% vs market 95% (−17 pts); spread gap 6.9)"
+   },
+   {
+    "game": "South Florida Bulls @ Tulsa Golden Hurricane",
+    "sport": "CBB",
+    "event_id": "401927751",
+    "text": "Market disagrees (QISO 82% vs market 61% (+21 pts); spread gap 9.0)"
+   },
+   {
+    "game": "VCU Rams @ St. Bonaventure Bonnies",
+    "sport": "CBB",
+    "event_id": "401927340",
+    "text": "Market disagrees (QISO 52% vs market 30% (+22 pts); spread gap 6.7)"
+   },
+   {
+    "game": "Stetson Hatters @ Little Rock Trojans",
+    "sport": "CBB",
+    "event_id": "401922245",
+    "text": "Market disagrees (QISO 59% vs market 76% (−16 pts); spread gap 5.4)"
+   },
+   {
+    "game": "Xavier Musketeers @ Georgetown Hoyas",
+    "sport": "CBB",
+    "event_id": "401920579",
+    "text": "Market disagrees (QISO 74% vs market 47% (+27 pts); spread gap 10.7)"
+   },
+   {
+    "game": "Louisville Cardinals @ Virginia Tech Hokies",
+    "sport": "CBB",
+    "event_id": "401918099",
+    "text": "Market disagrees (QISO 90% vs market 49% (+42 pts); spread gap 20.0)"
+   },
+   {
+    "game": "George Washington Revolutionaries @ Loyola Chicago Ramblers",
+    "sport": "CBB",
+    "event_id": "401927335",
+    "text": "Market disagrees (QISO 57% vs market 38% (+19 pts); spread gap 6.4)"
+   },
+   {
+    "game": "East Carolina Pirates @ Memphis Tigers",
+    "sport": "CBB",
+    "event_id": "401927749",
+    "text": "Market disagrees (QISO 96% vs market 93% (+3 pts); spread gap 8.0)"
+   },
+   {
+    "game": "Louisville Cardinals @ Auburn Tigers",
+    "sport": "CFB",
+    "event_id": "401874427",
+    "text": "DraftKings and Kalshi disagree"
+   },
+   {
+    "game": "New Orleans Pelicans @ Detroit Pistons",
+    "sport": "NBA",
+    "event_id": "401910220",
+    "text": "Benched total"
+   },
+   {
+    "game": "Washington Wizards @ Toronto Raptors",
+    "sport": "NBA",
+    "event_id": "401910221",
+    "text": "Benched total"
+   },
+   {
+    "game": "Philadelphia 76ers @ Phoenix Suns",
+    "sport": "NBA",
+    "event_id": "401910223",
+    "text": "Market disagrees (QISO 65% vs market 43% (+22 pts); spread gap 7.3); Benched total"
+   },
+   {
+    "game": "Houston Rockets @ Golden State Warriors",
+    "sport": "NBA",
+    "event_id": "401910225",
+    "text": "Benched total"
+   },
+   {
+    "game": "Seattle Kraken @ Vancouver Canucks",
+    "sport": "NHL",
+    "event_id": "401893033",
+    "text": "Market disagrees (QISO 67% vs market 50% (+17 pts); spread gap 0.0)"
+   }
+  ]
+ },
+ "record": {
+  "previous": {
+   "w": 1201,
+   "l": 481,
+   "pct": 71.4,
+   "last": "2026-12-28",
+   "generated_at_utc": "2026-12-29T15:04:51+00:00"
+  },
+  "current": {
+   "w": 1282,
+   "l": 502,
+   "pct": 71.9,
+   "last": "2026-12-29",
+   "generated_at_utc": "2026-12-30T15:05:08+00:00"
+  },
+  "wins": 81,
+  "losses": 21,
+  "pct": 0.5
+ },
+ "current_record": {
+  "w": 1282,
+  "l": 502,
+  "pct": 71.9,
+  "last": "2026-12-29",
+  "generated_at_utc": "2026-12-30T15:05:08+00:00"
+ },
+ "baseline": {
+  "day": "2026-12-29",
+  "picks": {
+   "CBB:401918095": {
+    "sport": "CBB",
+    "event_id": "401918095",
+    "game": "Virginia Cavaliers @ Clemson Tigers",
+    "start_pt": "2026-12-29 09:00 PST",
+    "pick": "Virginia Cavaliers",
+    "headline": "Virginia Cavaliers",
+    "total": "",
+    "edge": -27.71,
+    "edge_pass": false,
+    "home_spread": 10.5,
+    "market_total": 140.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 54% vs market 82% (−28 pts); spread gap 8.2)"
+    }
+   },
+   "CBB:401919046": {
+    "sport": "CBB",
+    "event_id": "401919046",
+    "game": "Houston Christian Huskies @ Oklahoma State Cowboys",
+    "start_pt": "2026-12-29 11:00 PST",
+    "pick": "Oklahoma State Cowboys",
+    "headline": "Oklahoma State Cowboys",
+    "total": "",
+    "edge": -8.72,
+    "edge_pass": false,
+    "home_spread": -23.5,
+    "market_total": 156.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 87% vs market 96% (−9 pts); spread gap 7.4)"
+    }
+   },
+   "CBB:401920875": {
+    "sport": "CBB",
+    "event_id": "401920875",
+    "game": "Saint Elizabeth Eagles @ NJIT Highlanders",
+    "start_pt": "2026-12-29 11:00 PST",
+    "pick": "NJIT Highlanders",
+    "headline": "NJIT Highlanders",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401920911": {
+    "sport": "CBB",
+    "event_id": "401920911",
+    "game": "Georgian Court Lions @ Delaware Blue Hens",
+    "start_pt": "2026-12-29 11:00 PST",
+    "pick": "Delaware Blue Hens",
+    "headline": "Delaware Blue Hens",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401922295": {
+    "sport": "CBB",
+    "event_id": "401922295",
+    "game": "Spartanburg Methodist Pioneers @ UNC Asheville Bulldogs",
+    "start_pt": "2026-12-29 11:00 PST",
+    "pick": "UNC Asheville Bulldogs",
+    "headline": "UNC Asheville Bulldogs",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401923451": {
+    "sport": "CBB",
+    "event_id": "401923451",
+    "game": "Emerson Lions @ UMass Lowell River Hawks",
+    "start_pt": "2026-12-29 11:00 PST",
+    "pick": "UMass Lowell River Hawks",
+    "headline": "UMass Lowell River Hawks",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401925102": {
+    "sport": "CBB",
+    "event_id": "401925102",
+    "game": "Texas A&M-Corpus Christi Islanders @ Houston Cougars",
+    "start_pt": "2026-12-29 11:00 PST",
+    "pick": "Houston Cougars",
+    "headline": "Houston Cougars",
+    "total": "Over",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": -33.5,
+    "market_total": 137.5,
+    "flags": {
+     "market_disagree": "Market disagrees (spread gap 12.0)"
+    }
+   },
+   "CBB:401919855": {
+    "sport": "CBB",
+    "event_id": "401919855",
+    "game": "Stonehill Skyhawks @ Dartmouth Big Green",
+    "start_pt": "2026-12-29 11:00 PST",
+    "pick": "Dartmouth Big Green",
+    "headline": "Dartmouth Big Green",
+    "total": "",
+    "edge": 10.28,
+    "edge_pass": true,
+    "home_spread": -6.5,
+    "market_total": 140.5,
+    "flags": {}
+   },
+   "CBB:401920361": {
+    "sport": "CBB",
+    "event_id": "401920361",
+    "game": "Harvard Crimson @ Bryant Bulldogs",
+    "start_pt": "2026-12-29 11:00 PST",
+    "pick": "Bryant Bulldogs",
+    "headline": "Bryant Bulldogs",
+    "total": "Over",
+    "edge": 30.24,
+    "edge_pass": false,
+    "home_spread": 1.5,
+    "market_total": 131.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 79% vs market 49% (+30 pts); spread gap 12.8)"
+    }
+   },
+   "CBB:401928847": {
+    "sport": "CBB",
+    "event_id": "401928847",
+    "game": "Bryant & Stratton (OH) Bobcats @ Ohio Bobcats",
+    "start_pt": "2026-12-29 12:00 PST",
+    "pick": "Ohio Bobcats",
+    "headline": "Ohio Bobcats",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401911068": {
+    "sport": "CBB",
+    "event_id": "401911068",
+    "game": "Michigan Dearborn Wolves @ Central Michigan Chippewas",
+    "start_pt": "2026-12-29 12:30 PST",
+    "pick": "Central Michigan Chippewas",
+    "headline": "Central Michigan Chippewas",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401921752": {
+    "sport": "CBB",
+    "event_id": "401921752",
+    "game": "Bethune-Cookman Wildcats @ Cincinnati Bearcats",
+    "start_pt": "2026-12-29 14:00 PST",
+    "pick": "Cincinnati Bearcats",
+    "headline": "Cincinnati Bearcats",
+    "total": "",
+    "edge": 1.55,
+    "edge_pass": false,
+    "home_spread": -22.5,
+    "market_total": 147.5,
+    "flags": {}
+   },
+   "CBB:401929416": {
+    "sport": "CBB",
+    "event_id": "401929416",
+    "game": "Texas A&M-San Antonio Jaguars @ Texas Southern Tigers",
+    "start_pt": "2026-12-29 14:00 PST",
+    "pick": "Texas Southern Tigers",
+    "headline": "Texas Southern Tigers",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401921824": {
+    "sport": "CBB",
+    "event_id": "401921824",
+    "game": "South Carolina State Bulldogs @ South Carolina Gamecocks",
+    "start_pt": "2026-12-29 15:00 PST",
+    "pick": "South Carolina Gamecocks",
+    "headline": "South Carolina Gamecocks",
+    "total": "Over",
+    "edge": -0.46,
+    "edge_pass": false,
+    "home_spread": -25.5,
+    "market_total": 140.5,
+    "flags": {}
+   },
+   "CBB:401926137": {
+    "sport": "CBB",
+    "event_id": "401926137",
+    "game": "Delaware State Hornets @ Rutgers Scarlet Knights",
+    "start_pt": "2026-12-29 15:00 PST",
+    "pick": "Rutgers Scarlet Knights",
+    "headline": "Rutgers Scarlet Knights",
+    "total": "Over",
+    "edge": -3.51,
+    "edge_pass": false,
+    "home_spread": -28.5,
+    "market_total": 149.5,
+    "flags": {}
+   },
+   "CBB:401906778": {
+    "sport": "CBB",
+    "event_id": "401906778",
+    "game": "Long Island University Sharks @ Florida Gators",
+    "start_pt": "2026-12-29 15:00 PST",
+    "pick": "Florida Gators",
+    "headline": "Florida Gators",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": -40.5,
+    "market_total": 147.5,
+    "flags": {}
+   },
+   "CBB:401921092": {
+    "sport": "CBB",
+    "event_id": "401921092",
+    "game": "Coppin State Eagles @ UMBC Retrievers",
+    "start_pt": "2026-12-29 15:00 PST",
+    "pick": "UMBC Retrievers",
+    "headline": "UMBC Retrievers",
+    "total": "Under",
+    "edge": 28.52,
+    "edge_pass": false,
+    "home_spread": -5.5,
+    "market_total": 135.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 96% vs market 68% (+29 pts); spread gap 20.7)"
+    }
+   },
+   "CBB:401918093": {
+    "sport": "CBB",
+    "event_id": "401918093",
+    "game": "Syracuse Orange @ Florida State Seminoles",
+    "start_pt": "2026-12-29 15:00 PST",
+    "pick": "Syracuse Orange",
+    "headline": "Syracuse Orange",
+    "total": "",
+    "edge": 1.93,
+    "edge_pass": false,
+    "home_spread": 2.5,
+    "market_total": 153.5,
+    "flags": {}
+   },
+   "CBB:401911285": {
+    "sport": "CBB",
+    "event_id": "401911285",
+    "game": "Marywood Pacers @ Binghamton Bearcats",
+    "start_pt": "2026-12-29 15:00 PST",
+    "pick": "Binghamton Bearcats",
+    "headline": "Binghamton Bearcats",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401911318": {
+    "sport": "CBB",
+    "event_id": "401911318",
+    "game": "Maine Black Bears @ Brown Bears",
+    "start_pt": "2026-12-29 15:00 PST",
+    "pick": "Brown Bears",
+    "headline": "Brown Bears",
+    "total": "",
+    "edge": 13.96,
+    "edge_pass": false,
+    "home_spread": -9.5,
+    "market_total": 134.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 92% vs market 79% (+14 pts); spread gap 11.3)"
+    }
+   },
+   "CBB:401911065": {
+    "sport": "CBB",
+    "event_id": "401911065",
+    "game": "Aquinas Saints @ Bowling Green Falcons",
+    "start_pt": "2026-12-29 15:00 PST",
+    "pick": "Bowling Green Falcons",
+    "headline": "Bowling Green Falcons",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401916302": {
+    "sport": "CBB",
+    "event_id": "401916302",
+    "game": "Radford Highlanders @ Maryland Terrapins",
+    "start_pt": "2026-12-29 15:30 PST",
+    "pick": "Maryland Terrapins",
+    "headline": "Maryland Terrapins",
+    "total": "",
+    "edge": -19.28,
+    "edge_pass": false,
+    "home_spread": -21.5,
+    "market_total": 144.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 76% vs market 95% (−19 pts); spread gap 11.9)"
+    }
+   },
+   "CBB:401923321": {
+    "sport": "CBB",
+    "event_id": "401923321",
+    "game": "Columbia Lions @ UAlbany Great Danes",
+    "start_pt": "2026-12-29 15:30 PST",
+    "pick": "UAlbany Great Danes",
+    "headline": "UAlbany Great Danes",
+    "total": "",
+    "edge": 36.62,
+    "edge_pass": false,
+    "home_spread": 7.5,
+    "market_total": 147.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 64% vs market 27% (+37 pts); spread gap 12.3)"
+    }
+   },
+   "CBB:401925070": {
+    "sport": "CBB",
+    "event_id": "401925070",
+    "game": "College of Biblical Studies Ambassadors @ Nicholls Colonels",
+    "start_pt": "2026-12-29 15:30 PST",
+    "pick": "Nicholls Colonels",
+    "headline": "Nicholls Colonels",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401909758": {
+    "sport": "CBB",
+    "event_id": "401909758",
+    "game": "Mississippi Valley State Delta Devils @ Baylor Bears",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Baylor Bears",
+    "headline": "Baylor Bears",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": -37.5,
+    "market_total": 145.5,
+    "flags": {}
+   },
+   "CBB:401906790": {
+    "sport": "CBB",
+    "event_id": "401906790",
+    "game": "North Florida Ospreys @ Georgia Bulldogs",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Georgia Bulldogs",
+    "headline": "Georgia Bulldogs",
+    "total": "Under",
+    "edge": -8.13,
+    "edge_pass": false,
+    "home_spread": -25.5,
+    "market_total": 166.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 88% vs market 96% (−8 pts); spread gap 8.8)"
+    }
+   },
+   "CBB:401911066": {
+    "sport": "CBB",
+    "event_id": "401911066",
+    "game": "East West Phantoms @ Ball State Cardinals",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Ball State Cardinals",
+    "headline": "Ball State Cardinals",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401919792": {
+    "sport": "CBB",
+    "event_id": "401919792",
+    "game": "SUNY ESF Mighty Oaks @ Le Moyne Dolphins",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Le Moyne Dolphins",
+    "headline": "Le Moyne Dolphins",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401920929": {
+    "sport": "CBB",
+    "event_id": "401920929",
+    "game": "Marist Red Foxes @ Mount St. Mary's Mountaineers",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Mount St. Mary's Mountaineers",
+    "headline": "Mount St. Mary's Mountaineers",
+    "total": "Over",
+    "edge": 38.63,
+    "edge_pass": false,
+    "home_spread": 2.5,
+    "market_total": 125.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 84% vs market 45% (+39 pts); spread gap 16.1)"
+    }
+   },
+   "CBB:401920700": {
+    "sport": "CBB",
+    "event_id": "401920700",
+    "game": "Western New England Golden Bears @ Vermont Catamounts",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Vermont Catamounts",
+    "headline": "Vermont Catamounts",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401921196": {
+    "sport": "CBB",
+    "event_id": "401921196",
+    "game": "Iona Gaels @ Merrimack Warriors",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Merrimack Warriors",
+    "headline": "Merrimack Warriors",
+    "total": "",
+    "edge": 27.21,
+    "edge_pass": false,
+    "home_spread": -3.5,
+    "market_total": 127.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 89% vs market 62% (+27 pts); spread gap 13.7)"
+    }
+   },
+   "CBB:401922521": {
+    "sport": "CBB",
+    "event_id": "401922521",
+    "game": "Drake Bulldogs @ Indiana State Sycamores",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Indiana State Sycamores",
+    "headline": "Indiana State Sycamores",
+    "total": "",
+    "edge": 17.38,
+    "edge_pass": false,
+    "home_spread": 3.5,
+    "market_total": 140.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 56% vs market 38% (+17 pts); spread gap 4.9)"
+    }
+   },
+   "CBB:401922524": {
+    "sport": "CBB",
+    "event_id": "401922524",
+    "game": "Northern Iowa Panthers @ Belmont Bruins",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Belmont Bruins",
+    "headline": "Belmont Bruins",
+    "total": "Under",
+    "edge": 20.15,
+    "edge_pass": false,
+    "home_spread": -6.5,
+    "market_total": 144.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 89% vs market 69% (+20 pts); spread gap 11.0)"
+    }
+   },
+   "CBB:401924864": {
+    "sport": "CBB",
+    "event_id": "401924864",
+    "game": "Quinnipiac Bobcats @ Rider Broncs",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Rider Broncs",
+    "headline": "Rider Broncs",
+    "total": "",
+    "edge": 34.7,
+    "edge_pass": false,
+    "home_spread": 5.5,
+    "market_total": 140.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 66% vs market 31% (+35 pts); spread gap 10.9)"
+    }
+   },
+   "CBB:401924916": {
+    "sport": "CBB",
+    "event_id": "401924916",
+    "game": "Westminster (UT) Griffins @ UNLV Rebels",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "UNLV Rebels",
+    "headline": "UNLV Rebels",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401925753": {
+    "sport": "CBB",
+    "event_id": "401925753",
+    "game": "Elms Blazers @ Central Connecticut Blue Devils",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Central Connecticut Blue Devils",
+    "headline": "Central Connecticut Blue Devils",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401926831": {
+    "sport": "CBB",
+    "event_id": "401926831",
+    "game": "Molloy Lions @ Hofstra Pride",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Hofstra Pride",
+    "headline": "Hofstra Pride",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401924767": {
+    "sport": "CBB",
+    "event_id": "401924767",
+    "game": "Siena Saints @ Fairfield Stags",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Fairfield Stags",
+    "headline": "Fairfield Stags",
+    "total": "",
+    "edge": 14.35,
+    "edge_pass": true,
+    "home_spread": 3.5,
+    "market_total": 167.5,
+    "flags": {}
+   },
+   "CBB:401928844": {
+    "sport": "CBB",
+    "event_id": "401928844",
+    "game": "Union Commonwealth (KY) Bulldogs @ Miami (OH) RedHawks",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Miami (OH) RedHawks",
+    "headline": "Miami (OH) RedHawks",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401906859": {
+    "sport": "CBB",
+    "event_id": "401906859",
+    "game": "Norfolk State Spartans @ Tennessee Volunteers",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Tennessee Volunteers",
+    "headline": "Tennessee Volunteers",
+    "total": "Over",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": -30.5,
+    "market_total": 140.5,
+    "flags": {
+     "market_disagree": "Market disagrees (spread gap 16.1)"
+    }
+   },
+   "CBB:401913534": {
+    "sport": "CBB",
+    "event_id": "401913534",
+    "game": "Seattle U Redhawks @ Illinois Fighting Illini",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Illinois Fighting Illini",
+    "headline": "Illinois Fighting Illini",
+    "total": "",
+    "edge": -8.49,
+    "edge_pass": false,
+    "home_spread": -28.5,
+    "market_total": 167.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 88% vs market 97% (−8 pts); spread gap 11.8)"
+    }
+   },
+   "CBB:401928839": {
+    "sport": "CBB",
+    "event_id": "401928839",
+    "game": "Fairleigh Dickinson Knights @ Villanova Wildcats",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Villanova Wildcats",
+    "headline": "Villanova Wildcats",
+    "total": "",
+    "edge": -17.43,
+    "edge_pass": false,
+    "home_spread": -26.5,
+    "market_total": 145.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 80% vs market 97% (−17 pts); spread gap 15.0)"
+    }
+   },
+   "CBB:401911479": {
+    "sport": "CBB",
+    "event_id": "401911479",
+    "game": "Lincoln (CA) Oaklanders @ San José State Spartans",
+    "start_pt": "2026-12-29 16:30 PST",
+    "pick": "San José State Spartans",
+    "headline": "San José State Spartans",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401925082": {
+    "sport": "CBB",
+    "event_id": "401925082",
+    "game": "Northwestern State Demons @ Stephen F. Austin Lumberjacks",
+    "start_pt": "2026-12-29 16:30 PST",
+    "pick": "Stephen F. Austin Lumberjacks",
+    "headline": "Stephen F. Austin Lumberjacks",
+    "total": "",
+    "edge": 21.77,
+    "edge_pass": false,
+    "home_spread": -6.5,
+    "market_total": 138.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 93% vs market 72% (+22 pts); spread gap 15.0)"
+    }
+   },
+   "CBB:401920815": {
+    "sport": "CBB",
+    "event_id": "401920815",
+    "game": "Prairie View A&M Panthers @ Texas A&M Aggies",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Texas A&M Aggies",
+    "headline": "Texas A&M Aggies",
+    "total": "Under",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": -36.5,
+    "market_total": 162.5,
+    "flags": {
+     "market_disagree": "Market disagrees (spread gap 12.1)"
+    }
+   },
+   "CBB:401919055": {
+    "sport": "CBB",
+    "event_id": "401919055",
+    "game": "Oral Roberts Golden Eagles @ TCU Horned Frogs",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "TCU Horned Frogs",
+    "headline": "TCU Horned Frogs",
+    "total": "",
+    "edge": -3.2,
+    "edge_pass": false,
+    "home_spread": -23.5,
+    "market_total": 152.5,
+    "flags": {}
+   },
+   "CBB:401919743": {
+    "sport": "CBB",
+    "event_id": "401919743",
+    "game": "Chicago State Cougars @ Northwestern Wildcats",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Northwestern Wildcats",
+    "headline": "Northwestern Wildcats",
+    "total": "Under",
+    "edge": 1.84,
+    "edge_pass": false,
+    "home_spread": -15.5,
+    "market_total": 135.5,
+    "flags": {}
+   },
+   "CBB:401922522": {
+    "sport": "CBB",
+    "event_id": "401922522",
+    "game": "Illinois State Redbirds @ Evansville Purple Aces",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Evansville Purple Aces",
+    "headline": "Evansville Purple Aces",
+    "total": "",
+    "edge": 36.2,
+    "edge_pass": false,
+    "home_spread": 6.5,
+    "market_total": 147.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 65% vs market 29% (+36 pts); spread gap 11.4)"
+    }
+   },
+   "CBB:401922523": {
+    "sport": "CBB",
+    "event_id": "401922523",
+    "game": "UIC Flames @ Murray State Racers",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Murray State Racers",
+    "headline": "Murray State Racers",
+    "total": "",
+    "edge": -10.31,
+    "edge_pass": false,
+    "home_spread": -11.5,
+    "market_total": 149.5,
+    "flags": {}
+   },
+   "CBB:401925111": {
+    "sport": "CBB",
+    "event_id": "401925111",
+    "game": "UT Rio Grande Valley Vaqueros @ Arkansas Razorbacks",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Arkansas Razorbacks",
+    "headline": "Arkansas Razorbacks",
+    "total": "",
+    "edge": 0.26,
+    "edge_pass": false,
+    "home_spread": -23.5,
+    "market_total": 144.5,
+    "flags": {}
+   },
+   "CBB:401918094": {
+    "sport": "CBB",
+    "event_id": "401918094",
+    "game": "NC State Wolfpack @ Miami Hurricanes",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Miami Hurricanes",
+    "headline": "Miami Hurricanes",
+    "total": "",
+    "edge": 13.0,
+    "edge_pass": false,
+    "home_spread": -8.5,
+    "market_total": 152.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 91% vs market 78% (+13 pts); spread gap 10.4)"
+    }
+   },
+   "CBB:401921830": {
+    "sport": "CBB",
+    "event_id": "401921830",
+    "game": "Alcorn State Braves @ Vanderbilt Commodores",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Vanderbilt Commodores",
+    "headline": "Vanderbilt Commodores",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": -49.5,
+    "market_total": 166.5,
+    "flags": {}
+   },
+   "CBB:401921190": {
+    "sport": "CBB",
+    "event_id": "401921190",
+    "game": "Pennsylvania Quakers @ Michigan State Spartans",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Michigan State Spartans",
+    "headline": "Michigan State Spartans",
+    "total": "Over",
+    "edge": -13.92,
+    "edge_pass": false,
+    "home_spread": -24.5,
+    "market_total": 152.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 82% vs market 96% (−14 pts); spread gap 11.8)"
+    }
+   },
+   "CBB:401906875": {
+    "sport": "CBB",
+    "event_id": "401906875",
+    "game": "East Texas A&M Lions @ Texas Longhorns",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Texas Longhorns",
+    "headline": "Texas Longhorns",
+    "total": "Over",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": -36.5,
+    "market_total": 155.5,
+    "flags": {}
+   },
+   "CBB:401916312": {
+    "sport": "CBB",
+    "event_id": "401916312",
+    "game": "UTSA Roadrunners @ Minnesota Golden Gophers",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Minnesota Golden Gophers",
+    "headline": "Minnesota Golden Gophers",
+    "total": "Over",
+    "edge": -4.1,
+    "edge_pass": false,
+    "home_spread": -21.5,
+    "market_total": 146.5,
+    "flags": {}
+   },
+   "CBB:401909795": {
+    "sport": "CBB",
+    "event_id": "401909795",
+    "game": "LSU New Orleans Privateers @ Kansas Jayhawks",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Kansas Jayhawks",
+    "headline": "Kansas Jayhawks",
+    "total": "Over",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": -37.5,
+    "market_total": 156.5,
+    "flags": {}
+   },
+   "CBB:401911355": {
+    "sport": "CBB",
+    "event_id": "401911355",
+    "game": "Justice Lions @ Grand Canyon Lopes",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Grand Canyon Lopes",
+    "headline": "Grand Canyon Lopes",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401909782": {
+    "sport": "CBB",
+    "event_id": "401909782",
+    "game": "New Hampshire Wildcats @ Iowa State Cyclones",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Iowa State Cyclones",
+    "headline": "Iowa State Cyclones",
+    "total": "Under",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": -36.5,
+    "market_total": 135.5,
+    "flags": {}
+   },
+   "CBB:401909770": {
+    "sport": "CBB",
+    "event_id": "401909770",
+    "game": "Denver Pioneers @ Colorado Buffaloes",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Colorado Buffaloes",
+    "headline": "Colorado Buffaloes",
+    "total": "",
+    "edge": -0.43,
+    "edge_pass": false,
+    "home_spread": -14.5,
+    "market_total": 145.5,
+    "flags": {}
+   },
+   "CBB:401909806": {
+    "sport": "CBB",
+    "event_id": "401909806",
+    "game": "Omaha Mavericks @ Kansas State Wildcats",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Kansas State Wildcats",
+    "headline": "Kansas State Wildcats",
+    "total": "Over",
+    "edge": -3.26,
+    "edge_pass": false,
+    "home_spread": -18.5,
+    "market_total": 148.5,
+    "flags": {}
+   },
+   "CBB:401917593": {
+    "sport": "CBB",
+    "event_id": "401917593",
+    "game": "Dominican (CA) Penguins @ Santa Clara Broncos",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Santa Clara Broncos",
+    "headline": "Santa Clara Broncos",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401920731": {
+    "sport": "CBB",
+    "event_id": "401920731",
+    "game": "South Dakota Coyotes @ Iowa Hawkeyes",
+    "start_pt": "2026-12-29 17:30 PST",
+    "pick": "Iowa Hawkeyes",
+    "headline": "Iowa Hawkeyes",
+    "total": "",
+    "edge": -3.93,
+    "edge_pass": false,
+    "home_spread": -21.5,
+    "market_total": 135.5,
+    "flags": {}
+   },
+   "CBB:401920805": {
+    "sport": "CBB",
+    "event_id": "401920805",
+    "game": "Morgan State Bears @ Auburn Tigers",
+    "start_pt": "2026-12-29 17:30 PST",
+    "pick": "Auburn Tigers",
+    "headline": "Auburn Tigers",
+    "total": "Under",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": -37.5,
+    "market_total": 154.5,
+    "flags": {}
+   },
+   "CBB:401929618": {
+    "sport": "CBB",
+    "event_id": "401929618",
+    "game": "New Mexico Highlands Cowboys @ UTEP Miners",
+    "start_pt": "2026-12-29 18:00 PST",
+    "pick": "UTEP Miners",
+    "headline": "UTEP Miners",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401920958": {
+    "sport": "CBB",
+    "event_id": "401920958",
+    "game": "Southern Illinois Salukis @ Arizona State Sun Devils",
+    "start_pt": "2026-12-29 18:00 PST",
+    "pick": "Arizona State Sun Devils",
+    "headline": "Arizona State Sun Devils",
+    "total": "Under",
+    "edge": -11.29,
+    "edge_pass": false,
+    "home_spread": -17.5,
+    "market_total": 147.5,
+    "flags": {}
+   },
+   "CBB:401922525": {
+    "sport": "CBB",
+    "event_id": "401922525",
+    "game": "Valparaiso Beacons @ Bradley Braves",
+    "start_pt": "2026-12-29 18:00 PST",
+    "pick": "Valparaiso Beacons",
+    "headline": "Valparaiso Beacons",
+    "total": "",
+    "edge": -17.79,
+    "edge_pass": false,
+    "home_spread": 6.5,
+    "market_total": 138.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 50% vs market 68% (−18 pts); spread gap 5.6)"
+    }
+   },
+   "CBB:401925019": {
+    "sport": "CBB",
+    "event_id": "401925019",
+    "game": "Lamar Cardinals @ Boise State Broncos",
+    "start_pt": "2026-12-29 18:00 PST",
+    "pick": "Boise State Broncos",
+    "headline": "Boise State Broncos",
+    "total": "",
+    "edge": -2.0,
+    "edge_pass": false,
+    "home_spread": -19.5,
+    "market_total": 169.5,
+    "flags": {}
+   },
+   "CBB:401929183": {
+    "sport": "CBB",
+    "event_id": "401929183",
+    "game": "Fresno State Bulldogs @ UC Irvine Anteaters",
+    "start_pt": "2026-12-29 18:00 PST",
+    "pick": "UC Irvine Anteaters",
+    "headline": "UC Irvine Anteaters",
+    "total": "",
+    "edge": 4.89,
+    "edge_pass": true,
+    "home_spread": -11.5,
+    "market_total": 147.5,
+    "flags": {}
+   },
+   "CBB:401944365": {
+    "sport": "CBB",
+    "event_id": "401944365",
+    "game": "Northern New Mexico Eagles @ New Mexico Lobos",
+    "start_pt": "2026-12-29 18:00 PST",
+    "pick": "New Mexico Lobos",
+    "headline": "New Mexico Lobos",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401917592": {
+    "sport": "CBB",
+    "event_id": "401917592",
+    "game": "Pacific Tigers @ Utah State Aggies",
+    "start_pt": "2026-12-29 18:00 PST",
+    "pick": "Utah State Aggies",
+    "headline": "Utah State Aggies",
+    "total": "",
+    "edge": 0.43,
+    "edge_pass": false,
+    "home_spread": -22.5,
+    "market_total": 153.5,
+    "flags": {}
+   },
+   "CBB:401906768": {
+    "sport": "CBB",
+    "event_id": "401906768",
+    "game": "Samford Bulldogs @ Alabama Crimson Tide",
+    "start_pt": "2026-12-29 19:00 PST",
+    "pick": "Alabama Crimson Tide",
+    "headline": "Alabama Crimson Tide",
+    "total": "",
+    "edge": -19.41,
+    "edge_pass": false,
+    "home_spread": -25.5,
+    "market_total": 168.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 77% vs market 96% (−19 pts); spread gap 15.4)"
+    }
+   },
+   "CBB:401911344": {
+    "sport": "CBB",
+    "event_id": "401911344",
+    "game": "Air Force Falcons @ Utah Utes",
+    "start_pt": "2026-12-29 19:00 PST",
+    "pick": "Utah Utes",
+    "headline": "Utah Utes",
+    "total": "Under",
+    "edge": -17.67,
+    "edge_pass": false,
+    "home_spread": -12.5,
+    "market_total": 162.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 68% vs market 85% (−18 pts); spread gap 6.5)"
+    }
+   },
+   "CBB:401911464": {
+    "sport": "CBB",
+    "event_id": "401911464",
+    "game": "South Dakota State Jackrabbits @ Nevada Wolf Pack",
+    "start_pt": "2026-12-29 19:00 PST",
+    "pick": "Nevada Wolf Pack",
+    "headline": "Nevada Wolf Pack",
+    "total": "",
+    "edge": -12.99,
+    "edge_pass": false,
+    "home_spread": -18.5,
+    "market_total": 149.5,
+    "flags": {}
+   },
+   "CBB:401917591": {
+    "sport": "CBB",
+    "event_id": "401917591",
+    "game": "Princeton Tigers @ Saint Mary's Gaels",
+    "start_pt": "2026-12-29 19:00 PST",
+    "pick": "Saint Mary's Gaels",
+    "headline": "Saint Mary's Gaels",
+    "total": "Over",
+    "edge": -2.27,
+    "edge_pass": false,
+    "home_spread": -14.5,
+    "market_total": 153.5,
+    "flags": {}
+   },
+   "CBB:401917594": {
+    "sport": "CBB",
+    "event_id": "401917594",
+    "game": "Pepperdine Waves @ Loyola Marymount Lions",
+    "start_pt": "2026-12-29 19:00 PST",
+    "pick": "Loyola Marymount Lions",
+    "headline": "Loyola Marymount Lions",
+    "total": "Over",
+    "edge": 18.1,
+    "edge_pass": false,
+    "home_spread": 2.5,
+    "market_total": 146.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 62% vs market 43% (+18 pts); spread gap 6.4)"
+    }
+   },
+   "CBB:401921070": {
+    "sport": "CBB",
+    "event_id": "401921070",
+    "game": "Yale Bulldogs @ San Francisco Dons",
+    "start_pt": "2026-12-29 19:00 PST",
+    "pick": "San Francisco Dons",
+    "headline": "San Francisco Dons",
+    "total": "Over",
+    "edge": 1.85,
+    "edge_pass": false,
+    "home_spread": -5.5,
+    "market_total": 134.5,
+    "flags": {}
+   },
+   "CBB:401926140": {
+    "sport": "CBB",
+    "event_id": "401926140",
+    "game": "San Diego State Aztecs @ UCLA Bruins",
+    "start_pt": "2026-12-29 19:00 PST",
+    "pick": "UCLA Bruins",
+    "headline": "UCLA Bruins",
+    "total": "Over",
+    "edge": 3.97,
+    "edge_pass": true,
+    "home_spread": -9.5,
+    "market_total": 147.5,
+    "flags": {}
+   },
+   "CBB:401925736": {
+    "sport": "CBB",
+    "event_id": "401925736",
+    "game": "Toledo Rockets @ Michigan Wolverines",
+    "start_pt": "2026-12-30 09:00 PST",
+    "pick": "Michigan Wolverines",
+    "headline": "Michigan Wolverines",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401911837": {
+    "sport": "CBB",
+    "event_id": "401911837",
+    "game": "Chattanooga Mocs @ Western Carolina Catamounts",
+    "start_pt": "2026-12-30 10:00 PST",
+    "pick": "Western Carolina Catamounts",
+    "headline": "Western Carolina Catamounts",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401921271": {
+    "sport": "CBB",
+    "event_id": "401921271",
+    "game": "Boston University Terriers @ Loyola Maryland Greyhounds",
+    "start_pt": "2026-12-30 11:00 PST",
+    "pick": "Loyola Maryland Greyhounds",
+    "headline": "Loyola Maryland Greyhounds",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401926066": {
+    "sport": "CBB",
+    "event_id": "401926066",
+    "game": "New Haven Chargers @ Nebraska Cornhuskers",
+    "start_pt": "2026-12-30 11:00 PST",
+    "pick": "Nebraska Cornhuskers",
+    "headline": "Nebraska Cornhuskers",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401929052": {
+    "sport": "CBB",
+    "event_id": "401929052",
+    "game": "Culver Stockton Wildcats @ Western Illinois Leathernecks",
+    "start_pt": "2026-12-30 11:00 PST",
+    "pick": "Western Illinois Leathernecks",
+    "headline": "Western Illinois Leathernecks",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401927750": {
+    "sport": "CBB",
+    "event_id": "401927750",
+    "game": "Temple Owls @ Rice Owls",
+    "start_pt": "2026-12-30 11:00 PST",
+    "pick": "Rice Owls",
+    "headline": "Rice Owls",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401921291": {
+    "sport": "CBB",
+    "event_id": "401921291",
+    "game": "Army Black Knights @ Holy Cross Crusaders",
+    "start_pt": "2026-12-30 11:00 PST",
+    "pick": "Holy Cross Crusaders",
+    "headline": "Holy Cross Crusaders",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401918097": {
+    "sport": "CBB",
+    "event_id": "401918097",
+    "game": "Stanford Cardinal @ Notre Dame Fighting Irish",
+    "start_pt": "2026-12-30 11:00 PST",
+    "pick": "Notre Dame Fighting Irish",
+    "headline": "Notre Dame Fighting Irish",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401921891": {
+    "sport": "CBB",
+    "event_id": "401921891",
+    "game": "Oregon Ducks @ Ohio State Buckeyes",
+    "start_pt": "2026-12-30 13:00 PST",
+    "pick": "Ohio State Buckeyes",
+    "headline": "Ohio State Buckeyes",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401921248": {
+    "sport": "CBB",
+    "event_id": "401921248",
+    "game": "Lafayette Leopards @ Navy Midshipmen",
+    "start_pt": "2026-12-30 13:00 PST",
+    "pick": "Navy Midshipmen",
+    "headline": "Navy Midshipmen",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401920580": {
+    "sport": "CBB",
+    "event_id": "401920580",
+    "game": "Seton Hall Pirates @ DePaul Blue Demons",
+    "start_pt": "2026-12-30 13:00 PST",
+    "pick": "DePaul Blue Demons",
+    "headline": "DePaul Blue Demons",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401918096": {
+    "sport": "CBB",
+    "event_id": "401918096",
+    "game": "California Golden Bears @ North Carolina Tar Heels",
+    "start_pt": "2026-12-30 13:00 PST",
+    "pick": "North Carolina Tar Heels",
+    "headline": "North Carolina Tar Heels",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401924926": {
+    "sport": "CBB",
+    "event_id": "401924926",
+    "game": "American University Eagles @ Lehigh Mountain Hawks",
+    "start_pt": "2026-12-30 13:30 PST",
+    "pick": "Lehigh Mountain Hawks",
+    "headline": "Lehigh Mountain Hawks",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401920581": {
+    "sport": "CBB",
+    "event_id": "401920581",
+    "game": "St. John's Red Storm @ Providence Friars",
+    "start_pt": "2026-12-30 15:00 PST",
+    "pick": "St. John's Red Storm",
+    "headline": "St. John's Red Storm",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401921892": {
+    "sport": "CBB",
+    "event_id": "401921892",
+    "game": "USC Trojans @ Purdue Boilermakers",
+    "start_pt": "2026-12-30 15:00 PST",
+    "pick": "Purdue Boilermakers",
+    "headline": "Purdue Boilermakers",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401919216": {
+    "sport": "CBB",
+    "event_id": "401919216",
+    "game": "Northern Illinois Huskies @ Youngstown State Penguins",
+    "start_pt": "2026-12-30 15:00 PST",
+    "pick": "Youngstown State Penguins",
+    "headline": "Youngstown State Penguins",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401911838": {
+    "sport": "CBB",
+    "event_id": "401911838",
+    "game": "Tennessee Tech Golden Eagles @ Wofford Terriers",
+    "start_pt": "2026-12-30 15:00 PST",
+    "pick": "Tennessee Tech Golden Eagles",
+    "headline": "Tennessee Tech Golden Eagles",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401911836": {
+    "sport": "CBB",
+    "event_id": "401911836",
+    "game": "Furman Paladins @ VMI Keydets",
+    "start_pt": "2026-12-30 15:00 PST",
+    "pick": "Furman Paladins",
+    "headline": "Furman Paladins",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401911835": {
+    "sport": "CBB",
+    "event_id": "401911835",
+    "game": "East Tennessee State Buccaneers @ Mercer Bears",
+    "start_pt": "2026-12-30 15:00 PST",
+    "pick": "Mercer Bears",
+    "headline": "Mercer Bears",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401911067": {
+    "sport": "CBB",
+    "event_id": "401911067",
+    "game": "Akron Zips @ Massachusetts Minutemen",
+    "start_pt": "2026-12-30 15:00 PST",
+    "pick": "Akron Zips",
+    "headline": "Akron Zips",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401920780": {
+    "sport": "CBB",
+    "event_id": "401920780",
+    "game": "Colgate Raiders @ Bucknell Bison",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Bucknell Bison",
+    "headline": "Bucknell Bison",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401911834": {
+    "sport": "CBB",
+    "event_id": "401911834",
+    "game": "The Citadel Bulldogs @ UNC Greensboro Spartans",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "UNC Greensboro Spartans",
+    "headline": "UNC Greensboro Spartans",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401919217": {
+    "sport": "CBB",
+    "event_id": "401919217",
+    "game": "IU Indianapolis Jaguars @ Northern Kentucky Norse",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Northern Kentucky Norse",
+    "headline": "Northern Kentucky Norse",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401919215": {
+    "sport": "CBB",
+    "event_id": "401919215",
+    "game": "Milwaukee Panthers @ Detroit Mercy Titans",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Detroit Mercy Titans",
+    "headline": "Detroit Mercy Titans",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401919218": {
+    "sport": "CBB",
+    "event_id": "401919218",
+    "game": "Wright State Raiders @ Cleveland State Vikings",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Wright State Raiders",
+    "headline": "Wright State Raiders",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401919219": {
+    "sport": "CBB",
+    "event_id": "401919219",
+    "game": "Robert Morris Colonials @ Purdue Fort Wayne Mastodons",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Purdue Fort Wayne Mastodons",
+    "headline": "Purdue Fort Wayne Mastodons",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401919214": {
+    "sport": "CBB",
+    "event_id": "401919214",
+    "game": "Green Bay Phoenix @ Oakland Golden Grizzlies",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Oakland Golden Grizzlies",
+    "headline": "Oakland Golden Grizzlies",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401925667": {
+    "sport": "CBB",
+    "event_id": "401925667",
+    "game": "Talladega Tornadoes @ Alabama State Hornets",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Alabama State Hornets",
+    "headline": "Alabama State Hornets",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401927334": {
+    "sport": "CBB",
+    "event_id": "401927334",
+    "game": "Davidson Wildcats @ Duquesne Dukes",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Duquesne Dukes",
+    "headline": "Duquesne Dukes",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401927337": {
+    "sport": "CBB",
+    "event_id": "401927337",
+    "game": "Rhode Island Rams @ Saint Joseph's Hawks",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Saint Joseph's Hawks",
+    "headline": "Saint Joseph's Hawks",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401929422": {
+    "sport": "CBB",
+    "event_id": "401929422",
+    "game": "Thomas Night Hawks @ Florida A&M Rattlers",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Florida A&M Rattlers",
+    "headline": "Florida A&M Rattlers",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401927339": {
+    "sport": "CBB",
+    "event_id": "401927339",
+    "game": "Saint Louis Billikens @ Fordham Rams",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Saint Louis Billikens",
+    "headline": "Saint Louis Billikens",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401927338": {
+    "sport": "CBB",
+    "event_id": "401927338",
+    "game": "Richmond Spiders @ George Mason Patriots",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "George Mason Patriots",
+    "headline": "George Mason Patriots",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401927336": {
+    "sport": "CBB",
+    "event_id": "401927336",
+    "game": "La Salle Explorers @ Dayton Flyers",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Dayton Flyers",
+    "headline": "Dayton Flyers",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401927748": {
+    "sport": "CBB",
+    "event_id": "401927748",
+    "game": "Tulane Green Wave @ UAB Blazers",
+    "start_pt": "2026-12-30 16:30 PST",
+    "pick": "UAB Blazers",
+    "headline": "UAB Blazers",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401918098": {
+    "sport": "CBB",
+    "event_id": "401918098",
+    "game": "Duke Blue Devils @ Georgia Tech Yellow Jackets",
+    "start_pt": "2026-12-30 16:30 PST",
+    "pick": "Duke Blue Devils",
+    "headline": "Duke Blue Devils",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401926160": {
+    "sport": "CBB",
+    "event_id": "401926160",
+    "game": "Covenant Fighting Scots @ Samford Bulldogs",
+    "start_pt": "2026-12-30 16:30 PST",
+    "pick": "Samford Bulldogs",
+    "headline": "Samford Bulldogs",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401927751": {
+    "sport": "CBB",
+    "event_id": "401927751",
+    "game": "South Florida Bulls @ Tulsa Golden Hurricane",
+    "start_pt": "2026-12-30 17:00 PST",
+    "pick": "Tulsa Golden Hurricane",
+    "headline": "Tulsa Golden Hurricane",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401927335": {
+    "sport": "CBB",
+    "event_id": "401927335",
+    "game": "George Washington Revolutionaries @ Loyola Chicago Ramblers",
+    "start_pt": "2026-12-30 17:00 PST",
+    "pick": "Loyola Chicago Ramblers",
+    "headline": "Loyola Chicago Ramblers",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401925644": {
+    "sport": "CBB",
+    "event_id": "401925644",
+    "game": "William Carey Crusaders @ Alabama A&M Bulldogs",
+    "start_pt": "2026-12-30 17:00 PST",
+    "pick": "Alabama A&M Bulldogs",
+    "headline": "Alabama A&M Bulldogs",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401922245": {
+    "sport": "CBB",
+    "event_id": "401922245",
+    "game": "Stetson Hatters @ Little Rock Trojans",
+    "start_pt": "2026-12-30 17:00 PST",
+    "pick": "Little Rock Trojans",
+    "headline": "Little Rock Trojans",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401920899": {
+    "sport": "CBB",
+    "event_id": "401920899",
+    "game": "Colorado State Rams @ Wisconsin Badgers",
+    "start_pt": "2026-12-30 17:00 PST",
+    "pick": "Wisconsin Badgers",
+    "headline": "Wisconsin Badgers",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401920579": {
+    "sport": "CBB",
+    "event_id": "401920579",
+    "game": "Xavier Musketeers @ Georgetown Hoyas",
+    "start_pt": "2026-12-30 17:00 PST",
+    "pick": "Georgetown Hoyas",
+    "headline": "Georgetown Hoyas",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401918099": {
+    "sport": "CBB",
+    "event_id": "401918099",
+    "game": "Louisville Cardinals @ Virginia Tech Hokies",
+    "start_pt": "2026-12-30 17:00 PST",
+    "pick": "Virginia Tech Hokies",
+    "headline": "Virginia Tech Hokies",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401927340": {
+    "sport": "CBB",
+    "event_id": "401927340",
+    "game": "VCU Rams @ St. Bonaventure Bonnies",
+    "start_pt": "2026-12-30 17:00 PST",
+    "pick": "St. Bonaventure Bonnies",
+    "headline": "St. Bonaventure Bonnies",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401921017": {
+    "sport": "CBB",
+    "event_id": "401921017",
+    "game": "Lincoln (MO) Blue Tigers @ Kansas City Roos",
+    "start_pt": "2026-12-30 17:30 PST",
+    "pick": "Kansas City Roos",
+    "headline": "Kansas City Roos",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401929414": {
+    "sport": "CBB",
+    "event_id": "401929414",
+    "game": "Minnesota Morris Cougars @ North Dakota Fighting Hawks",
+    "start_pt": "2026-12-30 18:00 PST",
+    "pick": "North Dakota Fighting Hawks",
+    "headline": "North Dakota Fighting Hawks",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401911577": {
+    "sport": "CBB",
+    "event_id": "401911577",
+    "game": "Morehead State Eagles @ UT Martin Skyhawks",
+    "start_pt": "2026-12-30 18:00 PST",
+    "pick": "UT Martin Skyhawks",
+    "headline": "UT Martin Skyhawks",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401911563": {
+    "sport": "CBB",
+    "event_id": "401911563",
+    "game": "Lindenwood Lions @ SIU Edwardsville Cougars",
+    "start_pt": "2026-12-30 18:00 PST",
+    "pick": "SIU Edwardsville Cougars",
+    "headline": "SIU Edwardsville Cougars",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401927749": {
+    "sport": "CBB",
+    "event_id": "401927749",
+    "game": "East Carolina Pirates @ Memphis Tigers",
+    "start_pt": "2026-12-30 18:30 PST",
+    "pick": "Memphis Tigers",
+    "headline": "Memphis Tigers",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CBB:401929195": {
+    "sport": "CBB",
+    "event_id": "401929195",
+    "game": "Western Oregon Wolves @ Oregon State Beavers",
+    "start_pt": "2026-12-30 19:00 PST",
+    "pick": "Oregon State Beavers",
+    "headline": "Oregon State Beavers",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "CFB:401874424": {
+    "sport": "CFB",
+    "event_id": "401874424",
+    "game": "East Carolina Pirates @ South Carolina Gamecocks",
+    "start_pt": "2026-12-29 11:00 PST",
+    "pick": "East Carolina Pirates",
+    "headline": "South Carolina Gamecocks",
+    "total": "",
+    "edge": 37.21,
+    "edge_pass": false,
+    "home_spread": -14.0,
+    "market_total": 47.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 55% vs market 18% (+37 pts); spread gap 11.9)",
+     "dk_kalshi": "DraftKings and Kalshi disagree"
+    }
+   },
+   "CFB:401874425": {
+    "sport": "CFB",
+    "event_id": "401874425",
+    "game": "Oklahoma State Cowboys @ Clemson Tigers",
+    "start_pt": "2026-12-29 14:30 PST",
+    "pick": "Oklahoma State Cowboys",
+    "headline": "Clemson Tigers",
+    "total": "",
+    "edge": 10.01,
+    "edge_pass": true,
+    "home_spread": -3.0,
+    "market_total": 50.5,
+    "flags": {}
+   },
+   "CFB:401874426": {
+    "sport": "CFB",
+    "event_id": "401874426",
+    "game": "Houston Cougars @ Oregon Ducks",
+    "start_pt": "2026-12-29 18:00 PST",
+    "pick": "Oregon Ducks",
+    "headline": "Oregon Ducks",
+    "total": "",
+    "edge": 5.18,
+    "edge_pass": true,
+    "home_spread": -4.5,
+    "market_total": 60.5,
+    "flags": {}
+   },
+   "CFB:401874427": {
+    "sport": "CFB",
+    "event_id": "401874427",
+    "game": "Louisville Cardinals @ Auburn Tigers",
+    "start_pt": "2026-12-30 08:30 PST",
+    "pick": "Louisville Cardinals",
+    "headline": "Louisville Cardinals",
+    "total": "",
+    "edge": 30.2,
+    "edge_pass": false,
+    "home_spread": -12.5,
+    "market_total": 49.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 53% vs market 22% (+30 pts); spread gap 8.3)"
+    }
+   },
+   "CFB:401874428": {
+    "sport": "CFB",
+    "event_id": "401874428",
+    "game": "Penn State Nittany Lions @ Kentucky Wildcats",
+    "start_pt": "2026-12-30 12:00 PST",
+    "pick": "Penn State Nittany Lions",
+    "headline": "Penn State Nittany Lions",
+    "total": "",
+    "edge": 22.12,
+    "edge_pass": false,
+    "home_spread": -5.5,
+    "market_total": 44.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 58% vs market 36% (+22 pts); spread gap 5.0)"
+    }
+   },
+   "CFB:401874299": {
+    "sport": "CFB",
+    "event_id": "401874299",
+    "game": "Miami Hurricanes @ Utah Utes",
+    "start_pt": "2026-12-30 16:30 PST",
+    "pick": "Utah Utes",
+    "headline": "Utah Utes",
+    "total": "",
+    "edge": 14.22,
+    "edge_pass": false,
+    "home_spread": 1.5,
+    "market_total": 60.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 64% vs market 50% (+14 pts); spread gap 10.6)"
+    }
+   },
+   "NBA:401910211": {
+    "sport": "NBA",
+    "event_id": "401910211",
+    "game": "Chicago Bulls @ Atlanta Hawks",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Atlanta Hawks",
+    "headline": "Atlanta Hawks",
+    "total": "",
+    "edge": -10.57,
+    "edge_pass": false,
+    "home_spread": -5.5,
+    "market_total": 233.5,
+    "flags": {}
+   },
+   "NBA:401910212": {
+    "sport": "NBA",
+    "event_id": "401910212",
+    "game": "Orlando Magic @ Charlotte Hornets",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Orlando Magic",
+    "headline": "Orlando Magic",
+    "total": "Over",
+    "edge": 6.38,
+    "edge_pass": true,
+    "home_spread": -1.5,
+    "market_total": 203.5,
+    "flags": {
+     "benched_total": "Benched total"
+    }
+   },
+   "NBA:401910213": {
+    "sport": "NBA",
+    "event_id": "401910213",
+    "game": "LA Clippers @ Indiana Pacers",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Indiana Pacers",
+    "headline": "Indiana Pacers",
+    "total": "",
+    "edge": -2.69,
+    "edge_pass": false,
+    "home_spread": -7.5,
+    "market_total": 224.5,
+    "flags": {}
+   },
+   "NBA:401910214": {
+    "sport": "NBA",
+    "event_id": "401910214",
+    "game": "Miami Heat @ Dallas Mavericks",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Dallas Mavericks",
+    "headline": "Dallas Mavericks",
+    "total": "",
+    "edge": 8.19,
+    "edge_pass": true,
+    "home_spread": 1.5,
+    "market_total": 233.5,
+    "flags": {}
+   },
+   "NBA:401910215": {
+    "sport": "NBA",
+    "event_id": "401910215",
+    "game": "San Antonio Spurs @ Memphis Grizzlies",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "San Antonio Spurs",
+    "headline": "San Antonio Spurs",
+    "total": "",
+    "edge": 8.11,
+    "edge_pass": true,
+    "home_spread": 4.5,
+    "market_total": 217.5,
+    "flags": {}
+   },
+   "NBA:401910216": {
+    "sport": "NBA",
+    "event_id": "401910216",
+    "game": "Milwaukee Bucks @ Oklahoma City Thunder",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Oklahoma City Thunder",
+    "headline": "Oklahoma City Thunder",
+    "total": "",
+    "edge": 1.02,
+    "edge_pass": false,
+    "home_spread": -12.5,
+    "market_total": 226.5,
+    "flags": {}
+   },
+   "NBA:401910218": {
+    "sport": "NBA",
+    "event_id": "401910218",
+    "game": "Philadelphia 76ers @ Sacramento Kings",
+    "start_pt": "2026-12-29 19:00 PST",
+    "pick": "Philadelphia 76ers",
+    "headline": "Philadelphia 76ers",
+    "total": "",
+    "edge": 1.23,
+    "edge_pass": false,
+    "home_spread": 9.5,
+    "market_total": 228.5,
+    "flags": {}
+   },
+   "NBA:401910217": {
+    "sport": "NBA",
+    "event_id": "401910217",
+    "game": "Brooklyn Nets @ Portland Trail Blazers",
+    "start_pt": "2026-12-29 19:00 PST",
+    "pick": "Portland Trail Blazers",
+    "headline": "Portland Trail Blazers",
+    "total": "",
+    "edge": -12.16,
+    "edge_pass": false,
+    "home_spread": -8.5,
+    "market_total": 221.5,
+    "flags": {}
+   },
+   "NBA:401910219": {
+    "sport": "NBA",
+    "event_id": "401910219",
+    "game": "Houston Rockets @ Los Angeles Lakers",
+    "start_pt": "2026-12-29 19:30 PST",
+    "pick": "Houston Rockets",
+    "headline": "Houston Rockets",
+    "total": "",
+    "edge": 3.77,
+    "edge_pass": true,
+    "home_spread": 3.5,
+    "market_total": 226.5,
+    "flags": {}
+   },
+   "NBA:401910220": {
+    "sport": "NBA",
+    "event_id": "401910220",
+    "game": "New Orleans Pelicans @ Detroit Pistons",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Detroit Pistons",
+    "headline": "Detroit Pistons",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "NBA:401910221": {
+    "sport": "NBA",
+    "event_id": "401910221",
+    "game": "Washington Wizards @ Toronto Raptors",
+    "start_pt": "2026-12-30 16:30 PST",
+    "pick": "Toronto Raptors",
+    "headline": "Toronto Raptors",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "NBA:401910222": {
+    "sport": "NBA",
+    "event_id": "401910222",
+    "game": "Boston Celtics @ Chicago Bulls",
+    "start_pt": "2026-12-30 17:00 PST",
+    "pick": "Boston Celtics",
+    "headline": "Boston Celtics",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "NBA:401910223": {
+    "sport": "NBA",
+    "event_id": "401910223",
+    "game": "Philadelphia 76ers @ Phoenix Suns",
+    "start_pt": "2026-12-30 18:00 PST",
+    "pick": "Philadelphia 76ers",
+    "headline": "Philadelphia 76ers",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "NBA:401910224": {
+    "sport": "NBA",
+    "event_id": "401910224",
+    "game": "New York Knicks @ Utah Jazz",
+    "start_pt": "2026-12-30 18:00 PST",
+    "pick": "New York Knicks",
+    "headline": "New York Knicks",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "NBA:401910225": {
+    "sport": "NBA",
+    "event_id": "401910225",
+    "game": "Houston Rockets @ Golden State Warriors",
+    "start_pt": "2026-12-30 19:00 PST",
+    "pick": "Houston Rockets",
+    "headline": "Houston Rockets",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "NHL:401893022": {
+    "sport": "NHL",
+    "event_id": "401893022",
+    "game": "Detroit Red Wings @ New York Rangers",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Detroit Red Wings",
+    "headline": "Detroit Red Wings",
+    "total": "Over",
+    "edge": 9.69,
+    "edge_pass": true,
+    "home_spread": -1.5,
+    "market_total": 5.5,
+    "flags": {}
+   },
+   "NHL:401893021": {
+    "sport": "NHL",
+    "event_id": "401893021",
+    "game": "Nashville Predators @ Tampa Bay Lightning",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Nashville Predators",
+    "headline": "Nashville Predators",
+    "total": "",
+    "edge": 12.44,
+    "edge_pass": true,
+    "home_spread": -1.5,
+    "market_total": 6.5,
+    "flags": {}
+   },
+   "NHL:401893020": {
+    "sport": "NHL",
+    "event_id": "401893020",
+    "game": "Dallas Stars @ Ottawa Senators",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Ottawa Senators",
+    "headline": "Ottawa Senators",
+    "total": "",
+    "edge": -3.67,
+    "edge_pass": false,
+    "home_spread": -1.5,
+    "market_total": 5.5,
+    "flags": {}
+   },
+   "NHL:401893019": {
+    "sport": "NHL",
+    "event_id": "401893019",
+    "game": "Columbus Blue Jackets @ Montreal Canadiens",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Columbus Blue Jackets",
+    "headline": "Columbus Blue Jackets",
+    "total": "Over",
+    "edge": 9.15,
+    "edge_pass": true,
+    "home_spread": -1.5,
+    "market_total": 5.5,
+    "flags": {}
+   },
+   "NHL:401893023": {
+    "sport": "NHL",
+    "event_id": "401893023",
+    "game": "Carolina Hurricanes @ Pittsburgh Penguins",
+    "start_pt": "2026-12-29 16:00 PST",
+    "pick": "Carolina Hurricanes",
+    "headline": "Carolina Hurricanes",
+    "total": "",
+    "edge": 6.21,
+    "edge_pass": true,
+    "home_spread": 1.5,
+    "market_total": 6.5,
+    "flags": {
+     "dk_kalshi": "DraftKings and Kalshi disagree"
+    }
+   },
+   "NHL:401893024": {
+    "sport": "NHL",
+    "event_id": "401893024",
+    "game": "Vegas Golden Knights @ Chicago Blackhawks",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Vegas Golden Knights",
+    "headline": "Vegas Golden Knights",
+    "total": "",
+    "edge": -4.04,
+    "edge_pass": false,
+    "home_spread": 1.5,
+    "market_total": 6.5,
+    "flags": {}
+   },
+   "NHL:401893025": {
+    "sport": "NHL",
+    "event_id": "401893025",
+    "game": "San Jose Sharks @ Calgary Flames",
+    "start_pt": "2026-12-29 17:00 PST",
+    "pick": "Calgary Flames",
+    "headline": "Calgary Flames",
+    "total": "",
+    "edge": -2.52,
+    "edge_pass": false,
+    "home_spread": -1.5,
+    "market_total": 6.5,
+    "flags": {}
+   },
+   "NHL:401893027": {
+    "sport": "NHL",
+    "event_id": "401893027",
+    "game": "New Jersey Devils @ Utah Mammoth",
+    "start_pt": "2026-12-29 18:00 PST",
+    "pick": "New Jersey Devils",
+    "headline": "New Jersey Devils",
+    "total": "",
+    "edge": 4.49,
+    "edge_pass": true,
+    "home_spread": 1.5,
+    "market_total": 6.5,
+    "flags": {}
+   },
+   "NHL:401893026": {
+    "sport": "NHL",
+    "event_id": "401893026",
+    "game": "St. Louis Blues @ Colorado Avalanche",
+    "start_pt": "2026-12-29 18:00 PST",
+    "pick": "St. Louis Blues",
+    "headline": "St. Louis Blues",
+    "total": "",
+    "edge": 20.78,
+    "edge_pass": false,
+    "home_spread": -1.5,
+    "market_total": 6.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 56% vs market 36% (+21 pts); spread gap 2.0)"
+    }
+   },
+   "NHL:401893028": {
+    "sport": "NHL",
+    "event_id": "401893028",
+    "game": "Philadelphia Flyers @ Seattle Kraken",
+    "start_pt": "2026-12-29 18:40 PST",
+    "pick": "Seattle Kraken",
+    "headline": "Seattle Kraken",
+    "total": "",
+    "edge": 5.53,
+    "edge_pass": true,
+    "home_spread": 1.5,
+    "market_total": 6.5,
+    "flags": {}
+   },
+   "NHL:401893029": {
+    "sport": "NHL",
+    "event_id": "401893029",
+    "game": "Toronto Maple Leafs @ Anaheim Ducks",
+    "start_pt": "2026-12-29 19:00 PST",
+    "pick": "Anaheim Ducks",
+    "headline": "Anaheim Ducks",
+    "total": "",
+    "edge": 9.48,
+    "edge_pass": true,
+    "home_spread": -1.5,
+    "market_total": 6.5,
+    "flags": {}
+   },
+   "NHL:401893030": {
+    "sport": "NHL",
+    "event_id": "401893030",
+    "game": "Washington Capitals @ New York Islanders",
+    "start_pt": "2026-12-30 13:00 PST",
+    "pick": "Washington Capitals",
+    "headline": "Washington Capitals",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "NHL:401893031": {
+    "sport": "NHL",
+    "event_id": "401893031",
+    "game": "Buffalo Sabres @ Florida Panthers",
+    "start_pt": "2026-12-30 16:00 PST",
+    "pick": "Florida Panthers",
+    "headline": "Florida Panthers",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "NHL:401893032": {
+    "sport": "NHL",
+    "event_id": "401893032",
+    "game": "Edmonton Oilers @ Boston Bruins",
+    "start_pt": "2026-12-30 16:30 PST",
+    "pick": "Boston Bruins",
+    "headline": "Boston Bruins",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "NHL:401893033": {
+    "sport": "NHL",
+    "event_id": "401893033",
+    "game": "Seattle Kraken @ Vancouver Canucks",
+    "start_pt": "2026-12-30 18:30 PST",
+    "pick": "Seattle Kraken",
+    "headline": "Seattle Kraken",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "NHL:401893034": {
+    "sport": "NHL",
+    "event_id": "401893034",
+    "game": "Toronto Maple Leafs @ Los Angeles Kings",
+    "start_pt": "2026-12-30 19:00 PST",
+    "pick": "Los Angeles Kings",
+    "headline": "Los Angeles Kings",
+    "total": "",
+    "edge": null,
+    "edge_pass": false,
+    "home_spread": null,
+    "market_total": null,
+    "flags": {}
+   },
+   "SOCCER:401879190": {
+    "sport": "EPL",
+    "event_id": "401879190",
+    "game": "Leeds United @ Hull City",
+    "start_pt": "2026-12-29 11:30 PST",
+    "pick": "Hull City",
+    "headline": "Leeds United",
+    "total": "",
+    "edge": 25.25,
+    "edge_pass": false,
+    "home_spread": 0.5,
+    "market_total": 2.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 46% vs market 20% (+25 pts); spread gap 0.9)",
+     "benched": "Benched: SOCCER ML (21–27, 43.8%)"
+    }
+   },
+   "SOCCER:401879186": {
+    "sport": "EPL",
+    "event_id": "401879186",
+    "game": "Brighton & Hove Albion @ Tottenham Hotspur",
+    "start_pt": "2026-12-29 11:30 PST",
+    "pick": "Brighton & Hove Albion",
+    "headline": "Brighton & Hove Albion",
+    "total": "",
+    "edge": 1.0,
+    "edge_pass": false,
+    "home_spread": 0.5,
+    "market_total": 2.5,
+    "flags": {
+     "benched": "Benched: SOCCER ML (21–27, 43.8%)"
+    }
+   },
+   "SOCCER:401879192": {
+    "sport": "EPL",
+    "event_id": "401879192",
+    "game": "Manchester City @ Everton",
+    "start_pt": "2026-12-29 12:15 PST",
+    "pick": "Manchester City",
+    "headline": "Manchester City",
+    "total": "Over",
+    "edge": -5.01,
+    "edge_pass": false,
+    "home_spread": 0.5,
+    "market_total": 2.5,
+    "flags": {
+     "benched": "Benched: SOCCER ML (21–27, 43.8%)"
+    }
+   },
+   "SOCCER:401879187": {
+    "sport": "EPL",
+    "event_id": "401879187",
+    "game": "Nottingham Forest @ Newcastle United",
+    "start_pt": "2026-12-30 11:30 PST",
+    "pick": "Newcastle United",
+    "headline": "Nottingham Forest",
+    "total": "",
+    "edge": 4.24,
+    "edge_pass": false,
+    "home_spread": -0.5,
+    "market_total": 2.5,
+    "flags": {
+     "benched": "Benched: SOCCER ML (21–27, 43.8%)"
+    }
+   },
+   "SOCCER:401879188": {
+    "sport": "EPL",
+    "event_id": "401879188",
+    "game": "Sunderland @ Manchester United",
+    "start_pt": "2026-12-30 11:30 PST",
+    "pick": "Manchester United",
+    "headline": "Sunderland",
+    "total": "Over",
+    "edge": -12.12,
+    "edge_pass": false,
+    "home_spread": -0.5,
+    "market_total": 2.5,
+    "flags": {
+     "benched": "Benched: SOCCER ML (21–27, 43.8%)"
+    }
+   },
+   "SOCCER:401879193": {
+    "sport": "EPL",
+    "event_id": "401879193",
+    "game": "AFC Bournemouth @ Crystal Palace",
+    "start_pt": "2026-12-30 11:30 PST",
+    "pick": "Crystal Palace",
+    "headline": "AFC Bournemouth",
+    "total": "Over",
+    "edge": 8.96,
+    "edge_pass": false,
+    "home_spread": 0.5,
+    "market_total": 2.5,
+    "flags": {
+     "benched": "Benched: SOCCER ML (21–27, 43.8%)"
+    }
+   },
+   "SOCCER:401878730": {
+    "sport": "EPL",
+    "event_id": "401878730",
+    "game": "Brentford @ Coventry City",
+    "start_pt": "2026-12-30 11:30 PST",
+    "pick": "Brentford",
+    "headline": "Brentford",
+    "total": "Over",
+    "edge": -8.34,
+    "edge_pass": false,
+    "home_spread": 0.5,
+    "market_total": 2.5,
+    "flags": {
+     "benched": "Benched: SOCCER ML (21–27, 43.8%)"
+    }
+   },
+   "SOCCER:401879191": {
+    "sport": "EPL",
+    "event_id": "401879191",
+    "game": "Arsenal @ Fulham",
+    "start_pt": "2026-12-30 11:30 PST",
+    "pick": "Arsenal",
+    "headline": "Arsenal",
+    "total": "",
+    "edge": 1.9,
+    "edge_pass": false,
+    "home_spread": 1.5,
+    "market_total": 2.5,
+    "flags": {
+     "benched": "Benched: SOCCER ML (21–27, 43.8%)"
+    }
+   },
+   "SOCCER:401879194": {
+    "sport": "EPL",
+    "event_id": "401879194",
+    "game": "Liverpool @ Aston Villa",
+    "start_pt": "2026-12-30 12:15 PST",
+    "pick": "Aston Villa",
+    "headline": "Aston Villa",
+    "total": "Under",
+    "edge": 19.03,
+    "edge_pass": false,
+    "home_spread": 0.5,
+    "market_total": 3.5,
+    "flags": {
+     "market_disagree": "Market disagrees (QISO 56% vs market 37% (+19 pts); spread gap 1.5)",
+     "benched": "Benched: SOCCER ML (21–27, 43.8%)"
+    }
+   },
+   "SOCCER:401879189": {
+    "sport": "EPL",
+    "event_id": "401879189",
+    "game": "Chelsea @ Ipswich Town",
+    "start_pt": "2026-12-30 12:15 PST",
+    "pick": "Chelsea",
+    "headline": "Chelsea",
+    "total": "Over",
+    "edge": -10.63,
+    "edge_pass": false,
+    "home_spread": 0.5,
+    "market_total": 2.5,
+    "flags": {
+     "benched": "Benched: SOCCER ML (21–27, 43.8%)"
+    }
+   }
+  },
+  "record": {
+   "w": 1201,
+   "l": 481,
+   "pct": 71.4,
+   "last": "2026-12-28",
+   "generated_at_utc": "2026-12-29T15:04:51+00:00"
+  }
+ },
+ "snapshot": {
+  "CBB:401925736": {
+   "sport": "CBB",
+   "event_id": "401925736",
+   "game": "Toledo Rockets @ Michigan Wolverines",
+   "start_pt": "2026-12-30 09:00 PST",
+   "pick": "Michigan Wolverines",
+   "headline": "Michigan Wolverines",
+   "total": "",
+   "edge": 3.07,
+   "edge_pass": false,
+   "home_spread": -24.5,
+   "market_total": 167.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 99% vs market 96% (+3 pts); spread gap 8.1)"
+   }
+  },
+  "CBB:401911837": {
+   "sport": "CBB",
+   "event_id": "401911837",
+   "game": "Chattanooga Mocs @ Western Carolina Catamounts",
+   "start_pt": "2026-12-30 10:00 PST",
+   "pick": "Western Carolina Catamounts",
+   "headline": "Western Carolina Catamounts",
+   "total": "",
+   "edge": 2.24,
+   "edge_pass": false,
+   "home_spread": -2.5,
+   "market_total": 149.5,
+   "flags": {}
+  },
+  "CBB:401926066": {
+   "sport": "CBB",
+   "event_id": "401926066",
+   "game": "New Haven Chargers @ Nebraska Cornhuskers",
+   "start_pt": "2026-12-30 11:00 PST",
+   "pick": "Nebraska Cornhuskers",
+   "headline": "Nebraska Cornhuskers",
+   "total": "Under",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": -37.5,
+   "market_total": 141.5,
+   "flags": {}
+  },
+  "CBB:401929052": {
+   "sport": "CBB",
+   "event_id": "401929052",
+   "game": "Culver Stockton Wildcats @ Western Illinois Leathernecks",
+   "start_pt": "2026-12-30 11:00 PST",
+   "pick": "Western Illinois Leathernecks",
+   "headline": "Western Illinois Leathernecks",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401927750": {
+   "sport": "CBB",
+   "event_id": "401927750",
+   "game": "Temple Owls @ Rice Owls",
+   "start_pt": "2026-12-30 11:00 PST",
+   "pick": "Rice Owls",
+   "headline": "Rice Owls",
+   "total": "",
+   "edge": 6.04,
+   "edge_pass": true,
+   "home_spread": 1.5,
+   "market_total": 152.5,
+   "flags": {}
+  },
+  "CBB:401921291": {
+   "sport": "CBB",
+   "event_id": "401921291",
+   "game": "Army Black Knights @ Holy Cross Crusaders",
+   "start_pt": "2026-12-30 11:00 PST",
+   "pick": "Holy Cross Crusaders",
+   "headline": "Holy Cross Crusaders",
+   "total": "Over",
+   "edge": 34.83,
+   "edge_pass": false,
+   "home_spread": 2.5,
+   "market_total": 143.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 79% vs market 44% (+35 pts); spread gap 13.5)"
+   }
+  },
+  "CBB:401921271": {
+   "sport": "CBB",
+   "event_id": "401921271",
+   "game": "Boston University Terriers @ Loyola Maryland Greyhounds",
+   "start_pt": "2026-12-30 11:00 PST",
+   "pick": "Loyola Maryland Greyhounds",
+   "headline": "Loyola Maryland Greyhounds",
+   "total": "",
+   "edge": 36.35,
+   "edge_pass": false,
+   "home_spread": 10.5,
+   "market_total": 139.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 54% vs market 17% (+36 pts); spread gap 11.2)"
+   }
+  },
+  "CBB:401918097": {
+   "sport": "CBB",
+   "event_id": "401918097",
+   "game": "Stanford Cardinal @ Notre Dame Fighting Irish",
+   "start_pt": "2026-12-30 11:00 PST",
+   "pick": "Notre Dame Fighting Irish",
+   "headline": "Notre Dame Fighting Irish",
+   "total": "",
+   "edge": 6.67,
+   "edge_pass": true,
+   "home_spread": -5.5,
+   "market_total": 140.5,
+   "flags": {}
+  },
+  "CBB:401921891": {
+   "sport": "CBB",
+   "event_id": "401921891",
+   "game": "Oregon Ducks @ Ohio State Buckeyes",
+   "start_pt": "2026-12-30 13:00 PST",
+   "pick": "Ohio State Buckeyes",
+   "headline": "Ohio State Buckeyes",
+   "total": "Over",
+   "edge": 2.98,
+   "edge_pass": false,
+   "home_spread": -9.5,
+   "market_total": 160.5,
+   "flags": {}
+  },
+  "CBB:401921248": {
+   "sport": "CBB",
+   "event_id": "401921248",
+   "game": "Lafayette Leopards @ Navy Midshipmen",
+   "start_pt": "2026-12-30 13:00 PST",
+   "pick": "Navy Midshipmen",
+   "headline": "Navy Midshipmen",
+   "total": "",
+   "edge": 43.74,
+   "edge_pass": false,
+   "home_spread": 1.5,
+   "market_total": 134.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 92% vs market 48% (+44 pts); spread gap 21.8)"
+   }
+  },
+  "CBB:401920580": {
+   "sport": "CBB",
+   "event_id": "401920580",
+   "game": "Seton Hall Pirates @ DePaul Blue Demons",
+   "start_pt": "2026-12-30 13:00 PST",
+   "pick": "DePaul Blue Demons",
+   "headline": "DePaul Blue Demons",
+   "total": "",
+   "edge": 1.54,
+   "edge_pass": false,
+   "home_spread": -5.5,
+   "market_total": 130.5,
+   "flags": {}
+  },
+  "CBB:401918096": {
+   "sport": "CBB",
+   "event_id": "401918096",
+   "game": "California Golden Bears @ North Carolina Tar Heels",
+   "start_pt": "2026-12-30 13:00 PST",
+   "pick": "North Carolina Tar Heels",
+   "headline": "North Carolina Tar Heels",
+   "total": "Under",
+   "edge": 1.1,
+   "edge_pass": false,
+   "home_spread": -5.5,
+   "market_total": 156.5,
+   "flags": {}
+  },
+  "CBB:401924926": {
+   "sport": "CBB",
+   "event_id": "401924926",
+   "game": "American University Eagles @ Lehigh Mountain Hawks",
+   "start_pt": "2026-12-30 13:30 PST",
+   "pick": "Lehigh Mountain Hawks",
+   "headline": "Lehigh Mountain Hawks",
+   "total": "",
+   "edge": 41.7,
+   "edge_pass": false,
+   "home_spread": 1.5,
+   "market_total": 142.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 88% vs market 47% (+42 pts); spread gap 18.4)"
+   }
+  },
+  "CBB:401911067": {
+   "sport": "CBB",
+   "event_id": "401911067",
+   "game": "Akron Zips @ Massachusetts Minutemen",
+   "start_pt": "2026-12-30 15:00 PST",
+   "pick": "Akron Zips",
+   "headline": "Akron Zips",
+   "total": "Over",
+   "edge": -5.28,
+   "edge_pass": false,
+   "home_spread": 3.5,
+   "market_total": 152.5,
+   "flags": {}
+  },
+  "CBB:401911835": {
+   "sport": "CBB",
+   "event_id": "401911835",
+   "game": "East Tennessee State Buccaneers @ Mercer Bears",
+   "start_pt": "2026-12-30 15:00 PST",
+   "pick": "Mercer Bears",
+   "headline": "Mercer Bears",
+   "total": "Over",
+   "edge": 8.08,
+   "edge_pass": true,
+   "home_spread": -1.5,
+   "market_total": 154.5,
+   "flags": {}
+  },
+  "CBB:401911838": {
+   "sport": "CBB",
+   "event_id": "401911838",
+   "game": "Tennessee Tech Golden Eagles @ Wofford Terriers",
+   "start_pt": "2026-12-30 15:00 PST",
+   "pick": "Tennessee Tech Golden Eagles",
+   "headline": "Tennessee Tech Golden Eagles",
+   "total": "",
+   "edge": -26.46,
+   "edge_pass": false,
+   "home_spread": 11.5,
+   "market_total": 173.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 56% vs market 83% (−26 pts); spread gap 8.4)"
+   }
+  },
+  "CBB:401919216": {
+   "sport": "CBB",
+   "event_id": "401919216",
+   "game": "Northern Illinois Huskies @ Youngstown State Penguins",
+   "start_pt": "2026-12-30 15:00 PST",
+   "pick": "Youngstown State Penguins",
+   "headline": "Youngstown State Penguins",
+   "total": "",
+   "edge": 43.09,
+   "edge_pass": false,
+   "home_spread": 1.5,
+   "market_total": 146.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 91% vs market 48% (+43 pts); spread gap 20.4)"
+   }
+  },
+  "CBB:401921892": {
+   "sport": "CBB",
+   "event_id": "401921892",
+   "game": "USC Trojans @ Purdue Boilermakers",
+   "start_pt": "2026-12-30 15:00 PST",
+   "pick": "Purdue Boilermakers",
+   "headline": "Purdue Boilermakers",
+   "total": "",
+   "edge": 19.12,
+   "edge_pass": false,
+   "home_spread": -2.5,
+   "market_total": 144.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 76% vs market 56% (+19 pts); spread gap 7.0)"
+   }
+  },
+  "CBB:401920581": {
+   "sport": "CBB",
+   "event_id": "401920581",
+   "game": "St. John's Red Storm @ Providence Friars",
+   "start_pt": "2026-12-30 15:00 PST",
+   "pick": "St. John's Red Storm",
+   "headline": "St. John's Red Storm",
+   "total": "Over",
+   "edge": -8.44,
+   "edge_pass": false,
+   "home_spread": 3.5,
+   "market_total": 153.5,
+   "flags": {}
+  },
+  "CBB:401911836": {
+   "sport": "CBB",
+   "event_id": "401911836",
+   "game": "Furman Paladins @ VMI Keydets",
+   "start_pt": "2026-12-30 15:00 PST",
+   "pick": "Furman Paladins",
+   "headline": "Furman Paladins",
+   "total": "Over",
+   "edge": -9.33,
+   "edge_pass": false,
+   "home_spread": 6.5,
+   "market_total": 154.5,
+   "flags": {}
+  },
+  "CBB:401911834": {
+   "sport": "CBB",
+   "event_id": "401911834",
+   "game": "The Citadel Bulldogs @ UNC Greensboro Spartans",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "UNC Greensboro Spartans",
+   "headline": "UNC Greensboro Spartans",
+   "total": "",
+   "edge": 18.95,
+   "edge_pass": false,
+   "home_spread": -7.5,
+   "market_total": 141.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 91% vs market 72% (+19 pts); spread gap 11.9)"
+   }
+  },
+  "CBB:401919217": {
+   "sport": "CBB",
+   "event_id": "401919217",
+   "game": "IU Indianapolis Jaguars @ Northern Kentucky Norse",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Northern Kentucky Norse",
+   "headline": "Northern Kentucky Norse",
+   "total": "",
+   "edge": 17.11,
+   "edge_pass": false,
+   "home_spread": -2.5,
+   "market_total": 160.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 74% vs market 57% (+17 pts); spread gap 6.4)"
+   }
+  },
+  "CBB:401919215": {
+   "sport": "CBB",
+   "event_id": "401919215",
+   "game": "Milwaukee Panthers @ Detroit Mercy Titans",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Detroit Mercy Titans",
+   "headline": "Detroit Mercy Titans",
+   "total": "Over",
+   "edge": 49.61,
+   "edge_pass": false,
+   "home_spread": 2.5,
+   "market_total": 153.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 93% vs market 43% (+50 pts); spread gap 23.2)"
+   }
+  },
+  "CBB:401919219": {
+   "sport": "CBB",
+   "event_id": "401919219",
+   "game": "Robert Morris Colonials @ Purdue Fort Wayne Mastodons",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Purdue Fort Wayne Mastodons",
+   "headline": "Purdue Fort Wayne Mastodons",
+   "total": "Under",
+   "edge": 34.01,
+   "edge_pass": false,
+   "home_spread": -1.5,
+   "market_total": 137.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 86% vs market 52% (+34 pts); spread gap 14.2)"
+   }
+  },
+  "CBB:401920780": {
+   "sport": "CBB",
+   "event_id": "401920780",
+   "game": "Colgate Raiders @ Bucknell Bison",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Bucknell Bison",
+   "headline": "Bucknell Bison",
+   "total": "",
+   "edge": 33.84,
+   "edge_pass": false,
+   "home_spread": 3.5,
+   "market_total": 137.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 75% vs market 41% (+34 pts); spread gap 12.7)"
+   }
+  },
+  "CBB:401919214": {
+   "sport": "CBB",
+   "event_id": "401919214",
+   "game": "Green Bay Phoenix @ Oakland Golden Grizzlies",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Oakland Golden Grizzlies",
+   "headline": "Oakland Golden Grizzlies",
+   "total": "",
+   "edge": 0.84,
+   "edge_pass": false,
+   "home_spread": -2.5,
+   "market_total": 149.5,
+   "flags": {}
+  },
+  "CBB:401925667": {
+   "sport": "CBB",
+   "event_id": "401925667",
+   "game": "Talladega Tornadoes @ Alabama State Hornets",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Alabama State Hornets",
+   "headline": "Alabama State Hornets",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401927334": {
+   "sport": "CBB",
+   "event_id": "401927334",
+   "game": "Davidson Wildcats @ Duquesne Dukes",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Duquesne Dukes",
+   "headline": "Duquesne Dukes",
+   "total": "",
+   "edge": 28.71,
+   "edge_pass": false,
+   "home_spread": 3.5,
+   "market_total": 137.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 68% vs market 40% (+29 pts); spread gap 9.8)"
+   }
+  },
+  "CBB:401919218": {
+   "sport": "CBB",
+   "event_id": "401919218",
+   "game": "Wright State Raiders @ Cleveland State Vikings",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Wright State Raiders",
+   "headline": "Wright State Raiders",
+   "total": "",
+   "edge": -15.07,
+   "edge_pass": false,
+   "home_spread": 11.5,
+   "market_total": 149.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 69% vs market 84% (−15 pts); spread gap 3.0)"
+   }
+  },
+  "CBB:401927337": {
+   "sport": "CBB",
+   "event_id": "401927337",
+   "game": "Rhode Island Rams @ Saint Joseph's Hawks",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Saint Joseph's Hawks",
+   "headline": "Saint Joseph's Hawks",
+   "total": "Over",
+   "edge": 18.02,
+   "edge_pass": false,
+   "home_spread": -6.5,
+   "market_total": 141.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 89% vs market 71% (+18 pts); spread gap 10.9)"
+   }
+  },
+  "CBB:401927336": {
+   "sport": "CBB",
+   "event_id": "401927336",
+   "game": "La Salle Explorers @ Dayton Flyers",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Dayton Flyers",
+   "headline": "Dayton Flyers",
+   "total": "",
+   "edge": 9.07,
+   "edge_pass": false,
+   "home_spread": -10.5,
+   "market_total": 144.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 92% vs market 83% (+9 pts); spread gap 10.1)"
+   }
+  },
+  "CBB:401927339": {
+   "sport": "CBB",
+   "event_id": "401927339",
+   "game": "Saint Louis Billikens @ Fordham Rams",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Saint Louis Billikens",
+   "headline": "Saint Louis Billikens",
+   "total": "",
+   "edge": -1.31,
+   "edge_pass": false,
+   "home_spread": 5.5,
+   "market_total": 153.5,
+   "flags": {}
+  },
+  "CBB:401929422": {
+   "sport": "CBB",
+   "event_id": "401929422",
+   "game": "Thomas Night Hawks @ Florida A&M Rattlers",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Florida A&M Rattlers",
+   "headline": "Florida A&M Rattlers",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401927338": {
+   "sport": "CBB",
+   "event_id": "401927338",
+   "game": "Richmond Spiders @ George Mason Patriots",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "George Mason Patriots",
+   "headline": "George Mason Patriots",
+   "total": "",
+   "edge": 15.52,
+   "edge_pass": false,
+   "home_spread": -8.5,
+   "market_total": 144.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 93% vs market 77% (+16 pts); spread gap 12.6)"
+   }
+  },
+  "CBB:401926160": {
+   "sport": "CBB",
+   "event_id": "401926160",
+   "game": "Covenant Fighting Scots @ Samford Bulldogs",
+   "start_pt": "2026-12-30 16:30 PST",
+   "pick": "Samford Bulldogs",
+   "headline": "Samford Bulldogs",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401927748": {
+   "sport": "CBB",
+   "event_id": "401927748",
+   "game": "Tulane Green Wave @ UAB Blazers",
+   "start_pt": "2026-12-30 16:30 PST",
+   "pick": "UAB Blazers",
+   "headline": "UAB Blazers",
+   "total": "",
+   "edge": 6.9,
+   "edge_pass": true,
+   "home_spread": -4.5,
+   "market_total": 150.5,
+   "flags": {}
+  },
+  "CBB:401918098": {
+   "sport": "CBB",
+   "event_id": "401918098",
+   "game": "Duke Blue Devils @ Georgia Tech Yellow Jackets",
+   "start_pt": "2026-12-30 16:30 PST",
+   "pick": "Duke Blue Devils",
+   "headline": "Duke Blue Devils",
+   "total": "Under",
+   "edge": -16.85,
+   "edge_pass": false,
+   "home_spread": 20.5,
+   "market_total": 154.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 78% vs market 95% (−17 pts); spread gap 6.9)"
+   }
+  },
+  "CBB:401927751": {
+   "sport": "CBB",
+   "event_id": "401927751",
+   "game": "South Florida Bulls @ Tulsa Golden Hurricane",
+   "start_pt": "2026-12-30 17:00 PST",
+   "pick": "Tulsa Golden Hurricane",
+   "headline": "Tulsa Golden Hurricane",
+   "total": "",
+   "edge": 21.17,
+   "edge_pass": false,
+   "home_spread": -3.5,
+   "market_total": 156.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 82% vs market 61% (+21 pts); spread gap 9.0)"
+   }
+  },
+  "CBB:401927340": {
+   "sport": "CBB",
+   "event_id": "401927340",
+   "game": "VCU Rams @ St. Bonaventure Bonnies",
+   "start_pt": "2026-12-30 17:00 PST",
+   "pick": "St. Bonaventure Bonnies",
+   "headline": "St. Bonaventure Bonnies",
+   "total": "",
+   "edge": 22.42,
+   "edge_pass": false,
+   "home_spread": 6.5,
+   "market_total": 146.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 52% vs market 30% (+22 pts); spread gap 6.7)"
+   }
+  },
+  "CBB:401925644": {
+   "sport": "CBB",
+   "event_id": "401925644",
+   "game": "William Carey Crusaders @ Alabama A&M Bulldogs",
+   "start_pt": "2026-12-30 17:00 PST",
+   "pick": "Alabama A&M Bulldogs",
+   "headline": "Alabama A&M Bulldogs",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401922245": {
+   "sport": "CBB",
+   "event_id": "401922245",
+   "game": "Stetson Hatters @ Little Rock Trojans",
+   "start_pt": "2026-12-30 17:00 PST",
+   "pick": "Little Rock Trojans",
+   "headline": "Little Rock Trojans",
+   "total": "",
+   "edge": -16.22,
+   "edge_pass": false,
+   "home_spread": -8.5,
+   "market_total": 156.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 59% vs market 76% (−16 pts); spread gap 5.4)"
+   }
+  },
+  "CBB:401920899": {
+   "sport": "CBB",
+   "event_id": "401920899",
+   "game": "Colorado State Rams @ Wisconsin Badgers",
+   "start_pt": "2026-12-30 17:00 PST",
+   "pick": "Wisconsin Badgers",
+   "headline": "Wisconsin Badgers",
+   "total": "",
+   "edge": -2.99,
+   "edge_pass": false,
+   "home_spread": -10.5,
+   "market_total": 148.5,
+   "flags": {}
+  },
+  "CBB:401920579": {
+   "sport": "CBB",
+   "event_id": "401920579",
+   "game": "Xavier Musketeers @ Georgetown Hoyas",
+   "start_pt": "2026-12-30 17:00 PST",
+   "pick": "Georgetown Hoyas",
+   "headline": "Georgetown Hoyas",
+   "total": "",
+   "edge": 27.14,
+   "edge_pass": false,
+   "home_spread": 1.5,
+   "market_total": 159.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 74% vs market 47% (+27 pts); spread gap 10.7)"
+   }
+  },
+  "CBB:401918099": {
+   "sport": "CBB",
+   "event_id": "401918099",
+   "game": "Louisville Cardinals @ Virginia Tech Hokies",
+   "start_pt": "2026-12-30 17:00 PST",
+   "pick": "Virginia Tech Hokies",
+   "headline": "Virginia Tech Hokies",
+   "total": "Over",
+   "edge": 41.51,
+   "edge_pass": false,
+   "home_spread": 1.5,
+   "market_total": 147.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 90% vs market 49% (+42 pts); spread gap 20.0)"
+   }
+  },
+  "CBB:401927335": {
+   "sport": "CBB",
+   "event_id": "401927335",
+   "game": "George Washington Revolutionaries @ Loyola Chicago Ramblers",
+   "start_pt": "2026-12-30 17:00 PST",
+   "pick": "Loyola Chicago Ramblers",
+   "headline": "Loyola Chicago Ramblers",
+   "total": "",
+   "edge": 19.33,
+   "edge_pass": false,
+   "home_spread": 4.5,
+   "market_total": 141.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 57% vs market 38% (+19 pts); spread gap 6.4)"
+   }
+  },
+  "CBB:401921017": {
+   "sport": "CBB",
+   "event_id": "401921017",
+   "game": "Lincoln (MO) Blue Tigers @ Kansas City Roos",
+   "start_pt": "2026-12-30 17:30 PST",
+   "pick": "Kansas City Roos",
+   "headline": "Kansas City Roos",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401929414": {
+   "sport": "CBB",
+   "event_id": "401929414",
+   "game": "Minnesota Morris Cougars @ North Dakota Fighting Hawks",
+   "start_pt": "2026-12-30 18:00 PST",
+   "pick": "North Dakota Fighting Hawks",
+   "headline": "North Dakota Fighting Hawks",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401911577": {
+   "sport": "CBB",
+   "event_id": "401911577",
+   "game": "Morehead State Eagles @ UT Martin Skyhawks",
+   "start_pt": "2026-12-30 18:00 PST",
+   "pick": "UT Martin Skyhawks",
+   "headline": "UT Martin Skyhawks",
+   "total": "",
+   "edge": -2.36,
+   "edge_pass": false,
+   "home_spread": -10.5,
+   "market_total": 142.5,
+   "flags": {}
+  },
+  "CBB:401911563": {
+   "sport": "CBB",
+   "event_id": "401911563",
+   "game": "Lindenwood Lions @ SIU Edwardsville Cougars",
+   "start_pt": "2026-12-30 18:00 PST",
+   "pick": "SIU Edwardsville Cougars",
+   "headline": "SIU Edwardsville Cougars",
+   "total": "Over",
+   "edge": 5.46,
+   "edge_pass": true,
+   "home_spread": -5.5,
+   "market_total": 138.5,
+   "flags": {}
+  },
+  "CBB:401927749": {
+   "sport": "CBB",
+   "event_id": "401927749",
+   "game": "East Carolina Pirates @ Memphis Tigers",
+   "start_pt": "2026-12-30 18:30 PST",
+   "pick": "Memphis Tigers",
+   "headline": "Memphis Tigers",
+   "total": "",
+   "edge": 3.06,
+   "edge_pass": false,
+   "home_spread": -17.5,
+   "market_total": 158.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 96% vs market 93% (+3 pts); spread gap 8.0)"
+   }
+  },
+  "CBB:401929195": {
+   "sport": "CBB",
+   "event_id": "401929195",
+   "game": "Western Oregon Wolves @ Oregon State Beavers",
+   "start_pt": "2026-12-30 19:00 PST",
+   "pick": "Oregon State Beavers",
+   "headline": "Oregon State Beavers",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401932056": {
+   "sport": "CBB",
+   "event_id": "401932056",
+   "game": "Bowie State Bulldogs @ Howard Bison",
+   "start_pt": "2026-12-31 10:00 PST",
+   "pick": "Howard Bison",
+   "headline": "Howard Bison",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401926829": {
+   "sport": "CBB",
+   "event_id": "401926829",
+   "game": "Regent Regent Royals @ Hampton Pirates",
+   "start_pt": "2026-12-31 10:00 PST",
+   "pick": "Hampton Pirates",
+   "headline": "Hampton Pirates",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401924709": {
+   "sport": "CBB",
+   "event_id": "401924709",
+   "game": "Sarah Lawrence Gryphons @ Columbia Lions",
+   "start_pt": "2026-12-31 10:00 PST",
+   "pick": "Columbia Lions",
+   "headline": "Columbia Lions",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401911960": {
+   "sport": "CBB",
+   "event_id": "401911960",
+   "game": "Southern Miss Golden Eagles @ Georgia State Panthers",
+   "start_pt": "2026-12-31 10:00 PST",
+   "pick": "Georgia State Panthers",
+   "headline": "Georgia State Panthers",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401911957": {
+   "sport": "CBB",
+   "event_id": "401911957",
+   "game": "Troy Trojans @ App State Mountaineers",
+   "start_pt": "2026-12-31 10:00 PST",
+   "pick": "App State Mountaineers",
+   "headline": "App State Mountaineers",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401905212": {
+   "sport": "CBB",
+   "event_id": "401905212",
+   "game": "Monmouth Hawks @ Stony Brook Seawolves",
+   "start_pt": "2026-12-31 10:00 PST",
+   "pick": "Stony Brook Seawolves",
+   "headline": "Stony Brook Seawolves",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401917947": {
+   "sport": "CBB",
+   "event_id": "401917947",
+   "game": "Florida Gulf Coast Eagles @ Central Arkansas Bears",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "Central Arkansas Bears",
+   "headline": "Central Arkansas Bears",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401929398": {
+   "sport": "CBB",
+   "event_id": "401929398",
+   "game": "Park University Gilbert Buccaneers @ Omaha Mavericks",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "Omaha Mavericks",
+   "headline": "Omaha Mavericks",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401929393": {
+   "sport": "CBB",
+   "event_id": "401929393",
+   "game": "Concordia (NE) Clippers @ North Dakota State Bison",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "North Dakota State Bison",
+   "headline": "North Dakota State Bison",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401921113": {
+   "sport": "CBB",
+   "event_id": "401921113",
+   "game": "North Alabama Lions @ Bellarmine Knights",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "Bellarmine Knights",
+   "headline": "Bellarmine Knights",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401917960": {
+   "sport": "CBB",
+   "event_id": "401917960",
+   "game": "Austin Peay Governors @ Queens University Royals",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "Queens University Royals",
+   "headline": "Queens University Royals",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401911963": {
+   "sport": "CBB",
+   "event_id": "401911963",
+   "game": "UL Monroe Warhawks @ Old Dominion Monarchs",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "Old Dominion Monarchs",
+   "headline": "Old Dominion Monarchs",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401911961": {
+   "sport": "CBB",
+   "event_id": "401911961",
+   "game": "Arkansas State Red Wolves @ James Madison Dukes",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "James Madison Dukes",
+   "headline": "James Madison Dukes",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401905215": {
+   "sport": "CBB",
+   "event_id": "401905215",
+   "game": "Campbell Fighting Camels @ UNC Wilmington Seahawks",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "UNC Wilmington Seahawks",
+   "headline": "UNC Wilmington Seahawks",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401905214": {
+   "sport": "CBB",
+   "event_id": "401905214",
+   "game": "North Carolina A&T Aggies @ Elon Phoenix",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "Elon Phoenix",
+   "headline": "Elon Phoenix",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401905213": {
+   "sport": "CBB",
+   "event_id": "401905213",
+   "game": "Drexel Dragons @ William & Mary Tribe",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "William & Mary Tribe",
+   "headline": "William & Mary Tribe",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401920885": {
+   "sport": "CBB",
+   "event_id": "401920885",
+   "game": "Jacksonville Dolphins @ UT Arlington Mavericks",
+   "start_pt": "2026-12-31 12:00 PST",
+   "pick": "UT Arlington Mavericks",
+   "headline": "UT Arlington Mavericks",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401917911": {
+   "sport": "CBB",
+   "event_id": "401917911",
+   "game": "West Georgia Wolves @ Lipscomb Bisons",
+   "start_pt": "2026-12-31 12:00 PST",
+   "pick": "Lipscomb Bisons",
+   "headline": "Lipscomb Bisons",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401911959": {
+   "sport": "CBB",
+   "event_id": "401911959",
+   "game": "Louisiana Ragin' Cajuns @ Georgia Southern Eagles",
+   "start_pt": "2026-12-31 12:00 PST",
+   "pick": "Georgia Southern Eagles",
+   "headline": "Georgia Southern Eagles",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401911958": {
+   "sport": "CBB",
+   "event_id": "401911958",
+   "game": "Louisiana Tech Bulldogs @ Coastal Carolina Chanticleers",
+   "start_pt": "2026-12-31 12:00 PST",
+   "pick": "Coastal Carolina Chanticleers",
+   "headline": "Coastal Carolina Chanticleers",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401905606": {
+   "sport": "CBB",
+   "event_id": "401905606",
+   "game": "Missouri State Bears @ Sam Houston Bearkats",
+   "start_pt": "2026-12-31 12:30 PST",
+   "pick": "Sam Houston Bearkats",
+   "headline": "Sam Houston Bearkats",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401913429": {
+   "sport": "CBB",
+   "event_id": "401913429",
+   "game": "Portland State Vikings @ Montana State Bobcats",
+   "start_pt": "2026-12-31 13:00 PST",
+   "pick": "Montana State Bobcats",
+   "headline": "Montana State Bobcats",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401911962": {
+   "sport": "CBB",
+   "event_id": "401911962",
+   "game": "South Alabama Jaguars @ Marshall Thundering Herd",
+   "start_pt": "2026-12-31 13:00 PST",
+   "pick": "Marshall Thundering Herd",
+   "headline": "Marshall Thundering Herd",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401905603": {
+   "sport": "CBB",
+   "event_id": "401905603",
+   "game": "Florida International Panthers @ New Mexico State Aggies",
+   "start_pt": "2026-12-31 13:00 PST",
+   "pick": "New Mexico State Aggies",
+   "headline": "New Mexico State Aggies",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401905211": {
+   "sport": "CBB",
+   "event_id": "401905211",
+   "game": "Northeastern Huskies @ Charleston Cougars",
+   "start_pt": "2026-12-31 13:00 PST",
+   "pick": "Charleston Cougars",
+   "headline": "Charleston Cougars",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401913430": {
+   "sport": "CBB",
+   "event_id": "401913430",
+   "game": "Northern Arizona Lumberjacks @ Weber State Wildcats",
+   "start_pt": "2026-12-31 13:00 PST",
+   "pick": "Northern Arizona Lumberjacks",
+   "headline": "Northern Arizona Lumberjacks",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401917390": {
+   "sport": "CBB",
+   "event_id": "401917390",
+   "game": "Cal State Bakersfield Roadrunners @ Utah Valley Wolverines",
+   "start_pt": "2026-12-31 13:00 PST",
+   "pick": "Utah Valley Wolverines",
+   "headline": "Utah Valley Wolverines",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401917391": {
+   "sport": "CBB",
+   "event_id": "401917391",
+   "game": "Cal State Northridge Matadors @ Sacramento State Hornets",
+   "start_pt": "2026-12-31 13:00 PST",
+   "pick": "Cal State Northridge Matadors",
+   "headline": "Cal State Northridge Matadors",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401922259": {
+   "sport": "CBB",
+   "event_id": "401922259",
+   "game": "Eastern Kentucky Colonels @ West Florida Argonauts",
+   "start_pt": "2026-12-31 13:00 PST",
+   "pick": "West Florida Argonauts",
+   "headline": "West Florida Argonauts",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401917975": {
+   "sport": "CBB",
+   "event_id": "401917975",
+   "game": "North Florida Ospreys @ Abilene Christian Wildcats",
+   "start_pt": "2026-12-31 13:00 PST",
+   "pick": "Abilene Christian Wildcats",
+   "headline": "Abilene Christian Wildcats",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401911547": {
+   "sport": "CBB",
+   "event_id": "401911547",
+   "game": "Southeast Missouri State Redhawks @ Eastern Illinois Panthers",
+   "start_pt": "2026-12-31 13:30 PST",
+   "pick": "Eastern Illinois Panthers",
+   "headline": "Eastern Illinois Panthers",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401917387": {
+   "sport": "CBB",
+   "event_id": "401917387",
+   "game": "UC San Diego Tritons @ Cal State Fullerton Titans",
+   "start_pt": "2026-12-31 14:00 PST",
+   "pick": "Cal State Fullerton Titans",
+   "headline": "Cal State Fullerton Titans",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401929147": {
+   "sport": "CBB",
+   "event_id": "401929147",
+   "game": "Life Pacific Warriors @ San Diego State Aztecs",
+   "start_pt": "2026-12-31 14:00 PST",
+   "pick": "San Diego State Aztecs",
+   "headline": "San Diego State Aztecs",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401920582": {
+   "sport": "CBB",
+   "event_id": "401920582",
+   "game": "Marquette Golden Eagles @ Creighton Bluejays",
+   "start_pt": "2026-12-31 14:00 PST",
+   "pick": "Creighton Bluejays",
+   "headline": "Creighton Bluejays",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401913426": {
+   "sport": "CBB",
+   "event_id": "401913426",
+   "game": "Southern Utah Thunderbirds @ Eastern Washington Eagles",
+   "start_pt": "2026-12-31 14:00 PST",
+   "pick": "Eastern Washington Eagles",
+   "headline": "Eastern Washington Eagles",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401905604": {
+   "sport": "CBB",
+   "event_id": "401905604",
+   "game": "Middle Tennessee Blue Raiders @ Jacksonville State Gamecocks",
+   "start_pt": "2026-12-31 14:00 PST",
+   "pick": "Jacksonville State Gamecocks",
+   "headline": "Jacksonville State Gamecocks",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401917386": {
+   "sport": "CBB",
+   "event_id": "401917386",
+   "game": "Cal Poly Mustangs @ UC Riverside Highlanders",
+   "start_pt": "2026-12-31 14:00 PST",
+   "pick": "UC Riverside Highlanders",
+   "headline": "UC Riverside Highlanders",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401913428": {
+   "sport": "CBB",
+   "event_id": "401913428",
+   "game": "Northern Colorado Bears @ Montana Grizzlies",
+   "start_pt": "2026-12-31 15:00 PST",
+   "pick": "Montana Grizzlies",
+   "headline": "Montana Grizzlies",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401927752": {
+   "sport": "CBB",
+   "event_id": "401927752",
+   "game": "Charlotte 49ers @ Florida Atlantic Owls",
+   "start_pt": "2026-12-31 15:00 PST",
+   "pick": "Florida Atlantic Owls",
+   "headline": "Florida Atlantic Owls",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401917388": {
+   "sport": "CBB",
+   "event_id": "401917388",
+   "game": "UC Irvine Anteaters @ Long Beach State Beach",
+   "start_pt": "2026-12-31 15:00 PST",
+   "pick": "UC Irvine Anteaters",
+   "headline": "UC Irvine Anteaters",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401905605": {
+   "sport": "CBB",
+   "event_id": "401905605",
+   "game": "Western Kentucky Hilltoppers @ Kennesaw State Owls",
+   "start_pt": "2026-12-31 15:00 PST",
+   "pick": "Kennesaw State Owls",
+   "headline": "Kennesaw State Owls",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401920583": {
+   "sport": "CBB",
+   "event_id": "401920583",
+   "game": "UConn Huskies @ Butler Bulldogs",
+   "start_pt": "2026-12-31 16:00 PST",
+   "pick": "UConn Huskies",
+   "headline": "UConn Huskies",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401927753": {
+   "sport": "CBB",
+   "event_id": "401927753",
+   "game": "North Texas Mean Green @ Wichita State Shockers",
+   "start_pt": "2026-12-31 17:00 PST",
+   "pick": "Wichita State Shockers",
+   "headline": "Wichita State Shockers",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401924727": {
+   "sport": "CBB",
+   "event_id": "401924727",
+   "game": "Cornell Big Red @ Gonzaga Bulldogs",
+   "start_pt": "2026-12-31 17:00 PST",
+   "pick": "Gonzaga Bulldogs",
+   "headline": "Gonzaga Bulldogs",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401911711": {
+   "sport": "CBB",
+   "event_id": "401911711",
+   "game": "Tennessee State Tigers @ Southern Indiana Screaming Eagles",
+   "start_pt": "2026-12-31 17:30 PST",
+   "pick": "Southern Indiana Screaming Eagles",
+   "headline": "Southern Indiana Screaming Eagles",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401917389": {
+   "sport": "CBB",
+   "event_id": "401917389",
+   "game": "UC Santa Barbara Gauchos @ California Baptist Lancers",
+   "start_pt": "2026-12-31 18:00 PST",
+   "pick": "California Baptist Lancers",
+   "headline": "California Baptist Lancers",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CBB:401913427": {
+   "sport": "CBB",
+   "event_id": "401913427",
+   "game": "Utah Tech Trailblazers @ Idaho Vandals",
+   "start_pt": "2026-12-31 18:00 PST",
+   "pick": "Idaho Vandals",
+   "headline": "Idaho Vandals",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "CFB:401874427": {
+   "sport": "CFB",
+   "event_id": "401874427",
+   "game": "Louisville Cardinals @ Auburn Tigers",
+   "start_pt": "2026-12-30 08:30 PST",
+   "pick": "Louisville Cardinals",
+   "headline": "Auburn Tigers",
+   "total": "",
+   "edge": 37.47,
+   "edge_pass": false,
+   "home_spread": -14.5,
+   "market_total": 50.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 56% vs market 19% (+37 pts); spread gap 13.5)",
+    "dk_kalshi": "DraftKings and Kalshi disagree"
+   }
+  },
+  "CFB:401874428": {
+   "sport": "CFB",
+   "event_id": "401874428",
+   "game": "Penn State Nittany Lions @ Kentucky Wildcats",
+   "start_pt": "2026-12-30 12:00 PST",
+   "pick": "Penn State Nittany Lions",
+   "headline": "Penn State Nittany Lions",
+   "total": "",
+   "edge": 14.38,
+   "edge_pass": true,
+   "home_spread": -1.5,
+   "market_total": 42.5,
+   "flags": {}
+  },
+  "CFB:401874299": {
+   "sport": "CFB",
+   "event_id": "401874299",
+   "game": "Miami Hurricanes @ Utah Utes",
+   "start_pt": "2026-12-30 16:30 PST",
+   "pick": "Utah Utes",
+   "headline": "Utah Utes",
+   "total": "",
+   "edge": 13.73,
+   "edge_pass": false,
+   "home_spread": -1.5,
+   "market_total": 62.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 64% vs market 50% (+14 pts); spread gap 7.6)"
+   }
+  },
+  "CFB:401874429": {
+   "sport": "CFB",
+   "event_id": "401874429",
+   "game": "Florida Gators @ Nebraska Cornhuskers",
+   "start_pt": "2026-12-31 09:00 PST",
+   "pick": "Nebraska Cornhuskers",
+   "headline": "Florida Gators",
+   "total": "",
+   "edge": 10.38,
+   "edge_pass": false,
+   "home_spread": 2.5,
+   "market_total": 47.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 55% vs market 45% (+10 pts); spread gap 7.9)"
+   }
+  },
+  "CFB:401874396": {
+   "sport": "CFB",
+   "event_id": "401874396",
+   "game": "SMU Mustangs @ UCLA Bruins",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "UCLA Bruins",
+   "headline": "UCLA Bruins",
+   "total": "",
+   "edge": -20.49,
+   "edge_pass": false,
+   "home_spread": -7.5,
+   "market_total": 49.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 51% vs market 72% (−20 pts); spread gap 5.1)",
+    "dk_kalshi": "DraftKings and Kalshi disagree"
+   }
+  },
+  "CFB:401874430": {
+   "sport": "CFB",
+   "event_id": "401874430",
+   "game": "USC Trojans @ Ole Miss Rebels",
+   "start_pt": "2026-12-31 12:45 PST",
+   "pick": "Ole Miss Rebels",
+   "headline": "Ole Miss Rebels",
+   "total": "",
+   "edge": 4.31,
+   "edge_pass": true,
+   "home_spread": -3.5,
+   "market_total": 67.5,
+   "flags": {}
+  },
+  "CFB:401874431": {
+   "sport": "CFB",
+   "event_id": "401874431",
+   "game": "Baylor Bears @ Missouri Tigers",
+   "start_pt": "2026-12-31 16:30 PST",
+   "pick": "Missouri Tigers",
+   "headline": "Missouri Tigers",
+   "total": "",
+   "edge": 1.2,
+   "edge_pass": false,
+   "home_spread": -3.0,
+   "market_total": 42.5,
+   "flags": {}
+  },
+  "NBA:401910220": {
+   "sport": "NBA",
+   "event_id": "401910220",
+   "game": "New Orleans Pelicans @ Detroit Pistons",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Detroit Pistons",
+   "headline": "Detroit Pistons",
+   "total": "Over",
+   "edge": 4.56,
+   "edge_pass": true,
+   "home_spread": -9.5,
+   "market_total": 219.5,
+   "flags": {
+    "benched_total": "Benched total"
+   }
+  },
+  "NBA:401910221": {
+   "sport": "NBA",
+   "event_id": "401910221",
+   "game": "Washington Wizards @ Toronto Raptors",
+   "start_pt": "2026-12-30 16:30 PST",
+   "pick": "Toronto Raptors",
+   "headline": "Toronto Raptors",
+   "total": "Over",
+   "edge": -12.64,
+   "edge_pass": false,
+   "home_spread": -7.5,
+   "market_total": 219.5,
+   "flags": {
+    "benched_total": "Benched total"
+   }
+  },
+  "NBA:401910222": {
+   "sport": "NBA",
+   "event_id": "401910222",
+   "game": "Boston Celtics @ Chicago Bulls",
+   "start_pt": "2026-12-30 17:00 PST",
+   "pick": "Boston Celtics",
+   "headline": "Boston Celtics",
+   "total": "",
+   "edge": -2.21,
+   "edge_pass": false,
+   "home_spread": 11.5,
+   "market_total": 225.5,
+   "flags": {}
+  },
+  "NBA:401910224": {
+   "sport": "NBA",
+   "event_id": "401910224",
+   "game": "New York Knicks @ Utah Jazz",
+   "start_pt": "2026-12-30 18:00 PST",
+   "pick": "New York Knicks",
+   "headline": "New York Knicks",
+   "total": "",
+   "edge": 4.55,
+   "edge_pass": true,
+   "home_spread": 4.5,
+   "market_total": 226.5,
+   "flags": {}
+  },
+  "NBA:401910223": {
+   "sport": "NBA",
+   "event_id": "401910223",
+   "game": "Philadelphia 76ers @ Phoenix Suns",
+   "start_pt": "2026-12-30 18:00 PST",
+   "pick": "Philadelphia 76ers",
+   "headline": "Philadelphia 76ers",
+   "total": "Over",
+   "edge": 22.36,
+   "edge_pass": false,
+   "home_spread": -3.5,
+   "market_total": 219.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 65% vs market 43% (+22 pts); spread gap 7.3)",
+    "benched_total": "Benched total"
+   }
+  },
+  "NBA:401910225": {
+   "sport": "NBA",
+   "event_id": "401910225",
+   "game": "Houston Rockets @ Golden State Warriors",
+   "start_pt": "2026-12-30 19:00 PST",
+   "pick": "Houston Rockets",
+   "headline": "Houston Rockets",
+   "total": "Over",
+   "edge": -0.52,
+   "edge_pass": false,
+   "home_spread": 7.5,
+   "market_total": 221.5,
+   "flags": {
+    "benched_total": "Benched total"
+   }
+  },
+  "NBA:401910226": {
+   "sport": "NBA",
+   "event_id": "401910226",
+   "game": "San Antonio Spurs @ Charlotte Hornets",
+   "start_pt": "2026-12-31 10:00 PST",
+   "pick": "San Antonio Spurs",
+   "headline": "San Antonio Spurs",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NBA:401910227": {
+   "sport": "NBA",
+   "event_id": "401910227",
+   "game": "Milwaukee Bucks @ Atlanta Hawks",
+   "start_pt": "2026-12-31 12:00 PST",
+   "pick": "Atlanta Hawks",
+   "headline": "Atlanta Hawks",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NBA:401910228": {
+   "sport": "NBA",
+   "event_id": "401910228",
+   "game": "LA Clippers @ Cleveland Cavaliers",
+   "start_pt": "2026-12-31 12:00 PST",
+   "pick": "Cleveland Cavaliers",
+   "headline": "Cleveland Cavaliers",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NBA:401910229": {
+   "sport": "NBA",
+   "event_id": "401910229",
+   "game": "Orlando Magic @ Indiana Pacers",
+   "start_pt": "2026-12-31 12:00 PST",
+   "pick": "Orlando Magic",
+   "headline": "Orlando Magic",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NBA:401910230": {
+   "sport": "NBA",
+   "event_id": "401910230",
+   "game": "Denver Nuggets @ Minnesota Timberwolves",
+   "start_pt": "2026-12-31 13:00 PST",
+   "pick": "Denver Nuggets",
+   "headline": "Denver Nuggets",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NBA:401910231": {
+   "sport": "NBA",
+   "event_id": "401910231",
+   "game": "Brooklyn Nets @ Sacramento Kings",
+   "start_pt": "2026-12-31 15:00 PST",
+   "pick": "Brooklyn Nets",
+   "headline": "Brooklyn Nets",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NBA:401910233": {
+   "sport": "NBA",
+   "event_id": "401910233",
+   "game": "Miami Heat @ Oklahoma City Thunder",
+   "start_pt": "2026-12-31 17:00 PST",
+   "pick": "Oklahoma City Thunder",
+   "headline": "Oklahoma City Thunder",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NBA:401910232": {
+   "sport": "NBA",
+   "event_id": "401910232",
+   "game": "Los Angeles Lakers @ New Orleans Pelicans",
+   "start_pt": "2026-12-31 17:00 PST",
+   "pick": "Los Angeles Lakers",
+   "headline": "Los Angeles Lakers",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NBA:401910234": {
+   "sport": "NBA",
+   "event_id": "401910234",
+   "game": "New York Knicks @ Phoenix Suns",
+   "start_pt": "2026-12-31 18:00 PST",
+   "pick": "New York Knicks",
+   "headline": "New York Knicks",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NFL:401873156": {
+   "sport": "NFL",
+   "event_id": "401873156",
+   "game": "Baltimore Ravens @ Cincinnati Bengals",
+   "start_pt": "2026-12-31 17:15 PST",
+   "pick": "Cincinnati Bengals",
+   "headline": "Cincinnati Bengals",
+   "total": "",
+   "edge": -13.09,
+   "edge_pass": false,
+   "home_spread": -10.5,
+   "market_total": 51.5,
+   "flags": {
+    "dk_kalshi": "DraftKings and Kalshi disagree"
+   }
+  },
+  "NHL:401893030": {
+   "sport": "NHL",
+   "event_id": "401893030",
+   "game": "Washington Capitals @ New York Islanders",
+   "start_pt": "2026-12-30 13:00 PST",
+   "pick": "Washington Capitals",
+   "headline": "Washington Capitals",
+   "total": "Over",
+   "edge": 1.87,
+   "edge_pass": false,
+   "home_spread": 1.5,
+   "market_total": 5.5,
+   "flags": {}
+  },
+  "NHL:401893031": {
+   "sport": "NHL",
+   "event_id": "401893031",
+   "game": "Buffalo Sabres @ Florida Panthers",
+   "start_pt": "2026-12-30 16:00 PST",
+   "pick": "Florida Panthers",
+   "headline": "Florida Panthers",
+   "total": "",
+   "edge": -6.82,
+   "edge_pass": false,
+   "home_spread": -1.5,
+   "market_total": 6.5,
+   "flags": {}
+  },
+  "NHL:401893032": {
+   "sport": "NHL",
+   "event_id": "401893032",
+   "game": "Edmonton Oilers @ Boston Bruins",
+   "start_pt": "2026-12-30 16:30 PST",
+   "pick": "Boston Bruins",
+   "headline": "Boston Bruins",
+   "total": "",
+   "edge": 5.71,
+   "edge_pass": true,
+   "home_spread": 1.5,
+   "market_total": 6.5,
+   "flags": {}
+  },
+  "NHL:401893033": {
+   "sport": "NHL",
+   "event_id": "401893033",
+   "game": "Seattle Kraken @ Vancouver Canucks",
+   "start_pt": "2026-12-30 18:30 PST",
+   "pick": "Seattle Kraken",
+   "headline": "Seattle Kraken",
+   "total": "",
+   "edge": 17.06,
+   "edge_pass": false,
+   "home_spread": 1.5,
+   "market_total": 6.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 67% vs market 50% (+17 pts); spread gap 0.0)"
+   }
+  },
+  "NHL:401893034": {
+   "sport": "NHL",
+   "event_id": "401893034",
+   "game": "Toronto Maple Leafs @ Los Angeles Kings",
+   "start_pt": "2026-12-30 19:00 PST",
+   "pick": "Los Angeles Kings",
+   "headline": "Los Angeles Kings",
+   "total": "",
+   "edge": -1.06,
+   "edge_pass": false,
+   "home_spread": -1.5,
+   "market_total": 6.5,
+   "flags": {}
+  },
+  "NHL:401893035": {
+   "sport": "NHL",
+   "event_id": "401893035",
+   "game": "Pittsburgh Penguins @ Ottawa Senators",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "Ottawa Senators",
+   "headline": "Ottawa Senators",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NHL:401893036": {
+   "sport": "NHL",
+   "event_id": "401893036",
+   "game": "Carolina Hurricanes @ Detroit Red Wings",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "Carolina Hurricanes",
+   "headline": "Carolina Hurricanes",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NHL:401893037": {
+   "sport": "NHL",
+   "event_id": "401893037",
+   "game": "Montreal Canadiens @ Tampa Bay Lightning",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "Montreal Canadiens",
+   "headline": "Montreal Canadiens",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NHL:401893038": {
+   "sport": "NHL",
+   "event_id": "401893038",
+   "game": "Washington Capitals @ Columbus Blue Jackets",
+   "start_pt": "2026-12-31 11:00 PST",
+   "pick": "Washington Capitals",
+   "headline": "Washington Capitals",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NHL:401893039": {
+   "sport": "NHL",
+   "event_id": "401893039",
+   "game": "St. Louis Blues @ Vegas Golden Knights",
+   "start_pt": "2026-12-31 12:00 PST",
+   "pick": "Vegas Golden Knights",
+   "headline": "Vegas Golden Knights",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NHL:401891812": {
+   "sport": "NHL",
+   "event_id": "401891812",
+   "game": "Colorado Avalanche @ Utah Mammoth",
+   "start_pt": "2026-12-31 15:00 PST",
+   "pick": "Utah Mammoth",
+   "headline": "Utah Mammoth",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NHL:401893040": {
+   "sport": "NHL",
+   "event_id": "401893040",
+   "game": "Winnipeg Jets @ Calgary Flames",
+   "start_pt": "2026-12-31 17:00 PST",
+   "pick": "Winnipeg Jets",
+   "headline": "Winnipeg Jets",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "NHL:401893041": {
+   "sport": "NHL",
+   "event_id": "401893041",
+   "game": "New York Rangers @ Dallas Stars",
+   "start_pt": "2026-12-31 18:00 PST",
+   "pick": "Dallas Stars",
+   "headline": "Dallas Stars",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": null,
+   "market_total": null,
+   "flags": {}
+  },
+  "SOCCER:401879187": {
+   "sport": "EPL",
+   "event_id": "401879187",
+   "game": "Nottingham Forest @ Newcastle United",
+   "start_pt": "2026-12-30 11:30 PST",
+   "pick": "Newcastle United",
+   "headline": "Newcastle United",
+   "total": "",
+   "edge": 2.61,
+   "edge_pass": false,
+   "home_spread": -0.5,
+   "market_total": 2.5,
+   "flags": {
+    "benched": "Benched: SOCCER ML (21–30, 41.2%)"
+   }
+  },
+  "SOCCER:401879188": {
+   "sport": "EPL",
+   "event_id": "401879188",
+   "game": "Sunderland @ Manchester United",
+   "start_pt": "2026-12-30 11:30 PST",
+   "pick": "Manchester United",
+   "headline": "Sunderland",
+   "total": "Over",
+   "edge": -13.95,
+   "edge_pass": false,
+   "home_spread": -0.5,
+   "market_total": 2.5,
+   "flags": {
+    "benched": "Benched: SOCCER ML (21–30, 41.2%)"
+   }
+  },
+  "SOCCER:401879193": {
+   "sport": "EPL",
+   "event_id": "401879193",
+   "game": "AFC Bournemouth @ Crystal Palace",
+   "start_pt": "2026-12-30 11:30 PST",
+   "pick": "AFC Bournemouth",
+   "headline": "AFC Bournemouth",
+   "total": "Over",
+   "edge": -12.3,
+   "edge_pass": false,
+   "home_spread": 0.5,
+   "market_total": 2.5,
+   "flags": {
+    "benched": "Benched: SOCCER ML (21–30, 41.2%)"
+   }
+  },
+  "SOCCER:401878730": {
+   "sport": "EPL",
+   "event_id": "401878730",
+   "game": "Brentford @ Coventry City",
+   "start_pt": "2026-12-30 11:30 PST",
+   "pick": "Brentford",
+   "headline": "Brentford",
+   "total": "Over",
+   "edge": -9.87,
+   "edge_pass": false,
+   "home_spread": 0.5,
+   "market_total": 2.5,
+   "flags": {
+    "benched": "Benched: SOCCER ML (21–30, 41.2%)"
+   }
+  },
+  "SOCCER:401879191": {
+   "sport": "EPL",
+   "event_id": "401879191",
+   "game": "Arsenal @ Fulham",
+   "start_pt": "2026-12-30 11:30 PST",
+   "pick": "Arsenal",
+   "headline": "Arsenal",
+   "total": "",
+   "edge": 2.19,
+   "edge_pass": false,
+   "home_spread": 0.5,
+   "market_total": 2.5,
+   "flags": {
+    "benched": "Benched: SOCCER ML (21–30, 41.2%)"
+   }
+  },
+  "SOCCER:401879194": {
+   "sport": "EPL",
+   "event_id": "401879194",
+   "game": "Liverpool @ Aston Villa",
+   "start_pt": "2026-12-30 12:15 PST",
+   "pick": "Aston Villa",
+   "headline": "Aston Villa",
+   "total": "Under",
+   "edge": 17.21,
+   "edge_pass": false,
+   "home_spread": -0.5,
+   "market_total": 3.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 55% vs market 38% (+17 pts); spread gap 0.4)",
+    "benched": "Benched: SOCCER ML (21–30, 41.2%)"
+   }
+  },
+  "SOCCER:401879189": {
+   "sport": "EPL",
+   "event_id": "401879189",
+   "game": "Chelsea @ Ipswich Town",
+   "start_pt": "2026-12-30 12:15 PST",
+   "pick": "Chelsea",
+   "headline": "Chelsea",
+   "total": "Over",
+   "edge": -9.97,
+   "edge_pass": false,
+   "home_spread": 0.5,
+   "market_total": 2.5,
+   "flags": {
+    "benched": "Benched: SOCCER ML (21–30, 41.2%)"
+   }
+  }
+ },
+ "generated_at_utc": "2026-12-30T15:05:50+00:00"
+}

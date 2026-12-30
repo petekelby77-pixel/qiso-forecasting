@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_URL = 'https://qiso-forecasting.onrender.com/api/intuition/export'
-GRADES = {'WIN', 'LOSS', 'PUSH', 'PENDING'}
+GRADES = {'WIN', 'LOSS', 'PUSH', 'PENDING', 'CASHED_OUT'}
 GRADE_FIELDS = ('grade', 'graded_at', 'grade_source', 'final_score', 'model_grade')
 
 

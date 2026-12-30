@@ -308,13 +308,13 @@
       "action": "AGREE",
       "conviction": 3,
       "factor": "Line/Market Feel",
-      "note": "Kalshi combo 0D3B0F50518, placed Dec 29 6:35 PM PT, open position. Cost $24.97, Max payout $531.91. | Cashed out early for $78.00 (net +$53.03), per voice call ~8:35 PM PT Dec 29.",
+      "note": "Kalshi combo 0D3B0F50518, placed Dec 29 6:35 PM PT, open position. Cost $24.97, Max payout $531.91. | Cashed out early for $78.00 (net +$53.03), per voice call ~8:35 PM PT Dec 29. | Final leg check (ESPN): 10 of 11 legs won; lost: NO Nevada wins by over 20.5 (NEV 86, SDST 64; NEV won by 22). The ticket would not have paid $531.91 if held to the end.",
       "grade": "CASHED_OUT",
       "graded_at": "2026-12-30T04:35:27.406797+00:00",
       "game_date": "2026-12-29",
       "cost": 24.97,
       "max_payout": 531.91,
-      "legs_won": 0,
+      "legs_won": 10,
       "legs_total": 11,
       "legs": [
         {
@@ -322,88 +322,88 @@
           "market": "moneyline",
           "event": "BKN @ POR",
           "price_pct": 77,
-          "grade": "PENDING",
-          "result": ""
+          "grade": "WIN",
+          "result": "POR 132, BKN 118; POR won by 14; source: ESPN final"
         },
         {
           "pick": "YES Mavericks win by over 8.5",
           "market": "spread",
           "event": "MIA @ DAL",
           "price_pct": 83,
-          "grade": "PENDING",
-          "result": ""
+          "grade": "WIN",
+          "result": "DAL 115, MIA 99; DAL won by 16; source: ESPN final"
         },
         {
           "pick": "YES Northwestern St. to win",
           "market": "moneyline",
           "event": "NWST @ SFA",
           "price_pct": 99,
-          "grade": "PENDING",
-          "result": ""
+          "grade": "WIN",
+          "result": "NWST 74, SFA 73; NWST won by 1; source: ESPN final"
         },
         {
           "pick": "YES UCLA to win",
           "market": "moneyline",
           "event": "SDSU @ UCLA",
           "price_pct": 81,
-          "grade": "PENDING",
-          "result": ""
+          "grade": "WIN",
+          "result": "UCLA 85, SDSU 84; UCLA won by 1; source: ESPN final"
         },
         {
           "pick": "NO Utah wins by over 17.5",
           "market": "spread",
           "event": "AF @ UTAH",
           "price_pct": 71,
-          "grade": "PENDING",
-          "result": ""
+          "grade": "WIN",
+          "result": "AF 98, UTAH 95; AF won by 3; source: ESPN final"
         },
         {
           "pick": "YES Utah St. wins by over 18.5",
           "market": "spread",
           "event": "PAC @ USU",
           "price_pct": 85,
-          "grade": "PENDING",
-          "result": ""
+          "grade": "WIN",
+          "result": "USU 81, PAC 53; USU won by 28; source: ESPN final"
         },
         {
           "pick": "NO Alabama wins by over 30.5",
           "market": "spread",
           "event": "SAM @ ALA",
           "price_pct": 66,
-          "grade": "PENDING",
-          "result": ""
+          "grade": "WIN",
+          "result": "ALA 82, SAM 64; ALA won by 18; source: ESPN final"
         },
         {
           "pick": "NO Nevada wins by over 20.5",
           "market": "spread",
           "event": "SDST @ NEV",
           "price_pct": 63,
-          "grade": "PENDING",
-          "result": ""
+          "grade": "LOSS",
+          "result": "NEV 86, SDST 64; NEV won by 22; source: ESPN final"
         },
         {
           "pick": "YES Over 137.5",
           "market": "total",
           "event": "PEPP @ LMU",
           "price_pct": 69,
-          "grade": "PENDING",
-          "result": ""
+          "grade": "WIN",
+          "result": "PEPP 77, LMU 80; total 157; source: ESPN final"
         },
         {
           "pick": "YES Kraken to win",
           "market": "moneyline",
           "event": "PHI @ SEA",
           "price_pct": 46,
-          "grade": "PENDING",
-          "result": ""
+          "grade": "WIN",
+          "result": "SEA 3, PHI 1; SEA won by 2; source: ESPN final"
         },
         {
           "pick": "YES Golden Knights +1.5 (per call; leg cut off in screenshot)",
           "market": "spread",
           "event": "VGK @ CHI",
           "price_pct": null,
-          "grade": "PENDING",
-          "result": ""
+          "grade": "WIN",
+          "result": "VGK 5, CHI 2; VGK won by 3; source: ESPN final"
         }
       ],
       "cashout": 78.0,
@@ -678,28 +678,33 @@
       "game_date": "2026-12-29",
       "cost": 99.98,
       "max_payout": 405.51,
+      "legs_won": 4,
       "legs_total": 5,
       "legs": [
         {
           "pick": "Oregon to win vs Houston",
-          "grade": "PENDING"
+          "grade": "WIN",
+          "result": "ORE 38, HOU 16; ORE won by 22; source: ESPN final"
         },
         {
           "pick": "Utah to win vs Air Force",
-          "grade": "PENDING"
+          "grade": "LOSS",
+          "result": "AF 98, UTAH 95; AF won by 3; source: ESPN final"
         },
         {
           "pick": "UCLA to win vs San Diego St.",
-          "grade": "PENDING"
+          "grade": "WIN",
+          "result": "UCLA 85, SDSU 84; UCLA won by 1; source: ESPN final"
         },
         {
           "pick": "No - Pepperdine wins by over 4.5 at Loyola Marymount",
-          "grade": "PENDING"
+          "grade": "WIN",
+          "result": "LMU 80, PEPP 77; LMU won by 3; source: ESPN final"
         },
         {
           "pick": "San Francisco wins by over 13.5 vs Yale",
           "grade": "WIN",
-          "score": "SF 77, Yale 61"
+          "score": "SF 77, YALE 61; SF won by 16; source: ESPN final"
         }
       ],
       "cashout_offer_declined": 50.0,

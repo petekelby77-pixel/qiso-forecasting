@@ -499,9 +499,9 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401878735,2026-12-27,2026-12-27T19:00:00+00:00,soccer,384,359,1,1,False,Crystal Palace,Arsenal,espn
 401878736,2026-12-27,2026-12-27T14:00:00+00:00,soccer,388,363,1,3,False,Coventry City,Chelsea,espn
 401879195,2026-12-27,2026-12-27T16:30:00+00:00,soccer,360,393,2,0,False,Manchester United,Nottingham Forest,espn
-401879186,2026-12-29,2026-12-29T19:30:00+00:00,soccer,367,331,,,False,Tottenham Hotspur,Brighton & Hove Albion,espn
-401879190,2026-12-29,2026-12-29T19:30:00+00:00,soccer,306,357,,,False,Hull City,Leeds United,espn
-401879192,2026-12-29,2026-12-29T20:15:00+00:00,soccer,368,382,,,False,Everton,Manchester City,espn
+401879186,2026-12-29,2026-12-29T19:30:00+00:00,soccer,367,331,1,1,False,Tottenham Hotspur,Brighton & Hove Albion,espn
+401879190,2026-12-29,2026-12-29T19:30:00+00:00,soccer,306,357,0,5,False,Hull City,Leeds United,espn
+401879192,2026-12-29,2026-12-29T20:15:00+00:00,soccer,368,382,0,0,False,Everton,Manchester City,espn
 401878730,2026-12-30,2026-12-30T19:30:00+00:00,soccer,388,337,,,False,Coventry City,Brentford,espn
 401879187,2026-12-30,2026-12-30T19:30:00+00:00,soccer,361,393,,,False,Newcastle United,Nottingham Forest,espn
 401879188,2026-12-30,2026-12-30T19:30:00+00:00,soccer,360,366,,,False,Manchester United,Sunderland,espn
@@ -519,3 +519,8 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401879185,2027-01-02,2027-01-02T15:00:00+00:00,soccer,359,373,,,False,Arsenal,Ipswich Town,espn
 401879180,2027-01-03,2027-01-03T16:30:00+00:00,soccer,382,367,,,False,Manchester City,Tottenham Hotspur,espn
 401879183,2027-01-03,2027-01-03T14:00:00+00:00,soccer,363,361,,,False,Chelsea,Newcastle United,espn
+401878727,2027-01-05,2027-01-05T20:15:00+00:00,soccer,366,364,,,False,Sunderland,Liverpool,espn
+401879169,2027-01-05,2027-01-05T19:30:00+00:00,soccer,393,306,,,False,Nottingham Forest,Hull City,espn
+401879174,2027-01-05,2027-01-05T19:30:00+00:00,soccer,368,362,,,False,Everton,Aston Villa,espn
+401879176,2027-01-05,2027-01-05T19:30:00+00:00,soccer,331,349,,,False,Brighton & Hove Albion,AFC Bournemouth,espn
+401879177,2027-01-05,2027-01-05T19:30:00+00:00,soccer,359,337,,,False,Arsenal,Brentford,espn
