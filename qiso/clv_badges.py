@@ -665,14 +665,10 @@ def render_clv_section(summary: Optional[Dict[str, Any]] = None, recent_limit: i
 
 
 def _ensure_css(doc: str) -> str:
-    # A prior page/theme may contain the base badge rule but omit one or more states.
-    # Check the full state set so partially styled pages are repaired instead of skipped.
     required = ('.clv-badge{', '.clv-pos{', '.clv-neg{', '.clv-even{', '.clv-pending{')
     if all(rule in doc for rule in required):
         return doc
-    css = CLV_CSS
-    if '.clv-badge{' in doc:
-        css = '\\n'.join(line for line in CLV_CSS.splitlines() if not any(k in line for k in required if k != '.clv-badge{'))
+    # Append the complete, small stylesheet even when a page has a partial legacy CLV style.
     if '</style>' in doc:
         return doc.replace('</style>', CLV_CSS + '</style>', 1)
     return doc.replace('</head>', f'<style>{CLV_CSS}</style></head>', 1)
