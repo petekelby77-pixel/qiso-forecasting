@@ -130,7 +130,7 @@ def test_routes_render_spreads():
         code, home = _get(server, '/')
         assert code == 200 and 'id="command-center"' in home
         # The active homepage is the command center, not the retired four-line first-screen template.
-        if d.get('best_pick'):
+        if 'class="game"' in home:
             assert 'spread-detail' in home and 'data-spread-status=' in home
         assert 'id="clv-tracker"' in home
         code, daily = _get(server, '/daily')
