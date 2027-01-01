@@ -148,7 +148,7 @@ def _nb38_extras(r: Dict[str, Any], live_splits: Dict[str, Any]) -> str:
 
 def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) -> Path:
     if picks_csv is None:
-        csvs = sorted(PICKS_DIR.glob('picks-2026-*.csv'))
+        csvs = sorted(PICKS_DIR.glob('picks-????-??-??.csv'))
         picks_csv = csvs[-1] if csvs else None
 
     rows: List[Dict[str, Any]] = []
