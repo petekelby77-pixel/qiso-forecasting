@@ -5,7 +5,7 @@
   "rlm_spread_points": 0.5,
   "rlm_total_points": 1.0
  },
- "updated_utc": "2026-12-30T15:10:19.015902+00:00",
+ "updated_utc": "2027-01-01T21:27:16.770955+00:00",
  "signals": {
   "nba:401910171|spread|away": {
    "event_id": "401910171",
@@ -13350,13 +13350,21 @@
    "last_seen_utc": "2026-12-30T13:21:45.231602+00:00",
    "source": "refresh",
    "active": false,
-   "result": "pending",
+   "result": "win",
    "closing": {
     "line": -14.5,
     "observed_utc": "2026-12-30T15:05:33+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": -14.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:33+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 56.0,
@@ -13375,7 +13383,12 @@
     ],
     "injury_status": "ADJUSTED"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 17.0,
+    "home": 61.0
+   },
+   "result_source": "data/espn_cache/cfb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cfb:401874428|spread|away": {
    "event_id": "401874428",
@@ -13425,13 +13438,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "win",
    "closing": {
     "line": 1.5,
     "observed_utc": "2026-12-30T15:05:33+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": 1.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:33+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 36.0,
@@ -13448,7 +13469,12 @@
     "flags": [],
     "injury_status": "ADJUSTED"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 27.0,
+    "home": 20.0
+   },
+   "result_source": "data/espn_cache/cfb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cfb:401874428|total|under": {
    "event_id": "401874428",
@@ -13499,13 +13525,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": 42.5,
     "observed_utc": "2026-12-30T15:05:33+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": 42.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:33+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 31.0,
@@ -13524,7 +13558,12 @@
     ],
     "injury_status": "ADJUSTED"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 27.0,
+    "home": 20.0
+   },
+   "result_source": "data/espn_cache/cfb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cfb:401874428|moneyline|away": {
    "event_id": "401874428",
@@ -13576,14 +13615,22 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "win",
    "closing": {
     "line": 105.0,
     "probability": 0.467532,
     "observed_utc": "2026-12-30T15:05:33+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "prob_pts",
+    "status": "unchanged",
+    "closing_line": 105.0,
+    "closing_probability": 0.467532,
+    "observed_utc": "2026-12-30T15:05:33+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 14.0,
@@ -13600,7 +13647,12 @@
     "flags": [],
     "injury_status": "ADJUSTED"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 27.0,
+    "home": 20.0
+   },
+   "result_source": "data/espn_cache/cfb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cfb:401874299|spread|home": {
    "event_id": "401874299",
@@ -13650,13 +13702,21 @@
    "last_seen_utc": "2026-12-30T11:36:33.838524+00:00",
    "source": "refresh",
    "active": false,
-   "result": "pending",
+   "result": "win",
    "closing": {
     "line": -1.5,
     "observed_utc": "2026-12-30T15:05:33+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": -1.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:33+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 50.0,
@@ -13675,7 +13735,12 @@
     ],
     "injury_status": "ADJUSTED"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 18.0,
+    "home": 35.0
+   },
+   "result_source": "data/espn_cache/cfb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cfb:401874299|total|over": {
    "event_id": "401874299",
@@ -13727,13 +13792,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": 62.5,
     "observed_utc": "2026-12-30T15:05:33+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": -1.0,
+    "unit": "pts",
+    "status": "worse",
+    "closing_line": 62.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:33+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 47.0,
@@ -13753,7 +13826,12 @@
     ],
     "injury_status": "ADJUSTED"
    },
-   "latest_clv": -1.0
+   "final_score": {
+    "away": 18.0,
+    "home": 35.0
+   },
+   "result_source": "data/espn_cache/cfb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cfb:401874299|moneyline|home": {
    "event_id": "401874299",
@@ -13805,14 +13883,22 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "win",
    "closing": {
     "line": -112.0,
     "probability": 0.50433,
     "observed_utc": "2026-12-30T15:05:33+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.43,
+    "unit": "prob_pts",
+    "status": "beat",
+    "closing_line": -112.0,
+    "closing_probability": 0.50433,
+    "observed_utc": "2026-12-30T15:05:33+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 45.0,
@@ -13831,7 +13917,12 @@
     ],
     "injury_status": "ADJUSTED"
    },
-   "latest_clv": 0.43
+   "final_score": {
+    "away": 18.0,
+    "home": 35.0
+   },
+   "result_source": "data/espn_cache/cfb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401927750|total|under": {
    "event_id": "401927750",
@@ -13877,13 +13968,21 @@
    "last_seen_utc": "2026-12-30T10:37:22.032308+00:00",
    "source": "refresh",
    "active": false,
-   "result": "pending",
+   "result": "win",
    "closing": {
     "line": 152.5,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": 152.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 16.0,
@@ -13902,7 +14001,12 @@
     ],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 59.0,
+    "home": 60.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401927750|moneyline|home": {
    "event_id": "401927750",
@@ -13947,14 +14051,22 @@
    "last_seen_utc": "2026-12-30T11:36:33.838524+00:00",
    "source": "refresh",
    "active": false,
-   "result": "pending",
+   "result": "win",
    "closing": {
     "line": 105.0,
     "probability": 0.466653,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "prob_pts",
+    "status": "unchanged",
+    "closing_line": 105.0,
+    "closing_probability": 0.466653,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 35.0,
@@ -13971,7 +14083,12 @@
     "flags": [],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 59.0,
+    "home": 60.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401920580|total|under": {
    "event_id": "401920580",
@@ -14017,13 +14134,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": 130.5,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": -1.0,
+    "unit": "pts",
+    "status": "worse",
+    "closing_line": 130.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 10.0,
@@ -14042,7 +14167,12 @@
     ],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": -1.0
+   "final_score": {
+    "away": 64.0,
+    "home": 73.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401919216|moneyline|home": {
    "event_id": "401919216",
@@ -14087,14 +14217,22 @@
    "last_seen_utc": "2026-12-30T13:21:45.231602+00:00",
    "source": "refresh",
    "active": false,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": 101.0,
     "probability": 0.475151,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": -0.97,
+    "unit": "prob_pts",
+    "status": "worse",
+    "closing_line": 101.0,
+    "closing_probability": 0.475151,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 35.0,
@@ -14113,7 +14251,12 @@
     ],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": -0.97
+   "final_score": {
+    "away": 77.0,
+    "home": 74.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401921892|moneyline|away": {
    "event_id": "401921892",
@@ -14158,14 +14301,22 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": 119.0,
     "probability": 0.436213,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "prob_pts",
+    "status": "unchanged",
+    "closing_line": 119.0,
+    "closing_probability": 0.436213,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 42.0,
@@ -14184,7 +14335,12 @@
     ],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 76.0,
+    "home": 81.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401919214|moneyline|away": {
    "event_id": "401919214",
@@ -14229,14 +14385,22 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": 129.0,
     "probability": 0.417455,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "prob_pts",
+    "status": "unchanged",
+    "closing_line": 129.0,
+    "closing_probability": 0.417455,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 20.0,
@@ -14253,7 +14417,12 @@
     "flags": [],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 57.0,
+    "home": 72.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401919215|moneyline|home": {
    "event_id": "401919215",
@@ -14298,14 +14467,22 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": 123.0,
     "probability": 0.429036,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 4.5,
+    "unit": "prob_pts",
+    "status": "beat",
+    "closing_line": 123.0,
+    "closing_probability": 0.429036,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 20.0,
@@ -14324,7 +14501,12 @@
     ],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": 4.5
+   "final_score": {
+    "away": 86.0,
+    "home": 80.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401911563|total|under": {
    "event_id": "401911563",
@@ -14370,14 +14552,27 @@
    "last_seen_utc": "2026-12-30T10:37:22.032308+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "win",
    "closing": {
     "line": 138.5,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
-   "latest_clv": -1.0
+   "clv": {
+    "value": -1.0,
+    "unit": "pts",
+    "status": "worse",
+    "closing_line": 138.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
+   "final_score": {
+    "away": 62.0,
+    "home": 74.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "nba:401910221|moneyline|away": {
    "event_id": "401910221",
@@ -14422,14 +14617,22 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": 238.0,
     "probability": 0.284095,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "prob_pts",
+    "status": "unchanged",
+    "closing_line": 238.0,
+    "closing_probability": 0.284095,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 15.0,
@@ -14446,7 +14649,12 @@
     "flags": [],
     "injury_status": "ADJUSTED"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 100.0,
+    "home": 113.0
+   },
+   "result_source": "data/espn_cache/nba.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401927750|spread|away": {
    "event_id": "401927750",
@@ -14490,13 +14698,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": -1.5,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": -1.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 47.0,
@@ -14513,7 +14729,12 @@
     "flags": [],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 59.0,
+    "home": 60.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401921291|moneyline|home": {
    "event_id": "401921291",
@@ -14558,14 +14779,22 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": 117.0,
     "probability": 0.440609,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 3.57,
+    "unit": "prob_pts",
+    "status": "beat",
+    "closing_line": 117.0,
+    "closing_probability": 0.440609,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 13.0,
@@ -14584,7 +14813,12 @@
     ],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": 3.57
+   "final_score": {
+    "away": 75.0,
+    "home": 56.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401920580|spread|away": {
    "event_id": "401920580",
@@ -14628,13 +14862,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": 5.5,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": 5.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 69.0,
@@ -14651,7 +14893,12 @@
     "flags": [],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 64.0,
+    "home": 73.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "nhl:401893030|total|over": {
    "event_id": "401893030",
@@ -14697,13 +14944,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "win",
    "closing": {
     "line": 5.5,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": 5.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 67.0,
@@ -14720,7 +14975,12 @@
     "flags": [],
     "injury_status": "ADJUSTED"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 4.0,
+    "home": 2.0
+   },
+   "result_source": "data/espn_cache/nhl.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "nhl:401893031|spread|home": {
    "event_id": "401893031",
@@ -14764,13 +15024,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": -1.5,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": -1.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 54.0,
@@ -14787,7 +15055,12 @@
     "flags": [],
     "injury_status": "ADJUSTED"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 3.0,
+    "home": 4.0
+   },
+   "result_source": "data/espn_cache/nhl.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "nhl:401893033|spread|away": {
    "event_id": "401893033",
@@ -14831,13 +15104,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": -1.5,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": -1.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 48.0,
@@ -14856,7 +15137,12 @@
     ],
     "injury_status": "ADJUSTED"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 1.0,
+    "home": 3.0
+   },
+   "result_source": "data/espn_cache/nhl.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "nba:401910223|moneyline|away": {
    "event_id": "401910223",
@@ -14901,14 +15187,22 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": 125.0,
     "probability": 0.426187,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": -0.78,
+    "unit": "prob_pts",
+    "status": "worse",
+    "closing_line": 125.0,
+    "closing_probability": 0.426187,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 64.0,
@@ -14927,7 +15221,12 @@
     ],
     "injury_status": "ADJUSTED"
    },
-   "latest_clv": -0.78
+   "final_score": {
+    "away": 117.0,
+    "home": 123.0
+   },
+   "result_source": "data/espn_cache/nba.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401925736|spread|home": {
    "event_id": "401925736",
@@ -14971,13 +15270,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "win",
    "closing": {
     "line": -24.5,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": -24.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 40.0,
@@ -14996,7 +15303,12 @@
     ],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 61.0,
+    "home": 86.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401918097|spread|home": {
    "event_id": "401918097",
@@ -15040,13 +15352,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "win",
    "closing": {
     "line": -5.5,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": -5.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 64.0,
@@ -15063,7 +15383,12 @@
     "flags": [],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 49.0,
+    "home": 60.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401921291|spread|away": {
    "event_id": "401921291",
@@ -15107,13 +15432,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "win",
    "closing": {
     "line": -2.5,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": -2.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 50.0,
@@ -15132,7 +15465,12 @@
     ],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 75.0,
+    "home": 56.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401927748|total|under": {
    "event_id": "401927748",
@@ -15178,13 +15516,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": 150.5,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": 150.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 23.0,
@@ -15203,7 +15549,12 @@
     ],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 81.0,
+    "home": 80.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401911837|spread|away": {
    "event_id": "401911837",
@@ -15247,13 +15598,21 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "win",
    "closing": {
     "line": 2.5,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "pts",
+    "status": "unchanged",
+    "closing_line": 2.5,
+    "closing_probability": null,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 44.0,
@@ -15270,7 +15629,12 @@
     "flags": [],
     "injury_status": "UNAVAILABLE"
    },
-   "latest_clv": 0.0
+   "final_score": {
+    "away": 72.0,
+    "home": 73.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
   },
   "cbb:401911837|moneyline|away": {
    "event_id": "401911837",
@@ -15315,14 +15679,22 @@
    "last_seen_utc": "2026-12-30T15:10:19.015902+00:00",
    "source": "refresh",
    "active": true,
-   "result": "pending",
+   "result": "loss",
    "closing": {
     "line": 124.0,
     "probability": 0.426621,
     "observed_utc": "2026-12-30T15:05:34+00:00",
     "source": "opening_line_snapshots"
    },
-   "clv": null,
+   "clv": {
+    "value": 0.0,
+    "unit": "prob_pts",
+    "status": "unchanged",
+    "closing_line": 124.0,
+    "closing_probability": 0.426621,
+    "observed_utc": "2026-12-30T15:05:34+00:00",
+    "source": "opening_line_snapshots"
+   },
    "last_checked_utc": "2026-12-30T15:10:19.015902+00:00",
    "latest_splits": {
     "tickets": 15.0,
@@ -15338,6 +15710,460 @@
     "edge_pts": 2.24,
     "flags": [],
     "injury_status": "UNAVAILABLE"
+   },
+   "final_score": {
+    "away": 72.0,
+    "home": 73.0
+   },
+   "result_source": "data/espn_cache/cbb.csv",
+   "graded_at_utc": "2027-01-01T21:27:15.398551+00:00"
+  },
+  "nba:401910235|spread|home": {
+   "event_id": "401910235",
+   "matched": true,
+   "source_event": "nba/236742310",
+   "sport": "NBA",
+   "away": "San Antonio Spurs",
+   "home": "Washington Wizards",
+   "date": "2027-01-01",
+   "start_utc": "2027-01-01T22:00:00+00:00",
+   "market": "spread",
+   "side": "home",
+   "label": "Washington Wizards +11.5",
+   "signal_type": "gap",
+   "signal_types": [
+    "gap"
+   ],
+   "tickets": 21.0,
+   "money": 44.0,
+   "gap": 23.0,
+   "line": {
+    "line": 11.5,
+    "observed_utc": "2027-01-01T21:20:02.416729+00:00",
+    "source": "market_latest"
+   },
+   "opener": null,
+   "move_from_opener": null,
+   "qiso_agrees": null,
+   "qiso": {
+    "agreement": "none",
+    "side": null,
+    "label": "No QISO forecast",
+    "qualified": false
+   },
+   "first_seen_utc": "2027-01-01T21:20:30.330549+00:00",
+   "splits_fetched_utc": "2027-01-01T21:20:20+00:00",
+   "last_seen_utc": "2027-01-01T21:27:16.770955+00:00",
+   "source": "refresh",
+   "active": true,
+   "result": "pending",
+   "closing": {
+    "line": 11.5,
+    "observed_utc": "2027-01-01T21:26:54+00:00",
+    "source": "opening_line_snapshots"
+   },
+   "clv": null,
+   "last_checked_utc": "2027-01-01T21:27:16.770955+00:00",
+   "latest_splits": {
+    "tickets": 21.0,
+    "money": 44.0,
+    "gap": 23.0
+   },
+   "latest_qiso": {
+    "agreement": "disagrees",
+    "side": "away",
+    "label": "San Antonio Spurs",
+    "qualified": false,
+    "winner_pick": "San Antonio Spurs",
+    "edge_pts": null,
+    "flags": [],
+    "injury_status": "ADJUSTED"
+   },
+   "latest_clv": 0.0
+  },
+  "nba:401910237|spread|away": {
+   "event_id": "401910237",
+   "matched": true,
+   "source_event": "nba/236742390",
+   "sport": "NBA",
+   "away": "LA Clippers",
+   "home": "Toronto Raptors",
+   "date": "2027-01-01",
+   "start_utc": "2027-01-02T00:30:00+00:00",
+   "market": "spread",
+   "side": "away",
+   "label": "LA Clippers +9.5",
+   "signal_type": "gap",
+   "signal_types": [
+    "gap"
+   ],
+   "tickets": 42.0,
+   "money": 58.0,
+   "gap": 16.0,
+   "line": {
+    "line": 9.5,
+    "observed_utc": "2027-01-01T21:20:02.416729+00:00",
+    "source": "market_latest"
+   },
+   "opener": null,
+   "move_from_opener": null,
+   "qiso_agrees": null,
+   "qiso": {
+    "agreement": "none",
+    "side": null,
+    "label": "No QISO forecast",
+    "qualified": false
+   },
+   "first_seen_utc": "2027-01-01T21:20:30.330549+00:00",
+   "splits_fetched_utc": "2027-01-01T21:20:20+00:00",
+   "last_seen_utc": "2027-01-01T21:27:16.770955+00:00",
+   "source": "refresh",
+   "active": true,
+   "result": "pending",
+   "closing": {
+    "line": 9.5,
+    "observed_utc": "2027-01-01T21:26:54+00:00",
+    "source": "opening_line_snapshots"
+   },
+   "clv": null,
+   "last_checked_utc": "2027-01-01T21:27:16.770955+00:00",
+   "latest_splits": {
+    "tickets": 42.0,
+    "money": 58.0,
+    "gap": 16.0
+   },
+   "latest_qiso": {
+    "agreement": "agrees",
+    "side": "away",
+    "label": "LA Clippers",
+    "qualified": false,
+    "winner_pick": "Toronto Raptors",
+    "edge_pts": null,
+    "flags": [],
+    "injury_status": "ADJUSTED"
+   },
+   "latest_clv": 0.0
+  },
+  "nba:401910239|moneyline|away": {
+   "event_id": "401910239",
+   "matched": true,
+   "source_event": "nba/236742380",
+   "sport": "NBA",
+   "away": "Dallas Mavericks",
+   "home": "Houston Rockets",
+   "date": "2027-01-01",
+   "start_utc": "2027-01-02T01:30:00+00:00",
+   "market": "moneyline",
+   "side": "away",
+   "label": "Dallas Mavericks ML +510",
+   "signal_type": "gap",
+   "signal_types": [
+    "gap"
+   ],
+   "tickets": 16.0,
+   "money": 50.0,
+   "gap": 34.0,
+   "line": {
+    "line": 510.0,
+    "probability": 0.157557,
+    "observed_utc": "2027-01-01T21:20:02.416729+00:00",
+    "source": "market_latest"
+   },
+   "opener": null,
+   "move_from_opener": null,
+   "qiso_agrees": null,
+   "qiso": {
+    "agreement": "none",
+    "side": null,
+    "label": "No QISO forecast",
+    "qualified": false
+   },
+   "first_seen_utc": "2027-01-01T21:20:30.330549+00:00",
+   "splits_fetched_utc": "2027-01-01T21:20:20+00:00",
+   "last_seen_utc": "2027-01-01T21:27:16.770955+00:00",
+   "source": "refresh",
+   "active": true,
+   "result": "pending",
+   "closing": {
+    "line": 510.0,
+    "probability": 0.157557,
+    "observed_utc": "2027-01-01T21:26:54+00:00",
+    "source": "opening_line_snapshots"
+   },
+   "clv": null,
+   "last_checked_utc": "2027-01-01T21:27:16.770955+00:00",
+   "latest_splits": {
+    "tickets": 16.0,
+    "money": 50.0,
+    "gap": 34.0
+   },
+   "latest_qiso": {
+    "agreement": "agrees",
+    "side": "away",
+    "label": "Dallas Mavericks value (+29.2 pts)",
+    "qualified": false,
+    "winner_pick": "Houston Rockets",
+    "edge_pts": 29.2,
+    "flags": [
+     "market disagreement: QISO 55% vs market 84% (−29 pts); spread gap 9.0"
+    ],
+    "injury_status": "ADJUSTED"
+   },
+   "latest_clv": 0.0
+  },
+  "nba:401910240|spread|home": {
+   "event_id": "401910240",
+   "matched": true,
+   "source_event": "nba/236742450",
+   "sport": "NBA",
+   "away": "Boston Celtics",
+   "home": "Utah Jazz",
+   "date": "2027-01-01",
+   "start_utc": "2027-01-02T02:30:00+00:00",
+   "market": "spread",
+   "side": "home",
+   "label": "Utah Jazz +8.5",
+   "signal_type": "gap",
+   "signal_types": [
+    "gap"
+   ],
+   "tickets": 27.0,
+   "money": 44.0,
+   "gap": 17.0,
+   "line": {
+    "line": 8.5,
+    "observed_utc": "2027-01-01T21:20:02.416729+00:00",
+    "source": "market_latest"
+   },
+   "opener": null,
+   "move_from_opener": null,
+   "qiso_agrees": null,
+   "qiso": {
+    "agreement": "none",
+    "side": null,
+    "label": "No QISO forecast",
+    "qualified": false
+   },
+   "first_seen_utc": "2027-01-01T21:20:30.330549+00:00",
+   "splits_fetched_utc": "2027-01-01T21:20:20+00:00",
+   "last_seen_utc": "2027-01-01T21:27:16.770955+00:00",
+   "source": "refresh",
+   "active": true,
+   "result": "pending",
+   "closing": {
+    "line": 8.5,
+    "observed_utc": "2027-01-01T21:26:54+00:00",
+    "source": "opening_line_snapshots"
+   },
+   "clv": null,
+   "last_checked_utc": "2027-01-01T21:27:16.770955+00:00",
+   "latest_splits": {
+    "tickets": 27.0,
+    "money": 44.0,
+    "gap": 17.0
+   },
+   "latest_qiso": {
+    "agreement": "disagrees",
+    "side": "away",
+    "label": "Boston Celtics",
+    "qualified": false,
+    "winner_pick": "Boston Celtics",
+    "edge_pts": null,
+    "flags": [],
+    "injury_status": "ADJUSTED"
+   },
+   "latest_clv": 0.0
+  },
+  "cbb:401924031|spread|home": {
+   "event_id": "401924031",
+   "matched": true,
+   "source_event": "ncaab/237491420",
+   "sport": "CBB",
+   "away": "Charleston Southern Buccaneers",
+   "home": "Longwood Lancers",
+   "date": "2027-01-01",
+   "start_utc": "2027-01-01T22:00:00+00:00",
+   "market": "spread",
+   "side": "home",
+   "label": "Longwood Lancers -4.5",
+   "signal_type": "gap",
+   "signal_types": [
+    "gap"
+   ],
+   "tickets": 64.0,
+   "money": 79.0,
+   "gap": 15.0,
+   "line": {
+    "line": -4.5,
+    "observed_utc": "2027-01-01T21:20:04.320863+00:00",
+    "source": "market_latest"
+   },
+   "opener": null,
+   "move_from_opener": null,
+   "qiso_agrees": null,
+   "qiso": {
+    "agreement": "none",
+    "side": null,
+    "label": "No QISO forecast",
+    "qualified": false
+   },
+   "first_seen_utc": "2027-01-01T21:20:30.330549+00:00",
+   "splits_fetched_utc": "2027-01-01T21:20:20+00:00",
+   "last_seen_utc": "2027-01-01T21:27:16.770955+00:00",
+   "source": "refresh",
+   "active": true,
+   "result": "pending",
+   "closing": {
+    "line": -4.5,
+    "observed_utc": "2027-01-01T21:26:55+00:00",
+    "source": "opening_line_snapshots"
+   },
+   "clv": null,
+   "last_checked_utc": "2027-01-01T21:27:16.770955+00:00",
+   "latest_splits": {
+    "tickets": 64.0,
+    "money": 79.0,
+    "gap": 15.0
+   },
+   "latest_qiso": {
+    "agreement": "disagrees",
+    "side": "away",
+    "label": "Charleston Southern Buccaneers",
+    "qualified": false,
+    "winner_pick": "Longwood Lancers",
+    "edge_pts": null,
+    "flags": [],
+    "injury_status": "UNAVAILABLE"
+   },
+   "latest_clv": 0.0
+  },
+  "cbb:401924768|total|under": {
+   "event_id": "401924768",
+   "matched": true,
+   "source_event": "ncaab/236939280",
+   "sport": "CBB",
+   "away": "Fairfield Stags",
+   "home": "Rider Broncs",
+   "date": "2027-01-01",
+   "start_utc": "2027-01-02T00:00:00+00:00",
+   "market": "total",
+   "side": "under",
+   "label": "Under 138.5",
+   "signal_type": "gap",
+   "signal_types": [
+    "gap"
+   ],
+   "tickets": 12.0,
+   "money": 35.0,
+   "gap": 23.0,
+   "line": {
+    "line": 138.5,
+    "observed_utc": "2027-01-01T21:20:04.320863+00:00",
+    "source": "market_latest"
+   },
+   "opener": null,
+   "move_from_opener": null,
+   "qiso_agrees": null,
+   "qiso": {
+    "agreement": "none",
+    "side": null,
+    "label": "No QISO forecast",
+    "qualified": false
+   },
+   "first_seen_utc": "2027-01-01T21:20:30.330549+00:00",
+   "splits_fetched_utc": "2027-01-01T21:20:20+00:00",
+   "last_seen_utc": "2027-01-01T21:27:16.770955+00:00",
+   "source": "refresh",
+   "active": true,
+   "result": "pending",
+   "closing": {
+    "line": 138.5,
+    "observed_utc": "2027-01-01T21:26:55+00:00",
+    "source": "opening_line_snapshots"
+   },
+   "clv": null,
+   "last_checked_utc": "2027-01-01T21:27:16.770955+00:00",
+   "latest_splits": {
+    "tickets": 12.0,
+    "money": 35.0,
+    "gap": 23.0
+   },
+   "latest_qiso": {
+    "agreement": "disagrees",
+    "side": "over",
+    "label": "Over",
+    "qualified": false,
+    "winner_pick": "Fairfield Stags",
+    "edge_pts": null,
+    "flags": [
+     "no official QISO total play"
+    ],
+    "injury_status": "UNAVAILABLE"
+   },
+   "latest_clv": 0.0
+  },
+  "nhl:401893046|total|over": {
+   "event_id": "401893046",
+   "matched": true,
+   "source_event": "nhl/201059280",
+   "sport": "NHL",
+   "away": "Minnesota Wild",
+   "home": "Pittsburgh Penguins",
+   "date": "2027-01-01",
+   "start_utc": "2027-01-01T23:00:00+00:00",
+   "market": "total",
+   "side": "over",
+   "label": "Over 6.5",
+   "signal_type": "gap",
+   "signal_types": [
+    "gap"
+   ],
+   "tickets": 73.0,
+   "money": 93.0,
+   "gap": 20.0,
+   "line": {
+    "line": 6.5,
+    "observed_utc": "2027-01-01T21:20:06.269139+00:00",
+    "source": "market_latest"
+   },
+   "opener": null,
+   "move_from_opener": null,
+   "qiso_agrees": null,
+   "qiso": {
+    "agreement": "none",
+    "side": null,
+    "label": "No QISO forecast",
+    "qualified": false
+   },
+   "first_seen_utc": "2027-01-01T21:20:30.330549+00:00",
+   "splits_fetched_utc": "2027-01-01T21:20:20+00:00",
+   "last_seen_utc": "2027-01-01T21:27:16.770955+00:00",
+   "source": "refresh",
+   "active": true,
+   "result": "pending",
+   "closing": {
+    "line": 6.5,
+    "observed_utc": "2027-01-01T21:26:54+00:00",
+    "source": "opening_line_snapshots"
+   },
+   "clv": null,
+   "last_checked_utc": "2027-01-01T21:27:16.770955+00:00",
+   "latest_splits": {
+    "tickets": 73.0,
+    "money": 93.0,
+    "gap": 20.0
+   },
+   "latest_qiso": {
+    "agreement": "disagrees",
+    "side": "under",
+    "label": "Under",
+    "qualified": false,
+    "winner_pick": "Minnesota Wild",
+    "edge_pts": null,
+    "flags": [
+     "no official QISO total play"
+    ],
+    "injury_status": "ADJUSTED"
    },
    "latest_clv": 0.0
   }

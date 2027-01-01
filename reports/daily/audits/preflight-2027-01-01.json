@@ -1,0 +1,13 @@
+{
+  "local_health": "passed",
+  "sports": [
+    "CFB",
+    "NBA",
+    "NCAAB",
+    "NFL",
+    "NHL",
+    "soccer"
+  ],
+  "public_deployment": "not_verified",
+  "live_feed": "not_connected"
+}
