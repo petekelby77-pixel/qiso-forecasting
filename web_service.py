@@ -141,6 +141,7 @@ def _shared_nav(active: str = 'home') -> str:
         ('versus', '/versus', 'Human vs Model'),
         ('record', '/record', 'Win-Loss'),
         ('crypto', '/crypto', 'Crypto'),
+        ('stocks', '/stocks', 'Stocks'),
     ]
     links = []
     for key, href, label in items:
@@ -457,6 +458,16 @@ class Handler(BaseHTTPRequestHandler):
         parsed = urlparse(self.path)
         path = parsed.path
         qs = parse_qs(parsed.query)
+
+        if path == '/stocks':
+            try:
+                from qiso.stock_intelligence import stock_page
+                self._send(stock_page().encode('utf-8'), 'text/html; charset=utf-8')
+            except Exception:
+                import traceback
+                traceback.print_exc()
+                self.send_error(503, 'Stock Intelligence page unavailable')
+            return
 
         if path.startswith('/static/'):
             name = path[len('/static/'):]
