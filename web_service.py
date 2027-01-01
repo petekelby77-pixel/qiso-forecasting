@@ -470,6 +470,14 @@ class Handler(BaseHTTPRequestHandler):
             return
 
         if path in ('/daily', '/daily/report'):
+            # Regenerate the board from the newest dated picks on each /daily request.
+            # This keeps the public page current even when the committed HTML snapshot lags.
+            if path == '/daily':
+                try:
+                    from live_board import render_live_board
+                    render_live_board()
+                except Exception:
+                    pass  # retain the last known-good board if refresh generation fails
             board = DAILY / 'live_board.html'
             target = board if path == '/daily' and board.is_file() else latest_daily()
             if target is None:
