@@ -1163,7 +1163,7 @@ if __name__ == '__main__':
             subprocess.run(cmd, cwd=ROOT, check=True, timeout=timeout,
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         except Exception as exc:
-            print(f'QISO background step failed ({' '.join(cmd)}): {exc}', flush=True)
+            print("QISO background step failed ({}): {}".format(" ".join(cmd), exc), flush=True)
 
     def refresh_live_feeds():
         time.sleep(STARTUP_DELAY)  # let the cold start serve health checks before any network work
