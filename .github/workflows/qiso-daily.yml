@@ -1,0 +1,75 @@
+name: QISO daily two-day forecast
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/qiso-daily.yml"
+  workflow_dispatch:
+  schedule:
+    # 8:35 AM Pacific (winter); GitHub cron uses UTC.
+    - cron: "35 16 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: qiso-daily-production
+  cancel-in-progress: false
+
+jobs:
+  refresh-two-day-slate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out production branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Generate live two-day QISO forecast
+        env:
+          SPORTS: "nfl nba cfb cbb nhl soccer"
+          DAYS: "2"
+          PORT: "8742"
+        run: |
+          chmod +x run_daily.sh
+          ./run_daily.sh --no-serve
+
+      - name: Verify current report contains forecasts
+        run: |
+          python - <<'PY'
+          import glob, json, os, sys
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          day = datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
+          paths = sorted(glob.glob(f"reports/daily/{day}_*.json"))
+          if not paths:
+              raise SystemExit(f"No report generated for Pacific date {day}")
+          report = json.load(open(paths[-1], encoding="utf-8"))
+          forecasts = report.get("forecasts", [])
+          validated = [k for k, v in report.get("sports", {}).items() if v.get("status") == "validated"]
+          if not forecasts or not validated:
+              raise SystemExit("No validated forecasts; refusing to publish an empty or unavailable slate")
+          print(f"Verified {len(forecasts)} forecasts across {len(validated)} validated sports for {day} + next day")
+          PY
+
+      - name: Commit refreshed data and reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data reports/daily
+          if git diff --cached --quiet; then
+            echo "No generated data changes to publish."
+            exit 0
+          fi
+          git commit -m "Refresh QISO live two-day forecast and data"
+          git push origin HEAD:main
