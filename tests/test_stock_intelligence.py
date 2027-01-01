@@ -30,6 +30,12 @@ def test_stocks_http_route():
             assert response.status == 200
             assert "Stock Intelligence" in body
             assert "ROCK CITY READ" in body
+        # Confirm the existing Crypto department still renders on this branch.
+        with urllib.request.urlopen(base + "/crypto") as response:
+            crypto_body = response.read().decode("utf-8")
+            assert response.status == 200
+            assert "Crypto" in crypto_body
+
         try:
             urllib.request.urlopen(base + "/stocks/unknown")
         except urllib.error.HTTPError as error:
