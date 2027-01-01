@@ -217,10 +217,18 @@ def render_live_board(picks_csv: Path | None = None, out_path: Path = OUT_HTML) 
         unlined_badge = (
             f' <span class="badge unlined">{UNLINED_BADGE}</span>' if is_unlined(r) else ''
         )
+        start_label = ''
+        try:
+            start_value = str(r.get('start_pt', '')).strip()
+            if start_value:
+                start_label = pd.Timestamp(start_value).strftime('%b %-d · %-I:%M %p PT')
+        except Exception:
+            pass
+        date_tag = f'<div class="muted">{html.escape(start_label)}</div>' if start_label else ''
         return (
             f'<tr data-league="{html.escape(lg_key)}" data-top="{is_top}" data-unlined="{"1" if unlined_badge else "0"}">'
             f'<td><strong>{html.escape(lg_key)}</strong></td>'
-            f'<td>{html.escape(str(r.get("away","")))} @ {html.escape(str(r.get("home","")))}{unlined_badge}</td>'
+            f'<td>{html.escape(str(r.get("away","")))} @ {html.escape(str(r.get("home","")))}{date_tag}{unlined_badge}</td>'
             f'<td><strong>{html.escape(str(r.get("pick","—")))}</strong></td>'
             f'<td><span class="{cls}">{lbl}</span></td>'
             f'<td class="spread-cell">{spread_row_html(r, tag="span", css="spread-row spread-row-table")}</td>'
