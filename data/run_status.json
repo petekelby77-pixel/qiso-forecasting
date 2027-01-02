@@ -2,24 +2,18 @@
  "version": 1,
  "day": "2027-01-01",
  "source": "run_daily",
- "started_at_utc": "2027-01-01T21:26:10+00:00",
- "status": "warning",
- "steps_failed": [],
+ "started_at_utc": "2027-01-02T05:00:23+00:00",
+ "last_success_at_utc": "2027-01-02T05:00:23+00:00",
  "errors": [],
  "warnings": [
-  "34 settlements skipped (start mismatch: 34)"
- ],
- "last_success_at_utc": "2027-01-01T21:27:18+00:00",
- "previous_status": "warning",
- "refresh_errors": [],
- "refresh_warnings": [
-  "34 settlements skipped (start mismatch: 34)"
+  "33 settlements skipped (start mismatch: 33)"
  ],
  "daily_errors": [],
  "daily_warnings": [
-  "34 settlements skipped (start mismatch: 34)"
+  "33 settlements skipped (start mismatch: 33)"
  ],
+ "status": "warning",
  "success": true,
- "finished_at_utc": "2027-01-01T21:27:18+00:00",
- "finished_at_pt": "Jan 1, 1:27 PM PT"
+ "finished_at_utc": "2027-01-02T05:00:23+00:00",
+ "finished_at_pt": "Jan 1, 9:00 PM PT"
 }

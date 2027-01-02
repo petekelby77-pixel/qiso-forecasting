@@ -4542,11 +4542,15 @@
     "game": "Kansas State Wildcats @ Baylor Bears",
     "start_pt": "2027-01-02 09:00 PST",
     "pick": "Baylor Bears",
-    "posted_edge": null,
+    "posted_edge": -7.09,
     "posted_pick_prob": 0.8302,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.9011,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -7.09,
+    "current_pick_prob": 0.8302,
+    "current_market_prob": 0.9011,
+    "current_pick": "Baylor Bears"
    },
    "CBB:401922769": {
     "sport": "CBB",
@@ -4559,10 +4563,23 @@
     "posted_market_prob": 0.527,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -1.41,
+    "current_edge": -7.3,
     "current_pick_prob": 0.5129,
-    "current_market_prob": 0.527,
-    "current_pick": "Iowa State Cyclones"
+    "current_market_prob": 0.5859,
+    "current_pick": "Iowa State Cyclones",
+    "alert": {
+     "key": "CBB:401922769",
+     "sport": "CBB",
+     "game": "Arizona Wildcats @ Iowa State Cyclones",
+     "pick": "Iowa State Cyclones",
+     "current_pick": "Iowa State Cyclones",
+     "posted_edge": -1.41,
+     "current_edge": -7.3,
+     "delta": -5.89,
+     "label": "Edge ▼5.9",
+     "first_alert_utc": "2027-01-02T05:00:18+00:00",
+     "updated_at_utc": "2027-01-02T05:00:18+00:00"
+    }
    },
    "CBB:401922774": {
     "sport": "CBB",
@@ -4607,9 +4624,9 @@
     "posted_market_prob": 0.5809,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -0.82,
+    "current_edge": -2.55,
     "current_pick_prob": 0.5727,
-    "current_market_prob": 0.5809,
+    "current_market_prob": 0.5982,
     "current_pick": "Iowa Hawkeyes"
    },
    "CBB:401920585": {
@@ -4623,9 +4640,9 @@
     "posted_market_prob": 0.7349,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -8.92,
+    "current_edge": -8.25,
     "current_pick_prob": 0.6457,
-    "current_market_prob": 0.7349,
+    "current_market_prob": 0.7282,
     "current_pick": "Xavier Musketeers"
    },
    "CBB:401918105": {
@@ -4634,11 +4651,15 @@
     "game": "Georgia Tech Yellow Jackets @ Syracuse Orange",
     "start_pt": "2027-01-02 09:00 PST",
     "pick": "Syracuse Orange",
-    "posted_edge": null,
+    "posted_edge": 1.33,
     "posted_pick_prob": 0.9362,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.9229,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 1.33,
+    "current_pick_prob": 0.9362,
+    "current_market_prob": 0.9229,
+    "current_pick": "Syracuse Orange"
    },
    "CBB:401905219": {
     "sport": "CBB",
@@ -4651,10 +4672,23 @@
     "posted_market_prob": 0.5065,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 13.68,
+    "current_edge": 8.77,
     "current_pick_prob": 0.6433,
-    "current_market_prob": 0.5065,
-    "current_pick": "Campbell Fighting Camels"
+    "current_market_prob": 0.5556,
+    "current_pick": "Campbell Fighting Camels",
+    "alert": {
+     "key": "CBB:401905219",
+     "sport": "CBB",
+     "game": "Towson Tigers @ Campbell Fighting Camels",
+     "pick": "Campbell Fighting Camels",
+     "current_pick": "Campbell Fighting Camels",
+     "posted_edge": 13.68,
+     "current_edge": 8.77,
+     "delta": -4.91,
+     "label": "Edge ▼4.9",
+     "first_alert_utc": "2027-01-02T05:00:18+00:00",
+     "updated_at_utc": "2027-01-02T05:00:18+00:00"
+    }
    },
    "CBB:401913273": {
     "sport": "CBB",
@@ -4662,11 +4696,15 @@
     "game": "New Hampshire Wildcats @ UMass Lowell River Hawks",
     "start_pt": "2027-01-02 09:00 PST",
     "pick": "UMass Lowell River Hawks",
-    "posted_edge": null,
+    "posted_edge": 26.09,
     "posted_pick_prob": 0.9806,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7197,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 26.09,
+    "current_pick_prob": 0.9806,
+    "current_market_prob": 0.7197,
+    "current_pick": "UMass Lowell River Hawks"
    },
    "CBB:401927217": {
     "sport": "CBB",
@@ -4674,11 +4712,15 @@
     "game": "Duquesne Dukes @ VCU Rams",
     "start_pt": "2027-01-02 09:30 PST",
     "pick": "VCU Rams",
-    "posted_edge": null,
+    "posted_edge": -4.44,
     "posted_pick_prob": 0.8514,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8958,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -4.44,
+    "current_pick_prob": 0.8514,
+    "current_market_prob": 0.8958,
+    "current_pick": "VCU Rams"
    },
    "CBB:401911843": {
     "sport": "CBB",
@@ -4686,11 +4728,15 @@
     "game": "VMI Keydets @ Western Carolina Catamounts",
     "start_pt": "2027-01-02 10:00 PST",
     "pick": "Western Carolina Catamounts",
-    "posted_edge": null,
+    "posted_edge": -3.02,
     "posted_pick_prob": 0.7123,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7425,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -3.02,
+    "current_pick_prob": 0.7123,
+    "current_market_prob": 0.7425,
+    "current_pick": "Western Carolina Catamounts"
    },
    "CBB:401911839": {
     "sport": "CBB",
@@ -4698,11 +4744,15 @@
     "game": "Chattanooga Mocs @ The Citadel Bulldogs",
     "start_pt": "2027-01-02 10:00 PST",
     "pick": "Chattanooga Mocs",
-    "posted_edge": null,
+    "posted_edge": -8.08,
     "posted_pick_prob": 0.6304,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7112,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -8.08,
+    "current_pick_prob": 0.6304,
+    "current_market_prob": 0.7112,
+    "current_pick": "Chattanooga Mocs"
    },
    "CBB:401911964": {
     "sport": "CBB",
@@ -4710,11 +4760,15 @@
     "game": "South Alabama Jaguars @ App State Mountaineers",
     "start_pt": "2027-01-02 10:00 PST",
     "pick": "App State Mountaineers",
-    "posted_edge": null,
+    "posted_edge": 0.35,
     "posted_pick_prob": 0.6853,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6818,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 0.35,
+    "current_pick_prob": 0.6853,
+    "current_market_prob": 0.6818,
+    "current_pick": "App State Mountaineers"
    },
    "CBB:401911965": {
     "sport": "CBB",
@@ -4722,11 +4776,15 @@
     "game": "UL Monroe Warhawks @ Coastal Carolina Chanticleers",
     "start_pt": "2027-01-02 10:00 PST",
     "pick": "Coastal Carolina Chanticleers",
-    "posted_edge": null,
+    "posted_edge": 17.94,
     "posted_pick_prob": 0.9604,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.781,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 17.94,
+    "current_pick_prob": 0.9604,
+    "current_market_prob": 0.781,
+    "current_pick": "Coastal Carolina Chanticleers"
    },
    "CBB:401913274": {
     "sport": "CBB",
@@ -4734,11 +4792,15 @@
     "game": "NJIT Highlanders @ UMBC Retrievers",
     "start_pt": "2027-01-02 10:00 PST",
     "pick": "UMBC Retrievers",
-    "posted_edge": null,
+    "posted_edge": 19.12,
     "posted_pick_prob": 0.7945,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6033,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 19.12,
+    "current_pick_prob": 0.7945,
+    "current_market_prob": 0.6033,
+    "current_pick": "UMBC Retrievers"
    },
    "CBB:401911967": {
     "sport": "CBB",
@@ -4746,11 +4808,15 @@
     "game": "Louisiana Ragin' Cajuns @ Georgia State Panthers",
     "start_pt": "2027-01-02 10:00 PST",
     "pick": "Georgia State Panthers",
-    "posted_edge": null,
+    "posted_edge": 8.58,
     "posted_pick_prob": 0.7853,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6995,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 8.58,
+    "current_pick_prob": 0.7853,
+    "current_market_prob": 0.6995,
+    "current_pick": "Georgia State Panthers"
    },
    "CBB:401902308": {
     "sport": "CBB",
@@ -4763,9 +4829,9 @@
     "posted_market_prob": 0.7679,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -13.72,
+    "current_edge": -15.02,
     "current_pick_prob": 0.6307,
-    "current_market_prob": 0.7679,
+    "current_market_prob": 0.7809,
     "current_pick": "Ole Miss Rebels"
    },
    "CBB:401920781": {
@@ -4774,11 +4840,15 @@
     "game": "Colgate Raiders @ Lafayette Leopards",
     "start_pt": "2027-01-02 10:00 PST",
     "pick": "Colgate Raiders",
-    "posted_edge": null,
+    "posted_edge": -8.64,
     "posted_pick_prob": 0.5281,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6145,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -8.64,
+    "current_pick_prob": 0.5281,
+    "current_market_prob": 0.6145,
+    "current_pick": "Colgate Raiders"
    },
    "CBB:401919835": {
     "sport": "CBB",
@@ -4786,11 +4856,15 @@
     "game": "Mercyhurst Lakers @ New Haven Chargers",
     "start_pt": "2027-01-02 10:00 PST",
     "pick": "New Haven Chargers",
-    "posted_edge": null,
+    "posted_edge": 46.01,
     "posted_pick_prob": 0.8171,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.357,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 46.01,
+    "current_pick_prob": 0.8171,
+    "current_market_prob": 0.357,
+    "current_pick": "New Haven Chargers"
    },
    "CBB:401918104": {
     "sport": "CBB",
@@ -4803,9 +4877,9 @@
     "posted_market_prob": 0.7473,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 12.02,
+    "current_edge": 11.95,
     "current_pick_prob": 0.8675,
-    "current_market_prob": 0.7473,
+    "current_market_prob": 0.748,
     "current_pick": "NC State Wolfpack"
    },
    "CBB:401922776": {
@@ -4819,9 +4893,9 @@
     "posted_market_prob": 0.7385,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 10.01,
+    "current_edge": 8.12,
     "current_pick_prob": 0.8386,
-    "current_market_prob": 0.7385,
+    "current_market_prob": 0.7574,
     "current_pick": "Kansas Jayhawks"
    },
    "CBB:401921782": {
@@ -4835,9 +4909,9 @@
     "posted_market_prob": 0.7087,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -2.79,
+    "current_edge": -3.47,
     "current_pick_prob": 0.6808,
-    "current_market_prob": 0.7087,
+    "current_market_prob": 0.7155,
     "current_pick": "Indiana Hoosiers"
    },
    "CBB:401918103": {
@@ -4862,11 +4936,15 @@
     "game": "UTSA Roadrunners @ Temple Owls",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Temple Owls",
-    "posted_edge": null,
+    "posted_edge": 4.71,
     "posted_pick_prob": 0.8879,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8408,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 4.71,
+    "current_pick_prob": 0.8879,
+    "current_market_prob": 0.8408,
+    "current_pick": "Temple Owls"
    },
    "CBB:401927637": {
     "sport": "CBB",
@@ -4874,11 +4952,15 @@
     "game": "East Carolina Pirates @ UAB Blazers",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "UAB Blazers",
-    "posted_edge": null,
+    "posted_edge": 12.73,
     "posted_pick_prob": 0.8386,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7113,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 12.73,
+    "current_pick_prob": 0.8386,
+    "current_market_prob": 0.7113,
+    "current_pick": "UAB Blazers"
    },
    "CBB:401923405": {
     "sport": "CBB",
@@ -4886,11 +4968,15 @@
     "game": "Boston University Terriers @ Lehigh Mountain Hawks",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Lehigh Mountain Hawks",
-    "posted_edge": null,
+    "posted_edge": 17.7,
     "posted_pick_prob": 0.5276,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.3506,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 17.7,
+    "current_pick_prob": 0.5276,
+    "current_market_prob": 0.3506,
+    "current_pick": "Lehigh Mountain Hawks"
    },
    "CBB:401922528": {
     "sport": "CBB",
@@ -4898,11 +4984,15 @@
     "game": "Evansville Purple Aces @ Northern Iowa Panthers",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Northern Iowa Panthers",
-    "posted_edge": null,
+    "posted_edge": 14.93,
     "posted_pick_prob": 0.8171,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6678,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 14.93,
+    "current_pick_prob": 0.8171,
+    "current_market_prob": 0.6678,
+    "current_pick": "Northern Iowa Panthers"
    },
    "CBB:401922246": {
     "sport": "CBB",
@@ -4910,11 +5000,15 @@
     "game": "UT Arlington Mavericks @ Stetson Hatters",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "UT Arlington Mavericks",
-    "posted_edge": null,
+    "posted_edge": 12.5,
     "posted_pick_prob": 0.595,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.47,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 12.5,
+    "current_pick_prob": 0.595,
+    "current_market_prob": 0.47,
+    "current_pick": "UT Arlington Mavericks"
    },
    "CBB:401922238": {
     "sport": "CBB",
@@ -4939,9 +5033,9 @@
     "posted_market_prob": 0.5424,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 12.87,
+    "current_edge": 12.12,
     "current_pick_prob": 0.6711,
-    "current_market_prob": 0.5424,
+    "current_market_prob": 0.5499,
     "current_pick": "Oregon Ducks"
    },
    "CBB:401921895": {
@@ -4950,11 +5044,15 @@
     "game": "Washington Huskies @ Michigan Wolverines",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Michigan Wolverines",
-    "posted_edge": null,
+    "posted_edge": 8.88,
     "posted_pick_prob": 0.9417,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8529,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 8.88,
+    "current_pick_prob": 0.9417,
+    "current_market_prob": 0.8529,
+    "current_pick": "Michigan Wolverines"
    },
    "CBB:401925904": {
     "sport": "CBB",
@@ -4962,11 +5060,15 @@
     "game": "North Carolina Central Eagles @ Norfolk State Spartans",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Norfolk State Spartans",
-    "posted_edge": null,
+    "posted_edge": 19.24,
     "posted_pick_prob": 0.8919,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6995,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 19.24,
+    "current_pick_prob": 0.8919,
+    "current_market_prob": 0.6995,
+    "current_pick": "Norfolk State Spartans"
    },
    "CBB:401921292": {
     "sport": "CBB",
@@ -4986,11 +5088,15 @@
     "game": "Bucknell Bison @ Navy Midshipmen",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Navy Midshipmen",
-    "posted_edge": null,
+    "posted_edge": 24.08,
     "posted_pick_prob": 0.7832,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.5424,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 24.08,
+    "current_pick_prob": 0.7832,
+    "current_market_prob": 0.5424,
+    "current_pick": "Navy Midshipmen"
    },
    "CBB:401920584": {
     "sport": "CBB",
@@ -5003,10 +5109,23 @@
     "posted_market_prob": 0.4957,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 13.03,
+    "current_edge": 10.77,
     "current_pick_prob": 0.626,
-    "current_market_prob": 0.4957,
-    "current_pick": "DePaul Blue Demons"
+    "current_market_prob": 0.5183,
+    "current_pick": "DePaul Blue Demons",
+    "alert": {
+     "key": "CBB:401920584",
+     "sport": "CBB",
+     "game": "Providence Friars @ DePaul Blue Demons",
+     "pick": "DePaul Blue Demons",
+     "current_pick": "DePaul Blue Demons",
+     "posted_edge": 13.03,
+     "current_edge": 10.77,
+     "delta": -2.26,
+     "label": "Edge ▼2.3",
+     "first_alert_utc": "2027-01-02T05:00:18+00:00",
+     "updated_at_utc": "2027-01-02T05:00:18+00:00"
+    }
    },
    "CBB:401919856": {
     "sport": "CBB",
@@ -5014,11 +5133,15 @@
     "game": "Wagner Seahawks @ Stonehill Skyhawks",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Stonehill Skyhawks",
-    "posted_edge": null,
+    "posted_edge": 42.1,
     "posted_pick_prob": 0.9501,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.5291,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 42.1,
+    "current_pick_prob": 0.9501,
+    "current_market_prob": 0.5291,
+    "current_pick": "Stonehill Skyhawks"
    },
    "CBB:401905217": {
     "sport": "CBB",
@@ -5026,11 +5149,15 @@
     "game": "Stony Brook Seawolves @ Hofstra Pride",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Hofstra Pride",
-    "posted_edge": null,
+    "posted_edge": 24.15,
     "posted_pick_prob": 0.648,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.4065,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 24.15,
+    "current_pick_prob": 0.648,
+    "current_market_prob": 0.4065,
+    "current_pick": "Hofstra Pride"
    },
    "CBB:401905218": {
     "sport": "CBB",
@@ -5038,23 +5165,31 @@
     "game": "Drexel Dragons @ Hampton Pirates",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Drexel Dragons",
-    "posted_edge": null,
+    "posted_edge": -1.03,
     "posted_pick_prob": 0.5092,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.5195,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -1.03,
+    "current_pick_prob": 0.5092,
+    "current_market_prob": 0.5195,
+    "current_pick": "Drexel Dragons"
    },
    "CBB:401919793": {
     "sport": "CBB",
     "event_id": "401919793",
     "game": "Le Moyne Dolphins @ Long Island University Sharks",
-    "start_pt": "2027-01-02 11:00 PST",
+    "start_pt": "2027-01-02 10:00 PST",
     "pick": "Le Moyne Dolphins",
-    "posted_edge": null,
+    "posted_edge": 5.1,
     "posted_pick_prob": 0.5147,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.4637,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 5.1,
+    "current_pick_prob": 0.5147,
+    "current_market_prob": 0.4637,
+    "current_pick": "Le Moyne Dolphins"
    },
    "CBB:401919596": {
     "sport": "CBB",
@@ -5062,11 +5197,15 @@
     "game": "Central Connecticut Blue Devils @ Chicago State Cougars",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Central Connecticut Blue Devils",
-    "posted_edge": null,
+    "posted_edge": 4.58,
     "posted_pick_prob": 0.5436,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.4978,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 4.58,
+    "current_pick_prob": 0.5436,
+    "current_market_prob": 0.4978,
+    "current_pick": "Central Connecticut Blue Devils"
    },
    "CBB:401917961": {
     "sport": "CBB",
@@ -5098,11 +5237,15 @@
     "game": "Vermont Catamounts @ Binghamton Bearcats",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Binghamton Bearcats",
-    "posted_edge": null,
+    "posted_edge": 31.94,
     "posted_pick_prob": 0.5493,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.2299,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 31.94,
+    "current_pick_prob": 0.5493,
+    "current_market_prob": 0.2299,
+    "current_pick": "Binghamton Bearcats"
    },
    "CBB:401911970": {
     "sport": "CBB",
@@ -5110,11 +5253,15 @@
     "game": "Louisiana Tech Bulldogs @ Old Dominion Monarchs",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Old Dominion Monarchs",
-    "posted_edge": null,
+    "posted_edge": 6.76,
     "posted_pick_prob": 0.6462,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.5786,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 6.76,
+    "current_pick_prob": 0.6462,
+    "current_market_prob": 0.5786,
+    "current_pick": "Old Dominion Monarchs"
    },
    "CBB:401911968": {
     "sport": "CBB",
@@ -5122,11 +5269,15 @@
     "game": "Troy Trojans @ James Madison Dukes",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "James Madison Dukes",
-    "posted_edge": null,
+    "posted_edge": -2.9,
     "posted_pick_prob": 0.7984,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8274,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -2.9,
+    "current_pick_prob": 0.7984,
+    "current_market_prob": 0.8274,
+    "current_pick": "James Madison Dukes"
    },
    "CBB:401911842": {
     "sport": "CBB",
@@ -5134,11 +5285,15 @@
     "game": "Wofford Terriers @ UNC Greensboro Spartans",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Wofford Terriers",
-    "posted_edge": null,
+    "posted_edge": 11.0,
     "posted_pick_prob": 0.6089,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.4989,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 11.0,
+    "current_pick_prob": 0.6089,
+    "current_market_prob": 0.4989,
+    "current_pick": "Wofford Terriers"
    },
    "CBB:401911073": {
     "sport": "CBB",
@@ -5146,11 +5301,15 @@
     "game": "Ohio Bobcats @ Bowling Green Falcons",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Ohio Bobcats",
-    "posted_edge": null,
+    "posted_edge": 7.91,
     "posted_pick_prob": 0.5661,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.487,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 7.91,
+    "current_pick_prob": 0.5661,
+    "current_market_prob": 0.487,
+    "current_pick": "Ohio Bobcats"
    },
    "CBB:401911072": {
     "sport": "CBB",
@@ -5158,11 +5317,15 @@
     "game": "Western Michigan Broncos @ Akron Zips",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Akron Zips",
-    "posted_edge": null,
+    "posted_edge": 19.87,
     "posted_pick_prob": 0.9864,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7877,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 19.87,
+    "current_pick_prob": 0.9864,
+    "current_market_prob": 0.7877,
+    "current_pick": "Akron Zips"
    },
    "CBB:401911071": {
     "sport": "CBB",
@@ -5170,11 +5333,15 @@
     "game": "Eastern Michigan Eagles @ Miami (OH) RedHawks",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Miami (OH) RedHawks",
-    "posted_edge": null,
+    "posted_edge": 22.92,
     "posted_pick_prob": 0.9711,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7419,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 22.92,
+    "current_pick_prob": 0.9711,
+    "current_market_prob": 0.7419,
+    "current_pick": "Miami (OH) RedHawks"
    },
    "CBB:401911070": {
     "sport": "CBB",
@@ -5182,11 +5349,15 @@
     "game": "Buffalo Bulls @ Kent State Golden Flashes",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Kent State Golden Flashes",
-    "posted_edge": null,
+    "posted_edge": 21.44,
     "posted_pick_prob": 0.9365,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7221,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 21.44,
+    "current_pick_prob": 0.9365,
+    "current_market_prob": 0.7221,
+    "current_pick": "Kent State Golden Flashes"
    },
    "CBB:401911069": {
     "sport": "CBB",
@@ -5194,11 +5365,15 @@
     "game": "Ball State Cardinals @ Massachusetts Minutemen",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Massachusetts Minutemen",
-    "posted_edge": null,
+    "posted_edge": -4.68,
     "posted_pick_prob": 0.726,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7728,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -4.68,
+    "current_pick_prob": 0.726,
+    "current_market_prob": 0.7728,
+    "current_pick": "Massachusetts Minutemen"
    },
    "CBB:401905610": {
     "sport": "CBB",
@@ -5206,11 +5381,15 @@
     "game": "Middle Tennessee Blue Raiders @ Kennesaw State Owls",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "Kennesaw State Owls",
-    "posted_edge": null,
+    "posted_edge": 13.91,
     "posted_pick_prob": 0.7858,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6467,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 13.91,
+    "current_pick_prob": 0.7858,
+    "current_market_prob": 0.6467,
+    "current_pick": "Kennesaw State Owls"
    },
    "CBB:401905221": {
     "sport": "CBB",
@@ -5218,11 +5397,15 @@
     "game": "Elon Phoenix @ William & Mary Tribe",
     "start_pt": "2027-01-02 11:00 PST",
     "pick": "William & Mary Tribe",
-    "posted_edge": null,
+    "posted_edge": -4.44,
     "posted_pick_prob": 0.7399,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7843,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -4.44,
+    "current_pick_prob": 0.7399,
+    "current_market_prob": 0.7843,
+    "current_pick": "William & Mary Tribe"
    },
    "CBB:401918100": {
     "sport": "CBB",
@@ -5230,11 +5413,15 @@
     "game": "California Golden Bears @ Duke Blue Devils",
     "start_pt": "2027-01-02 11:15 PST",
     "pick": "Duke Blue Devils",
-    "posted_edge": null,
+    "posted_edge": -6.78,
     "posted_pick_prob": 0.8551,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.9229,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -6.78,
+    "current_pick_prob": 0.8551,
+    "current_market_prob": 0.9229,
+    "current_pick": "Duke Blue Devils"
    },
    "CBB:401927216": {
     "sport": "CBB",
@@ -5242,23 +5429,31 @@
     "game": "Dayton Flyers @ Davidson Wildcats",
     "start_pt": "2027-01-02 11:30 PST",
     "pick": "Davidson Wildcats",
-    "posted_edge": null,
+    "posted_edge": 9.52,
     "posted_pick_prob": 0.7507,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6555,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 9.52,
+    "current_pick_prob": 0.7507,
+    "current_market_prob": 0.6555,
+    "current_pick": "Davidson Wildcats"
    },
    "CBB:401925668": {
     "sport": "CBB",
     "event_id": "401925668",
     "game": "Mississippi Valley State Delta Devils @ Alabama State Hornets",
-    "start_pt": "2027-01-02 12:00 PST",
+    "start_pt": "2027-01-02 13:00 PST",
     "pick": "Alabama State Hornets",
-    "posted_edge": null,
+    "posted_edge": 34.5,
     "posted_pick_prob": 0.9562,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6112,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 34.5,
+    "current_pick_prob": 0.9562,
+    "current_market_prob": 0.6112,
+    "current_pick": "Alabama State Hornets"
    },
    "CBB:401922530": {
     "sport": "CBB",
@@ -5266,11 +5461,15 @@
     "game": "Southern Illinois Salukis @ Valparaiso Beacons",
     "start_pt": "2027-01-02 12:00 PST",
     "pick": "Valparaiso Beacons",
-    "posted_edge": null,
+    "posted_edge": 16.12,
     "posted_pick_prob": 0.8241,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6629,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 16.12,
+    "current_pick_prob": 0.8241,
+    "current_market_prob": 0.6629,
+    "current_pick": "Valparaiso Beacons"
    },
    "CBB:401921018": {
     "sport": "CBB",
@@ -5302,11 +5501,15 @@
     "game": "Southern Miss Golden Eagles @ Georgia Southern Eagles",
     "start_pt": "2027-01-02 12:00 PST",
     "pick": "Georgia Southern Eagles",
-    "posted_edge": null,
+    "posted_edge": 18.25,
     "posted_pick_prob": 0.7667,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.5842,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 18.25,
+    "current_pick_prob": 0.7667,
+    "current_market_prob": 0.5842,
+    "current_pick": "Georgia Southern Eagles"
    },
    "CBB:401911074": {
     "sport": "CBB",
@@ -5314,11 +5517,15 @@
     "game": "Toledo Rockets @ Central Michigan Chippewas",
     "start_pt": "2027-01-02 12:00 PST",
     "pick": "Central Michigan Chippewas",
-    "posted_edge": null,
+    "posted_edge": 10.16,
     "posted_pick_prob": 0.505,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.4034,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 10.16,
+    "current_pick_prob": 0.505,
+    "current_market_prob": 0.4034,
+    "current_pick": "Central Michigan Chippewas"
    },
    "CBB:401902304": {
     "sport": "CBB",
@@ -5331,9 +5538,9 @@
     "posted_market_prob": 0.864,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -10.26,
+    "current_edge": -10.79,
     "current_pick_prob": 0.7614,
-    "current_market_prob": 0.864,
+    "current_market_prob": 0.8693,
     "current_pick": "LSU Tigers"
    },
    "CBB:401920971": {
@@ -5359,9 +5566,9 @@
     "posted_market_prob": 0.5291,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 4.99,
+    "current_edge": 5.73,
     "current_pick_prob": 0.579,
-    "current_market_prob": 0.5291,
+    "current_market_prob": 0.5217,
     "current_pick": "Wake Forest Demon Deacons"
    },
    "CBB:401905608": {
@@ -5370,11 +5577,15 @@
     "game": "Florida International Panthers @ Sam Houston Bearkats",
     "start_pt": "2027-01-02 12:30 PST",
     "pick": "Florida International Panthers",
-    "posted_edge": null,
+    "posted_edge": 14.01,
     "posted_pick_prob": 0.5709,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.4308,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 14.01,
+    "current_pick_prob": 0.5709,
+    "current_market_prob": 0.4308,
+    "current_pick": "Florida International Panthers"
    },
    "CBB:401925719": {
     "sport": "CBB",
@@ -5399,9 +5610,9 @@
     "posted_market_prob": 0.5929,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 4.67,
+    "current_edge": 3.78,
     "current_pick_prob": 0.6396,
-    "current_market_prob": 0.5929,
+    "current_market_prob": 0.6018,
     "current_pick": "Nebraska Cornhuskers"
    },
    "CBB:401913434": {
@@ -5410,11 +5621,15 @@
     "game": "Portland State Vikings @ Montana Grizzlies",
     "start_pt": "2027-01-02 13:00 PST",
     "pick": "Portland State Vikings",
-    "posted_edge": null,
+    "posted_edge": 10.63,
     "posted_pick_prob": 0.6333,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.527,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 10.63,
+    "current_pick_prob": 0.6333,
+    "current_market_prob": 0.527,
+    "current_pick": "Portland State Vikings"
    },
    "CBB:401921042": {
     "sport": "CBB",
@@ -5422,11 +5637,15 @@
     "game": "Jackson State Tigers @ Alcorn State Braves",
     "start_pt": "2027-01-02 13:00 PST",
     "pick": "Alcorn State Braves",
-    "posted_edge": null,
+    "posted_edge": 30.33,
     "posted_pick_prob": 0.6404,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.3371,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 30.33,
+    "current_pick_prob": 0.6404,
+    "current_market_prob": 0.3371,
+    "current_pick": "Alcorn State Braves"
    },
    "CBB:401918107": {
     "sport": "CBB",
@@ -5439,10 +5658,23 @@
     "posted_market_prob": 0.5291,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 1.18,
+    "current_edge": 4.09,
     "current_pick_prob": 0.5409,
-    "current_market_prob": 0.5291,
-    "current_pick": "North Carolina Tar Heels"
+    "current_market_prob": 0.5,
+    "current_pick": "North Carolina Tar Heels",
+    "alert": {
+     "key": "CBB:401918107",
+     "sport": "CBB",
+     "game": "North Carolina Tar Heels @ Boston College Eagles",
+     "pick": "North Carolina Tar Heels",
+     "current_pick": "North Carolina Tar Heels",
+     "posted_edge": 1.18,
+     "current_edge": 4.09,
+     "delta": 2.91,
+     "label": "Edge ▲2.9",
+     "first_alert_utc": "2027-01-02T05:00:18+00:00",
+     "updated_at_utc": "2027-01-02T05:00:18+00:00"
+    }
    },
    "CBB:401917397": {
     "sport": "CBB",
@@ -5450,11 +5682,15 @@
     "game": "Cal State Northridge Matadors @ Utah Valley Wolverines",
     "start_pt": "2027-01-02 13:00 PST",
     "pick": "Cal State Northridge Matadors",
-    "posted_edge": null,
+    "posted_edge": 8.01,
     "posted_pick_prob": 0.505,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.4249,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 8.01,
+    "current_pick_prob": 0.505,
+    "current_market_prob": 0.4249,
+    "current_pick": "Cal State Northridge Matadors"
    },
    "CBB:401917395": {
     "sport": "CBB",
@@ -5462,11 +5698,15 @@
     "game": "UC Santa Barbara Gauchos @ UC Riverside Highlanders",
     "start_pt": "2027-01-02 13:00 PST",
     "pick": "UC Santa Barbara Gauchos",
-    "posted_edge": null,
+    "posted_edge": -1.74,
     "posted_pick_prob": 0.7092,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7266,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -1.74,
+    "current_pick_prob": 0.7092,
+    "current_market_prob": 0.7266,
+    "current_pick": "UC Santa Barbara Gauchos"
    },
    "CBB:401913271": {
     "sport": "CBB",
@@ -5474,11 +5714,15 @@
     "game": "Maine Black Bears @ Bryant Bulldogs",
     "start_pt": "2027-01-02 13:00 PST",
     "pick": "Bryant Bulldogs",
-    "posted_edge": null,
+    "posted_edge": 12.06,
     "posted_pick_prob": 0.8606,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.74,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 12.06,
+    "current_pick_prob": 0.8606,
+    "current_market_prob": 0.74,
+    "current_pick": "Bryant Bulldogs"
    },
    "CBB:401911969": {
     "sport": "CBB",
@@ -5486,11 +5730,15 @@
     "game": "Arkansas State Red Wolves @ Marshall Thundering Herd",
     "start_pt": "2027-01-02 13:00 PST",
     "pick": "Arkansas State Red Wolves",
-    "posted_edge": null,
+    "posted_edge": 6.24,
     "posted_pick_prob": 0.5732,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.5108,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 6.24,
+    "current_pick_prob": 0.5732,
+    "current_market_prob": 0.5108,
+    "current_pick": "Arkansas State Red Wolves"
    },
    "CBB:401911841": {
     "sport": "CBB",
@@ -5498,11 +5746,15 @@
     "game": "Tennessee Tech Golden Eagles @ Furman Paladins",
     "start_pt": "2027-01-02 13:00 PST",
     "pick": "Tennessee Tech Golden Eagles",
-    "posted_edge": null,
+    "posted_edge": -2.39,
     "posted_pick_prob": 0.5031,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.527,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -2.39,
+    "current_pick_prob": 0.5031,
+    "current_market_prob": 0.527,
+    "current_pick": "Tennessee Tech Golden Eagles"
    },
    "CBB:401905611": {
     "sport": "CBB",
@@ -5510,11 +5762,15 @@
     "game": "Missouri State Bears @ New Mexico State Aggies",
     "start_pt": "2027-01-02 13:00 PST",
     "pick": "New Mexico State Aggies",
-    "posted_edge": null,
+    "posted_edge": 11.79,
     "posted_pick_prob": 0.9234,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8055,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 11.79,
+    "current_pick_prob": 0.9234,
+    "current_market_prob": 0.8055,
+    "current_pick": "New Mexico State Aggies"
    },
    "CBB:401905220": {
     "sport": "CBB",
@@ -5522,11 +5778,15 @@
     "game": "North Carolina A&T Aggies @ Charleston Cougars",
     "start_pt": "2027-01-02 13:00 PST",
     "pick": "Charleston Cougars",
-    "posted_edge": null,
+    "posted_edge": 6.59,
     "posted_pick_prob": 0.9299,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.864,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 6.59,
+    "current_pick_prob": 0.9299,
+    "current_market_prob": 0.864,
+    "current_pick": "Charleston Cougars"
    },
    "CBB:401902303": {
     "sport": "CBB",
@@ -5539,10 +5799,23 @@
     "posted_market_prob": 0.7085,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 27.73,
+    "current_edge": 25.46,
     "current_pick_prob": 0.9858,
-    "current_market_prob": 0.7085,
-    "current_pick": "Arkansas Razorbacks"
+    "current_market_prob": 0.7312,
+    "current_pick": "Arkansas Razorbacks",
+    "alert": {
+     "key": "CBB:401902303",
+     "sport": "CBB",
+     "game": "Missouri Tigers @ Arkansas Razorbacks",
+     "pick": "Arkansas Razorbacks",
+     "current_pick": "Arkansas Razorbacks",
+     "posted_edge": 27.73,
+     "current_edge": 25.46,
+     "delta": -2.27,
+     "label": "Edge ▼2.3",
+     "first_alert_utc": "2027-01-02T05:00:18+00:00",
+     "updated_at_utc": "2027-01-02T05:00:18+00:00"
+    }
    },
    "CBB:401922775": {
     "sport": "CBB",
@@ -5555,10 +5828,23 @@
     "posted_market_prob": 0.8555,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -4.19,
+    "current_edge": -1.15,
     "current_pick_prob": 0.8136,
-    "current_market_prob": 0.8555,
-    "current_pick": "UCF Knights"
+    "current_market_prob": 0.8251,
+    "current_pick": "UCF Knights",
+    "alert": {
+     "key": "CBB:401922775",
+     "sport": "CBB",
+     "game": "Utah Utes @ UCF Knights",
+     "pick": "UCF Knights",
+     "current_pick": "UCF Knights",
+     "posted_edge": -4.19,
+     "current_edge": -1.15,
+     "delta": 3.04,
+     "label": "Edge ▲3.0",
+     "first_alert_utc": "2027-01-02T05:00:18+00:00",
+     "updated_at_utc": "2027-01-02T05:00:18+00:00"
+    }
    },
    "CBB:401925845": {
     "sport": "CBB",
@@ -5566,11 +5852,15 @@
     "game": "Maryland Eastern Shore Hawks @ Morgan State Bears",
     "start_pt": "2027-01-02 13:00 PST",
     "pick": "Morgan State Bears",
-    "posted_edge": null,
+    "posted_edge": 19.23,
     "posted_pick_prob": 0.9656,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7733,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 19.23,
+    "current_pick_prob": 0.9656,
+    "current_market_prob": 0.7733,
+    "current_pick": "Morgan State Bears"
    },
    "CBB:401927221": {
     "sport": "CBB",
@@ -5578,11 +5868,15 @@
     "game": "Saint Joseph's Hawks @ George Washington Revolutionaries",
     "start_pt": "2027-01-02 13:00 PST",
     "pick": "George Washington Revolutionaries",
-    "posted_edge": null,
+    "posted_edge": -18.38,
     "posted_pick_prob": 0.5824,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7662,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -18.38,
+    "current_pick_prob": 0.5824,
+    "current_market_prob": 0.7662,
+    "current_pick": "George Washington Revolutionaries"
    },
    "CBB:401902306": {
     "sport": "CBB",
@@ -5606,11 +5900,15 @@
     "game": "St. Bonaventure Bonnies @ Saint Louis Billikens",
     "start_pt": "2027-01-02 13:00 PST",
     "pick": "Saint Louis Billikens",
-    "posted_edge": null,
+    "posted_edge": -1.25,
     "posted_pick_prob": 0.806,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8185,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -1.25,
+    "current_pick_prob": 0.806,
+    "current_market_prob": 0.8185,
+    "current_pick": "Saint Louis Billikens"
    },
    "CBB:401927218": {
     "sport": "CBB",
@@ -5618,11 +5916,15 @@
     "game": "Fordham Rams @ La Salle Explorers",
     "start_pt": "2027-01-02 13:00 PST",
     "pick": "Fordham Rams",
-    "posted_edge": null,
+    "posted_edge": 13.65,
     "posted_pick_prob": 0.7643,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6278,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 13.65,
+    "current_pick_prob": 0.7643,
+    "current_market_prob": 0.6278,
+    "current_pick": "Fordham Rams"
    },
    "CBB:401911548": {
     "sport": "CBB",
@@ -5630,11 +5932,15 @@
     "game": "Tennessee State Tigers @ Eastern Illinois Panthers",
     "start_pt": "2027-01-02 13:30 PST",
     "pick": "Tennessee State Tigers",
-    "posted_edge": null,
+    "posted_edge": -3.72,
     "posted_pick_prob": 0.8176,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8548,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -3.72,
+    "current_pick_prob": 0.8176,
+    "current_market_prob": 0.8548,
+    "current_pick": "Tennessee State Tigers"
    },
    "CBB:401911564": {
     "sport": "CBB",
@@ -5642,11 +5948,15 @@
     "game": "UT Martin Skyhawks @ Lindenwood Lions",
     "start_pt": "2027-01-02 13:30 PST",
     "pick": "UT Martin Skyhawks",
-    "posted_edge": null,
+    "posted_edge": -10.17,
     "posted_pick_prob": 0.5969,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6986,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -10.17,
+    "current_pick_prob": 0.5969,
+    "current_market_prob": 0.6986,
+    "current_pick": "UT Martin Skyhawks"
    },
    "CBB:401911699": {
     "sport": "CBB",
@@ -5654,11 +5964,15 @@
     "game": "Southern Indiana Screaming Eagles @ Southeast Missouri State Redhawks",
     "start_pt": "2027-01-02 13:30 PST",
     "pick": "Southeast Missouri State Redhawks",
-    "posted_edge": null,
+    "posted_edge": -3.59,
     "posted_pick_prob": 0.7331,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.769,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -3.59,
+    "current_pick_prob": 0.7331,
+    "current_market_prob": 0.769,
+    "current_pick": "Southeast Missouri State Redhawks"
    },
    "CBB:401927219": {
     "sport": "CBB",
@@ -5666,11 +5980,15 @@
     "game": "George Mason Patriots @ Rhode Island Rams",
     "start_pt": "2027-01-02 13:30 PST",
     "pick": "George Mason Patriots",
-    "posted_edge": null,
+    "posted_edge": 1.26,
     "posted_pick_prob": 0.6417,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6291,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 1.26,
+    "current_pick_prob": 0.6417,
+    "current_market_prob": 0.6291,
+    "current_pick": "George Mason Patriots"
    },
    "CBB:401925929": {
     "sport": "CBB",
@@ -5690,11 +6008,15 @@
     "game": "LSU New Orleans Privateers @ Northwestern State Demons",
     "start_pt": "2027-01-02 13:30 PST",
     "pick": "Northwestern State Demons",
-    "posted_edge": null,
+    "posted_edge": 6.45,
     "posted_pick_prob": 0.8362,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7717,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 6.45,
+    "current_pick_prob": 0.8362,
+    "current_market_prob": 0.7717,
+    "current_pick": "Northwestern State Demons"
    },
    "CBB:401924959": {
     "sport": "CBB",
@@ -5702,11 +6024,15 @@
     "game": "Incarnate Word Cardinals @ Houston Christian Huskies",
     "start_pt": "2027-01-02 13:30 PST",
     "pick": "Houston Christian Huskies",
-    "posted_edge": null,
+    "posted_edge": 20.69,
     "posted_pick_prob": 0.953,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7461,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 20.69,
+    "current_pick_prob": 0.953,
+    "current_market_prob": 0.7461,
+    "current_pick": "Houston Christian Huskies"
    },
    "CBB:401911689": {
     "sport": "CBB",
@@ -5714,11 +6040,15 @@
     "game": "SIU Edwardsville Cougars @ Western Illinois Leathernecks",
     "start_pt": "2027-01-02 13:30 PST",
     "pick": "SIU Edwardsville Cougars",
-    "posted_edge": null,
+    "posted_edge": -5.4,
     "posted_pick_prob": 0.6052,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6592,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -5.4,
+    "current_pick_prob": 0.6052,
+    "current_market_prob": 0.6592,
+    "current_pick": "SIU Edwardsville Cougars"
    },
    "CBB:401928364": {
     "sport": "CBB",
@@ -5750,11 +6080,15 @@
     "game": "Indiana State Sycamores @ Illinois State Redbirds",
     "start_pt": "2027-01-02 14:00 PST",
     "pick": "Illinois State Redbirds",
-    "posted_edge": null,
+    "posted_edge": 8.33,
     "posted_pick_prob": 0.9562,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8729,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 8.33,
+    "current_pick_prob": 0.9562,
+    "current_market_prob": 0.8729,
+    "current_pick": "Illinois State Redbirds"
    },
    "CBB:401925645": {
     "sport": "CBB",
@@ -5772,13 +6106,17 @@
     "sport": "CBB",
     "event_id": "401925636",
     "game": "Delaware State Hornets @ Coppin State Eagles",
-    "start_pt": "2027-01-02 14:00 PST",
+    "start_pt": "2027-01-02 13:30 PST",
     "pick": "Coppin State Eagles",
-    "posted_edge": null,
+    "posted_edge": 13.99,
     "posted_pick_prob": 0.6803,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.5404,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 13.99,
+    "current_pick_prob": 0.6803,
+    "current_market_prob": 0.5404,
+    "current_pick": "Coppin State Eagles"
    },
    "CBB:401922229": {
     "sport": "CBB",
@@ -5803,10 +6141,23 @@
     "posted_market_prob": 0.5809,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 16.03,
+    "current_edge": 18.75,
     "current_pick_prob": 0.7412,
-    "current_market_prob": 0.5809,
-    "current_pick": "San José State Spartans"
+    "current_market_prob": 0.5537,
+    "current_pick": "San José State Spartans",
+    "alert": {
+     "key": "CBB:401911422",
+     "sport": "CBB",
+     "game": "Hawai'i Rainbow Warriors @ San José State Spartans",
+     "pick": "San José State Spartans",
+     "current_pick": "San José State Spartans",
+     "posted_edge": 16.03,
+     "current_edge": 18.75,
+     "delta": 2.72,
+     "label": "Edge ▲2.7",
+     "first_alert_utc": "2027-01-02T05:00:18+00:00",
+     "updated_at_utc": "2027-01-02T05:00:18+00:00"
+    }
    },
    "CBB:401920715": {
     "sport": "CBB",
@@ -5826,11 +6177,15 @@
     "game": "Southern Utah Thunderbirds @ Idaho Vandals",
     "start_pt": "2027-01-02 14:00 PST",
     "pick": "Idaho Vandals",
-    "posted_edge": null,
+    "posted_edge": 16.32,
     "posted_pick_prob": 0.9289,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7657,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 16.32,
+    "current_pick_prob": 0.9289,
+    "current_market_prob": 0.7657,
+    "current_pick": "Idaho Vandals"
    },
    "CBB:401913431": {
     "sport": "CBB",
@@ -5838,11 +6193,15 @@
     "game": "Utah Tech Trailblazers @ Eastern Washington Eagles",
     "start_pt": "2027-01-02 14:00 PST",
     "pick": "Eastern Washington Eagles",
-    "posted_edge": null,
+    "posted_edge": -5.88,
     "posted_pick_prob": 0.5703,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6291,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -5.88,
+    "current_pick_prob": 0.5703,
+    "current_market_prob": 0.6291,
+    "current_pick": "Eastern Washington Eagles"
    },
    "CBB:401911840": {
     "sport": "CBB",
@@ -5850,11 +6209,15 @@
     "game": "East Tennessee State Buccaneers @ Samford Bulldogs",
     "start_pt": "2027-01-02 14:00 PST",
     "pick": "Samford Bulldogs",
-    "posted_edge": null,
+    "posted_edge": 11.79,
     "posted_pick_prob": 0.6244,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.5065,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 11.79,
+    "current_pick_prob": 0.6244,
+    "current_market_prob": 0.5065,
+    "current_pick": "Samford Bulldogs"
    },
    "CBB:401905609": {
     "sport": "CBB",
@@ -5862,11 +6225,15 @@
     "game": "Western Kentucky Hilltoppers @ Jacksonville State Gamecocks",
     "start_pt": "2027-01-02 14:00 PST",
     "pick": "Western Kentucky Hilltoppers",
-    "posted_edge": null,
+    "posted_edge": -9.95,
     "posted_pick_prob": 0.6092,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7087,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -9.95,
+    "current_pick_prob": 0.6092,
+    "current_market_prob": 0.7087,
+    "current_pick": "Western Kentucky Hilltoppers"
    },
    "CBB:401921272": {
     "sport": "CBB",
@@ -5939,9 +6306,9 @@
     "posted_market_prob": 0.5491,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -4.7,
+    "current_edge": -2.7,
     "current_pick_prob": 0.5021,
-    "current_market_prob": 0.5491,
+    "current_market_prob": 0.5291,
     "current_pick": "Texas Longhorns"
    },
    "CBB:401918102": {
@@ -5950,11 +6317,15 @@
     "game": "SMU Mustangs @ Virginia Cavaliers",
     "start_pt": "2027-01-02 15:00 PST",
     "pick": "Virginia Cavaliers",
-    "posted_edge": null,
+    "posted_edge": 3.24,
     "posted_pick_prob": 0.9115,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8791,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 3.24,
+    "current_pick_prob": 0.9115,
+    "current_market_prob": 0.8791,
+    "current_pick": "Virginia Cavaliers"
    },
    "CBB:401921894": {
     "sport": "CBB",
@@ -5967,9 +6338,9 @@
     "posted_market_prob": 0.664,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 14.1,
+    "current_edge": 13.86,
     "current_pick_prob": 0.805,
-    "current_market_prob": 0.664,
+    "current_market_prob": 0.6664,
     "current_pick": "UCLA Bruins"
    },
    "CBB:401927220": {
@@ -5978,11 +6349,15 @@
     "game": "Loyola Chicago Ramblers @ Richmond Spiders",
     "start_pt": "2027-01-02 15:00 PST",
     "pick": "Richmond Spiders",
-    "posted_edge": null,
+    "posted_edge": 19.67,
     "posted_pick_prob": 0.6837,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.487,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 19.67,
+    "current_pick_prob": 0.6837,
+    "current_market_prob": 0.487,
+    "current_pick": "Richmond Spiders"
    },
    "CBB:401920988": {
     "sport": "CBB",
@@ -5990,11 +6365,15 @@
     "game": "Nicholls Colonels @ East Texas A&M Lions",
     "start_pt": "2027-01-02 15:00 PST",
     "pick": "East Texas A&M Lions",
-    "posted_edge": null,
+    "posted_edge": -4.31,
     "posted_pick_prob": 0.6367,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6798,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -4.31,
+    "current_pick_prob": 0.6367,
+    "current_market_prob": 0.6798,
+    "current_pick": "East Texas A&M Lions"
    },
    "CBB:401918101": {
     "sport": "CBB",
@@ -6002,11 +6381,15 @@
     "game": "Stanford Cardinal @ Louisville Cardinals",
     "start_pt": "2027-01-02 15:00 PST",
     "pick": "Louisville Cardinals",
-    "posted_edge": null,
+    "posted_edge": -8.26,
     "posted_pick_prob": 0.7814,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.864,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -8.26,
+    "current_pick_prob": 0.7814,
+    "current_market_prob": 0.864,
+    "current_pick": "Louisville Cardinals"
    },
    "CBB:401913433": {
     "sport": "CBB",
@@ -6014,11 +6397,15 @@
     "game": "Northern Arizona Lumberjacks @ Idaho State Bengals",
     "start_pt": "2027-01-02 15:00 PST",
     "pick": "Idaho State Bengals",
-    "posted_edge": null,
+    "posted_edge": 9.18,
     "posted_pick_prob": 0.5585,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.4667,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 9.18,
+    "current_pick_prob": 0.5585,
+    "current_market_prob": 0.4667,
+    "current_pick": "Idaho State Bengals"
    },
    "CBB:401905607": {
     "sport": "CBB",
@@ -6026,11 +6413,15 @@
     "game": "Delaware Blue Hens @ Liberty Flames",
     "start_pt": "2027-01-02 15:00 PST",
     "pick": "Liberty Flames",
-    "posted_edge": null,
+    "posted_edge": 6.75,
     "posted_pick_prob": 0.8906,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8231,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 6.75,
+    "current_pick_prob": 0.8906,
+    "current_market_prob": 0.8231,
+    "current_pick": "Liberty Flames"
    },
    "CBB:401902305": {
     "sport": "CBB",
@@ -6078,11 +6469,15 @@
     "game": "Denver Pioneers @ San Francisco Dons",
     "start_pt": "2027-01-02 16:00 PST",
     "pick": "San Francisco Dons",
-    "posted_edge": null,
+    "posted_edge": -7.62,
     "posted_pick_prob": 0.7147,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.7909,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -7.62,
+    "current_pick_prob": 0.7147,
+    "current_market_prob": 0.7909,
+    "current_pick": "San Francisco Dons"
    },
    "CBB:401917597": {
     "sport": "CBB",
@@ -6095,10 +6490,23 @@
     "posted_market_prob": 0.6494,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 7.11,
+    "current_edge": 1.72,
     "current_pick_prob": 0.7205,
-    "current_market_prob": 0.6494,
-    "current_pick": "Santa Clara Broncos"
+    "current_market_prob": 0.7033,
+    "current_pick": "Santa Clara Broncos",
+    "alert": {
+     "key": "CBB:401917597",
+     "sport": "CBB",
+     "game": "Santa Clara Broncos @ Pacific Tigers",
+     "pick": "Santa Clara Broncos",
+     "current_pick": "Santa Clara Broncos",
+     "posted_edge": 7.11,
+     "current_edge": 1.72,
+     "delta": -5.39,
+     "label": "Edge ▼5.4",
+     "first_alert_utc": "2027-01-02T05:00:18+00:00",
+     "updated_at_utc": "2027-01-02T05:00:18+00:00"
+    }
    },
    "CBB:401917394": {
     "sport": "CBB",
@@ -6106,11 +6514,15 @@
     "game": "UC Irvine Anteaters @ Cal State Fullerton Titans",
     "start_pt": "2027-01-02 16:00 PST",
     "pick": "Cal State Fullerton Titans",
-    "posted_edge": null,
+    "posted_edge": 9.39,
     "posted_pick_prob": 0.5283,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.4344,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 9.39,
+    "current_pick_prob": 0.5283,
+    "current_market_prob": 0.4344,
+    "current_pick": "Cal State Fullerton Titans"
    },
    "CBB:401905216": {
     "sport": "CBB",
@@ -6118,11 +6530,15 @@
     "game": "Northeastern Huskies @ UNC Wilmington Seahawks",
     "start_pt": "2027-01-02 16:00 PST",
     "pick": "UNC Wilmington Seahawks",
-    "posted_edge": null,
+    "posted_edge": 12.13,
     "posted_pick_prob": 0.9853,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.864,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 12.13,
+    "current_pick_prob": 0.9853,
+    "current_market_prob": 0.864,
+    "current_pick": "UNC Wilmington Seahawks"
    },
    "CBB:401924917": {
     "sport": "CBB",
@@ -6130,11 +6546,15 @@
     "game": "North Dakota Fighting Hawks @ UNLV Rebels",
     "start_pt": "2027-01-02 17:00 PST",
     "pick": "UNLV Rebels",
-    "posted_edge": null,
+    "posted_edge": -28.54,
     "posted_pick_prob": 0.6294,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.9148,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -28.54,
+    "current_pick_prob": 0.6294,
+    "current_market_prob": 0.9148,
+    "current_pick": "UNLV Rebels"
    },
    "CBB:401922771": {
     "sport": "CBB",
@@ -6142,11 +6562,15 @@
     "game": "Colorado Buffaloes @ Oklahoma State Cowboys",
     "start_pt": "2027-01-02 17:00 PST",
     "pick": "Oklahoma State Cowboys",
-    "posted_edge": null,
+    "posted_edge": -12.65,
     "posted_pick_prob": 0.7375,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.864,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -12.65,
+    "current_pick_prob": 0.7375,
+    "current_market_prob": 0.864,
+    "current_pick": "Oklahoma State Cowboys"
    },
    "CBB:401922217": {
     "sport": "CBB",
@@ -6154,11 +6578,15 @@
     "game": "Florida Gulf Coast Eagles @ Little Rock Trojans",
     "start_pt": "2027-01-02 17:00 PST",
     "pick": "Florida Gulf Coast Eagles",
-    "posted_edge": null,
+    "posted_edge": 16.69,
     "posted_pick_prob": 0.5995,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.4326,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 16.69,
+    "current_pick_prob": 0.5995,
+    "current_market_prob": 0.4326,
+    "current_pick": "Florida Gulf Coast Eagles"
    },
    "CBB:401917598": {
     "sport": "CBB",
@@ -6166,11 +6594,15 @@
     "game": "Pepperdine Waves @ Portland Pilots",
     "start_pt": "2027-01-02 17:00 PST",
     "pick": "Portland Pilots",
-    "posted_edge": null,
+    "posted_edge": 26.37,
     "posted_pick_prob": 0.626,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.3623,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 26.37,
+    "current_pick_prob": 0.626,
+    "current_market_prob": 0.3623,
+    "current_pick": "Portland Pilots"
    },
    "CBB:401917393": {
     "sport": "CBB",
@@ -6178,11 +6610,15 @@
     "game": "Cal Poly Mustangs @ California Baptist Lancers",
     "start_pt": "2027-01-02 17:00 PST",
     "pick": "California Baptist Lancers",
-    "posted_edge": null,
+    "posted_edge": 26.51,
     "posted_pick_prob": 0.736,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.4709,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 26.51,
+    "current_pick_prob": 0.736,
+    "current_market_prob": 0.4709,
+    "current_pick": "California Baptist Lancers"
    },
    "CBB:401913435": {
     "sport": "CBB",
@@ -6190,11 +6626,15 @@
     "game": "Northern Colorado Bears @ Montana State Bobcats",
     "start_pt": "2027-01-02 17:00 PST",
     "pick": "Montana State Bobcats",
-    "posted_edge": null,
+    "posted_edge": -7.32,
     "posted_pick_prob": 0.7963,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8695,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -7.32,
+    "current_pick_prob": 0.7963,
+    "current_market_prob": 0.8695,
+    "current_pick": "Montana State Bobcats"
    },
    "CBB:401925020": {
     "sport": "CBB",
@@ -6214,11 +6654,15 @@
     "game": "New Mexico Lobos @ UTEP Miners",
     "start_pt": "2027-01-02 17:00 PST",
     "pick": "New Mexico Lobos",
-    "posted_edge": null,
+    "posted_edge": -20.25,
     "posted_pick_prob": 0.631,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8335,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -20.25,
+    "current_pick_prob": 0.631,
+    "current_market_prob": 0.8335,
+    "current_pick": "New Mexico Lobos"
    },
    "CBB:401911403": {
     "sport": "CBB",
@@ -6226,11 +6670,15 @@
     "game": "Grand Canyon Lopes @ UC Davis Aggies",
     "start_pt": "2027-01-02 17:00 PST",
     "pick": "Grand Canyon Lopes",
-    "posted_edge": null,
+    "posted_edge": -32.56,
     "posted_pick_prob": 0.5472,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8728,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -32.56,
+    "current_pick_prob": 0.5472,
+    "current_market_prob": 0.8728,
+    "current_pick": "Grand Canyon Lopes"
    },
    "CBB:401929403": {
     "sport": "CBB",
@@ -6271,9 +6719,9 @@
     "posted_market_prob": 0.8821,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -21.67,
+    "current_edge": -21.23,
     "current_pick_prob": 0.6654,
-    "current_market_prob": 0.8821,
+    "current_market_prob": 0.8777,
     "current_pick": "Houston Cougars"
    },
    "CBB:401921836": {
@@ -6282,11 +6730,15 @@
     "game": "Illinois Fighting Illini @ Wisconsin Badgers",
     "start_pt": "2027-01-02 17:00 PST",
     "pick": "Illinois Fighting Illini",
-    "posted_edge": null,
+    "posted_edge": -11.6,
     "posted_pick_prob": 0.7646,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8806,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -11.6,
+    "current_pick_prob": 0.7646,
+    "current_market_prob": 0.8806,
+    "current_pick": "Illinois Fighting Illini"
    },
    "CBB:401911438": {
     "sport": "CBB",
@@ -6294,11 +6746,15 @@
     "game": "Nevada Wolf Pack @ Wyoming Cowboys",
     "start_pt": "2027-01-02 17:15 PST",
     "pick": "Nevada Wolf Pack",
-    "posted_edge": null,
+    "posted_edge": 13.34,
     "posted_pick_prob": 0.6367,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.5033,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 13.34,
+    "current_pick_prob": 0.6367,
+    "current_market_prob": 0.5033,
+    "current_pick": "Nevada Wolf Pack"
    },
    "CBB:401902307": {
     "sport": "CBB",
@@ -6311,9 +6767,9 @@
     "posted_market_prob": 0.6265,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 8.53,
+    "current_edge": 9.44,
     "current_pick_prob": 0.7118,
-    "current_market_prob": 0.6265,
+    "current_market_prob": 0.6174,
     "current_pick": "Texas A&M Aggies"
    },
    "CBB:401917396": {
@@ -6322,11 +6778,15 @@
     "game": "UC San Diego Tritons @ Long Beach State Beach",
     "start_pt": "2027-01-02 18:00 PST",
     "pick": "UC San Diego Tritons",
-    "posted_edge": null,
+    "posted_edge": 5.75,
     "posted_pick_prob": 0.5845,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.527,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 5.75,
+    "current_pick_prob": 0.5845,
+    "current_market_prob": 0.527,
+    "current_pick": "UC San Diego Tritons"
    },
    "CBB:401917596": {
     "sport": "CBB",
@@ -6334,11 +6794,15 @@
     "game": "Loyola Marymount Lions @ Seattle U Redhawks",
     "start_pt": "2027-01-02 19:00 PST",
     "pick": "Seattle U Redhawks",
-    "posted_edge": null,
+    "posted_edge": 10.38,
     "posted_pick_prob": 0.9276,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8238,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 10.38,
+    "current_pick_prob": 0.9276,
+    "current_market_prob": 0.8238,
+    "current_pick": "Seattle U Redhawks"
    },
    "CBB:401922770": {
     "sport": "CBB",
@@ -6351,9 +6815,9 @@
     "posted_market_prob": 0.4679,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 21.92,
+    "current_edge": 20.98,
     "current_pick_prob": 0.6871,
-    "current_market_prob": 0.4679,
+    "current_market_prob": 0.4773,
     "current_pick": "Arizona State Sun Devils"
    },
    "CBB:401917595": {
@@ -6362,11 +6826,15 @@
     "game": "San Diego Toreros @ Saint Mary's Gaels",
     "start_pt": "2027-01-02 19:00 PST",
     "pick": "Saint Mary's Gaels",
-    "posted_edge": null,
+    "posted_edge": 12.01,
     "posted_pick_prob": 0.9724,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8523,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 12.01,
+    "current_pick_prob": 0.9724,
+    "current_market_prob": 0.8523,
+    "current_pick": "Saint Mary's Gaels"
    },
    "CBB:401917392": {
     "sport": "CBB",
@@ -6395,9 +6863,9 @@
     "posted_market_prob": 0.5427,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -2.1,
+    "current_edge": -1.08,
     "current_pick_prob": 0.5217,
-    "current_market_prob": 0.5427,
+    "current_market_prob": 0.5325,
     "current_pick": "Oklahoma Sooners"
    },
    "CFB:401874321": {
@@ -6411,9 +6879,9 @@
     "posted_market_prob": 0.3962,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 40.68,
+    "current_edge": 42.55,
     "current_pick_prob": 0.803,
-    "current_market_prob": 0.3962,
+    "current_market_prob": 0.3775,
     "current_pick": "Wake Forest Demon Deacons"
    },
    "CFB:401874433": {
@@ -6427,9 +6895,9 @@
     "posted_market_prob": 0.2181,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 28.74,
+    "current_edge": 29.69,
     "current_pick_prob": 0.5055,
-    "current_market_prob": 0.2181,
+    "current_market_prob": 0.2086,
     "current_pick": "Louisiana Tech Bulldogs"
    },
    "CFB:401923399": {
@@ -6443,9 +6911,9 @@
     "posted_market_prob": 0.7659,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -8.35,
+    "current_edge": -8.91,
     "current_pick_prob": 0.6824,
-    "current_market_prob": 0.7659,
+    "current_market_prob": 0.7715,
     "current_pick": "North Dakota State Bison"
    },
    "CFB:401874395": {
@@ -6459,9 +6927,9 @@
     "posted_market_prob": 0.295,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 28.47,
+    "current_edge": 27.05,
     "current_pick_prob": 0.5797,
-    "current_market_prob": 0.295,
+    "current_market_prob": 0.3092,
     "current_pick": "Iowa State Cyclones"
    },
    "NBA:401910235": {
@@ -6566,11 +7034,15 @@
     "game": "Cleveland Cavaliers @ Charlotte Hornets",
     "start_pt": "2027-01-02 10:00 PST",
     "pick": "Cleveland Cavaliers",
-    "posted_edge": null,
+    "posted_edge": -5.64,
     "posted_pick_prob": 0.515,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.5714,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -5.64,
+    "current_pick_prob": 0.515,
+    "current_market_prob": 0.5714,
+    "current_pick": "Cleveland Cavaliers"
    },
    "NBA:401910242": {
     "sport": "NBA",
@@ -6578,11 +7050,15 @@
     "game": "New York Knicks @ Denver Nuggets",
     "start_pt": "2027-01-02 14:00 PST",
     "pick": "Denver Nuggets",
-    "posted_edge": null,
-    "posted_pick_prob": 0.6372,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_edge": 0.85,
+    "posted_pick_prob": 0.639,
+    "posted_market_prob": 0.6305,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 0.85,
+    "current_pick_prob": 0.639,
+    "current_market_prob": 0.6305,
+    "current_pick": "Denver Nuggets"
    },
    "NBA:401910243": {
     "sport": "NBA",
@@ -6590,11 +7066,15 @@
     "game": "Minnesota Timberwolves @ Indiana Pacers",
     "start_pt": "2027-01-02 16:00 PST",
     "pick": "Minnesota Timberwolves",
-    "posted_edge": null,
+    "posted_edge": 7.15,
     "posted_pick_prob": 0.6429,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.5714,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 7.15,
+    "current_pick_prob": 0.6429,
+    "current_market_prob": 0.5714,
+    "current_pick": "Minnesota Timberwolves"
    },
    "NBA:401910244": {
     "sport": "NBA",
@@ -6602,11 +7082,15 @@
     "game": "Miami Heat @ New Orleans Pelicans",
     "start_pt": "2027-01-02 16:00 PST",
     "pick": "Miami Heat",
-    "posted_edge": null,
+    "posted_edge": -6.96,
     "posted_pick_prob": 0.5948,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.6644,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -6.96,
+    "current_pick_prob": 0.5948,
+    "current_market_prob": 0.6644,
+    "current_pick": "Miami Heat"
    },
    "NBA:401910245": {
     "sport": "NBA",
@@ -6614,11 +7098,15 @@
     "game": "Dallas Mavericks @ Atlanta Hawks",
     "start_pt": "2027-01-02 16:30 PST",
     "pick": "Dallas Mavericks",
-    "posted_edge": null,
-    "posted_pick_prob": 0.5349,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_edge": 20.24,
+    "posted_pick_prob": 0.5269,
+    "posted_market_prob": 0.3245,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 20.24,
+    "current_pick_prob": 0.5269,
+    "current_market_prob": 0.3245,
+    "current_pick": "Dallas Mavericks"
    },
    "NBA:401910246": {
     "sport": "NBA",
@@ -6626,11 +7114,15 @@
     "game": "Los Angeles Lakers @ Chicago Bulls",
     "start_pt": "2027-01-02 17:00 PST",
     "pick": "Los Angeles Lakers",
-    "posted_edge": null,
-    "posted_pick_prob": 0.645,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_edge": -5.21,
+    "posted_pick_prob": 0.6577,
+    "posted_market_prob": 0.7098,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -5.21,
+    "current_pick_prob": 0.6577,
+    "current_market_prob": 0.7098,
+    "current_pick": "Los Angeles Lakers"
    },
    "NBA:401910247": {
     "sport": "NBA",
@@ -6638,11 +7130,15 @@
     "game": "Utah Jazz @ Oklahoma City Thunder",
     "start_pt": "2027-01-02 17:00 PST",
     "pick": "Oklahoma City Thunder",
-    "posted_edge": null,
+    "posted_edge": -5.71,
     "posted_pick_prob": 0.7606,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8177,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -5.71,
+    "current_pick_prob": 0.7606,
+    "current_market_prob": 0.8177,
+    "current_pick": "Oklahoma City Thunder"
    },
    "NBA:401910248": {
     "sport": "NBA",
@@ -6650,11 +7146,15 @@
     "game": "Brooklyn Nets @ Golden State Warriors",
     "start_pt": "2027-01-02 17:30 PST",
     "pick": "Golden State Warriors",
-    "posted_edge": null,
-    "posted_pick_prob": 0.5604,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_edge": -18.02,
+    "posted_pick_prob": 0.5529,
+    "posted_market_prob": 0.7331,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": -18.02,
+    "current_pick_prob": 0.5529,
+    "current_market_prob": 0.7331,
+    "current_pick": "Golden State Warriors"
    },
    "NBA:401910249": {
     "sport": "NBA",
@@ -6662,11 +7162,15 @@
     "game": "Sacramento Kings @ Phoenix Suns",
     "start_pt": "2027-01-02 18:00 PST",
     "pick": "Phoenix Suns",
-    "posted_edge": null,
+    "posted_edge": 2.54,
     "posted_pick_prob": 0.8607,
-    "posted_market_prob": null,
-    "posted_at_utc": "2027-01-01T21:27:14+00:00",
-    "source": "refresh"
+    "posted_market_prob": 0.8353,
+    "posted_at_utc": "2027-01-02T05:00:18+00:00",
+    "source": "refresh",
+    "current_edge": 2.54,
+    "current_pick_prob": 0.8607,
+    "current_market_prob": 0.8353,
+    "current_pick": "Phoenix Suns"
    },
    "NBA:401910250": {
     "sport": "NBA",
@@ -6691,9 +7195,9 @@
     "posted_market_prob": 0.7285,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 9.56,
+    "current_edge": 9.71,
     "current_pick_prob": 0.8241,
-    "current_market_prob": 0.7285,
+    "current_market_prob": 0.727,
     "current_pick": "Jacksonville Jaguars"
    },
    "NFL:401873158": {
@@ -6707,9 +7211,9 @@
     "posted_market_prob": 0.7661,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -18.87,
+    "current_edge": -18.16,
     "current_pick_prob": 0.5774,
-    "current_market_prob": 0.7661,
+    "current_market_prob": 0.759,
     "current_pick": "Kansas City Chiefs"
    },
    "NHL:401893046": {
@@ -6739,10 +7243,23 @@
     "posted_market_prob": 0.5427,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 0.26,
-    "current_pick_prob": 0.5453,
-    "current_market_prob": 0.5427,
-    "current_pick": "Florida Panthers"
+    "current_edge": -1.86,
+    "current_pick_prob": 0.5328,
+    "current_market_prob": 0.5514,
+    "current_pick": "Florida Panthers",
+    "alert": {
+     "key": "NHL:401893048",
+     "sport": "NHL",
+     "game": "Montreal Canadiens @ Florida Panthers",
+     "pick": "Florida Panthers",
+     "current_pick": "Florida Panthers",
+     "posted_edge": 0.26,
+     "current_edge": -1.86,
+     "delta": -2.12,
+     "label": "Edge ▼2.1",
+     "first_alert_utc": "2027-01-02T05:00:18+00:00",
+     "updated_at_utc": "2027-01-02T05:00:18+00:00"
+    }
    },
    "NHL:401893047": {
     "sport": "NHL",
@@ -6771,8 +7288,8 @@
     "posted_market_prob": 0.4365,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 18.49,
-    "current_pick_prob": 0.6214,
+    "current_edge": 19.51,
+    "current_pick_prob": 0.6316,
     "current_market_prob": 0.4365,
     "current_pick": "San Jose Sharks"
    },
@@ -6787,9 +7304,9 @@
     "posted_market_prob": 0.6038,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -9.58,
+    "current_edge": -10.12,
     "current_pick_prob": 0.508,
-    "current_market_prob": 0.6038,
+    "current_market_prob": 0.6092,
     "current_pick": "Winnipeg Jets"
    },
    "NHL:401893053": {
@@ -6803,10 +7320,23 @@
     "posted_market_prob": 0.5934,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -9.23,
-    "current_pick_prob": 0.5011,
-    "current_market_prob": 0.5934,
-    "current_pick": "Minnesota Wild"
+    "current_edge": -7.16,
+    "current_pick_prob": 0.5114,
+    "current_market_prob": 0.583,
+    "current_pick": "Minnesota Wild",
+    "alert": {
+     "key": "NHL:401893053",
+     "sport": "NHL",
+     "game": "St. Louis Blues @ Minnesota Wild",
+     "pick": "Minnesota Wild",
+     "current_pick": "Minnesota Wild",
+     "posted_edge": -9.23,
+     "current_edge": -7.16,
+     "delta": 2.07,
+     "label": "Edge ▲2.1",
+     "first_alert_utc": "2027-01-02T05:00:18+00:00",
+     "updated_at_utc": "2027-01-02T05:00:18+00:00"
+    }
    },
    "NHL:401893051": {
     "sport": "NHL",
@@ -6819,10 +7349,23 @@
     "posted_market_prob": 0.7221,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -5.54,
+    "current_edge": -8.41,
     "current_pick_prob": 0.6667,
-    "current_market_prob": 0.7221,
-    "current_pick": "Carolina Hurricanes"
+    "current_market_prob": 0.7508,
+    "current_pick": "Carolina Hurricanes",
+    "alert": {
+     "key": "NHL:401893051",
+     "sport": "NHL",
+     "game": "Nashville Predators @ Carolina Hurricanes",
+     "pick": "Carolina Hurricanes",
+     "current_pick": "Carolina Hurricanes",
+     "posted_edge": -5.54,
+     "current_edge": -8.41,
+     "delta": -2.87,
+     "label": "Edge ▼2.9",
+     "first_alert_utc": "2027-01-02T05:00:18+00:00",
+     "updated_at_utc": "2027-01-02T05:00:18+00:00"
+    }
    },
    "NHL:401893050": {
     "sport": "NHL",
@@ -6851,9 +7394,9 @@
     "posted_market_prob": 0.4675,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 8.3,
-    "current_pick_prob": 0.5505,
-    "current_market_prob": 0.4675,
+    "current_edge": 6.54,
+    "current_pick_prob": 0.5437,
+    "current_market_prob": 0.4783,
     "current_pick": "Buffalo Sabres"
    },
    "NHL:401893052": {
@@ -6883,9 +7426,9 @@
     "posted_market_prob": 0.7258,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -13.89,
+    "current_edge": -13.11,
     "current_pick_prob": 0.5869,
-    "current_market_prob": 0.7258,
+    "current_market_prob": 0.718,
     "current_pick": "Dallas Stars"
    },
    "NHL:401893057": {
@@ -6899,9 +7442,9 @@
     "posted_market_prob": 0.4892,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 4.96,
-    "current_pick_prob": 0.5388,
-    "current_market_prob": 0.4892,
+    "current_edge": 3.02,
+    "current_pick_prob": 0.5302,
+    "current_market_prob": 0.5,
     "current_pick": "New Jersey Devils"
    },
    "NHL:401893058": {
@@ -6915,10 +7458,23 @@
     "posted_market_prob": 0.7258,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -7.21,
-    "current_pick_prob": 0.6537,
-    "current_market_prob": 0.7258,
-    "current_pick": "Utah Mammoth"
+    "current_edge": -4.83,
+    "current_pick_prob": 0.6852,
+    "current_market_prob": 0.7335,
+    "current_pick": "Utah Mammoth",
+    "alert": {
+     "key": "NHL:401893058",
+     "sport": "NHL",
+     "game": "Vancouver Canucks @ Utah Mammoth",
+     "pick": "Utah Mammoth",
+     "current_pick": "Utah Mammoth",
+     "posted_edge": -7.21,
+     "current_edge": -4.83,
+     "delta": 2.38,
+     "label": "Edge ▲2.4",
+     "first_alert_utc": "2027-01-02T04:59:44+00:00",
+     "updated_at_utc": "2027-01-02T05:00:18+00:00"
+    }
    },
    "NHL:401893059": {
     "sport": "NHL",
@@ -6947,9 +7503,9 @@
     "posted_market_prob": 0.4675,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": 3.4,
-    "current_pick_prob": 0.5015,
-    "current_market_prob": 0.4675,
+    "current_edge": 4.76,
+    "current_pick_prob": 0.5049,
+    "current_market_prob": 0.4573,
     "current_pick": "Seattle Kraken"
    },
    "SOCCER:401878728": {
@@ -6979,9 +7535,9 @@
     "posted_market_prob": 0.509,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -4.6,
+    "current_edge": -4.94,
     "current_pick_prob": 0.463,
-    "current_market_prob": 0.509,
+    "current_market_prob": 0.5124,
     "current_pick": "Nottingham Forest"
    },
    "SOCCER:401879181": {
@@ -6995,9 +7551,9 @@
     "posted_market_prob": 0.7727,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -18.01,
+    "current_edge": -18.52,
     "current_pick_prob": 0.5926,
-    "current_market_prob": 0.7727,
+    "current_market_prob": 0.7778,
     "current_pick": "Liverpool"
    },
    "SOCCER:401879178": {
@@ -7011,9 +7567,9 @@
     "posted_market_prob": 0.4666,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -5.92,
+    "current_edge": -6.85,
     "current_pick_prob": 0.4074,
-    "current_market_prob": 0.4666,
+    "current_market_prob": 0.4759,
     "current_pick": "Sunderland"
    },
    "SOCCER:401879185": {
@@ -7027,9 +7583,9 @@
     "posted_market_prob": 0.8308,
     "posted_at_utc": "2027-01-01T21:27:14+00:00",
     "source": "refresh",
-    "current_edge": -7.15,
+    "current_edge": -7.55,
     "current_pick_prob": 0.7593,
-    "current_market_prob": 0.8308,
+    "current_market_prob": 0.8348,
     "current_pick": "Arsenal"
    },
    "SOCCER:401879184": {

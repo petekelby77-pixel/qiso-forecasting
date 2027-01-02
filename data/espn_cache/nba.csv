@@ -1965,12 +1965,12 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401910232,2026-12-31,2027-01-01T01:00:00+00:00,nba,3,13,111,116,False,New Orleans Pelicans,Los Angeles Lakers,espn
 401910233,2026-12-31,2027-01-01T01:00:00+00:00,nba,25,14,114,109,False,Oklahoma City Thunder,Miami Heat,espn
 401910234,2026-12-31,2027-01-01T02:00:00+00:00,nba,21,18,121,102,False,Phoenix Suns,New York Knicks,espn
-401910235,2027-01-01,2027-01-01T22:00:00+00:00,nba,27,24,,,False,Washington Wizards,San Antonio Spurs,espn
-401910236,2027-01-01,2027-01-02T00:30:00+00:00,nba,8,19,,,False,Detroit Pistons,Orlando Magic,espn
-401910237,2027-01-01,2027-01-02T00:30:00+00:00,nba,28,12,,,False,Toronto Raptors,LA Clippers,espn
-401910238,2027-01-01,2027-01-02T01:00:00+00:00,nba,15,20,,,False,Milwaukee Bucks,Philadelphia 76ers,espn
-401910239,2027-01-01,2027-01-02T01:30:00+00:00,nba,10,6,,,False,Houston Rockets,Dallas Mavericks,espn
-401910240,2027-01-01,2027-01-02T02:30:00+00:00,nba,26,2,,,False,Utah Jazz,Boston Celtics,espn
+401910235,2027-01-01,2027-01-01T22:00:00+00:00,nba,27,24,101,120,False,Washington Wizards,San Antonio Spurs,espn
+401910236,2027-01-01,2027-01-02T00:30:00+00:00,nba,8,19,119,104,False,Detroit Pistons,Orlando Magic,espn
+401910237,2027-01-01,2027-01-02T00:30:00+00:00,nba,28,12,130,95,False,Toronto Raptors,LA Clippers,espn
+401910238,2027-01-01,2027-01-02T01:00:00+00:00,nba,15,20,101,113,False,Milwaukee Bucks,Philadelphia 76ers,espn
+401910239,2027-01-01,2027-01-02T01:30:00+00:00,nba,10,6,104,114,False,Houston Rockets,Dallas Mavericks,espn
+401910240,2027-01-01,2027-01-02T02:30:00+00:00,nba,26,2,107,121,False,Utah Jazz,Boston Celtics,espn
 401910241,2027-01-02,2027-01-02T18:00:00+00:00,nba,30,5,,,False,Charlotte Hornets,Cleveland Cavaliers,espn
 401910242,2027-01-02,2027-01-02T22:00:00+00:00,nba,7,18,,,False,Denver Nuggets,New York Knicks,espn
 401910243,2027-01-02,2027-01-03T00:00:00+00:00,nba,11,16,,,False,Indiana Pacers,Minnesota Timberwolves,espn

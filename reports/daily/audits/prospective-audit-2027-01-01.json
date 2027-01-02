@@ -5,23 +5,23 @@
     "CFB": {
       "n": 120,
       "blocks": 6,
-      "delta_log_loss": 0.015805680910399262,
+      "delta_log_loss": 0.015805680910399255,
       "status": "insufficient_data",
       "interval": null,
       "settled_without_baseline": 0
     },
     "NBA": {
-      "n": 198,
+      "n": 204,
       "blocks": 6,
-      "delta_log_loss": -0.009382889991879074,
+      "delta_log_loss": -0.007148600870899161,
       "status": "insufficient_data",
       "interval": null,
       "settled_without_baseline": 0
     },
     "NCAAB": {
-      "n": 1275,
+      "n": 1278,
       "blocks": 6,
-      "delta_log_loss": 0.028244781307769595,
+      "delta_log_loss": 0.028915640160716006,
       "status": "insufficient_data",
       "interval": null,
       "settled_without_baseline": 0
@@ -29,15 +29,15 @@
     "NFL": {
       "n": 57,
       "blocks": 6,
-      "delta_log_loss": -0.08446588728938896,
+      "delta_log_loss": -0.08446588728938895,
       "status": "insufficient_data",
       "interval": null,
       "settled_without_baseline": 0
     },
     "NHL": {
-      "n": 214,
+      "n": 215,
       "blocks": 6,
-      "delta_log_loss": 0.003342864188134771,
+      "delta_log_loss": 0.0032381217596695266,
       "status": "insufficient_data",
       "interval": null,
       "settled_without_baseline": 0

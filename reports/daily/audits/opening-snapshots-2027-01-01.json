@@ -1,6 +1,6 @@
 {
   "today_pt": "2027-01-01",
-  "upcoming_games_scanned": 245,
+  "upcoming_games_scanned": 235,
   "feed_errors": [],
   "model_error": null,
   "model_status": {
@@ -11,10 +11,10 @@
     "cbb": "validated",
     "soccer": "validated"
   },
-  "seen_with_market": 94,
-  "new_openers": 74,
-  "updated": 20,
-  "snapshots_added": 94,
-  "no_market_yet": 151,
-  "tracked_games_total": 331
+  "seen_with_market": 187,
+  "new_openers": 103,
+  "updated": 84,
+  "snapshots_added": 143,
+  "no_market_yet": 48,
+  "tracked_games_total": 434
 }

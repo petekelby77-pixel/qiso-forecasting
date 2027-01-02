@@ -88,7 +88,7 @@
     }
   ],
   "live_splits": {
-    "fetched_at_utc": "2027-01-01T21:27:14+00:00",
+    "fetched_at_utc": "2027-01-02T05:00:17+00:00",
     "source": "ScoresAndOdds consensus (public ticket % / money %)",
     "source_urls": {
       "nba": "https://www.scoresandodds.com/nba/consensus-picks",
@@ -100,54 +100,12 @@
     "status": {
       "nba": "ok (6 games)",
       "cbb": "ok (12 games)",
-      "cfb": "ok (44 games)",
+      "cfb": "ok (45 games)",
       "nfl": "ok (16 games)",
       "nhl": "ok (5 games)"
     },
     "sharp_rule": "Money % exceeds Ticket % by >= 15 points on a side",
     "games": [
-      {
-        "sport": "nba",
-        "source_event": "nba/236742310",
-        "away": "Spurs",
-        "home": "Wizards",
-        "start_utc": "2027-01-01T22:00:00Z",
-        "markets": {
-          "moneyline": {
-            "side_a": "SAS",
-            "side_b": "WAS",
-            "available": false
-          },
-          "spread": {
-            "side_a": "SAS (-11.5)",
-            "side_b": "WAS (+11.5)",
-            "available": true,
-            "tickets_a": 79,
-            "tickets_b": 21,
-            "money_a": 56,
-            "money_b": 44
-          },
-          "total": {
-            "side_a": "Over (o216.5)",
-            "side_b": "Under (u216.5)",
-            "available": true,
-            "tickets_a": 85,
-            "tickets_b": 15,
-            "money_a": 86,
-            "money_b": 14
-          }
-        },
-        "sharp_signals": [
-          {
-            "market": "spread",
-            "side": "b",
-            "label": "WAS (+11.5)",
-            "tickets": 21,
-            "money": 44,
-            "gap": 23
-          }
-        ]
-      },
       {
         "sport": "nba",
         "source_event": "nba/236742390",
@@ -164,31 +122,22 @@
             "side_a": "LAC (+9.5)",
             "side_b": "TOR (-9.5)",
             "available": true,
-            "tickets_a": 42,
-            "tickets_b": 58,
+            "tickets_a": 45,
+            "tickets_b": 55,
             "money_a": 58,
             "money_b": 42
           },
           "total": {
-            "side_a": "Over (o217.5)",
-            "side_b": "Under (u217.5)",
+            "side_a": "Over (o219.5)",
+            "side_b": "Under (u219.5)",
             "available": true,
-            "tickets_a": 78,
-            "tickets_b": 22,
-            "money_a": 81,
-            "money_b": 19
+            "tickets_a": 80,
+            "tickets_b": 20,
+            "money_a": 82,
+            "money_b": 18
           }
         },
-        "sharp_signals": [
-          {
-            "market": "spread",
-            "side": "a",
-            "label": "LAC (+9.5)",
-            "tickets": 42,
-            "money": 58,
-            "gap": 16
-          }
-        ]
+        "sharp_signals": []
       },
       {
         "sport": "nba",
@@ -203,24 +152,24 @@
             "available": true,
             "tickets_a": 13,
             "tickets_b": 87,
-            "money_a": 25,
-            "money_b": 75
+            "money_a": 22,
+            "money_b": 78
           },
           "spread": {
             "side_a": "ORL (+6.5)",
             "side_b": "DET (-6.5)",
             "available": true,
-            "tickets_a": 38,
-            "tickets_b": 62,
-            "money_a": 42,
-            "money_b": 58
+            "tickets_a": 42,
+            "tickets_b": 58,
+            "money_a": 49,
+            "money_b": 51
           },
           "total": {
             "side_a": "Over (o213.5)",
             "side_b": "Under (u213.5)",
             "available": true,
-            "tickets_a": 81,
-            "tickets_b": 19,
+            "tickets_a": 80,
+            "tickets_b": 20,
             "money_a": 81,
             "money_b": 19
           }
@@ -240,22 +189,22 @@
             "available": false
           },
           "spread": {
-            "side_a": "PHI (-12.5)",
-            "side_b": "MIL (+12.5)",
+            "side_a": "PHI (-11.5)",
+            "side_b": "MIL (+11.5)",
             "available": true,
-            "tickets_a": 72,
-            "tickets_b": 28,
-            "money_a": 74,
-            "money_b": 26
-          },
-          "total": {
-            "side_a": "Over (o229.5)",
-            "side_b": "Under (u229.5)",
-            "available": true,
-            "tickets_a": 67,
-            "tickets_b": 33,
+            "tickets_a": 74,
+            "tickets_b": 26,
             "money_a": 77,
             "money_b": 23
+          },
+          "total": {
+            "side_a": "Over (o230.5)",
+            "side_b": "Under (u230.5)",
+            "available": true,
+            "tickets_a": 68,
+            "tickets_b": 32,
+            "money_a": 74,
+            "money_b": 26
           }
         },
         "sharp_signals": []
@@ -271,28 +220,28 @@
             "side_a": "DAL",
             "side_b": "HOU",
             "available": true,
-            "tickets_a": 16,
-            "tickets_b": 84,
-            "money_a": 50,
-            "money_b": 50
+            "tickets_a": 15,
+            "tickets_b": 85,
+            "money_a": 39,
+            "money_b": 61
           },
           "spread": {
             "side_a": "DAL (+13.5)",
             "side_b": "HOU (-13.5)",
             "available": true,
-            "tickets_a": 58,
-            "tickets_b": 42,
-            "money_a": 70,
-            "money_b": 30
+            "tickets_a": 53,
+            "tickets_b": 47,
+            "money_a": 48,
+            "money_b": 52
           },
           "total": {
             "side_a": "Over (o219.5)",
             "side_b": "Under (u219.5)",
             "available": true,
-            "tickets_a": 81,
-            "tickets_b": 19,
-            "money_a": 82,
-            "money_b": 18
+            "tickets_a": 83,
+            "tickets_b": 17,
+            "money_a": 83,
+            "money_b": 17
           }
         },
         "sharp_signals": [
@@ -300,9 +249,9 @@
             "market": "moneyline",
             "side": "a",
             "label": "DAL",
-            "tickets": 16,
-            "money": 50,
-            "gap": 34
+            "tickets": 15,
+            "money": 39,
+            "gap": 24
           }
         ]
       },
@@ -319,34 +268,171 @@
             "available": false
           },
           "spread": {
-            "side_a": "BOS (-8.5)",
-            "side_b": "UTA (+8.5)",
+            "side_a": "BOS (-9.5)",
+            "side_b": "UTA (+9.5)",
             "available": true,
-            "tickets_a": 73,
-            "tickets_b": 27,
-            "money_a": 56,
-            "money_b": 44
+            "tickets_a": 70,
+            "tickets_b": 30,
+            "money_a": 64,
+            "money_b": 36
           },
           "total": {
             "side_a": "Over (o224.5)",
             "side_b": "Under (u224.5)",
             "available": true,
-            "tickets_a": 78,
-            "tickets_b": 22,
-            "money_a": 80,
-            "money_b": 20
+            "tickets_a": 80,
+            "tickets_b": 20,
+            "money_a": 78,
+            "money_b": 22
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nba",
+        "source_event": "nba/236742310",
+        "away": "Spurs",
+        "home": "Wizards",
+        "start_utc": "2027-01-01T22:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "SAS",
+            "side_b": "WAS",
+            "available": false
+          },
+          "spread": {
+            "side_a": "SAS (-12.5)",
+            "side_b": "WAS (+12.5)",
+            "available": true,
+            "tickets_a": 79,
+            "tickets_b": 21,
+            "money_a": 58,
+            "money_b": 42
+          },
+          "total": {
+            "side_a": "Over (o216.5)",
+            "side_b": "Under (u216.5)",
+            "available": true,
+            "tickets_a": 85,
+            "tickets_b": 15,
+            "money_a": 85,
+            "money_b": 15
           }
         },
         "sharp_signals": [
           {
             "market": "spread",
             "side": "b",
-            "label": "UTA (+8.5)",
-            "tickets": 27,
-            "money": 44,
-            "gap": 17
+            "label": "WAS (+12.5)",
+            "tickets": 21,
+            "money": 42,
+            "gap": 21
           }
         ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/237491420",
+        "away": "Charleston Southern",
+        "home": "Longwood",
+        "start_utc": "2027-01-01T22:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CHSO",
+            "side_b": "LONG",
+            "available": false
+          },
+          "spread": {
+            "side_a": "CHSO (+4.5)",
+            "side_b": "LONG (-4.5)",
+            "available": true,
+            "tickets_a": 38,
+            "tickets_b": 62,
+            "money_a": 29,
+            "money_b": 71
+          },
+          "total": {
+            "side_a": "Over (o162.5)",
+            "side_b": "Under (u162.5)",
+            "available": true,
+            "tickets_a": 83,
+            "tickets_b": 17,
+            "money_a": 79,
+            "money_b": 21
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236939280",
+        "away": "Fairfield",
+        "home": "Rider",
+        "start_utc": "2027-01-02T00:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "FAIR",
+            "side_b": "RID",
+            "available": false
+          },
+          "spread": {
+            "side_a": "FAIR (-9.5)",
+            "side_b": "RID (+9.5)",
+            "available": true,
+            "tickets_a": 45,
+            "tickets_b": 55,
+            "money_a": 56,
+            "money_b": 44
+          },
+          "total": {
+            "side_a": "Over (o137.5)",
+            "side_b": "Under (u137.5)",
+            "available": true,
+            "tickets_a": 87,
+            "tickets_b": 13,
+            "money_a": 60,
+            "money_b": 40
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "b",
+            "label": "Under (137.5)",
+            "tickets": 13,
+            "money": 40,
+            "gap": 27
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937130",
+        "away": "Canisius",
+        "home": "Marist",
+        "start_utc": "2027-01-01T19:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "CAN",
+            "side_b": "MRST",
+            "available": false
+          },
+          "spread": {
+            "side_a": "CAN (+13.5)",
+            "side_b": "MRST (-13.5)",
+            "available": true,
+            "tickets_a": 48,
+            "tickets_b": 52,
+            "money_a": 43,
+            "money_b": 57
+          },
+          "total": {
+            "side_a": "Over (o133.5)",
+            "side_b": "Under (u133.5)",
+            "available": false
+          }
+        },
+        "sharp_signals": []
       },
       {
         "sport": "cbb",
@@ -431,6 +517,131 @@
             "tickets_b": 16,
             "money_a": 87,
             "money_b": 13
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/237491440",
+        "away": "UNC Asheville",
+        "home": "USC Upstate",
+        "start_utc": "2027-01-01T19:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "UNCA",
+            "side_b": "SCUS",
+            "available": true,
+            "tickets_a": 44,
+            "tickets_b": 56,
+            "money_a": 82,
+            "money_b": 18
+          },
+          "spread": {
+            "side_a": "UNCA (-1.5)",
+            "side_b": "SCUS (+1.5)",
+            "available": true,
+            "tickets_a": 56,
+            "tickets_b": 44,
+            "money_a": 43,
+            "money_b": 57
+          },
+          "total": {
+            "side_a": "Over (o143.5)",
+            "side_b": "Under (u143.5)",
+            "available": true,
+            "tickets_a": 90,
+            "tickets_b": 10,
+            "money_a": 84,
+            "money_b": 16
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "a",
+            "label": "UNCA",
+            "tickets": 44,
+            "money": 82,
+            "gap": 38
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236937770",
+        "away": "Merrimack",
+        "home": "Manhattan",
+        "start_utc": "2027-01-01T19:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "MRMK",
+            "side_b": "MAN",
+            "available": true,
+            "tickets_a": 82,
+            "tickets_b": 18,
+            "money_a": 56,
+            "money_b": 44
+          },
+          "spread": {
+            "side_a": "MRMK (-4.5)",
+            "side_b": "MAN (+4.5)",
+            "available": true,
+            "tickets_a": 46,
+            "tickets_b": 54,
+            "money_a": 44,
+            "money_b": 56
+          },
+          "total": {
+            "side_a": "Over (o132.5)",
+            "side_b": "Under (u132.5)",
+            "available": true,
+            "tickets_a": 88,
+            "tickets_b": 12,
+            "money_a": 81,
+            "money_b": 19
+          }
+        },
+        "sharp_signals": [
+          {
+            "market": "moneyline",
+            "side": "b",
+            "label": "MAN",
+            "tickets": 18,
+            "money": 44,
+            "gap": 26
+          }
+        ]
+      },
+      {
+        "sport": "cbb",
+        "source_event": "ncaab/236938340",
+        "away": "Saint Peter's",
+        "home": "Quinnipiac",
+        "start_utc": "2027-01-01T19:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "SPC",
+            "side_b": "QUIN",
+            "available": false
+          },
+          "spread": {
+            "side_a": "SPC (+4.5)",
+            "side_b": "QUIN (-4.5)",
+            "available": true,
+            "tickets_a": 43,
+            "tickets_b": 57,
+            "money_a": 44,
+            "money_b": 56
+          },
+          "total": {
+            "side_a": "Over (o131.5)",
+            "side_b": "Under (u131.5)",
+            "available": true,
+            "tickets_a": 86,
+            "tickets_b": 14,
+            "money_a": 80,
+            "money_b": 20
           }
         },
         "sharp_signals": []
@@ -554,295 +765,24 @@
             "side_a": "UIC",
             "side_b": "BEL",
             "available": true,
-            "tickets_a": 58,
-            "tickets_b": 42,
-            "money_a": 71,
-            "money_b": 29
+            "tickets_a": 60,
+            "tickets_b": 40,
+            "money_a": 63,
+            "money_b": 37
           },
           "spread": {
             "side_a": "UIC (-1.5)",
             "side_b": "BEL (+1.5)",
             "available": true,
-            "tickets_a": 48,
-            "tickets_b": 52,
-            "money_a": 42,
-            "money_b": 58
-          },
-          "total": {
-            "side_a": "Over (o134.5)",
-            "side_b": "Under (u134.5)",
-            "available": false
-          }
-        },
-        "sharp_signals": []
-      },
-      {
-        "sport": "cbb",
-        "source_event": "ncaab/237491420",
-        "away": "Charleston Southern",
-        "home": "Longwood",
-        "start_utc": "2027-01-01T22:00:00Z",
-        "markets": {
-          "moneyline": {
-            "side_a": "CHSO",
-            "side_b": "LONG",
-            "available": false
-          },
-          "spread": {
-            "side_a": "CHSO (+4.5)",
-            "side_b": "LONG (-4.5)",
-            "available": true,
-            "tickets_a": 36,
-            "tickets_b": 64,
-            "money_a": 21,
-            "money_b": 79
-          },
-          "total": {
-            "side_a": "Over (o162.5)",
-            "side_b": "Under (u162.5)",
-            "available": true,
-            "tickets_a": 85,
-            "tickets_b": 15,
-            "money_a": 84,
-            "money_b": 16
-          }
-        },
-        "sharp_signals": [
-          {
-            "market": "spread",
-            "side": "b",
-            "label": "LONG (-4.5)",
-            "tickets": 64,
-            "money": 79,
-            "gap": 15
-          }
-        ]
-      },
-      {
-        "sport": "cbb",
-        "source_event": "ncaab/236939280",
-        "away": "Fairfield",
-        "home": "Rider",
-        "start_utc": "2027-01-02T00:00:00Z",
-        "markets": {
-          "moneyline": {
-            "side_a": "FAIR",
-            "side_b": "RID",
-            "available": false
-          },
-          "spread": {
-            "side_a": "FAIR (-9.5)",
-            "side_b": "RID (+9.5)",
-            "available": true,
-            "tickets_a": 46,
-            "tickets_b": 54,
-            "money_a": 58,
-            "money_b": 42
-          },
-          "total": {
-            "side_a": "Over (o138.5)",
-            "side_b": "Under (u138.5)",
-            "available": true,
-            "tickets_a": 88,
-            "tickets_b": 12,
-            "money_a": 65,
-            "money_b": 35
-          }
-        },
-        "sharp_signals": [
-          {
-            "market": "total",
-            "side": "b",
-            "label": "Under (138.5)",
-            "tickets": 12,
-            "money": 35,
-            "gap": 23
-          }
-        ]
-      },
-      {
-        "sport": "cbb",
-        "source_event": "ncaab/236938340",
-        "away": "Saint Peter's",
-        "home": "Quinnipiac",
-        "start_utc": "2027-01-01T19:00:00Z",
-        "markets": {
-          "moneyline": {
-            "side_a": "SPC",
-            "side_b": "QUIN",
-            "available": false
-          },
-          "spread": {
-            "side_a": "SPC (+4.5)",
-            "side_b": "QUIN (-4.5)",
-            "available": true,
-            "tickets_a": 43,
-            "tickets_b": 57,
-            "money_a": 44,
-            "money_b": 56
-          },
-          "total": {
-            "side_a": "Over (o131.5)",
-            "side_b": "Under (u131.5)",
-            "available": true,
-            "tickets_a": 86,
-            "tickets_b": 14,
-            "money_a": 80,
-            "money_b": 20
-          }
-        },
-        "sharp_signals": []
-      },
-      {
-        "sport": "cbb",
-        "source_event": "ncaab/236937770",
-        "away": "Merrimack",
-        "home": "Manhattan",
-        "start_utc": "2027-01-01T19:00:00Z",
-        "markets": {
-          "moneyline": {
-            "side_a": "MRMK",
-            "side_b": "MAN",
-            "available": true,
-            "tickets_a": 82,
-            "tickets_b": 18,
-            "money_a": 56,
-            "money_b": 44
-          },
-          "spread": {
-            "side_a": "MRMK (-4.5)",
-            "side_b": "MAN (+4.5)",
-            "available": true,
-            "tickets_a": 46,
-            "tickets_b": 54,
-            "money_a": 44,
-            "money_b": 56
-          },
-          "total": {
-            "side_a": "Over (o132.5)",
-            "side_b": "Under (u132.5)",
-            "available": true,
-            "tickets_a": 88,
-            "tickets_b": 12,
-            "money_a": 81,
-            "money_b": 19
-          }
-        },
-        "sharp_signals": [
-          {
-            "market": "moneyline",
-            "side": "b",
-            "label": "MAN",
-            "tickets": 18,
-            "money": 44,
-            "gap": 26
-          }
-        ]
-      },
-      {
-        "sport": "cbb",
-        "source_event": "ncaab/236937130",
-        "away": "Canisius",
-        "home": "Marist",
-        "start_utc": "2027-01-01T19:00:00Z",
-        "markets": {
-          "moneyline": {
-            "side_a": "CAN",
-            "side_b": "MRST",
-            "available": false
-          },
-          "spread": {
-            "side_a": "CAN (+13.5)",
-            "side_b": "MRST (-13.5)",
-            "available": true,
-            "tickets_a": 48,
-            "tickets_b": 52,
-            "money_a": 43,
-            "money_b": 57
+            "tickets_a": 47,
+            "tickets_b": 53,
+            "money_a": 39,
+            "money_b": 61
           },
           "total": {
             "side_a": "Over (o133.5)",
             "side_b": "Under (u133.5)",
             "available": false
-          }
-        },
-        "sharp_signals": []
-      },
-      {
-        "sport": "cbb",
-        "source_event": "ncaab/237491440",
-        "away": "UNC Asheville",
-        "home": "USC Upstate",
-        "start_utc": "2027-01-01T19:00:00Z",
-        "markets": {
-          "moneyline": {
-            "side_a": "UNCA",
-            "side_b": "SCUS",
-            "available": true,
-            "tickets_a": 44,
-            "tickets_b": 56,
-            "money_a": 82,
-            "money_b": 18
-          },
-          "spread": {
-            "side_a": "UNCA (-1.5)",
-            "side_b": "SCUS (+1.5)",
-            "available": true,
-            "tickets_a": 56,
-            "tickets_b": 44,
-            "money_a": 43,
-            "money_b": 57
-          },
-          "total": {
-            "side_a": "Over (o143.5)",
-            "side_b": "Under (u143.5)",
-            "available": true,
-            "tickets_a": 90,
-            "tickets_b": 10,
-            "money_a": 84,
-            "money_b": 16
-          }
-        },
-        "sharp_signals": [
-          {
-            "market": "moneyline",
-            "side": "a",
-            "label": "UNCA",
-            "tickets": 44,
-            "money": 82,
-            "gap": 38
-          }
-        ]
-      },
-      {
-        "sport": "cfb",
-        "source_event": "ncaaf/242052840",
-        "away": "BYU",
-        "home": "Georgia",
-        "start_utc": "2027-01-01T21:00:00Z",
-        "markets": {
-          "moneyline": {
-            "side_a": "BYU",
-            "side_b": "UGA",
-            "available": false
-          },
-          "spread": {
-            "side_a": "BYU (+18.5)",
-            "side_b": "UGA (-18.5)",
-            "available": true,
-            "tickets_a": 49,
-            "tickets_b": 51,
-            "money_a": 48,
-            "money_b": 52
-          },
-          "total": {
-            "side_a": "Over (o48.5)",
-            "side_b": "Under (u48.5)",
-            "available": true,
-            "tickets_a": 73,
-            "tickets_b": 27,
-            "money_a": 73,
-            "money_b": 27
           }
         },
         "sharp_signals": []
@@ -860,36 +800,69 @@
             "available": true,
             "tickets_a": 88,
             "tickets_b": 12,
-            "money_a": 58,
-            "money_b": 42
+            "money_a": 83,
+            "money_b": 17
           },
           "spread": {
             "side_a": "OU (-1.5)",
             "side_b": "WIS (+1.5)",
             "available": true,
-            "tickets_a": 75,
-            "tickets_b": 25,
-            "money_a": 87,
-            "money_b": 13
+            "tickets_a": 73,
+            "tickets_b": 27,
+            "money_a": 83,
+            "money_b": 17
           },
           "total": {
-            "side_a": "Over (o37.5)",
-            "side_b": "Under (u37.5)",
+            "side_a": "Over (o38.5)",
+            "side_b": "Under (u38.5)",
             "available": true,
-            "tickets_a": 86,
-            "tickets_b": 14,
-            "money_a": 85,
-            "money_b": 15
+            "tickets_a": 85,
+            "tickets_b": 15,
+            "money_a": 87,
+            "money_b": 13
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/241998530",
+        "away": "Memphis",
+        "home": "Louisiana Tech",
+        "start_utc": "2027-01-02T21:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "MEM",
+            "side_b": "LT",
+            "available": false
+          },
+          "spread": {
+            "side_a": "MEM (-13.5)",
+            "side_b": "LT (+13.5)",
+            "available": true,
+            "tickets_a": 56,
+            "tickets_b": 44,
+            "money_a": 88,
+            "money_b": 12
+          },
+          "total": {
+            "side_a": "Over (o54.5)",
+            "side_b": "Under (u54.5)",
+            "available": true,
+            "tickets_a": 51,
+            "tickets_b": 49,
+            "money_a": 64,
+            "money_b": 36
           }
         },
         "sharp_signals": [
           {
-            "market": "moneyline",
-            "side": "b",
-            "label": "WIS",
-            "tickets": 12,
-            "money": 42,
-            "gap": 30
+            "market": "spread",
+            "side": "a",
+            "label": "MEM (-13.5)",
+            "tickets": 56,
+            "money": 88,
+            "gap": 32
           }
         ]
       },
@@ -913,8 +886,8 @@
             "side_a": "TEX (-3.5)",
             "side_b": "WF (+3.5)",
             "available": true,
-            "tickets_a": 38,
-            "tickets_b": 62,
+            "tickets_a": 39,
+            "tickets_b": 61,
             "money_a": 37,
             "money_b": 63
           },
@@ -924,61 +897,11 @@
             "available": true,
             "tickets_a": 70,
             "tickets_b": 30,
-            "money_a": 66,
-            "money_b": 34
+            "money_a": 65,
+            "money_b": 35
           }
         },
         "sharp_signals": []
-      },
-      {
-        "sport": "cfb",
-        "source_event": "ncaaf/241998530",
-        "away": "Memphis",
-        "home": "Louisiana Tech",
-        "start_utc": "2027-01-02T21:00:00Z",
-        "markets": {
-          "moneyline": {
-            "side_a": "MEM",
-            "side_b": "LT",
-            "available": false
-          },
-          "spread": {
-            "side_a": "MEM (-11.5)",
-            "side_b": "LT (+11.5)",
-            "available": true,
-            "tickets_a": 55,
-            "tickets_b": 45,
-            "money_a": 84,
-            "money_b": 16
-          },
-          "total": {
-            "side_a": "Over (o54.5)",
-            "side_b": "Under (u54.5)",
-            "available": true,
-            "tickets_a": 48,
-            "tickets_b": 52,
-            "money_a": 63,
-            "money_b": 37
-          }
-        },
-        "sharp_signals": [
-          {
-            "market": "spread",
-            "side": "a",
-            "label": "MEM (-11.5)",
-            "tickets": 55,
-            "money": 84,
-            "gap": 29
-          },
-          {
-            "market": "total",
-            "side": "a",
-            "label": "Over (54.5)",
-            "tickets": 48,
-            "money": 63,
-            "gap": 15
-          }
-        ]
       },
       {
         "sport": "cfb",
@@ -996,17 +919,17 @@
             "side_a": "OHIO (+10)",
             "side_b": "NDSU (-10)",
             "available": true,
-            "tickets_a": 42,
-            "tickets_b": 58,
+            "tickets_a": 41,
+            "tickets_b": 59,
             "money_a": 26,
             "money_b": 74
           },
           "total": {
-            "side_a": "Over (o44.5)",
-            "side_b": "Under (u44.5)",
+            "side_a": "Over (o43.5)",
+            "side_b": "Under (u43.5)",
             "available": true,
-            "tickets_a": 74,
-            "tickets_b": 26,
+            "tickets_a": 75,
+            "tickets_b": 25,
             "money_a": 81,
             "money_b": 19
           }
@@ -1016,9 +939,9 @@
             "market": "spread",
             "side": "b",
             "label": "NDSU (-10)",
-            "tickets": 58,
+            "tickets": 59,
             "money": 74,
-            "gap": 16
+            "gap": 15
           }
         ]
       },
@@ -1035,34 +958,49 @@
             "available": false
           },
           "spread": {
-            "side_a": "ISU (+7)",
-            "side_b": "LSU (-7)",
+            "side_a": "ISU (+6.5)",
+            "side_b": "LSU (-6.5)",
             "available": true,
-            "tickets_a": 33,
-            "tickets_b": 67,
+            "tickets_a": 31,
+            "tickets_b": 69,
             "money_a": 14,
             "money_b": 86
           },
           "total": {
-            "side_a": "Over (o52.5)",
-            "side_b": "Under (u52.5)",
+            "side_a": "Over (o53.5)",
+            "side_b": "Under (u53.5)",
             "available": true,
             "tickets_a": 51,
             "tickets_b": 49,
-            "money_a": 58,
-            "money_b": 42
+            "money_a": 57,
+            "money_b": 43
           }
         },
         "sharp_signals": [
           {
             "market": "spread",
             "side": "b",
-            "label": "LSU (-7)",
-            "tickets": 67,
+            "label": "LSU (-6.5)",
+            "tickets": 69,
             "money": 86,
-            "gap": 19
+            "gap": 17
           }
         ]
+      },
+      {
+        "sport": "cfb",
+        "source_event": "ncaaf/242108540",
+        "away": "Notre Dame",
+        "home": "Utah",
+        "start_utc": "2027-01-16T00:30:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "ND",
+            "side_b": "UTAH",
+            "available": false
+          }
+        },
+        "sharp_signals": []
       },
       {
         "sport": "cfb",
@@ -2759,6 +2697,39 @@
         "sharp_signals": []
       },
       {
+        "sport": "cfb",
+        "source_event": "ncaaf/242052840",
+        "away": "BYU",
+        "home": "Georgia",
+        "start_utc": "2027-01-01T21:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "BYU",
+            "side_b": "UGA",
+            "available": false
+          },
+          "spread": {
+            "side_a": "BYU (+18.5)",
+            "side_b": "UGA (-18.5)",
+            "available": true,
+            "tickets_a": 49,
+            "tickets_b": 51,
+            "money_a": 48,
+            "money_b": 52
+          },
+          "total": {
+            "side_a": "Over (o48.5)",
+            "side_b": "Under (u48.5)",
+            "available": true,
+            "tickets_a": 73,
+            "tickets_b": 27,
+            "money_a": 73,
+            "money_b": 27
+          }
+        },
+        "sharp_signals": []
+      },
+      {
         "sport": "nfl",
         "source_event": "nfl/35986480",
         "away": "Commanders",
@@ -2776,17 +2747,17 @@
             "available": true,
             "tickets_a": 44,
             "tickets_b": 56,
-            "money_a": 52,
-            "money_b": 48
+            "money_a": 51,
+            "money_b": 49
           },
           "total": {
             "side_a": "Over (o43.5)",
             "side_b": "Under (u43.5)",
             "available": true,
-            "tickets_a": 61,
-            "tickets_b": 39,
-            "money_a": 70,
-            "money_b": 30
+            "tickets_a": 63,
+            "tickets_b": 37,
+            "money_a": 72,
+            "money_b": 28
           }
         },
         "sharp_signals": []
@@ -2809,8 +2780,8 @@
             "available": true,
             "tickets_a": 83,
             "tickets_b": 17,
-            "money_a": 77,
-            "money_b": 23
+            "money_a": 78,
+            "money_b": 22
           },
           "total": {
             "side_a": "Over (o43.5)",
@@ -2818,8 +2789,8 @@
             "available": true,
             "tickets_a": 60,
             "tickets_b": 40,
-            "money_a": 67,
-            "money_b": 33
+            "money_a": 68,
+            "money_b": 32
           }
         },
         "sharp_signals": []
@@ -2842,8 +2813,8 @@
             "available": true,
             "tickets_a": 55,
             "tickets_b": 45,
-            "money_a": 65,
-            "money_b": 35
+            "money_a": 64,
+            "money_b": 36
           },
           "total": {
             "side_a": "Over (o40.5)",
@@ -2851,8 +2822,8 @@
             "available": true,
             "tickets_a": 58,
             "tickets_b": 42,
-            "money_a": 75,
-            "money_b": 25
+            "money_a": 74,
+            "money_b": 26
           }
         },
         "sharp_signals": [
@@ -2861,8 +2832,8 @@
             "side": "a",
             "label": "Over (40.5)",
             "tickets": 58,
-            "money": 75,
-            "gap": 17
+            "money": 74,
+            "gap": 16
           }
         ]
       },
@@ -2888,8 +2859,8 @@
             "available": true,
             "tickets_a": 45,
             "tickets_b": 55,
-            "money_a": 50,
-            "money_b": 50
+            "money_a": 48,
+            "money_b": 52
           },
           "total": {
             "side_a": "Over (o38.5)",
@@ -2914,8 +2885,8 @@
             "side_a": "PIT",
             "side_b": "TEN",
             "available": true,
-            "tickets_a": 73,
-            "tickets_b": 27,
+            "tickets_a": 75,
+            "tickets_b": 25,
             "money_a": 80,
             "money_b": 20
           },
@@ -2932,10 +2903,10 @@
             "side_a": "Over (o38.5)",
             "side_b": "Under (u38.5)",
             "available": true,
-            "tickets_a": 74,
-            "tickets_b": 26,
-            "money_a": 68,
-            "money_b": 32
+            "tickets_a": 73,
+            "tickets_b": 27,
+            "money_a": 67,
+            "money_b": 33
           }
         },
         "sharp_signals": []
@@ -2951,10 +2922,10 @@
             "side_a": "NYG",
             "side_b": "DAL",
             "available": true,
-            "tickets_a": 32,
-            "tickets_b": 68,
-            "money_a": 36,
-            "money_b": 64
+            "tickets_a": 31,
+            "tickets_b": 69,
+            "money_a": 38,
+            "money_b": 62
           },
           "spread": {
             "side_a": "NYG (+3)",
@@ -2962,20 +2933,29 @@
             "available": true,
             "tickets_a": 59,
             "tickets_b": 41,
-            "money_a": 60,
-            "money_b": 40
+            "money_a": 62,
+            "money_b": 38
           },
           "total": {
             "side_a": "Over (o53.5)",
             "side_b": "Under (u53.5)",
             "available": true,
-            "tickets_a": 60,
-            "tickets_b": 40,
-            "money_a": 72,
-            "money_b": 28
+            "tickets_a": 59,
+            "tickets_b": 41,
+            "money_a": 75,
+            "money_b": 25
           }
         },
-        "sharp_signals": []
+        "sharp_signals": [
+          {
+            "market": "total",
+            "side": "a",
+            "label": "Over (53.5)",
+            "tickets": 59,
+            "money": 75,
+            "gap": 16
+          }
+        ]
       },
       {
         "sport": "nfl",
@@ -2990,13 +2970,13 @@
             "available": false
           },
           "spread": {
-            "side_a": "BUF (-16.5)",
-            "side_b": "MIA (+16.5)",
+            "side_a": "BUF (-15.5)",
+            "side_b": "MIA (+15.5)",
             "available": true,
-            "tickets_a": 72,
-            "tickets_b": 28,
-            "money_a": 74,
-            "money_b": 26
+            "tickets_a": 71,
+            "tickets_b": 29,
+            "money_a": 72,
+            "money_b": 28
           },
           "total": {
             "side_a": "Over (o44.5)",
@@ -3026,8 +3006,8 @@
             "side_a": "IND (+6.5)",
             "side_b": "CLE (-6.5)",
             "available": true,
-            "tickets_a": 28,
-            "tickets_b": 72,
+            "tickets_a": 29,
+            "tickets_b": 71,
             "money_a": 23,
             "money_b": 77
           },
@@ -3065,8 +3045,8 @@
             "available": true,
             "tickets_a": 64,
             "tickets_b": 36,
-            "money_a": 64,
-            "money_b": 36
+            "money_a": 65,
+            "money_b": 35
           },
           "total": {
             "side_a": "Over (o45.5)",
@@ -3102,17 +3082,17 @@
             "available": true,
             "tickets_a": 39,
             "tickets_b": 61,
-            "money_a": 49,
-            "money_b": 51
+            "money_a": 48,
+            "money_b": 52
           },
           "total": {
             "side_a": "Over (o45.5)",
             "side_b": "Under (u45.5)",
             "available": true,
-            "tickets_a": 74,
-            "tickets_b": 26,
-            "money_a": 74,
-            "money_b": 26
+            "tickets_a": 73,
+            "tickets_b": 27,
+            "money_a": 73,
+            "money_b": 27
           }
         },
         "sharp_signals": []
@@ -3133,10 +3113,10 @@
             "side_a": "LV (-4.5)",
             "side_b": "ARI (+4.5)",
             "available": true,
-            "tickets_a": 77,
-            "tickets_b": 23,
-            "money_a": 78,
-            "money_b": 22
+            "tickets_a": 78,
+            "tickets_b": 22,
+            "money_a": 80,
+            "money_b": 20
           },
           "total": {
             "side_a": "Over (o46.5)",
@@ -3144,8 +3124,8 @@
             "available": true,
             "tickets_a": 51,
             "tickets_b": 49,
-            "money_a": 62,
-            "money_b": 38
+            "money_a": 65,
+            "money_b": 35
           }
         },
         "sharp_signals": []
@@ -3161,8 +3141,8 @@
             "side_a": "DET",
             "side_b": "CHI",
             "available": true,
-            "tickets_a": 24,
-            "tickets_b": 76,
+            "tickets_a": 23,
+            "tickets_b": 77,
             "money_a": 50,
             "money_b": 50
           },
@@ -3170,8 +3150,8 @@
             "side_a": "DET (+6)",
             "side_b": "CHI (-6)",
             "available": true,
-            "tickets_a": 83,
-            "tickets_b": 17,
+            "tickets_a": 84,
+            "tickets_b": 16,
             "money_a": 78,
             "money_b": 22
           },
@@ -3179,10 +3159,10 @@
             "side_a": "Over (o49.5)",
             "side_b": "Under (u49.5)",
             "available": true,
-            "tickets_a": 63,
-            "tickets_b": 37,
-            "money_a": 64,
-            "money_b": 36
+            "tickets_a": 64,
+            "tickets_b": 36,
+            "money_a": 66,
+            "money_b": 34
           }
         },
         "sharp_signals": [
@@ -3190,9 +3170,9 @@
             "market": "moneyline",
             "side": "a",
             "label": "DET",
-            "tickets": 24,
+            "tickets": 23,
             "money": 50,
-            "gap": 26
+            "gap": 27
           }
         ]
       },
@@ -3212,19 +3192,19 @@
             "side_a": "PHI (+15.5)",
             "side_b": "SF (-15.5)",
             "available": true,
-            "tickets_a": 31,
-            "tickets_b": 69,
-            "money_a": 36,
-            "money_b": 64
+            "tickets_a": 30,
+            "tickets_b": 70,
+            "money_a": 34,
+            "money_b": 66
           },
           "total": {
             "side_a": "Over (o38.5)",
             "side_b": "Under (u38.5)",
             "available": true,
-            "tickets_a": 72,
-            "tickets_b": 28,
-            "money_a": 56,
-            "money_b": 44
+            "tickets_a": 71,
+            "tickets_b": 29,
+            "money_a": 51,
+            "money_b": 49
           }
         },
         "sharp_signals": [
@@ -3232,9 +3212,9 @@
             "market": "total",
             "side": "b",
             "label": "Under (38.5)",
-            "tickets": 28,
-            "money": 44,
-            "gap": 16
+            "tickets": 29,
+            "money": 49,
+            "gap": 20
           }
         ]
       },
@@ -3251,8 +3231,8 @@
             "available": true,
             "tickets_a": 89,
             "tickets_b": 11,
-            "money_a": 84,
-            "money_b": 16
+            "money_a": 85,
+            "money_b": 15
           },
           "spread": {
             "side_a": "DEN (-2.5)",
@@ -3260,17 +3240,17 @@
             "available": true,
             "tickets_a": 75,
             "tickets_b": 25,
-            "money_a": 69,
-            "money_b": 31
+            "money_a": 72,
+            "money_b": 28
           },
           "total": {
             "side_a": "Over (o38.5)",
             "side_b": "Under (u38.5)",
             "available": true,
-            "tickets_a": 48,
-            "tickets_b": 52,
-            "money_a": 43,
-            "money_b": 57
+            "tickets_a": 49,
+            "tickets_b": 51,
+            "money_a": 44,
+            "money_b": 56
           }
         },
         "sharp_signals": []
@@ -3291,19 +3271,19 @@
             "side_a": "HOU (+3.5)",
             "side_b": "GB (-3.5)",
             "available": true,
-            "tickets_a": 29,
-            "tickets_b": 71,
-            "money_a": 34,
-            "money_b": 66
+            "tickets_a": 30,
+            "tickets_b": 70,
+            "money_a": 31,
+            "money_b": 69
           },
           "total": {
             "side_a": "Over (o41.5)",
             "side_b": "Under (u41.5)",
             "available": true,
-            "tickets_a": 65,
-            "tickets_b": 35,
-            "money_a": 62,
-            "money_b": 38
+            "tickets_a": 66,
+            "tickets_b": 34,
+            "money_a": 55,
+            "money_b": 45
           }
         },
         "sharp_signals": []
@@ -3349,72 +3329,6 @@
             "gap": 15
           }
         ]
-      },
-      {
-        "sport": "nhl",
-        "source_event": "nhl/201059110",
-        "away": "Panthers",
-        "home": "Predators",
-        "start_utc": "2027-01-01T19:00:00Z",
-        "markets": {
-          "moneyline": {
-            "side_a": "FLA",
-            "side_b": "NSH",
-            "available": true,
-            "tickets_a": 84,
-            "tickets_b": 16,
-            "money_a": 75,
-            "money_b": 25
-          },
-          "spread": {
-            "side_a": "FLA (-1.5)",
-            "side_b": "NSH (+1.5)",
-            "available": true,
-            "tickets_a": 68,
-            "tickets_b": 32,
-            "money_a": 81,
-            "money_b": 19
-          },
-          "total": {
-            "side_a": "Over (o6.5)",
-            "side_b": "Under (u6.5)",
-            "available": true,
-            "tickets_a": 84,
-            "tickets_b": 16,
-            "money_a": 86,
-            "money_b": 14
-          }
-        },
-        "sharp_signals": []
-      },
-      {
-        "sport": "nhl",
-        "source_event": "nhl/201059240",
-        "away": "Bruins",
-        "home": "Blackhawks",
-        "start_utc": "2027-01-01T20:00:00Z",
-        "markets": {
-          "moneyline": {
-            "side_a": "BOS",
-            "side_b": "CHI",
-            "available": false
-          },
-          "spread": {
-            "side_a": "BOS (-1.5)",
-            "side_b": "CHI (+1.5)",
-            "available": false
-          },
-          "total": {
-            "side_a": "Over (o6.5)",
-            "side_b": "Under (u6.5)",
-            "available": true,
-            "tickets_a": 85,
-            "tickets_b": 15,
-            "money_a": 89,
-            "money_b": 11
-          }
-        },
-        "sharp_signals": []
       },
       {
         "sport": "nhl",
@@ -3511,17 +3425,17 @@
             "side_a": "MIN (-1.5)",
             "side_b": "PIT (+1.5)",
             "available": true,
-            "tickets_a": 67,
-            "tickets_b": 33,
-            "money_a": 72,
-            "money_b": 28
+            "tickets_a": 69,
+            "tickets_b": 31,
+            "money_a": 78,
+            "money_b": 22
           },
           "total": {
             "side_a": "Over (o6.5)",
             "side_b": "Under (u6.5)",
             "available": true,
-            "tickets_a": 73,
-            "tickets_b": 27,
+            "tickets_a": 74,
+            "tickets_b": 26,
             "money_a": 93,
             "money_b": 7
           }
@@ -3531,11 +3445,77 @@
             "market": "total",
             "side": "a",
             "label": "Over (6.5)",
-            "tickets": 73,
+            "tickets": 74,
             "money": 93,
-            "gap": 20
+            "gap": 19
           }
         ]
+      },
+      {
+        "sport": "nhl",
+        "source_event": "nhl/201059110",
+        "away": "Panthers",
+        "home": "Predators",
+        "start_utc": "2027-01-01T19:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "FLA",
+            "side_b": "NSH",
+            "available": true,
+            "tickets_a": 84,
+            "tickets_b": 16,
+            "money_a": 75,
+            "money_b": 25
+          },
+          "spread": {
+            "side_a": "FLA (-1.5)",
+            "side_b": "NSH (+1.5)",
+            "available": true,
+            "tickets_a": 68,
+            "tickets_b": 32,
+            "money_a": 81,
+            "money_b": 19
+          },
+          "total": {
+            "side_a": "Over (o6.5)",
+            "side_b": "Under (u6.5)",
+            "available": true,
+            "tickets_a": 84,
+            "tickets_b": 16,
+            "money_a": 86,
+            "money_b": 14
+          }
+        },
+        "sharp_signals": []
+      },
+      {
+        "sport": "nhl",
+        "source_event": "nhl/201059240",
+        "away": "Bruins",
+        "home": "Blackhawks",
+        "start_utc": "2027-01-01T20:00:00Z",
+        "markets": {
+          "moneyline": {
+            "side_a": "BOS",
+            "side_b": "CHI",
+            "available": false
+          },
+          "spread": {
+            "side_a": "BOS (-1.5)",
+            "side_b": "CHI (+1.5)",
+            "available": false
+          },
+          "total": {
+            "side_a": "Over (o6.5)",
+            "side_b": "Under (u6.5)",
+            "available": true,
+            "tickets_a": 85,
+            "tickets_b": 15,
+            "money_a": 89,
+            "money_b": 11
+          }
+        },
+        "sharp_signals": []
       }
     ]
   }

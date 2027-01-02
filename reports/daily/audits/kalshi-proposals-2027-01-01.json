@@ -1,7 +1,7 @@
 {
-  "proposals": 68,
-  "fixtures_considered": 38,
-  "file": "/home/runner/work/qiso-forecasting/qiso-forecasting/config/contracts.proposed.json",
-  "asks": "/home/runner/work/qiso-forecasting/qiso-forecasting/reports/daily/picks/kalshi_asks-2027-01-01.csv",
+  "proposals": 56,
+  "fixtures_considered": 31,
+  "file": "/workspace/uploaded-system/config/contracts.proposed.json",
+  "asks": "/workspace/uploaded-system/reports/daily/picks/kalshi_asks-2027-01-01.csv",
   "errors": []
 }

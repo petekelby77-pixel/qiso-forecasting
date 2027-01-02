@@ -9270,15 +9270,19 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401929393,2026-12-31,2026-12-31T19:00:00+00:00,cbb,2449,507,83,65,False,North Dakota State Bison,Concordia (NE) Clippers,espn
 401929398,2026-12-31,2026-12-31T19:00:00+00:00,cbb,2437,123350,93,73,False,Omaha Mavericks,Park University Gilbert Buccaneers,espn
 401932056,2026-12-31,2026-12-31T18:00:00+00:00,cbb,47,2075,100,69,False,Howard Bison,Bowie State Bulldogs,espn
-401920284,2027-01-01,2027-01-01T19:00:00+00:00,cbb,2368,2099,82.0,54.0,False,Marist Red Foxes,Canisius Golden Griffins,espn
-401922527,2027-01-01,2027-01-01T22:00:00+00:00,cbb,2057,82,,,False,Belmont Bruins,UIC Flames,espn
-401924031,2027-01-01,2027-01-01T22:00:00+00:00,cbb,2344,2127,,,False,Longwood Lancers,Charleston Southern Buccaneers,espn
-401924032,2027-01-01,2027-01-01T19:00:00+00:00,cbb,2737,2241,90.0,72.0,False,Winthrop Eagles,Gardner-Webb Runnin' Bulldogs,espn
-401924034,2027-01-01,2027-01-01T19:00:00+00:00,cbb,2908,2427,76.0,68.0,False,South Carolina Upstate Spartans,UNC Asheville Bulldogs,espn
-401924768,2027-01-01,2027-01-02T00:00:00+00:00,cbb,2520,2217,,,False,Rider Broncs,Fairfield Stags,espn
-401924783,2027-01-01,2027-01-01T19:00:00+00:00,cbb,2363,2771,68.0,72.0,False,Manhattan Jaspers,Merrimack Warriors,espn
-401924849,2027-01-01,2027-01-01T19:00:00+00:00,cbb,2529,315,89.0,72.0,False,Sacred Heart Pioneers,Niagara Purple Eagles,espn
-401924865,2027-01-01,2027-01-01T19:00:00+00:00,cbb,2514,2612,61.0,60.0,False,Quinnipiac Bobcats,Saint Peter's Peacocks,espn
+401920284,2027-01-01,2027-01-01T19:00:00+00:00,cbb,2368,2099,82,54,False,Marist Red Foxes,Canisius Golden Griffins,espn
+401921197,2027-01-01,2027-01-01T20:00:00+00:00,cbb,2561,314,84,71,False,Siena Saints,Iona Gaels,espn
+401922526,2027-01-01,2027-01-01T21:00:00+00:00,cbb,93,2181,88,67,False,Murray State Racers,Drake Bulldogs,espn
+401922527,2027-01-01,2027-01-01T22:00:00+00:00,cbb,2057,82,78,66,False,Belmont Bruins,UIC Flames,espn
+401924031,2027-01-01,2027-01-01T22:00:00+00:00,cbb,2344,2127,71,75,False,Longwood Lancers,Charleston Southern Buccaneers,espn
+401924032,2027-01-01,2027-01-01T19:00:00+00:00,cbb,2737,2241,90,72,False,Winthrop Eagles,Gardner-Webb Runnin' Bulldogs,espn
+401924033,2027-01-01,2027-01-01T21:00:00+00:00,cbb,2515,2506,77,69,False,Radford Highlanders,Presbyterian Blue Hose,espn
+401924034,2027-01-01,2027-01-01T19:00:00+00:00,cbb,2908,2427,76,68,False,South Carolina Upstate Spartans,UNC Asheville Bulldogs,espn
+401924768,2027-01-01,2027-01-02T00:00:00+00:00,cbb,2520,2217,67,87,False,Rider Broncs,Fairfield Stags,espn
+401924783,2027-01-01,2027-01-01T19:00:00+00:00,cbb,2363,2771,68,72,False,Manhattan Jaspers,Merrimack Warriors,espn
+401924849,2027-01-01,2027-01-01T19:00:00+00:00,cbb,2529,315,89,72,False,Sacred Heart Pioneers,Niagara Purple Eagles,espn
+401924865,2027-01-01,2027-01-01T19:00:00+00:00,cbb,2514,2612,61,60,False,Quinnipiac Bobcats,Saint Peter's Peacocks,espn
+401929294,2027-01-01,2027-01-01T21:00:00+00:00,cbb,328,224,87,57,False,Utah State Aggies,Westminster (UT) Griffins,espn
 401902303,2027-01-02,2027-01-02T21:00:00+00:00,cbb,8,142,,,False,Arkansas Razorbacks,Missouri Tigers,espn
 401902304,2027-01-02,2027-01-02T20:30:00+00:00,cbb,99,2579,,,False,LSU Tigers,South Carolina Gamecocks,espn
 401902305,2027-01-02,2027-01-02T23:00:00+00:00,cbb,344,333,,,False,Mississippi State Bulldogs,Alabama Crimson Tide,espn
@@ -9353,10 +9357,10 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401918103,2027-01-02,2027-01-02T19:00:00+00:00,cbb,221,2390,,,False,Pittsburgh Panthers,Miami Hurricanes,espn
 401918104,2027-01-02,2027-01-02T18:00:00+00:00,cbb,152,228,,,False,NC State Wolfpack,Clemson Tigers,espn
 401918105,2027-01-02,2027-01-02T17:00:00+00:00,cbb,183,59,,,False,Syracuse Orange,Georgia Tech Yellow Jackets,espn
-401918106,2027-01-02,2027-01-02T20:30:00+00:00,cbb,154,259,,,False,Wake Forest Demon Deacons,Virginia Tech Hokies,espn
+401918106,2027-01-02,2027-01-03T01:30:00+00:00,cbb,154,259,,,False,Wake Forest Demon Deacons,Virginia Tech Hokies,espn
 401918107,2027-01-02,2027-01-02T21:00:00+00:00,cbb,103,153,,,False,Boston College Eagles,North Carolina Tar Heels,espn
 401919596,2027-01-02,2027-01-02T19:00:00+00:00,cbb,2130,2115,,,False,Chicago State Cougars,Central Connecticut Blue Devils,espn
-401919793,2027-01-02,2027-01-02T19:00:00+00:00,cbb,112358,2330,,,False,Long Island University Sharks,Le Moyne Dolphins,espn
+401919793,2027-01-02,2027-01-02T18:00:00+00:00,cbb,112358,2330,,,False,Long Island University Sharks,Le Moyne Dolphins,espn
 401919835,2027-01-02,2027-01-02T18:00:00+00:00,cbb,2441,2385,,,False,New Haven Chargers,Mercyhurst Lakers,espn
 401919856,2027-01-02,2027-01-02T19:00:00+00:00,cbb,284,2681,,,False,Stonehill Skyhawks,Wagner Seahawks,espn
 401920584,2027-01-02,2027-01-02T19:00:00+00:00,cbb,305,2507,,,False,DePaul Blue Demons,Providence Friars,espn
@@ -9401,9 +9405,9 @@ event_id,date,start_utc,sport,home_team,away_team,home_score,away_score,neutral_
 401925020,2027-01-02,2027-01-03T01:00:00+00:00,cbb,2377,2320,,,False,McNeese Cowboys,Lamar Cardinals,espn
 401925054,2027-01-02,2027-01-02T21:30:00+00:00,cbb,2466,2443,,,False,Northwestern State Demons,LSU New Orleans Privateers,espn
 401925103,2027-01-02,2027-01-02T22:30:00+00:00,cbb,292,357,,,False,UT Rio Grande Valley Vaqueros,Texas A&M-Corpus Christi Islanders,espn
-401925636,2027-01-02,2027-01-02T22:00:00+00:00,cbb,2154,2169,,,False,Coppin State Eagles,Delaware State Hornets,espn
+401925636,2027-01-02,2027-01-02T21:30:00+00:00,cbb,2154,2169,,,False,Coppin State Eagles,Delaware State Hornets,espn
 401925645,2027-01-02,2027-01-02T22:00:00+00:00,cbb,2010,2029,,,False,Alabama A&M Bulldogs,Arkansas-Pine Bluff Golden Lions,espn
-401925668,2027-01-02,2027-01-02T20:00:00+00:00,cbb,2011,2400,,,False,Alabama State Hornets,Mississippi Valley State Delta Devils,espn
+401925668,2027-01-02,2027-01-02T21:00:00+00:00,cbb,2011,2400,,,False,Alabama State Hornets,Mississippi Valley State Delta Devils,espn
 401925719,2027-01-02,2027-01-02T20:30:00+00:00,cbb,50,2065,,,False,Florida A&M Rattlers,Bethune-Cookman Wildcats,espn
 401925845,2027-01-02,2027-01-02T21:00:00+00:00,cbb,2415,2379,,,False,Morgan State Bears,Maryland Eastern Shore Hawks,espn
 401925904,2027-01-02,2027-01-02T19:00:00+00:00,cbb,2450,2428,,,False,Norfolk State Spartans,North Carolina Central Eagles,espn

@@ -3,7 +3,7 @@
  "day": "2027-01-01",
  "previous_day": "2026-12-30",
  "counts": {
-  "added": 192,
+  "added": 182,
   "dropped": 141,
   "flipped": 0,
   "gate_gained": 0,
@@ -14,28 +14,10 @@
  "changes": {
   "added": [
    {
-    "game": "Charleston Southern Buccaneers @ Longwood Lancers",
+    "game": "Rutgers Scarlet Knights @ Purdue Boilermakers",
     "sport": "CBB",
-    "event_id": "401924031",
-    "text": "Longwood Lancers"
-   },
-   {
-    "game": "UIC Flames @ Belmont Bruins",
-    "sport": "CBB",
-    "event_id": "401922527",
-    "text": "Belmont Bruins"
-   },
-   {
-    "game": "Fairfield Stags @ Rider Broncs",
-    "sport": "CBB",
-    "event_id": "401924768",
-    "text": "Fairfield Stags"
-   },
-   {
-    "game": "Kansas State Wildcats @ Baylor Bears",
-    "sport": "CBB",
-    "event_id": "401922772",
-    "text": "Baylor Bears"
+    "event_id": "401921898",
+    "text": "Purdue Boilermakers"
    },
    {
     "game": "Arizona Wildcats @ Iowa State Cyclones",
@@ -50,10 +32,10 @@
     "text": "Cincinnati Bearcats"
    },
    {
-    "game": "Rutgers Scarlet Knights @ Purdue Boilermakers",
+    "game": "Kansas State Wildcats @ Baylor Bears",
     "sport": "CBB",
-    "event_id": "401921898",
-    "text": "Purdue Boilermakers"
+    "event_id": "401922772",
+    "text": "Baylor Bears"
    },
    {
     "game": "Ohio State Buckeyes @ Iowa Hawkeyes",
@@ -92,6 +74,12 @@
     "text": "VCU Rams"
    },
    {
+    "game": "South Alabama Jaguars @ App State Mountaineers",
+    "sport": "CBB",
+    "event_id": "401911964",
+    "text": "App State Mountaineers"
+   },
+   {
     "game": "VMI Keydets @ Western Carolina Catamounts",
     "sport": "CBB",
     "event_id": "401911843",
@@ -104,28 +92,28 @@
     "text": "Chattanooga Mocs"
    },
    {
-    "game": "South Alabama Jaguars @ App State Mountaineers",
-    "sport": "CBB",
-    "event_id": "401911964",
-    "text": "App State Mountaineers"
-   },
-   {
     "game": "UL Monroe Warhawks @ Coastal Carolina Chanticleers",
     "sport": "CBB",
     "event_id": "401911965",
     "text": "Coastal Carolina Chanticleers"
    },
    {
-    "game": "NJIT Highlanders @ UMBC Retrievers",
-    "sport": "CBB",
-    "event_id": "401913274",
-    "text": "UMBC Retrievers"
-   },
-   {
     "game": "Louisiana Ragin' Cajuns @ Georgia State Panthers",
     "sport": "CBB",
     "event_id": "401911967",
     "text": "Georgia State Panthers"
+   },
+   {
+    "game": "Clemson Tigers @ NC State Wolfpack",
+    "sport": "CBB",
+    "event_id": "401918104",
+    "text": "NC State Wolfpack"
+   },
+   {
+    "game": "NJIT Highlanders @ UMBC Retrievers",
+    "sport": "CBB",
+    "event_id": "401913274",
+    "text": "UMBC Retrievers"
    },
    {
     "game": "Georgia Bulldogs @ Ole Miss Rebels",
@@ -146,10 +134,10 @@
     "text": "New Haven Chargers"
    },
    {
-    "game": "Clemson Tigers @ NC State Wolfpack",
+    "game": "Le Moyne Dolphins @ Long Island University Sharks",
     "sport": "CBB",
-    "event_id": "401918104",
-    "text": "NC State Wolfpack"
+    "event_id": "401919793",
+    "text": "Le Moyne Dolphins"
    },
    {
     "game": "West Virginia Mountaineers @ Kansas Jayhawks",
@@ -176,10 +164,10 @@
     "text": "Temple Owls"
    },
    {
-    "game": "East Carolina Pirates @ UAB Blazers",
+    "game": "North Carolina Central Eagles @ Norfolk State Spartans",
     "sport": "CBB",
-    "event_id": "401927637",
-    "text": "UAB Blazers"
+    "event_id": "401925904",
+    "text": "Norfolk State Spartans"
    },
    {
     "game": "Boston University Terriers @ Lehigh Mountain Hawks",
@@ -212,16 +200,16 @@
     "text": "Oregon Ducks"
    },
    {
+    "game": "East Carolina Pirates @ UAB Blazers",
+    "sport": "CBB",
+    "event_id": "401927637",
+    "text": "UAB Blazers"
+   },
+   {
     "game": "Washington Huskies @ Michigan Wolverines",
     "sport": "CBB",
     "event_id": "401921895",
     "text": "Michigan Wolverines"
-   },
-   {
-    "game": "North Carolina Central Eagles @ Norfolk State Spartans",
-    "sport": "CBB",
-    "event_id": "401925904",
-    "text": "Norfolk State Spartans"
    },
    {
     "game": "Holy Cross Crusaders @ American University Eagles",
@@ -242,12 +230,6 @@
     "text": "DePaul Blue Demons"
    },
    {
-    "game": "Wagner Seahawks @ Stonehill Skyhawks",
-    "sport": "CBB",
-    "event_id": "401919856",
-    "text": "Stonehill Skyhawks"
-   },
-   {
     "game": "Stony Brook Seawolves @ Hofstra Pride",
     "sport": "CBB",
     "event_id": "401905217",
@@ -260,10 +242,10 @@
     "text": "Drexel Dragons"
    },
    {
-    "game": "Le Moyne Dolphins @ Long Island University Sharks",
+    "game": "Wagner Seahawks @ Stonehill Skyhawks",
     "sport": "CBB",
-    "event_id": "401919793",
-    "text": "Le Moyne Dolphins"
+    "event_id": "401919856",
+    "text": "Stonehill Skyhawks"
    },
    {
     "game": "Central Connecticut Blue Devils @ Chicago State Cougars",
@@ -362,12 +344,6 @@
     "text": "Davidson Wildcats"
    },
    {
-    "game": "Mississippi Valley State Delta Devils @ Alabama State Hornets",
-    "sport": "CBB",
-    "event_id": "401925668",
-    "text": "Alabama State Hornets"
-   },
-   {
     "game": "Southern Illinois Salukis @ Valparaiso Beacons",
     "sport": "CBB",
     "event_id": "401922530",
@@ -404,16 +380,10 @@
     "text": "LSU Tigers"
    },
    {
-    "game": "Asbury Eagles @ Morehead State Eagles",
+    "game": "Bethune-Cookman Wildcats @ Florida A&M Rattlers",
     "sport": "CBB",
-    "event_id": "401920971",
-    "text": "Morehead State Eagles"
-   },
-   {
-    "game": "Virginia Tech Hokies @ Wake Forest Demon Deacons",
-    "sport": "CBB",
-    "event_id": "401918106",
-    "text": "Wake Forest Demon Deacons"
+    "event_id": "401925719",
+    "text": "Florida A&M Rattlers"
    },
    {
     "game": "Florida International Panthers @ Sam Houston Bearkats",
@@ -422,10 +392,10 @@
     "text": "Florida International Panthers"
    },
    {
-    "game": "Bethune-Cookman Wildcats @ Florida A&M Rattlers",
+    "game": "Asbury Eagles @ Morehead State Eagles",
     "sport": "CBB",
-    "event_id": "401925719",
-    "text": "Florida A&M Rattlers"
+    "event_id": "401920971",
+    "text": "Morehead State Eagles"
    },
    {
     "game": "Michigan State Spartans @ Nebraska Cornhuskers",
@@ -434,16 +404,10 @@
     "text": "Nebraska Cornhuskers"
    },
    {
-    "game": "Portland State Vikings @ Montana Grizzlies",
+    "game": "Tennessee Tech Golden Eagles @ Furman Paladins",
     "sport": "CBB",
-    "event_id": "401913434",
-    "text": "Portland State Vikings"
-   },
-   {
-    "game": "Jackson State Tigers @ Alcorn State Braves",
-    "sport": "CBB",
-    "event_id": "401921042",
-    "text": "Alcorn State Braves"
+    "event_id": "401911841",
+    "text": "Tennessee Tech Golden Eagles"
    },
    {
     "game": "North Carolina Tar Heels @ Boston College Eagles",
@@ -464,6 +428,12 @@
     "text": "UC Santa Barbara Gauchos"
    },
    {
+    "game": "Portland State Vikings @ Montana Grizzlies",
+    "sport": "CBB",
+    "event_id": "401913434",
+    "text": "Portland State Vikings"
+   },
+   {
     "game": "Maine Black Bears @ Bryant Bulldogs",
     "sport": "CBB",
     "event_id": "401913271",
@@ -474,12 +444,6 @@
     "sport": "CBB",
     "event_id": "401911969",
     "text": "Arkansas State Red Wolves"
-   },
-   {
-    "game": "Tennessee Tech Golden Eagles @ Furman Paladins",
-    "sport": "CBB",
-    "event_id": "401911841",
-    "text": "Tennessee Tech Golden Eagles"
    },
    {
     "game": "Missouri State Bears @ New Mexico State Aggies",
@@ -500,6 +464,12 @@
     "text": "Arkansas Razorbacks"
    },
    {
+    "game": "Jackson State Tigers @ Alcorn State Braves",
+    "sport": "CBB",
+    "event_id": "401921042",
+    "text": "Alcorn State Braves"
+   },
+   {
     "game": "Utah Utes @ UCF Knights",
     "sport": "CBB",
     "event_id": "401922775",
@@ -510,12 +480,6 @@
     "sport": "CBB",
     "event_id": "401925845",
     "text": "Morgan State Bears"
-   },
-   {
-    "game": "Saint Joseph's Hawks @ George Washington Revolutionaries",
-    "sport": "CBB",
-    "event_id": "401927221",
-    "text": "George Washington Revolutionaries"
    },
    {
     "game": "Kentucky Wildcats @ Oklahoma Sooners",
@@ -530,10 +494,22 @@
     "text": "Saint Louis Billikens"
    },
    {
+    "game": "Saint Joseph's Hawks @ George Washington Revolutionaries",
+    "sport": "CBB",
+    "event_id": "401927221",
+    "text": "George Washington Revolutionaries"
+   },
+   {
     "game": "Fordham Rams @ La Salle Explorers",
     "sport": "CBB",
     "event_id": "401927218",
     "text": "Fordham Rams"
+   },
+   {
+    "game": "Mississippi Valley State Delta Devils @ Alabama State Hornets",
+    "sport": "CBB",
+    "event_id": "401925668",
+    "text": "Alabama State Hornets"
    },
    {
     "game": "Tennessee State Tigers @ Eastern Illinois Panthers",
@@ -566,6 +542,12 @@
     "text": "Howard Bison"
    },
    {
+    "game": "Delaware State Hornets @ Coppin State Eagles",
+    "sport": "CBB",
+    "event_id": "401925636",
+    "text": "Coppin State Eagles"
+   },
+   {
     "game": "LSU New Orleans Privateers @ Northwestern State Demons",
     "sport": "CBB",
     "event_id": "401925054",
@@ -584,22 +566,16 @@
     "text": "SIU Edwardsville Cougars"
    },
    {
-    "game": "Southern Jaguars @ Texas Southern Tigers",
-    "sport": "CBB",
-    "event_id": "401928364",
-    "text": "Texas Southern Tigers"
-   },
-   {
     "game": "Ozark Christian Ambassadors @ South Dakota Coyotes",
     "sport": "CBB",
     "event_id": "401929408",
     "text": "South Dakota Coyotes"
    },
    {
-    "game": "Indiana State Sycamores @ Illinois State Redbirds",
+    "game": "Southern Jaguars @ Texas Southern Tigers",
     "sport": "CBB",
-    "event_id": "401922529",
-    "text": "Illinois State Redbirds"
+    "event_id": "401928364",
+    "text": "Texas Southern Tigers"
    },
    {
     "game": "Arkansas-Pine Bluff Golden Lions @ Alabama A&M Bulldogs",
@@ -608,10 +584,10 @@
     "text": "Alabama A&M Bulldogs"
    },
    {
-    "game": "Delaware State Hornets @ Coppin State Eagles",
+    "game": "Indiana State Sycamores @ Illinois State Redbirds",
     "sport": "CBB",
-    "event_id": "401925636",
-    "text": "Coppin State Eagles"
+    "event_id": "401922529",
+    "text": "Illinois State Redbirds"
    },
    {
     "game": "North Florida Ospreys @ Tarleton State Texans",
@@ -620,16 +596,16 @@
     "text": "Tarleton State Texans"
    },
    {
-    "game": "Hawai'i Rainbow Warriors @ San José State Spartans",
+    "game": "Army Black Knights @ Loyola Maryland Greyhounds",
     "sport": "CBB",
-    "event_id": "401911422",
-    "text": "San José State Spartans"
+    "event_id": "401921272",
+    "text": "Loyola Maryland Greyhounds"
    },
    {
-    "game": "North Alabama Lions @ Lipscomb Bisons",
+    "game": "East Tennessee State Buccaneers @ Samford Bulldogs",
     "sport": "CBB",
-    "event_id": "401920715",
-    "text": "Lipscomb Bisons"
+    "event_id": "401911840",
+    "text": "Samford Bulldogs"
    },
    {
     "game": "Southern Utah Thunderbirds @ Idaho Vandals",
@@ -644,10 +620,10 @@
     "text": "Eastern Washington Eagles"
    },
    {
-    "game": "East Tennessee State Buccaneers @ Samford Bulldogs",
+    "game": "Hawai'i Rainbow Warriors @ San José State Spartans",
     "sport": "CBB",
-    "event_id": "401911840",
-    "text": "Samford Bulldogs"
+    "event_id": "401911422",
+    "text": "San José State Spartans"
    },
    {
     "game": "Western Kentucky Hilltoppers @ Jacksonville State Gamecocks",
@@ -656,10 +632,10 @@
     "text": "Western Kentucky Hilltoppers"
    },
    {
-    "game": "Army Black Knights @ Loyola Maryland Greyhounds",
+    "game": "North Alabama Lions @ Lipscomb Bisons",
     "sport": "CBB",
-    "event_id": "401921272",
-    "text": "Loyola Maryland Greyhounds"
+    "event_id": "401920715",
+    "text": "Lipscomb Bisons"
    },
    {
     "game": "Dakota Wesleyan Tigers @ South Dakota State Jackrabbits",
@@ -674,16 +650,16 @@
     "text": "Prairie View A&M Panthers"
    },
    {
-    "game": "SE Louisiana Lions @ Stephen F. Austin Lumberjacks",
-    "sport": "CBB",
-    "event_id": "401920824",
-    "text": "Stephen F. Austin Lumberjacks"
-   },
-   {
     "game": "Texas A&M-Corpus Christi Islanders @ UT Rio Grande Valley Vaqueros",
     "sport": "CBB",
     "event_id": "401925103",
     "text": "UT Rio Grande Valley Vaqueros"
+   },
+   {
+    "game": "SE Louisiana Lions @ Stephen F. Austin Lumberjacks",
+    "sport": "CBB",
+    "event_id": "401920824",
+    "text": "Stephen F. Austin Lumberjacks"
    },
    {
     "game": "Florida Gators @ Texas Longhorns",
@@ -776,12 +752,6 @@
     "text": "UNC Wilmington Seahawks"
    },
    {
-    "game": "North Dakota Fighting Hawks @ UNLV Rebels",
-    "sport": "CBB",
-    "event_id": "401924917",
-    "text": "UNLV Rebels"
-   },
-   {
     "game": "Colorado Buffaloes @ Oklahoma State Cowboys",
     "sport": "CBB",
     "event_id": "401922771",
@@ -812,22 +782,28 @@
     "text": "Montana State Bobcats"
    },
    {
-    "game": "Lamar Cardinals @ McNeese Cowboys",
-    "sport": "CBB",
-    "event_id": "401925020",
-    "text": "McNeese Cowboys"
-   },
-   {
     "game": "New Mexico Lobos @ UTEP Miners",
     "sport": "CBB",
     "event_id": "401911537",
     "text": "New Mexico Lobos"
    },
    {
+    "game": "North Dakota Fighting Hawks @ UNLV Rebels",
+    "sport": "CBB",
+    "event_id": "401924917",
+    "text": "UNLV Rebels"
+   },
+   {
     "game": "Grand Canyon Lopes @ UC Davis Aggies",
     "sport": "CBB",
     "event_id": "401911403",
     "text": "Grand Canyon Lopes"
+   },
+   {
+    "game": "Lamar Cardinals @ McNeese Cowboys",
+    "sport": "CBB",
+    "event_id": "401925020",
+    "text": "McNeese Cowboys"
    },
    {
     "game": "Oklahoma Panhandle PANHANDLE ST @ Oral Roberts Golden Eagles",
@@ -842,16 +818,16 @@
     "text": "Vanderbilt Commodores"
    },
    {
-    "game": "TCU Horned Frogs @ Houston Cougars",
-    "sport": "CBB",
-    "event_id": "401922773",
-    "text": "Houston Cougars"
-   },
-   {
     "game": "Illinois Fighting Illini @ Wisconsin Badgers",
     "sport": "CBB",
     "event_id": "401921836",
     "text": "Illinois Fighting Illini"
+   },
+   {
+    "game": "TCU Horned Frogs @ Houston Cougars",
+    "sport": "CBB",
+    "event_id": "401922773",
+    "text": "Houston Cougars"
    },
    {
     "game": "Nevada Wolf Pack @ Wyoming Cowboys",
@@ -864,6 +840,12 @@
     "sport": "CBB",
     "event_id": "401902307",
     "text": "Texas A&M Aggies"
+   },
+   {
+    "game": "Virginia Tech Hokies @ Wake Forest Demon Deacons",
+    "sport": "CBB",
+    "event_id": "401918106",
+    "text": "Wake Forest Demon Deacons"
    },
    {
     "game": "UC San Diego Tritons @ Long Beach State Beach",
@@ -924,42 +906,6 @@
     "sport": "CFB",
     "event_id": "401874395",
     "text": "LSU Tigers"
-   },
-   {
-    "game": "San Antonio Spurs @ Washington Wizards",
-    "sport": "NBA",
-    "event_id": "401910235",
-    "text": "San Antonio Spurs"
-   },
-   {
-    "game": "Orlando Magic @ Detroit Pistons",
-    "sport": "NBA",
-    "event_id": "401910236",
-    "text": "Detroit Pistons"
-   },
-   {
-    "game": "LA Clippers @ Toronto Raptors",
-    "sport": "NBA",
-    "event_id": "401910237",
-    "text": "Toronto Raptors"
-   },
-   {
-    "game": "Philadelphia 76ers @ Milwaukee Bucks",
-    "sport": "NBA",
-    "event_id": "401910238",
-    "text": "Philadelphia 76ers"
-   },
-   {
-    "game": "Dallas Mavericks @ Houston Rockets",
-    "sport": "NBA",
-    "event_id": "401910239",
-    "text": "Houston Rockets"
-   },
-   {
-    "game": "Boston Celtics @ Utah Jazz",
-    "sport": "NBA",
-    "event_id": "401910240",
-    "text": "Boston Celtics"
    },
    {
     "game": "Cleveland Cavaliers @ Charlotte Hornets",
@@ -1034,12 +980,6 @@
     "text": "Kansas City Chiefs"
    },
    {
-    "game": "Minnesota Wild @ Pittsburgh Penguins",
-    "sport": "NHL",
-    "event_id": "401893046",
-    "text": "Minnesota Wild"
-   },
-   {
     "game": "Montreal Canadiens @ Florida Panthers",
     "sport": "NHL",
     "event_id": "401893048",
@@ -1052,16 +992,16 @@
     "text": "Edmonton Oilers"
    },
    {
-    "game": "Toronto Maple Leafs @ San Jose Sharks",
-    "sport": "NHL",
-    "event_id": "401893055",
-    "text": "San Jose Sharks"
-   },
-   {
     "game": "Calgary Flames @ Winnipeg Jets",
     "sport": "NHL",
     "event_id": "401893054",
     "text": "Winnipeg Jets"
+   },
+   {
+    "game": "Toronto Maple Leafs @ San Jose Sharks",
+    "sport": "NHL",
+    "event_id": "401893055",
+    "text": "San Jose Sharks"
    },
    {
     "game": "St. Louis Blues @ Minnesota Wild",
@@ -2170,22 +2110,22 @@
    "generated_at_utc": "2026-12-30T15:05:08+00:00"
   },
   "current": {
-   "w": 1367,
-   "l": 555,
+   "w": 1374,
+   "l": 558,
    "pct": 71.1,
-   "last": "2026-12-31",
-   "generated_at_utc": "2027-01-01T21:26:28+00:00"
+   "last": "2027-01-01",
+   "generated_at_utc": "2027-01-02T04:59:41+00:00"
   },
-  "wins": 85,
-  "losses": 53,
+  "wins": 92,
+  "losses": 56,
   "pct": -0.8
  },
  "current_record": {
-  "w": 1367,
-  "l": 555,
+  "w": 1374,
+  "l": 558,
   "pct": 71.1,
-  "last": "2026-12-31",
-  "generated_at_utc": "2027-01-01T21:26:28+00:00"
+  "last": "2027-01-01",
+  "generated_at_utc": "2027-01-02T04:59:41+00:00"
  },
  "baseline": {
   "day": "2026-12-30",
@@ -4264,94 +4204,6 @@
   }
  },
  "snapshot": {
-  "CBB:401924031": {
-   "sport": "CBB",
-   "event_id": "401924031",
-   "game": "Charleston Southern Buccaneers @ Longwood Lancers",
-   "start_pt": "2027-01-01 14:00 PST",
-   "pick": "Longwood Lancers",
-   "headline": "Longwood Lancers",
-   "total": "",
-   "edge": -3.28,
-   "edge_pass": false,
-   "home_spread": -4.5,
-   "market_total": 162.5,
-   "flags": {}
-  },
-  "CBB:401922527": {
-   "sport": "CBB",
-   "event_id": "401922527",
-   "game": "UIC Flames @ Belmont Bruins",
-   "start_pt": "2027-01-01 14:00 PST",
-   "pick": "Belmont Bruins",
-   "headline": "Belmont Bruins",
-   "total": "",
-   "edge": 28.44,
-   "edge_pass": false,
-   "home_spread": 1.5,
-   "market_total": 134.5,
-   "flags": {
-    "market_disagree": "Market disagrees (QISO 76% vs market 48% (+28 pts); spread gap 11.6)"
-   }
-  },
-  "CBB:401924768": {
-   "sport": "CBB",
-   "event_id": "401924768",
-   "game": "Fairfield Stags @ Rider Broncs",
-   "start_pt": "2027-01-01 16:00 PST",
-   "pick": "Fairfield Stags",
-   "headline": "Fairfield Stags",
-   "total": "",
-   "edge": -11.8,
-   "edge_pass": false,
-   "home_spread": 9.5,
-   "market_total": 138.5,
-   "flags": {}
-  },
-  "CBB:401922772": {
-   "sport": "CBB",
-   "event_id": "401922772",
-   "game": "Kansas State Wildcats @ Baylor Bears",
-   "start_pt": "2027-01-02 09:00 PST",
-   "pick": "Baylor Bears",
-   "headline": "Baylor Bears",
-   "total": "Over",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": -15.5,
-   "market_total": 152.5,
-   "flags": {}
-  },
-  "CBB:401922769": {
-   "sport": "CBB",
-   "event_id": "401922769",
-   "game": "Arizona Wildcats @ Iowa State Cyclones",
-   "start_pt": "2027-01-02 09:00 PST",
-   "pick": "Iowa State Cyclones",
-   "headline": "Iowa State Cyclones",
-   "total": "Over",
-   "edge": -1.41,
-   "edge_pass": false,
-   "home_spread": -1.5,
-   "market_total": 150.5,
-   "flags": {}
-  },
-  "CBB:401922774": {
-   "sport": "CBB",
-   "event_id": "401922774",
-   "game": "Texas Tech Red Raiders @ Cincinnati Bearcats",
-   "start_pt": "2027-01-02 09:00 PST",
-   "pick": "Cincinnati Bearcats",
-   "headline": "Cincinnati Bearcats",
-   "total": "Under",
-   "edge": 19.2,
-   "edge_pass": false,
-   "home_spread": -1.5,
-   "market_total": 137.5,
-   "flags": {
-    "market_disagree": "Market disagrees (QISO 72% vs market 52% (+19 pts); spread gap 6.9)"
-   }
-  },
   "CBB:401921898": {
    "sport": "CBB",
    "event_id": "401921898",
@@ -4366,6 +4218,50 @@
    "market_total": 149.5,
    "flags": {}
   },
+  "CBB:401922769": {
+   "sport": "CBB",
+   "event_id": "401922769",
+   "game": "Arizona Wildcats @ Iowa State Cyclones",
+   "start_pt": "2027-01-02 09:00 PST",
+   "pick": "Iowa State Cyclones",
+   "headline": "Iowa State Cyclones",
+   "total": "Over",
+   "edge": -7.3,
+   "edge_pass": false,
+   "home_spread": -3.5,
+   "market_total": 149.5,
+   "flags": {}
+  },
+  "CBB:401922774": {
+   "sport": "CBB",
+   "event_id": "401922774",
+   "game": "Texas Tech Red Raiders @ Cincinnati Bearcats",
+   "start_pt": "2027-01-02 09:00 PST",
+   "pick": "Cincinnati Bearcats",
+   "headline": "Cincinnati Bearcats",
+   "total": "Under",
+   "edge": 19.2,
+   "edge_pass": false,
+   "home_spread": -1.5,
+   "market_total": 138.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 72% vs market 52% (+19 pts); spread gap 6.9)"
+   }
+  },
+  "CBB:401922772": {
+   "sport": "CBB",
+   "event_id": "401922772",
+   "game": "Kansas State Wildcats @ Baylor Bears",
+   "start_pt": "2027-01-02 09:00 PST",
+   "pick": "Baylor Bears",
+   "headline": "Baylor Bears",
+   "total": "Over",
+   "edge": -7.09,
+   "edge_pass": false,
+   "home_spread": -14.5,
+   "market_total": 154.5,
+   "flags": {}
+  },
   "CBB:401921893": {
    "sport": "CBB",
    "event_id": "401921893",
@@ -4374,10 +4270,10 @@
    "pick": "Iowa Hawkeyes",
    "headline": "Iowa Hawkeyes",
    "total": "",
-   "edge": -0.82,
+   "edge": -2.55,
    "edge_pass": false,
    "home_spread": -3.5,
-   "market_total": 142.5,
+   "market_total": 141.5,
    "flags": {}
   },
   "CBB:401920585": {
@@ -4388,10 +4284,10 @@
    "pick": "Xavier Musketeers",
    "headline": "Xavier Musketeers",
    "total": "Over",
-   "edge": -8.92,
+   "edge": -8.25,
    "edge_pass": false,
    "home_spread": -7.5,
-   "market_total": 140.5,
+   "market_total": 141.5,
    "flags": {}
   },
   "CBB:401918105": {
@@ -4401,11 +4297,11 @@
    "start_pt": "2027-01-02 09:00 PST",
    "pick": "Syracuse Orange",
    "headline": "Syracuse Orange",
-   "total": "Over",
-   "edge": null,
+   "total": "",
+   "edge": 1.33,
    "edge_pass": false,
-   "home_spread": -15.5,
-   "market_total": 150.5,
+   "home_spread": -16.5,
+   "market_total": 148.5,
    "flags": {}
   },
   "CBB:401905219": {
@@ -4416,10 +4312,10 @@
    "pick": "Campbell Fighting Camels",
    "headline": "Campbell Fighting Camels",
    "total": "",
-   "edge": 13.68,
+   "edge": 8.77,
    "edge_pass": true,
-   "home_spread": -1.5,
-   "market_total": 138.5,
+   "home_spread": -2.5,
+   "market_total": 139.5,
    "flags": {}
   },
   "CBB:401913273": {
@@ -4430,11 +4326,13 @@
    "pick": "UMass Lowell River Hawks",
    "headline": "UMass Lowell River Hawks",
    "total": "",
-   "edge": null,
+   "edge": 26.09,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -7.5,
+   "market_total": 137.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 98% vs market 72% (+26 pts); spread gap 22.9)"
+   }
   },
   "CBB:401927217": {
    "sport": "CBB",
@@ -4444,38 +4342,10 @@
    "pick": "VCU Rams",
    "headline": "VCU Rams",
    "total": "",
-   "edge": null,
+   "edge": -4.44,
    "edge_pass": false,
    "home_spread": -14.5,
    "market_total": 144.5,
-   "flags": {}
-  },
-  "CBB:401911843": {
-   "sport": "CBB",
-   "event_id": "401911843",
-   "game": "VMI Keydets @ Western Carolina Catamounts",
-   "start_pt": "2027-01-02 10:00 PST",
-   "pick": "Western Carolina Catamounts",
-   "headline": "Western Carolina Catamounts",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401911839": {
-   "sport": "CBB",
-   "event_id": "401911839",
-   "game": "Chattanooga Mocs @ The Citadel Bulldogs",
-   "start_pt": "2027-01-02 10:00 PST",
-   "pick": "Chattanooga Mocs",
-   "headline": "Chattanooga Mocs",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
    "flags": {}
   },
   "CBB:401911964": {
@@ -4486,10 +4356,38 @@
    "pick": "App State Mountaineers",
    "headline": "App State Mountaineers",
    "total": "",
-   "edge": null,
+   "edge": 0.35,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -5.5,
+   "market_total": 134.5,
+   "flags": {}
+  },
+  "CBB:401911843": {
+   "sport": "CBB",
+   "event_id": "401911843",
+   "game": "VMI Keydets @ Western Carolina Catamounts",
+   "start_pt": "2027-01-02 10:00 PST",
+   "pick": "Western Carolina Catamounts",
+   "headline": "Western Carolina Catamounts",
+   "total": "Over",
+   "edge": -3.02,
+   "edge_pass": false,
+   "home_spread": -8.5,
+   "market_total": 147.5,
+   "flags": {}
+  },
+  "CBB:401911839": {
+   "sport": "CBB",
+   "event_id": "401911839",
+   "game": "Chattanooga Mocs @ The Citadel Bulldogs",
+   "start_pt": "2027-01-02 10:00 PST",
+   "pick": "Chattanooga Mocs",
+   "headline": "Chattanooga Mocs",
+   "total": "",
+   "edge": -8.08,
+   "edge_pass": false,
+   "home_spread": 6.5,
+   "market_total": 145.5,
    "flags": {}
   },
   "CBB:401911965": {
@@ -4500,25 +4398,13 @@
    "pick": "Coastal Carolina Chanticleers",
    "headline": "Coastal Carolina Chanticleers",
    "total": "",
-   "edge": null,
+   "edge": 17.94,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401913274": {
-   "sport": "CBB",
-   "event_id": "401913274",
-   "game": "NJIT Highlanders @ UMBC Retrievers",
-   "start_pt": "2027-01-02 10:00 PST",
-   "pick": "UMBC Retrievers",
-   "headline": "UMBC Retrievers",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -9.5,
+   "market_total": 146.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 96% vs market 78% (+18 pts); spread gap 16.9)"
+   }
   },
   "CBB:401911967": {
    "sport": "CBB",
@@ -4528,52 +4414,10 @@
    "pick": "Georgia State Panthers",
    "headline": "Georgia State Panthers",
    "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401902308": {
-   "sport": "CBB",
-   "event_id": "401902308",
-   "game": "Georgia Bulldogs @ Ole Miss Rebels",
-   "start_pt": "2027-01-02 10:00 PST",
-   "pick": "Ole Miss Rebels",
-   "headline": "Ole Miss Rebels",
-   "total": "",
-   "edge": -13.72,
-   "edge_pass": false,
-   "home_spread": -8.5,
-   "market_total": 148.5,
-   "flags": {}
-  },
-  "CBB:401920781": {
-   "sport": "CBB",
-   "event_id": "401920781",
-   "game": "Colgate Raiders @ Lafayette Leopards",
-   "start_pt": "2027-01-02 10:00 PST",
-   "pick": "Colgate Raiders",
-   "headline": "Colgate Raiders",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401919835": {
-   "sport": "CBB",
-   "event_id": "401919835",
-   "game": "Mercyhurst Lakers @ New Haven Chargers",
-   "start_pt": "2027-01-02 10:00 PST",
-   "pick": "New Haven Chargers",
-   "headline": "New Haven Chargers",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "edge": 8.58,
+   "edge_pass": true,
+   "home_spread": -6.5,
+   "market_total": 131.5,
    "flags": {}
   },
   "CBB:401918104": {
@@ -4584,13 +4428,89 @@
    "pick": "NC State Wolfpack",
    "headline": "NC State Wolfpack",
    "total": "",
-   "edge": 12.02,
+   "edge": 11.95,
    "edge_pass": false,
-   "home_spread": -8.5,
-   "market_total": 140.5,
+   "home_spread": -7.5,
+   "market_total": 138.5,
    "flags": {
-    "market_disagree": "Market disagrees (QISO 87% vs market 75% (+12 pts); spread gap 7.8)"
+    "market_disagree": "Market disagrees (QISO 87% vs market 75% (+12 pts); spread gap 8.8)"
    }
+  },
+  "CBB:401913274": {
+   "sport": "CBB",
+   "event_id": "401913274",
+   "game": "NJIT Highlanders @ UMBC Retrievers",
+   "start_pt": "2027-01-02 10:00 PST",
+   "pick": "UMBC Retrievers",
+   "headline": "UMBC Retrievers",
+   "total": "Under",
+   "edge": 19.12,
+   "edge_pass": false,
+   "home_spread": -3.5,
+   "market_total": 141.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 79% vs market 60% (+19 pts); spread gap 8.2)"
+   }
+  },
+  "CBB:401902308": {
+   "sport": "CBB",
+   "event_id": "401902308",
+   "game": "Georgia Bulldogs @ Ole Miss Rebels",
+   "start_pt": "2027-01-02 10:00 PST",
+   "pick": "Ole Miss Rebels",
+   "headline": "Ole Miss Rebels",
+   "total": "Over",
+   "edge": -15.02,
+   "edge_pass": false,
+   "home_spread": -9.5,
+   "market_total": 150.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 63% vs market 78% (−15 pts); spread gap 4.6)"
+   }
+  },
+  "CBB:401920781": {
+   "sport": "CBB",
+   "event_id": "401920781",
+   "game": "Colgate Raiders @ Lafayette Leopards",
+   "start_pt": "2027-01-02 10:00 PST",
+   "pick": "Colgate Raiders",
+   "headline": "Colgate Raiders",
+   "total": "Over",
+   "edge": -8.64,
+   "edge_pass": false,
+   "home_spread": 3.5,
+   "market_total": 141.5,
+   "flags": {}
+  },
+  "CBB:401919835": {
+   "sport": "CBB",
+   "event_id": "401919835",
+   "game": "Mercyhurst Lakers @ New Haven Chargers",
+   "start_pt": "2027-01-02 10:00 PST",
+   "pick": "New Haven Chargers",
+   "headline": "New Haven Chargers",
+   "total": "",
+   "edge": 46.01,
+   "edge_pass": false,
+   "home_spread": 5.5,
+   "market_total": 128.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 82% vs market 36% (+46 pts); spread gap 18.5)"
+   }
+  },
+  "CBB:401919793": {
+   "sport": "CBB",
+   "event_id": "401919793",
+   "game": "Le Moyne Dolphins @ Long Island University Sharks",
+   "start_pt": "2027-01-02 10:00 PST",
+   "pick": "Le Moyne Dolphins",
+   "headline": "Le Moyne Dolphins",
+   "total": "",
+   "edge": 5.1,
+   "edge_pass": true,
+   "home_spread": -1.5,
+   "market_total": 140.5,
+   "flags": {}
   },
   "CBB:401922776": {
    "sport": "CBB",
@@ -4599,11 +4519,11 @@
    "start_pt": "2027-01-02 10:30 PST",
    "pick": "Kansas Jayhawks",
    "headline": "Kansas Jayhawks",
-   "total": "",
-   "edge": 10.01,
+   "total": "Over",
+   "edge": 8.12,
    "edge_pass": true,
    "home_spread": -8.5,
-   "market_total": 146.5,
+   "market_total": 147.5,
    "flags": {}
   },
   "CBB:401921782": {
@@ -4614,7 +4534,7 @@
    "pick": "Indiana Hoosiers",
    "headline": "Indiana Hoosiers",
    "total": "Over",
-   "edge": -2.79,
+   "edge": -3.47,
    "edge_pass": false,
    "home_spread": -6.5,
    "market_total": 154.5,
@@ -4630,8 +4550,8 @@
    "total": "",
    "edge": 8.82,
    "edge_pass": true,
-   "home_spread": 6.5,
-   "market_total": 150.5,
+   "home_spread": 5.5,
+   "market_total": 151.5,
    "flags": {}
   },
   "CBB:401927638": {
@@ -4642,25 +4562,27 @@
    "pick": "Temple Owls",
    "headline": "Temple Owls",
    "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "edge": 4.71,
+   "edge_pass": true,
+   "home_spread": -11.5,
+   "market_total": 151.5,
    "flags": {}
   },
-  "CBB:401927637": {
+  "CBB:401925904": {
    "sport": "CBB",
-   "event_id": "401927637",
-   "game": "East Carolina Pirates @ UAB Blazers",
+   "event_id": "401925904",
+   "game": "North Carolina Central Eagles @ Norfolk State Spartans",
    "start_pt": "2027-01-02 11:00 PST",
-   "pick": "UAB Blazers",
-   "headline": "UAB Blazers",
+   "pick": "Norfolk State Spartans",
+   "headline": "Norfolk State Spartans",
    "total": "",
-   "edge": null,
+   "edge": 19.24,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -7.5,
+   "market_total": 142.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 89% vs market 70% (+19 pts); spread gap 10.7)"
+   }
   },
   "CBB:401923405": {
    "sport": "CBB",
@@ -4670,11 +4592,13 @@
    "pick": "Lehigh Mountain Hawks",
    "headline": "Lehigh Mountain Hawks",
    "total": "",
-   "edge": null,
+   "edge": 17.7,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": 4.5,
+   "market_total": 145.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 53% vs market 35% (+18 pts); spread gap 5.2)"
+   }
   },
   "CBB:401922528": {
    "sport": "CBB",
@@ -4683,12 +4607,14 @@
    "start_pt": "2027-01-02 11:00 PST",
    "pick": "Northern Iowa Panthers",
    "headline": "Northern Iowa Panthers",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": 14.93,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -5.5,
+   "market_total": 149.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 82% vs market 67% (+15 pts); spread gap 7.4)"
+   }
   },
   "CBB:401922246": {
    "sport": "CBB",
@@ -4697,11 +4623,11 @@
    "start_pt": "2027-01-02 11:00 PST",
    "pick": "UT Arlington Mavericks",
    "headline": "UT Arlington Mavericks",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "total": "Over",
+   "edge": 12.5,
+   "edge_pass": true,
+   "home_spread": -1.5,
+   "market_total": 158.5,
    "flags": {}
   },
   "CBB:401922238": {
@@ -4714,8 +4640,8 @@
    "total": "",
    "edge": null,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -11.5,
+   "market_total": 163.5,
    "flags": {}
   },
   "CBB:401921897": {
@@ -4726,10 +4652,24 @@
    "pick": "Oregon Ducks",
    "headline": "Oregon Ducks",
    "total": "Over",
-   "edge": 12.87,
+   "edge": 12.12,
    "edge_pass": true,
-   "home_spread": 1.5,
+   "home_spread": 2.5,
    "market_total": 154.5,
+   "flags": {}
+  },
+  "CBB:401927637": {
+   "sport": "CBB",
+   "event_id": "401927637",
+   "game": "East Carolina Pirates @ UAB Blazers",
+   "start_pt": "2027-01-02 11:00 PST",
+   "pick": "UAB Blazers",
+   "headline": "UAB Blazers",
+   "total": "",
+   "edge": 12.73,
+   "edge_pass": true,
+   "home_spread": -7.5,
+   "market_total": 150.5,
    "flags": {}
   },
   "CBB:401921895": {
@@ -4739,28 +4679,14 @@
    "start_pt": "2027-01-02 11:00 PST",
    "pick": "Michigan Wolverines",
    "headline": "Michigan Wolverines",
-   "total": "Under",
-   "edge": null,
+   "total": "Over",
+   "edge": 8.88,
    "edge_pass": false,
-   "home_spread": -11.5,
-   "market_total": 162.5,
+   "home_spread": -12.5,
+   "market_total": 160.5,
    "flags": {
-    "market_disagree": "Market disagrees (spread gap 11.3)"
+    "market_disagree": "Market disagrees (QISO 94% vs market 85% (+9 pts); spread gap 10.3)"
    }
-  },
-  "CBB:401925904": {
-   "sport": "CBB",
-   "event_id": "401925904",
-   "game": "North Carolina Central Eagles @ Norfolk State Spartans",
-   "start_pt": "2027-01-02 11:00 PST",
-   "pick": "Norfolk State Spartans",
-   "headline": "Norfolk State Spartans",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
   },
   "CBB:401921292": {
    "sport": "CBB",
@@ -4769,11 +4695,11 @@
    "start_pt": "2027-01-02 11:00 PST",
    "pick": "American University Eagles",
    "headline": "American University Eagles",
-   "total": "",
+   "total": "Under",
    "edge": null,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -15.5,
+   "market_total": 143.5,
    "flags": {}
   },
   "CBB:401921249": {
@@ -4784,11 +4710,13 @@
    "pick": "Navy Midshipmen",
    "headline": "Navy Midshipmen",
    "total": "",
-   "edge": null,
+   "edge": 24.08,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -2.5,
+   "market_total": 130.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 78% vs market 54% (+24 pts); spread gap 8.7)"
+   }
   },
   "CBB:401920584": {
    "sport": "CBB",
@@ -4797,25 +4725,11 @@
    "start_pt": "2027-01-02 11:00 PST",
    "pick": "DePaul Blue Demons",
    "headline": "DePaul Blue Demons",
-   "total": "Over",
-   "edge": 13.03,
+   "total": "Under",
+   "edge": 10.77,
    "edge_pass": true,
-   "home_spread": 1.5,
-   "market_total": 137.5,
-   "flags": {}
-  },
-  "CBB:401919856": {
-   "sport": "CBB",
-   "event_id": "401919856",
-   "game": "Wagner Seahawks @ Stonehill Skyhawks",
-   "start_pt": "2027-01-02 11:00 PST",
-   "pick": "Stonehill Skyhawks",
-   "headline": "Stonehill Skyhawks",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -1.5,
+   "market_total": 140.5,
    "flags": {}
   },
   "CBB:401905217": {
@@ -4826,11 +4740,13 @@
    "pick": "Hofstra Pride",
    "headline": "Hofstra Pride",
    "total": "",
-   "edge": null,
+   "edge": 24.15,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": 3.5,
+   "market_total": 129.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 65% vs market 41% (+24 pts); spread gap 9.0)"
+   }
   },
   "CBB:401905218": {
    "sport": "CBB",
@@ -4840,25 +4756,27 @@
    "pick": "Drexel Dragons",
    "headline": "Drexel Dragons",
    "total": "",
-   "edge": null,
+   "edge": -1.03,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": 1.5,
+   "market_total": 135.5,
    "flags": {}
   },
-  "CBB:401919793": {
+  "CBB:401919856": {
    "sport": "CBB",
-   "event_id": "401919793",
-   "game": "Le Moyne Dolphins @ Long Island University Sharks",
+   "event_id": "401919856",
+   "game": "Wagner Seahawks @ Stonehill Skyhawks",
    "start_pt": "2027-01-02 11:00 PST",
-   "pick": "Le Moyne Dolphins",
-   "headline": "Le Moyne Dolphins",
-   "total": "",
-   "edge": null,
+   "pick": "Stonehill Skyhawks",
+   "headline": "Stonehill Skyhawks",
+   "total": "Over",
+   "edge": 42.1,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -1.5,
+   "market_total": 127.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 95% vs market 53% (+42 pts); spread gap 22.3)"
+   }
   },
   "CBB:401919596": {
    "sport": "CBB",
@@ -4868,10 +4786,10 @@
    "pick": "Central Connecticut Blue Devils",
    "headline": "Central Connecticut Blue Devils",
    "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "edge": 4.58,
+   "edge_pass": true,
+   "home_spread": -1.5,
+   "market_total": 127.5,
    "flags": {}
   },
   "CBB:401917961": {
@@ -4910,11 +4828,13 @@
    "pick": "Binghamton Bearcats",
    "headline": "Binghamton Bearcats",
    "total": "",
-   "edge": null,
+   "edge": 31.94,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": 7.5,
+   "market_total": 135.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 55% vs market 23% (+32 pts); spread gap 9.1)"
+   }
   },
   "CBB:401911970": {
    "sport": "CBB",
@@ -4923,11 +4843,11 @@
    "start_pt": "2027-01-02 11:00 PST",
    "pick": "Old Dominion Monarchs",
    "headline": "Old Dominion Monarchs",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "total": "Over",
+   "edge": 6.76,
+   "edge_pass": true,
+   "home_spread": -2.5,
+   "market_total": 132.5,
    "flags": {}
   },
   "CBB:401911968": {
@@ -4938,10 +4858,10 @@
    "pick": "James Madison Dukes",
    "headline": "James Madison Dukes",
    "total": "",
-   "edge": null,
+   "edge": -2.9,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -9.5,
+   "market_total": 145.5,
    "flags": {}
   },
   "CBB:401911842": {
@@ -4952,10 +4872,10 @@
    "pick": "Wofford Terriers",
    "headline": "Wofford Terriers",
    "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "edge": 11.0,
+   "edge_pass": true,
+   "home_spread": -1.5,
+   "market_total": 150.5,
    "flags": {}
   },
   "CBB:401911073": {
@@ -4966,10 +4886,10 @@
    "pick": "Ohio Bobcats",
    "headline": "Ohio Bobcats",
    "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "edge": 7.91,
+   "edge_pass": true,
+   "home_spread": -1.5,
+   "market_total": 160.5,
    "flags": {}
   },
   "CBB:401911072": {
@@ -4980,11 +4900,13 @@
    "pick": "Akron Zips",
    "headline": "Akron Zips",
    "total": "",
-   "edge": null,
+   "edge": 19.87,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -9.5,
+   "market_total": 148.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 99% vs market 79% (+20 pts); spread gap 22.7)"
+   }
   },
   "CBB:401911071": {
    "sport": "CBB",
@@ -4993,12 +4915,14 @@
    "start_pt": "2027-01-02 11:00 PST",
    "pick": "Miami (OH) RedHawks",
    "headline": "Miami (OH) RedHawks",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": 22.92,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -8.5,
+   "market_total": 145.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 97% vs market 74% (+23 pts); spread gap 19.7)"
+   }
   },
   "CBB:401911070": {
    "sport": "CBB",
@@ -5007,12 +4931,14 @@
    "start_pt": "2027-01-02 11:00 PST",
    "pick": "Kent State Golden Flashes",
    "headline": "Kent State Golden Flashes",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": 21.44,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -7.5,
+   "market_total": 143.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 94% vs market 72% (+21 pts); spread gap 14.9)"
+   }
   },
   "CBB:401911069": {
    "sport": "CBB",
@@ -5021,11 +4947,11 @@
    "start_pt": "2027-01-02 11:00 PST",
    "pick": "Massachusetts Minutemen",
    "headline": "Massachusetts Minutemen",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": -4.68,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -8.5,
+   "market_total": 143.5,
    "flags": {}
   },
   "CBB:401905610": {
@@ -5036,10 +4962,10 @@
    "pick": "Kennesaw State Owls",
    "headline": "Kennesaw State Owls",
    "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "edge": 13.91,
+   "edge_pass": true,
+   "home_spread": -4.5,
+   "market_total": 147.5,
    "flags": {}
   },
   "CBB:401905221": {
@@ -5049,11 +4975,11 @@
    "start_pt": "2027-01-02 11:00 PST",
    "pick": "William & Mary Tribe",
    "headline": "William & Mary Tribe",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": -4.44,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -9.5,
+   "market_total": 161.5,
    "flags": {}
   },
   "CBB:401918100": {
@@ -5063,11 +4989,11 @@
    "start_pt": "2027-01-02 11:15 PST",
    "pick": "Duke Blue Devils",
    "headline": "Duke Blue Devils",
-   "total": "Over",
-   "edge": null,
+   "total": "Under",
+   "edge": -6.78,
    "edge_pass": false,
    "home_spread": -16.5,
-   "market_total": 145.5,
+   "market_total": 147.5,
    "flags": {}
   },
   "CBB:401927216": {
@@ -5077,25 +5003,11 @@
    "start_pt": "2027-01-02 11:30 PST",
    "pick": "Davidson Wildcats",
    "headline": "Davidson Wildcats",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401925668": {
-   "sport": "CBB",
-   "event_id": "401925668",
-   "game": "Mississippi Valley State Delta Devils @ Alabama State Hornets",
-   "start_pt": "2027-01-02 12:00 PST",
-   "pick": "Alabama State Hornets",
-   "headline": "Alabama State Hornets",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "total": "Over",
+   "edge": 9.52,
+   "edge_pass": true,
+   "home_spread": -5.5,
+   "market_total": 137.5,
    "flags": {}
   },
   "CBB:401922530": {
@@ -5105,12 +5017,14 @@
    "start_pt": "2027-01-02 12:00 PST",
    "pick": "Valparaiso Beacons",
    "headline": "Valparaiso Beacons",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": 16.12,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -5.5,
+   "market_total": 155.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 82% vs market 66% (+16 pts); spread gap 7.8)"
+   }
   },
   "CBB:401921018": {
    "sport": "CBB",
@@ -5147,12 +5061,14 @@
    "start_pt": "2027-01-02 12:00 PST",
    "pick": "Georgia Southern Eagles",
    "headline": "Georgia Southern Eagles",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": 18.25,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -3.5,
+   "market_total": 159.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 77% vs market 58% (+18 pts); spread gap 6.9)"
+   }
   },
   "CBB:401911074": {
    "sport": "CBB",
@@ -5161,11 +5077,11 @@
    "start_pt": "2027-01-02 12:00 PST",
    "pick": "Central Michigan Chippewas",
    "headline": "Central Michigan Chippewas",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "total": "Under",
+   "edge": 10.16,
+   "edge_pass": true,
+   "home_spread": 3.5,
+   "market_total": 155.5,
    "flags": {}
   },
   "CBB:401902304": {
@@ -5176,10 +5092,40 @@
    "pick": "LSU Tigers",
    "headline": "LSU Tigers",
    "total": "",
-   "edge": -10.26,
+   "edge": -10.79,
    "edge_pass": false,
    "home_spread": -12.5,
    "market_total": 149.5,
+   "flags": {}
+  },
+  "CBB:401925719": {
+   "sport": "CBB",
+   "event_id": "401925719",
+   "game": "Bethune-Cookman Wildcats @ Florida A&M Rattlers",
+   "start_pt": "2027-01-02 12:30 PST",
+   "pick": "Florida A&M Rattlers",
+   "headline": "Florida A&M Rattlers",
+   "total": "",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": 15.5,
+   "market_total": 142.5,
+   "flags": {
+    "market_disagree": "Market disagrees (spread gap 16.8)"
+   }
+  },
+  "CBB:401905608": {
+   "sport": "CBB",
+   "event_id": "401905608",
+   "game": "Florida International Panthers @ Sam Houston Bearkats",
+   "start_pt": "2027-01-02 12:30 PST",
+   "pick": "Florida International Panthers",
+   "headline": "Florida International Panthers",
+   "total": "Under",
+   "edge": 14.01,
+   "edge_pass": true,
+   "home_spread": -2.5,
+   "market_total": 163.5,
    "flags": {}
   },
   "CBB:401920971": {
@@ -5196,48 +5142,6 @@
    "market_total": null,
    "flags": {}
   },
-  "CBB:401918106": {
-   "sport": "CBB",
-   "event_id": "401918106",
-   "game": "Virginia Tech Hokies @ Wake Forest Demon Deacons",
-   "start_pt": "2027-01-02 12:30 PST",
-   "pick": "Wake Forest Demon Deacons",
-   "headline": "Wake Forest Demon Deacons",
-   "total": "",
-   "edge": 4.99,
-   "edge_pass": true,
-   "home_spread": -1.5,
-   "market_total": 152.5,
-   "flags": {}
-  },
-  "CBB:401905608": {
-   "sport": "CBB",
-   "event_id": "401905608",
-   "game": "Florida International Panthers @ Sam Houston Bearkats",
-   "start_pt": "2027-01-02 12:30 PST",
-   "pick": "Florida International Panthers",
-   "headline": "Florida International Panthers",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401925719": {
-   "sport": "CBB",
-   "event_id": "401925719",
-   "game": "Bethune-Cookman Wildcats @ Florida A&M Rattlers",
-   "start_pt": "2027-01-02 12:30 PST",
-   "pick": "Florida A&M Rattlers",
-   "headline": "Florida A&M Rattlers",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
   "CBB:401921896": {
    "sport": "CBB",
    "event_id": "401921896",
@@ -5246,108 +5150,10 @@
    "pick": "Nebraska Cornhuskers",
    "headline": "Nebraska Cornhuskers",
    "total": "",
-   "edge": 4.67,
+   "edge": 3.78,
    "edge_pass": true,
    "home_spread": -3.5,
    "market_total": 149.5,
-   "flags": {}
-  },
-  "CBB:401913434": {
-   "sport": "CBB",
-   "event_id": "401913434",
-   "game": "Portland State Vikings @ Montana Grizzlies",
-   "start_pt": "2027-01-02 13:00 PST",
-   "pick": "Portland State Vikings",
-   "headline": "Portland State Vikings",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401921042": {
-   "sport": "CBB",
-   "event_id": "401921042",
-   "game": "Jackson State Tigers @ Alcorn State Braves",
-   "start_pt": "2027-01-02 13:00 PST",
-   "pick": "Alcorn State Braves",
-   "headline": "Alcorn State Braves",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401918107": {
-   "sport": "CBB",
-   "event_id": "401918107",
-   "game": "North Carolina Tar Heels @ Boston College Eagles",
-   "start_pt": "2027-01-02 13:00 PST",
-   "pick": "North Carolina Tar Heels",
-   "headline": "North Carolina Tar Heels",
-   "total": "",
-   "edge": 1.18,
-   "edge_pass": false,
-   "home_spread": 1.5,
-   "market_total": 146.5,
-   "flags": {}
-  },
-  "CBB:401917397": {
-   "sport": "CBB",
-   "event_id": "401917397",
-   "game": "Cal State Northridge Matadors @ Utah Valley Wolverines",
-   "start_pt": "2027-01-02 13:00 PST",
-   "pick": "Cal State Northridge Matadors",
-   "headline": "Cal State Northridge Matadors",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401917395": {
-   "sport": "CBB",
-   "event_id": "401917395",
-   "game": "UC Santa Barbara Gauchos @ UC Riverside Highlanders",
-   "start_pt": "2027-01-02 13:00 PST",
-   "pick": "UC Santa Barbara Gauchos",
-   "headline": "UC Santa Barbara Gauchos",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401913271": {
-   "sport": "CBB",
-   "event_id": "401913271",
-   "game": "Maine Black Bears @ Bryant Bulldogs",
-   "start_pt": "2027-01-02 13:00 PST",
-   "pick": "Bryant Bulldogs",
-   "headline": "Bryant Bulldogs",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401911969": {
-   "sport": "CBB",
-   "event_id": "401911969",
-   "game": "Arkansas State Red Wolves @ Marshall Thundering Herd",
-   "start_pt": "2027-01-02 13:00 PST",
-   "pick": "Arkansas State Red Wolves",
-   "headline": "Arkansas State Red Wolves",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
    "flags": {}
   },
   "CBB:401911841": {
@@ -5358,10 +5164,96 @@
    "pick": "Tennessee Tech Golden Eagles",
    "headline": "Tennessee Tech Golden Eagles",
    "total": "",
-   "edge": null,
+   "edge": -2.39,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": 1.5,
+   "market_total": 171.5,
+   "flags": {}
+  },
+  "CBB:401918107": {
+   "sport": "CBB",
+   "event_id": "401918107",
+   "game": "North Carolina Tar Heels @ Boston College Eagles",
+   "start_pt": "2027-01-02 13:00 PST",
+   "pick": "North Carolina Tar Heels",
+   "headline": "North Carolina Tar Heels",
+   "total": "Under",
+   "edge": 4.09,
+   "edge_pass": true,
+   "home_spread": -1.5,
+   "market_total": 144.5,
+   "flags": {}
+  },
+  "CBB:401917397": {
+   "sport": "CBB",
+   "event_id": "401917397",
+   "game": "Cal State Northridge Matadors @ Utah Valley Wolverines",
+   "start_pt": "2027-01-02 13:00 PST",
+   "pick": "Cal State Northridge Matadors",
+   "headline": "Cal State Northridge Matadors",
+   "total": "Over",
+   "edge": 8.01,
+   "edge_pass": true,
+   "home_spread": -2.5,
+   "market_total": 161.5,
+   "flags": {}
+  },
+  "CBB:401917395": {
+   "sport": "CBB",
+   "event_id": "401917395",
+   "game": "UC Santa Barbara Gauchos @ UC Riverside Highlanders",
+   "start_pt": "2027-01-02 13:00 PST",
+   "pick": "UC Santa Barbara Gauchos",
+   "headline": "UC Santa Barbara Gauchos",
+   "total": "Over",
+   "edge": -1.74,
+   "edge_pass": false,
+   "home_spread": 7.5,
+   "market_total": 141.5,
+   "flags": {}
+  },
+  "CBB:401913434": {
+   "sport": "CBB",
+   "event_id": "401913434",
+   "game": "Portland State Vikings @ Montana Grizzlies",
+   "start_pt": "2027-01-02 13:00 PST",
+   "pick": "Portland State Vikings",
+   "headline": "Portland State Vikings",
+   "total": "Over",
+   "edge": 10.63,
+   "edge_pass": true,
+   "home_spread": 1.5,
+   "market_total": 146.5,
+   "flags": {}
+  },
+  "CBB:401913271": {
+   "sport": "CBB",
+   "event_id": "401913271",
+   "game": "Maine Black Bears @ Bryant Bulldogs",
+   "start_pt": "2027-01-02 13:00 PST",
+   "pick": "Bryant Bulldogs",
+   "headline": "Bryant Bulldogs",
+   "total": "",
+   "edge": 12.06,
+   "edge_pass": false,
+   "home_spread": -7.5,
+   "market_total": 131.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 86% vs market 74% (+12 pts); spread gap 8.4)"
+   }
+  },
+  "CBB:401911969": {
+   "sport": "CBB",
+   "event_id": "401911969",
+   "game": "Arkansas State Red Wolves @ Marshall Thundering Herd",
+   "start_pt": "2027-01-02 13:00 PST",
+   "pick": "Arkansas State Red Wolves",
+   "headline": "Arkansas State Red Wolves",
+   "total": "",
+   "edge": 6.24,
+   "edge_pass": true,
+   "home_spread": 1.5,
+   "market_total": 169.5,
    "flags": {}
   },
   "CBB:401905611": {
@@ -5372,11 +5264,13 @@
    "pick": "New Mexico State Aggies",
    "headline": "New Mexico State Aggies",
    "total": "",
-   "edge": null,
+   "edge": 11.79,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -10.5,
+   "market_total": 135.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 92% vs market 81% (+12 pts); spread gap 10.6)"
+   }
   },
   "CBB:401905220": {
    "sport": "CBB",
@@ -5386,11 +5280,13 @@
    "pick": "Charleston Cougars",
    "headline": "Charleston Cougars",
    "total": "",
-   "edge": null,
+   "edge": 6.59,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -11.5,
+   "market_total": 158.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 93% vs market 86% (+7 pts); spread gap 10.2)"
+   }
   },
   "CBB:401902303": {
    "sport": "CBB",
@@ -5400,12 +5296,28 @@
    "pick": "Arkansas Razorbacks",
    "headline": "Arkansas Razorbacks",
    "total": "",
-   "edge": 27.73,
+   "edge": 25.46,
    "edge_pass": false,
    "home_spread": -7.5,
-   "market_total": 152.5,
+   "market_total": 151.5,
    "flags": {
-    "market_disagree": "Market disagrees (QISO 99% vs market 71% (+28 pts); spread gap 24.8)"
+    "market_disagree": "Market disagrees (QISO 99% vs market 73% (+25 pts); spread gap 24.8)"
+   }
+  },
+  "CBB:401921042": {
+   "sport": "CBB",
+   "event_id": "401921042",
+   "game": "Jackson State Tigers @ Alcorn State Braves",
+   "start_pt": "2027-01-02 13:00 PST",
+   "pick": "Alcorn State Braves",
+   "headline": "Alcorn State Braves",
+   "total": "Over",
+   "edge": 30.33,
+   "edge_pass": false,
+   "home_spread": 5.5,
+   "market_total": 154.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 64% vs market 34% (+30 pts); spread gap 10.7)"
    }
   },
   "CBB:401922775": {
@@ -5416,10 +5328,10 @@
    "pick": "UCF Knights",
    "headline": "UCF Knights",
    "total": "",
-   "edge": -4.19,
+   "edge": -1.15,
    "edge_pass": false,
-   "home_spread": -11.5,
-   "market_total": 148.5,
+   "home_spread": -10.5,
+   "market_total": 149.5,
    "flags": {}
   },
   "CBB:401925845": {
@@ -5429,26 +5341,14 @@
    "start_pt": "2027-01-02 13:00 PST",
    "pick": "Morgan State Bears",
    "headline": "Morgan State Bears",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": 19.23,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401927221": {
-   "sport": "CBB",
-   "event_id": "401927221",
-   "game": "Saint Joseph's Hawks @ George Washington Revolutionaries",
-   "start_pt": "2027-01-02 13:00 PST",
-   "pick": "George Washington Revolutionaries",
-   "headline": "George Washington Revolutionaries",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -9.5,
+   "market_total": 136.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 97% vs market 77% (+19 pts); spread gap 17.9)"
+   }
   },
   "CBB:401902306": {
    "sport": "CBB",
@@ -5457,11 +5357,11 @@
    "start_pt": "2027-01-02 13:00 PST",
    "pick": "Oklahoma Sooners",
    "headline": "Oklahoma Sooners",
-   "total": "",
+   "total": "Over",
    "edge": 4.04,
    "edge_pass": true,
    "home_spread": 1.5,
-   "market_total": 142.5,
+   "market_total": 143.5,
    "flags": {}
   },
   "CBB:401927222": {
@@ -5472,11 +5372,27 @@
    "pick": "Saint Louis Billikens",
    "headline": "Saint Louis Billikens",
    "total": "",
-   "edge": null,
+   "edge": -1.25,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -9.5,
+   "market_total": 152.5,
    "flags": {}
+  },
+  "CBB:401927221": {
+   "sport": "CBB",
+   "event_id": "401927221",
+   "game": "Saint Joseph's Hawks @ George Washington Revolutionaries",
+   "start_pt": "2027-01-02 13:00 PST",
+   "pick": "George Washington Revolutionaries",
+   "headline": "George Washington Revolutionaries",
+   "total": "Over",
+   "edge": -18.38,
+   "edge_pass": false,
+   "home_spread": -8.5,
+   "market_total": 147.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 58% vs market 77% (−18 pts); spread gap 5.4)"
+   }
   },
   "CBB:401927218": {
    "sport": "CBB",
@@ -5485,12 +5401,30 @@
    "start_pt": "2027-01-02 13:00 PST",
    "pick": "Fordham Rams",
    "headline": "Fordham Rams",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": 13.65,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": 4.5,
+   "market_total": 146.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 76% vs market 63% (+14 pts); spread gap 7.3)"
+   }
+  },
+  "CBB:401925668": {
+   "sport": "CBB",
+   "event_id": "401925668",
+   "game": "Mississippi Valley State Delta Devils @ Alabama State Hornets",
+   "start_pt": "2027-01-02 13:00 PST",
+   "pick": "Alabama State Hornets",
+   "headline": "Alabama State Hornets",
+   "total": "",
+   "edge": 34.5,
+   "edge_pass": false,
+   "home_spread": -3.5,
+   "market_total": 133.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 96% vs market 61% (+35 pts); spread gap 21.8)"
+   }
   },
   "CBB:401911548": {
    "sport": "CBB",
@@ -5500,10 +5434,10 @@
    "pick": "Tennessee State Tigers",
    "headline": "Tennessee State Tigers",
    "total": "",
-   "edge": null,
+   "edge": -3.72,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": 12.5,
+   "market_total": 146.5,
    "flags": {}
   },
   "CBB:401911564": {
@@ -5514,10 +5448,10 @@
    "pick": "UT Martin Skyhawks",
    "headline": "UT Martin Skyhawks",
    "total": "",
-   "edge": null,
+   "edge": -10.17,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": 6.5,
+   "market_total": 145.5,
    "flags": {}
   },
   "CBB:401911699": {
@@ -5528,10 +5462,10 @@
    "pick": "Southeast Missouri State Redhawks",
    "headline": "Southeast Missouri State Redhawks",
    "total": "",
-   "edge": null,
+   "edge": -3.59,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -8.5,
+   "market_total": 147.5,
    "flags": {}
   },
   "CBB:401927219": {
@@ -5541,11 +5475,11 @@
    "start_pt": "2027-01-02 13:30 PST",
    "pick": "George Mason Patriots",
    "headline": "George Mason Patriots",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": 1.26,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": 4.5,
+   "market_total": 138.5,
    "flags": {}
   },
   "CBB:401925929": {
@@ -5555,11 +5489,27 @@
    "start_pt": "2027-01-02 13:30 PST",
    "pick": "Howard Bison",
    "headline": "Howard Bison",
-   "total": "",
+   "total": "Over",
    "edge": null,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -12.5,
+   "market_total": 147.5,
+   "flags": {
+    "market_disagree": "Market disagrees (spread gap 12.9)"
+   }
+  },
+  "CBB:401925636": {
+   "sport": "CBB",
+   "event_id": "401925636",
+   "game": "Delaware State Hornets @ Coppin State Eagles",
+   "start_pt": "2027-01-02 13:30 PST",
+   "pick": "Coppin State Eagles",
+   "headline": "Coppin State Eagles",
+   "total": "",
+   "edge": 13.99,
+   "edge_pass": true,
+   "home_spread": -1.5,
+   "market_total": 133.5,
    "flags": {}
   },
   "CBB:401925054": {
@@ -5570,10 +5520,10 @@
    "pick": "Northwestern State Demons",
    "headline": "Northwestern State Demons",
    "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "edge": 6.45,
+   "edge_pass": true,
+   "home_spread": -8.5,
+   "market_total": 136.5,
    "flags": {}
   },
   "CBB:401924959": {
@@ -5584,11 +5534,13 @@
    "pick": "Houston Christian Huskies",
    "headline": "Houston Christian Huskies",
    "total": "",
-   "edge": null,
+   "edge": 20.69,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -7.5,
+   "market_total": 139.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 95% vs market 75% (+21 pts); spread gap 16.9)"
+   }
   },
   "CBB:401911689": {
    "sport": "CBB",
@@ -5597,6 +5549,20 @@
    "start_pt": "2027-01-02 13:30 PST",
    "pick": "SIU Edwardsville Cougars",
    "headline": "SIU Edwardsville Cougars",
+   "total": "",
+   "edge": -5.4,
+   "edge_pass": false,
+   "home_spread": 5.5,
+   "market_total": 131.5,
+   "flags": {}
+  },
+  "CBB:401929408": {
+   "sport": "CBB",
+   "event_id": "401929408",
+   "game": "Ozark Christian Ambassadors @ South Dakota Coyotes",
+   "start_pt": "2027-01-02 14:00 PST",
+   "pick": "South Dakota Coyotes",
+   "headline": "South Dakota Coyotes",
    "total": "",
    "edge": null,
    "edge_pass": false,
@@ -5614,36 +5580,8 @@
    "total": "",
    "edge": null,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401929408": {
-   "sport": "CBB",
-   "event_id": "401929408",
-   "game": "Ozark Christian Ambassadors @ South Dakota Coyotes",
-   "start_pt": "2027-01-02 14:00 PST",
-   "pick": "South Dakota Coyotes",
-   "headline": "South Dakota Coyotes",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401922529": {
-   "sport": "CBB",
-   "event_id": "401922529",
-   "game": "Indiana State Sycamores @ Illinois State Redbirds",
-   "start_pt": "2027-01-02 14:00 PST",
-   "pick": "Illinois State Redbirds",
-   "headline": "Illinois State Redbirds",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -3.5,
+   "market_total": 158.5,
    "flags": {}
   },
   "CBB:401925645": {
@@ -5656,23 +5594,25 @@
    "total": "",
    "edge": null,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -12.5,
+   "market_total": 138.5,
    "flags": {}
   },
-  "CBB:401925636": {
+  "CBB:401922529": {
    "sport": "CBB",
-   "event_id": "401925636",
-   "game": "Delaware State Hornets @ Coppin State Eagles",
+   "event_id": "401922529",
+   "game": "Indiana State Sycamores @ Illinois State Redbirds",
    "start_pt": "2027-01-02 14:00 PST",
-   "pick": "Coppin State Eagles",
-   "headline": "Coppin State Eagles",
-   "total": "",
-   "edge": null,
+   "pick": "Illinois State Redbirds",
+   "headline": "Illinois State Redbirds",
+   "total": "Over",
+   "edge": 8.33,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -12.5,
+   "market_total": 144.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 96% vs market 87% (+8 pts); spread gap 12.6)"
+   }
   },
   "CBB:401922229": {
    "sport": "CBB",
@@ -5681,97 +5621,11 @@
    "start_pt": "2027-01-02 14:00 PST",
    "pick": "Tarleton State Texans",
    "headline": "Tarleton State Texans",
-   "total": "",
+   "total": "Over",
    "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401911422": {
-   "sport": "CBB",
-   "event_id": "401911422",
-   "game": "Hawai'i Rainbow Warriors @ San José State Spartans",
-   "start_pt": "2027-01-02 14:00 PST",
-   "pick": "San José State Spartans",
-   "headline": "San José State Spartans",
-   "total": "",
-   "edge": 16.03,
    "edge_pass": false,
    "home_spread": -3.5,
-   "market_total": 147.5,
-   "flags": {
-    "market_disagree": "Market disagrees (QISO 74% vs market 58% (+16 pts); spread gap 5.9)"
-   }
-  },
-  "CBB:401920715": {
-   "sport": "CBB",
-   "event_id": "401920715",
-   "game": "North Alabama Lions @ Lipscomb Bisons",
-   "start_pt": "2027-01-02 14:00 PST",
-   "pick": "Lipscomb Bisons",
-   "headline": "Lipscomb Bisons",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401913432": {
-   "sport": "CBB",
-   "event_id": "401913432",
-   "game": "Southern Utah Thunderbirds @ Idaho Vandals",
-   "start_pt": "2027-01-02 14:00 PST",
-   "pick": "Idaho Vandals",
-   "headline": "Idaho Vandals",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401913431": {
-   "sport": "CBB",
-   "event_id": "401913431",
-   "game": "Utah Tech Trailblazers @ Eastern Washington Eagles",
-   "start_pt": "2027-01-02 14:00 PST",
-   "pick": "Eastern Washington Eagles",
-   "headline": "Eastern Washington Eagles",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401911840": {
-   "sport": "CBB",
-   "event_id": "401911840",
-   "game": "East Tennessee State Buccaneers @ Samford Bulldogs",
-   "start_pt": "2027-01-02 14:00 PST",
-   "pick": "Samford Bulldogs",
-   "headline": "Samford Bulldogs",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401905609": {
-   "sport": "CBB",
-   "event_id": "401905609",
-   "game": "Western Kentucky Hilltoppers @ Jacksonville State Gamecocks",
-   "start_pt": "2027-01-02 14:00 PST",
-   "pick": "Western Kentucky Hilltoppers",
-   "headline": "Western Kentucky Hilltoppers",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "market_total": 159.5,
    "flags": {}
   },
   "CBB:401921272": {
@@ -5784,8 +5638,96 @@
    "total": "",
    "edge": null,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": 2.5,
+   "market_total": 139.5,
+   "flags": {}
+  },
+  "CBB:401911840": {
+   "sport": "CBB",
+   "event_id": "401911840",
+   "game": "East Tennessee State Buccaneers @ Samford Bulldogs",
+   "start_pt": "2027-01-02 14:00 PST",
+   "pick": "Samford Bulldogs",
+   "headline": "Samford Bulldogs",
+   "total": "",
+   "edge": 11.79,
+   "edge_pass": true,
+   "home_spread": -1.5,
+   "market_total": 147.5,
+   "flags": {}
+  },
+  "CBB:401913432": {
+   "sport": "CBB",
+   "event_id": "401913432",
+   "game": "Southern Utah Thunderbirds @ Idaho Vandals",
+   "start_pt": "2027-01-02 14:00 PST",
+   "pick": "Idaho Vandals",
+   "headline": "Idaho Vandals",
+   "total": "",
+   "edge": 16.32,
+   "edge_pass": false,
+   "home_spread": -8.5,
+   "market_total": 151.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 93% vs market 77% (+16 pts); spread gap 13.2)"
+   }
+  },
+  "CBB:401913431": {
+   "sport": "CBB",
+   "event_id": "401913431",
+   "game": "Utah Tech Trailblazers @ Eastern Washington Eagles",
+   "start_pt": "2027-01-02 14:00 PST",
+   "pick": "Eastern Washington Eagles",
+   "headline": "Eastern Washington Eagles",
+   "total": "",
+   "edge": -5.88,
+   "edge_pass": false,
+   "home_spread": -4.5,
+   "market_total": 161.5,
+   "flags": {}
+  },
+  "CBB:401911422": {
+   "sport": "CBB",
+   "event_id": "401911422",
+   "game": "Hawai'i Rainbow Warriors @ San José State Spartans",
+   "start_pt": "2027-01-02 14:00 PST",
+   "pick": "San José State Spartans",
+   "headline": "San José State Spartans",
+   "total": "",
+   "edge": 18.75,
+   "edge_pass": false,
+   "home_spread": -2.5,
+   "market_total": 145.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 74% vs market 55% (+19 pts); spread gap 6.9)"
+   }
+  },
+  "CBB:401905609": {
+   "sport": "CBB",
+   "event_id": "401905609",
+   "game": "Western Kentucky Hilltoppers @ Jacksonville State Gamecocks",
+   "start_pt": "2027-01-02 14:00 PST",
+   "pick": "Western Kentucky Hilltoppers",
+   "headline": "Western Kentucky Hilltoppers",
+   "total": "",
+   "edge": -9.95,
+   "edge_pass": false,
+   "home_spread": 6.5,
+   "market_total": 144.5,
+   "flags": {}
+  },
+  "CBB:401920715": {
+   "sport": "CBB",
+   "event_id": "401920715",
+   "game": "North Alabama Lions @ Lipscomb Bisons",
+   "start_pt": "2027-01-02 14:00 PST",
+   "pick": "Lipscomb Bisons",
+   "headline": "Lipscomb Bisons",
+   "total": "Over",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": -5.5,
+   "market_total": 161.5,
    "flags": {}
   },
   "CBB:401929436": {
@@ -5812,8 +5754,24 @@
    "total": "",
    "edge": null,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": 3.5,
+   "market_total": 144.5,
+   "flags": {
+    "market_disagree": "Market disagrees (spread gap 7.3)"
+   }
+  },
+  "CBB:401925103": {
+   "sport": "CBB",
+   "event_id": "401925103",
+   "game": "Texas A&M-Corpus Christi Islanders @ UT Rio Grande Valley Vaqueros",
+   "start_pt": "2027-01-02 14:30 PST",
+   "pick": "UT Rio Grande Valley Vaqueros",
+   "headline": "UT Rio Grande Valley Vaqueros",
+   "total": "Over",
+   "edge": null,
+   "edge_pass": false,
+   "home_spread": -2.5,
+   "market_total": 143.5,
    "flags": {}
   },
   "CBB:401920824": {
@@ -5826,23 +5784,11 @@
    "total": "",
    "edge": null,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401925103": {
-   "sport": "CBB",
-   "event_id": "401925103",
-   "game": "Texas A&M-Corpus Christi Islanders @ UT Rio Grande Valley Vaqueros",
-   "start_pt": "2027-01-02 14:30 PST",
-   "pick": "UT Rio Grande Valley Vaqueros",
-   "headline": "UT Rio Grande Valley Vaqueros",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -11.5,
+   "market_total": 146.5,
+   "flags": {
+    "market_disagree": "Market disagrees (spread gap 19.4)"
+   }
   },
   "CBB:401902310": {
    "sport": "CBB",
@@ -5852,10 +5798,10 @@
    "pick": "Texas Longhorns",
    "headline": "Texas Longhorns",
    "total": "",
-   "edge": -4.7,
+   "edge": -2.7,
    "edge_pass": false,
-   "home_spread": -2.5,
-   "market_total": 155.5,
+   "home_spread": -1.5,
+   "market_total": 152.5,
    "flags": {}
   },
   "CBB:401918102": {
@@ -5865,11 +5811,11 @@
    "start_pt": "2027-01-02 15:00 PST",
    "pick": "Virginia Cavaliers",
    "headline": "Virginia Cavaliers",
-   "total": "Over",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": -14.5,
-   "market_total": 150.5,
+   "total": "",
+   "edge": 3.24,
+   "edge_pass": true,
+   "home_spread": -13.5,
+   "market_total": 148.5,
    "flags": {}
   },
   "CBB:401921894": {
@@ -5880,12 +5826,12 @@
    "pick": "UCLA Bruins",
    "headline": "UCLA Bruins",
    "total": "",
-   "edge": 14.1,
+   "edge": 13.86,
    "edge_pass": false,
    "home_spread": 5.5,
-   "market_total": 147.5,
+   "market_total": 146.5,
    "flags": {
-    "market_disagree": "Market disagrees (QISO 80% vs market 66% (+14 pts); spread gap 8.8)"
+    "market_disagree": "Market disagrees (QISO 80% vs market 67% (+14 pts); spread gap 8.8)"
    }
   },
   "CBB:401927220": {
@@ -5896,11 +5842,13 @@
    "pick": "Richmond Spiders",
    "headline": "Richmond Spiders",
    "total": "",
-   "edge": null,
+   "edge": 19.67,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": 1.5,
+   "market_total": 148.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 68% vs market 49% (+20 pts); spread gap 8.4)"
+   }
   },
   "CBB:401920988": {
    "sport": "CBB",
@@ -5910,10 +5858,10 @@
    "pick": "East Texas A&M Lions",
    "headline": "East Texas A&M Lions",
    "total": "",
-   "edge": null,
+   "edge": -4.31,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -5.5,
+   "market_total": 147.5,
    "flags": {}
   },
   "CBB:401918101": {
@@ -5923,11 +5871,11 @@
    "start_pt": "2027-01-02 15:00 PST",
    "pick": "Louisville Cardinals",
    "headline": "Louisville Cardinals",
-   "total": "Over",
-   "edge": null,
+   "total": "Under",
+   "edge": -8.26,
    "edge_pass": false,
-   "home_spread": -10.5,
-   "market_total": 139.5,
+   "home_spread": -12.5,
+   "market_total": 141.5,
    "flags": {}
   },
   "CBB:401913433": {
@@ -5938,10 +5886,10 @@
    "pick": "Idaho State Bengals",
    "headline": "Idaho State Bengals",
    "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "edge": 9.18,
+   "edge_pass": true,
+   "home_spread": 1.5,
+   "market_total": 143.5,
    "flags": {}
   },
   "CBB:401905607": {
@@ -5952,11 +5900,13 @@
    "pick": "Liberty Flames",
    "headline": "Liberty Flames",
    "total": "",
-   "edge": null,
+   "edge": 6.75,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -10.5,
+   "market_total": 143.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 89% vs market 82% (+7 pts); spread gap 7.6)"
+   }
   },
   "CBB:401902305": {
    "sport": "CBB",
@@ -5965,11 +5915,11 @@
    "start_pt": "2027-01-02 15:00 PST",
    "pick": "Mississippi State Bulldogs",
    "headline": "Mississippi State Bulldogs",
-   "total": "",
+   "total": "Over",
    "edge": 2.92,
    "edge_pass": false,
    "home_spread": 1.5,
-   "market_total": 164.5,
+   "market_total": 167.5,
    "flags": {}
   },
   "CBB:401929178": {
@@ -5996,8 +5946,8 @@
    "total": "",
    "edge": null,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -5.5,
+   "market_total": 141.5,
    "flags": {}
   },
   "CBB:401917599": {
@@ -6007,11 +5957,11 @@
    "start_pt": "2027-01-02 16:00 PST",
    "pick": "San Francisco Dons",
    "headline": "San Francisco Dons",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": -7.62,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -9.5,
+   "market_total": 138.5,
    "flags": {}
   },
   "CBB:401917597": {
@@ -6021,11 +5971,11 @@
    "start_pt": "2027-01-02 16:00 PST",
    "pick": "Santa Clara Broncos",
    "headline": "Santa Clara Broncos",
-   "total": "",
-   "edge": 7.11,
-   "edge_pass": true,
-   "home_spread": 4.5,
-   "market_total": 151.5,
+   "total": "Over",
+   "edge": 1.72,
+   "edge_pass": false,
+   "home_spread": 6.5,
+   "market_total": 153.5,
    "flags": {}
   },
   "CBB:401917394": {
@@ -6035,11 +5985,11 @@
    "start_pt": "2027-01-02 16:00 PST",
    "pick": "Cal State Fullerton Titans",
    "headline": "Cal State Fullerton Titans",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "total": "Under",
+   "edge": 9.39,
+   "edge_pass": true,
+   "home_spread": 2.5,
+   "market_total": 160.5,
    "flags": {}
   },
   "CBB:401905216": {
@@ -6050,25 +6000,13 @@
    "pick": "UNC Wilmington Seahawks",
    "headline": "UNC Wilmington Seahawks",
    "total": "",
-   "edge": null,
+   "edge": 12.13,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401924917": {
-   "sport": "CBB",
-   "event_id": "401924917",
-   "game": "North Dakota Fighting Hawks @ UNLV Rebels",
-   "start_pt": "2027-01-02 17:00 PST",
-   "pick": "UNLV Rebels",
-   "headline": "UNLV Rebels",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -11.5,
+   "market_total": 155.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 99% vs market 86% (+12 pts); spread gap 20.5)"
+   }
   },
   "CBB:401922771": {
    "sport": "CBB",
@@ -6078,10 +6016,10 @@
    "pick": "Oklahoma State Cowboys",
    "headline": "Oklahoma State Cowboys",
    "total": "",
-   "edge": null,
+   "edge": -12.65,
    "edge_pass": false,
    "home_spread": -12.5,
-   "market_total": 155.5,
+   "market_total": 154.5,
    "flags": {}
   },
   "CBB:401922217": {
@@ -6091,12 +6029,14 @@
    "start_pt": "2027-01-02 17:00 PST",
    "pick": "Florida Gulf Coast Eagles",
    "headline": "Florida Gulf Coast Eagles",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": 16.69,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -2.5,
+   "market_total": 153.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 60% vs market 43% (+17 pts); spread gap 6.8)"
+   }
   },
   "CBB:401917598": {
    "sport": "CBB",
@@ -6106,11 +6046,13 @@
    "pick": "Portland Pilots",
    "headline": "Portland Pilots",
    "total": "",
-   "edge": null,
+   "edge": 26.37,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": 4.5,
+   "market_total": 152.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 63% vs market 36% (+26 pts); spread gap 9.3)"
+   }
   },
   "CBB:401917393": {
    "sport": "CBB",
@@ -6119,12 +6061,14 @@
    "start_pt": "2027-01-02 17:00 PST",
    "pick": "California Baptist Lancers",
    "headline": "California Baptist Lancers",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": 26.51,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": 1.5,
+   "market_total": 154.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 74% vs market 47% (+27 pts); spread gap 10.7)"
+   }
   },
   "CBB:401913435": {
    "sport": "CBB",
@@ -6134,11 +6078,59 @@
    "pick": "Montana State Bobcats",
    "headline": "Montana State Bobcats",
    "total": "",
-   "edge": null,
+   "edge": -7.32,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -13.5,
+   "market_total": 151.5,
    "flags": {}
+  },
+  "CBB:401911537": {
+   "sport": "CBB",
+   "event_id": "401911537",
+   "game": "New Mexico Lobos @ UTEP Miners",
+   "start_pt": "2027-01-02 17:00 PST",
+   "pick": "New Mexico Lobos",
+   "headline": "New Mexico Lobos",
+   "total": "",
+   "edge": -20.25,
+   "edge_pass": false,
+   "home_spread": 11.5,
+   "market_total": 147.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 63% vs market 83% (−20 pts); spread gap 6.0)"
+   }
+  },
+  "CBB:401924917": {
+   "sport": "CBB",
+   "event_id": "401924917",
+   "game": "North Dakota Fighting Hawks @ UNLV Rebels",
+   "start_pt": "2027-01-02 17:00 PST",
+   "pick": "UNLV Rebels",
+   "headline": "UNLV Rebels",
+   "total": "",
+   "edge": -28.54,
+   "edge_pass": false,
+   "home_spread": -16.5,
+   "market_total": 157.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 63% vs market 91% (−29 pts); spread gap 11.6)"
+   }
+  },
+  "CBB:401911403": {
+   "sport": "CBB",
+   "event_id": "401911403",
+   "game": "Grand Canyon Lopes @ UC Davis Aggies",
+   "start_pt": "2027-01-02 17:00 PST",
+   "pick": "Grand Canyon Lopes",
+   "headline": "Grand Canyon Lopes",
+   "total": "Over",
+   "edge": -32.56,
+   "edge_pass": false,
+   "home_spread": 13.5,
+   "market_total": 155.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 55% vs market 87% (−33 pts); spread gap 11.5)"
+   }
   },
   "CBB:401925020": {
    "sport": "CBB",
@@ -6150,37 +6142,11 @@
    "total": "",
    "edge": null,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401911537": {
-   "sport": "CBB",
-   "event_id": "401911537",
-   "game": "New Mexico Lobos @ UTEP Miners",
-   "start_pt": "2027-01-02 17:00 PST",
-   "pick": "New Mexico Lobos",
-   "headline": "New Mexico Lobos",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
-  },
-  "CBB:401911403": {
-   "sport": "CBB",
-   "event_id": "401911403",
-   "game": "Grand Canyon Lopes @ UC Davis Aggies",
-   "start_pt": "2027-01-02 17:00 PST",
-   "pick": "Grand Canyon Lopes",
-   "headline": "Grand Canyon Lopes",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -9.5,
+   "market_total": 162.5,
+   "flags": {
+    "market_disagree": "Market disagrees (spread gap 8.7)"
+   }
   },
   "CBB:401929403": {
    "sport": "CBB",
@@ -6207,7 +6173,21 @@
    "edge": 14.69,
    "edge_pass": true,
    "home_spread": 2.5,
-   "market_total": 145.5,
+   "market_total": 146.5,
+   "flags": {}
+  },
+  "CBB:401921836": {
+   "sport": "CBB",
+   "event_id": "401921836",
+   "game": "Illinois Fighting Illini @ Wisconsin Badgers",
+   "start_pt": "2027-01-02 17:00 PST",
+   "pick": "Illinois Fighting Illini",
+   "headline": "Illinois Fighting Illini",
+   "total": "",
+   "edge": -11.6,
+   "edge_pass": false,
+   "home_spread": 13.5,
+   "market_total": 166.5,
    "flags": {}
   },
   "CBB:401922773": {
@@ -6218,27 +6198,13 @@
    "pick": "Houston Cougars",
    "headline": "Houston Cougars",
    "total": "",
-   "edge": -21.67,
+   "edge": -21.23,
    "edge_pass": false,
    "home_spread": -13.5,
-   "market_total": 143.5,
+   "market_total": 142.5,
    "flags": {
-    "market_disagree": "Market disagrees (QISO 67% vs market 88% (−22 pts); spread gap 7.4)"
+    "market_disagree": "Market disagrees (QISO 67% vs market 88% (−21 pts); spread gap 7.4)"
    }
-  },
-  "CBB:401921836": {
-   "sport": "CBB",
-   "event_id": "401921836",
-   "game": "Illinois Fighting Illini @ Wisconsin Badgers",
-   "start_pt": "2027-01-02 17:00 PST",
-   "pick": "Illinois Fighting Illini",
-   "headline": "Illinois Fighting Illini",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": 13.5,
-   "market_total": 167.5,
-   "flags": {}
   },
   "CBB:401911438": {
    "sport": "CBB",
@@ -6247,11 +6213,11 @@
    "start_pt": "2027-01-02 17:15 PST",
    "pick": "Nevada Wolf Pack",
    "headline": "Nevada Wolf Pack",
-   "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "total": "Over",
+   "edge": 13.34,
+   "edge_pass": true,
+   "home_spread": 1.5,
+   "market_total": 148.5,
    "flags": {}
   },
   "CBB:401902307": {
@@ -6261,11 +6227,25 @@
    "start_pt": "2027-01-02 17:30 PST",
    "pick": "Texas A&M Aggies",
    "headline": "Texas A&M Aggies",
-   "total": "Under",
-   "edge": 8.53,
+   "total": "Over",
+   "edge": 9.44,
    "edge_pass": true,
    "home_spread": -4.5,
-   "market_total": 165.5,
+   "market_total": 163.5,
+   "flags": {}
+  },
+  "CBB:401918106": {
+   "sport": "CBB",
+   "event_id": "401918106",
+   "game": "Virginia Tech Hokies @ Wake Forest Demon Deacons",
+   "start_pt": "2027-01-02 17:30 PST",
+   "pick": "Wake Forest Demon Deacons",
+   "headline": "Wake Forest Demon Deacons",
+   "total": "",
+   "edge": 5.73,
+   "edge_pass": true,
+   "home_spread": -1.5,
+   "market_total": 150.5,
    "flags": {}
   },
   "CBB:401917396": {
@@ -6276,10 +6256,10 @@
    "pick": "UC San Diego Tritons",
    "headline": "UC San Diego Tritons",
    "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "edge": 5.75,
+   "edge_pass": true,
+   "home_spread": 1.5,
+   "market_total": 146.5,
    "flags": {}
   },
   "CBB:401917596": {
@@ -6290,12 +6270,12 @@
    "pick": "Seattle U Redhawks",
    "headline": "Seattle U Redhawks",
    "total": "Under",
-   "edge": null,
+   "edge": 10.38,
    "edge_pass": false,
-   "home_spread": -12.5,
+   "home_spread": -11.5,
    "market_total": 143.5,
    "flags": {
-    "market_disagree": "Market disagrees (spread gap 9.1)"
+    "market_disagree": "Market disagrees (QISO 93% vs market 82% (+10 pts); spread gap 10.1)"
    }
   },
   "CBB:401922770": {
@@ -6306,12 +6286,12 @@
    "pick": "Arizona State Sun Devils",
    "headline": "Arizona State Sun Devils",
    "total": "",
-   "edge": 21.92,
+   "edge": 20.98,
    "edge_pass": false,
    "home_spread": 1.5,
    "market_total": 151.5,
    "flags": {
-    "market_disagree": "Market disagrees (QISO 69% vs market 47% (+22 pts); spread gap 8.5)"
+    "market_disagree": "Market disagrees (QISO 69% vs market 48% (+21 pts); spread gap 8.5)"
    }
   },
   "CBB:401917595": {
@@ -6322,12 +6302,12 @@
    "pick": "Saint Mary's Gaels",
    "headline": "Saint Mary's Gaels",
    "total": "",
-   "edge": null,
+   "edge": 12.01,
    "edge_pass": false,
-   "home_spread": -11.5,
-   "market_total": 152.5,
+   "home_spread": -13.5,
+   "market_total": 151.5,
    "flags": {
-    "market_disagree": "Market disagrees (spread gap 17.3)"
+    "market_disagree": "Market disagrees (QISO 97% vs market 85% (+12 pts); spread gap 15.3)"
    }
   },
   "CBB:401917392": {
@@ -6341,7 +6321,7 @@
    "edge": 6.67,
    "edge_pass": true,
    "home_spread": -2.5,
-   "market_total": 155.5,
+   "market_total": 156.5,
    "flags": {}
   },
   "CFB:401874432": {
@@ -6352,10 +6332,10 @@
    "pick": "Oklahoma Sooners",
    "headline": "Oklahoma Sooners",
    "total": "",
-   "edge": -2.1,
+   "edge": -1.08,
    "edge_pass": false,
    "home_spread": 1.5,
-   "market_total": 37.5,
+   "market_total": 38.5,
    "flags": {}
   },
   "CFB:401874321": {
@@ -6366,12 +6346,12 @@
    "pick": "Wake Forest Demon Deacons",
    "headline": "Texas Longhorns",
    "total": "",
-   "edge": 40.68,
+   "edge": 42.55,
    "edge_pass": false,
    "home_spread": 3.5,
    "market_total": 49.5,
    "flags": {
-    "market_disagree": "Market disagrees (QISO 80% vs market 40% (+41 pts); spread gap 20.3)"
+    "market_disagree": "Market disagrees (QISO 80% vs market 38% (+43 pts); spread gap 20.3)"
    }
   },
   "CFB:401874433": {
@@ -6382,12 +6362,12 @@
    "pick": "Louisiana Tech Bulldogs",
    "headline": "Memphis Tigers",
    "total": "",
-   "edge": 28.74,
+   "edge": 29.69,
    "edge_pass": false,
-   "home_spread": 11.5,
+   "home_spread": 13.5,
    "market_total": 54.5,
    "flags": {
-    "market_disagree": "Market disagrees (QISO 51% vs market 22% (+29 pts); spread gap 13.6)",
+    "market_disagree": "Market disagrees (QISO 51% vs market 21% (+30 pts); spread gap 15.6)",
     "dk_kalshi": "DraftKings and Kalshi disagree"
    }
   },
@@ -6399,10 +6379,10 @@
    "pick": "North Dakota State Bison",
    "headline": "North Dakota State Bison",
    "total": "",
-   "edge": -8.35,
+   "edge": -8.91,
    "edge_pass": false,
    "home_spread": -10.0,
-   "market_total": 44.5,
+   "market_total": 43.5,
    "flags": {}
   },
   "CFB:401874395": {
@@ -6413,110 +6393,12 @@
    "pick": "Iowa State Cyclones",
    "headline": "LSU Tigers",
    "total": "",
-   "edge": 28.47,
-   "edge_pass": false,
-   "home_spread": -7.0,
-   "market_total": 52.5,
-   "flags": {
-    "market_disagree": "Market disagrees (QISO 58% vs market 30% (+28 pts); spread gap 8.3)"
-   }
-  },
-  "NBA:401910235": {
-   "sport": "NBA",
-   "event_id": "401910235",
-   "game": "San Antonio Spurs @ Washington Wizards",
-   "start_pt": "2027-01-01 14:00 PST",
-   "pick": "San Antonio Spurs",
-   "headline": "San Antonio Spurs",
-   "total": "Over",
-   "edge": 3.11,
-   "edge_pass": true,
-   "home_spread": 11.5,
-   "market_total": 216.5,
-   "flags": {
-    "dk_kalshi": "DraftKings and Kalshi disagree",
-    "benched_total": "Benched total"
-   }
-  },
-  "NBA:401910236": {
-   "sport": "NBA",
-   "event_id": "401910236",
-   "game": "Orlando Magic @ Detroit Pistons",
-   "start_pt": "2027-01-01 16:30 PST",
-   "pick": "Detroit Pistons",
-   "headline": "Detroit Pistons",
-   "total": "Over",
-   "edge": -10.82,
+   "edge": 27.05,
    "edge_pass": false,
    "home_spread": -6.5,
-   "market_total": 213.5,
+   "market_total": 53.5,
    "flags": {
-    "benched_total": "Benched total"
-   }
-  },
-  "NBA:401910237": {
-   "sport": "NBA",
-   "event_id": "401910237",
-   "game": "LA Clippers @ Toronto Raptors",
-   "start_pt": "2027-01-01 16:30 PST",
-   "pick": "Toronto Raptors",
-   "headline": "Toronto Raptors",
-   "total": "Over",
-   "edge": -8.75,
-   "edge_pass": false,
-   "home_spread": -9.5,
-   "market_total": 217.5,
-   "flags": {
-    "benched_total": "Benched total"
-   }
-  },
-  "NBA:401910238": {
-   "sport": "NBA",
-   "event_id": "401910238",
-   "game": "Philadelphia 76ers @ Milwaukee Bucks",
-   "start_pt": "2027-01-01 17:00 PST",
-   "pick": "Philadelphia 76ers",
-   "headline": "Philadelphia 76ers",
-   "total": "",
-   "edge": -0.02,
-   "edge_pass": false,
-   "home_spread": 12.5,
-   "market_total": 229.5,
-   "flags": {
-    "dk_kalshi": "DraftKings and Kalshi disagree"
-   }
-  },
-  "NBA:401910239": {
-   "sport": "NBA",
-   "event_id": "401910239",
-   "game": "Dallas Mavericks @ Houston Rockets",
-   "start_pt": "2027-01-01 17:30 PST",
-   "pick": "Houston Rockets",
-   "headline": "Houston Rockets",
-   "total": "Over",
-   "edge": -29.2,
-   "edge_pass": false,
-   "home_spread": -13.5,
-   "market_total": 219.5,
-   "flags": {
-    "market_disagree": "Market disagrees (QISO 55% vs market 84% (−29 pts); spread gap 9.0)",
-    "benched_total": "Benched total"
-   }
-  },
-  "NBA:401910240": {
-   "sport": "NBA",
-   "event_id": "401910240",
-   "game": "Boston Celtics @ Utah Jazz",
-   "start_pt": "2027-01-01 18:30 PST",
-   "pick": "Boston Celtics",
-   "headline": "Boston Celtics",
-   "total": "",
-   "edge": 12.3,
-   "edge_pass": true,
-   "home_spread": 8.5,
-   "market_total": 224.5,
-   "flags": {
-    "dk_kalshi": "DraftKings and Kalshi disagree"
+    "market_disagree": "Market disagrees (QISO 58% vs market 31% (+27 pts); spread gap 7.8)"
    }
   },
   "NBA:401910241": {
@@ -6526,12 +6408,14 @@
    "start_pt": "2027-01-02 10:00 PST",
    "pick": "Cleveland Cavaliers",
    "headline": "Cleveland Cavaliers",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": -5.64,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": 2.5,
+   "market_total": 217.5,
+   "flags": {
+    "benched_total": "Benched total"
+   }
   },
   "NBA:401910242": {
    "sport": "NBA",
@@ -6541,10 +6425,10 @@
    "pick": "Denver Nuggets",
    "headline": "Denver Nuggets",
    "total": "",
-   "edge": null,
+   "edge": 0.85,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -4.5,
+   "market_total": 225.5,
    "flags": {}
   },
   "NBA:401910243": {
@@ -6555,10 +6439,10 @@
    "pick": "Minnesota Timberwolves",
    "headline": "Minnesota Timberwolves",
    "total": "",
-   "edge": null,
-   "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "edge": 7.15,
+   "edge_pass": true,
+   "home_spread": 3.5,
+   "market_total": 226.5,
    "flags": {}
   },
   "NBA:401910244": {
@@ -6569,11 +6453,13 @@
    "pick": "Miami Heat",
    "headline": "Miami Heat",
    "total": "",
-   "edge": null,
+   "edge": -6.96,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": 5.5,
+   "market_total": 231.5,
+   "flags": {
+    "dk_kalshi": "DraftKings and Kalshi disagree"
+   }
   },
   "NBA:401910245": {
    "sport": "NBA",
@@ -6583,11 +6469,14 @@
    "pick": "Dallas Mavericks",
    "headline": "Dallas Mavericks",
    "total": "",
-   "edge": null,
+   "edge": 20.24,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -6.5,
+   "market_total": 225.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 53% vs market 32% (+20 pts); spread gap 6.2)",
+    "dk_kalshi": "DraftKings and Kalshi disagree"
+   }
   },
   "NBA:401910246": {
    "sport": "NBA",
@@ -6597,11 +6486,13 @@
    "pick": "Los Angeles Lakers",
    "headline": "Los Angeles Lakers",
    "total": "",
-   "edge": null,
+   "edge": -5.21,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": 7.5,
+   "market_total": 233.5,
+   "flags": {
+    "dk_kalshi": "DraftKings and Kalshi disagree"
+   }
   },
   "NBA:401910247": {
    "sport": "NBA",
@@ -6611,10 +6502,10 @@
    "pick": "Oklahoma City Thunder",
    "headline": "Oklahoma City Thunder",
    "total": "",
-   "edge": null,
+   "edge": -5.71,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
+   "home_spread": -11.5,
+   "market_total": 231.5,
    "flags": {}
   },
   "NBA:401910248": {
@@ -6625,11 +6516,13 @@
    "pick": "Golden State Warriors",
    "headline": "Golden State Warriors",
    "total": "",
-   "edge": null,
+   "edge": -18.02,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -8.5,
+   "market_total": 226.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 55% vs market 73% (−18 pts); spread gap 6.0)"
+   }
   },
   "NBA:401910249": {
    "sport": "NBA",
@@ -6638,12 +6531,14 @@
    "start_pt": "2027-01-02 18:00 PST",
    "pick": "Phoenix Suns",
    "headline": "Phoenix Suns",
-   "total": "",
-   "edge": null,
+   "total": "Over",
+   "edge": 2.54,
    "edge_pass": false,
-   "home_spread": null,
-   "market_total": null,
-   "flags": {}
+   "home_spread": -13.5,
+   "market_total": 225.5,
+   "flags": {
+    "benched_total": "Benched total"
+   }
   },
   "NBA:401910250": {
    "sport": "NBA",
@@ -6666,12 +6561,14 @@
    "start_pt": "2027-01-02 13:30 PST",
    "pick": "Jacksonville Jaguars",
    "headline": "Jacksonville Jaguars",
-   "total": "",
-   "edge": 9.56,
+   "total": "Under",
+   "edge": 9.71,
    "edge_pass": true,
    "home_spread": -6.5,
    "market_total": 43.5,
-   "flags": {}
+   "flags": {
+    "benched_total": "Benched total"
+   }
   },
   "NFL:401873158": {
    "sport": "NFL",
@@ -6681,27 +6578,13 @@
    "pick": "Kansas City Chiefs",
    "headline": "Kansas City Chiefs",
    "total": "",
-   "edge": -18.87,
+   "edge": -18.16,
    "edge_pass": false,
    "home_spread": 7.0,
    "market_total": 43.5,
    "flags": {
-    "market_disagree": "Market disagrees (QISO 58% vs market 77% (−19 pts); spread gap 1.3)"
+    "market_disagree": "Market disagrees (QISO 58% vs market 76% (−18 pts); spread gap 1.3)"
    }
-  },
-  "NHL:401893046": {
-   "sport": "NHL",
-   "event_id": "401893046",
-   "game": "Minnesota Wild @ Pittsburgh Penguins",
-   "start_pt": "2027-01-01 15:00 PST",
-   "pick": "Minnesota Wild",
-   "headline": "Minnesota Wild",
-   "total": "",
-   "edge": -9.48,
-   "edge_pass": false,
-   "home_spread": 1.5,
-   "market_total": 6.5,
-   "flags": {}
   },
   "NHL:401893048": {
    "sport": "NHL",
@@ -6711,7 +6594,7 @@
    "pick": "Florida Panthers",
    "headline": "Florida Panthers",
    "total": "",
-   "edge": 0.26,
+   "edge": -1.86,
    "edge_pass": false,
    "home_spread": -1.5,
    "market_total": 6.5,
@@ -6731,22 +6614,6 @@
    "market_total": 5.5,
    "flags": {}
   },
-  "NHL:401893055": {
-   "sport": "NHL",
-   "event_id": "401893055",
-   "game": "Toronto Maple Leafs @ San Jose Sharks",
-   "start_pt": "2027-01-02 16:00 PST",
-   "pick": "San Jose Sharks",
-   "headline": "San Jose Sharks",
-   "total": "",
-   "edge": 18.49,
-   "edge_pass": false,
-   "home_spread": 1.5,
-   "market_total": 6.5,
-   "flags": {
-    "market_disagree": "Market disagrees (QISO 62% vs market 44% (+18 pts); spread gap 3.0)"
-   }
-  },
   "NHL:401893054": {
    "sport": "NHL",
    "event_id": "401893054",
@@ -6755,11 +6622,27 @@
    "pick": "Winnipeg Jets",
    "headline": "Winnipeg Jets",
    "total": "",
-   "edge": -9.58,
+   "edge": -10.12,
    "edge_pass": false,
    "home_spread": -1.5,
    "market_total": 6.5,
    "flags": {}
+  },
+  "NHL:401893055": {
+   "sport": "NHL",
+   "event_id": "401893055",
+   "game": "Toronto Maple Leafs @ San Jose Sharks",
+   "start_pt": "2027-01-02 16:00 PST",
+   "pick": "San Jose Sharks",
+   "headline": "San Jose Sharks",
+   "total": "",
+   "edge": 19.51,
+   "edge_pass": false,
+   "home_spread": 1.5,
+   "market_total": 6.5,
+   "flags": {
+    "market_disagree": "Market disagrees (QISO 63% vs market 44% (+20 pts); spread gap 3.2)"
+   }
   },
   "NHL:401893053": {
    "sport": "NHL",
@@ -6769,7 +6652,7 @@
    "pick": "Minnesota Wild",
    "headline": "Minnesota Wild",
    "total": "",
-   "edge": -9.23,
+   "edge": -7.16,
    "edge_pass": false,
    "home_spread": -1.5,
    "market_total": 6.5,
@@ -6783,13 +6666,11 @@
    "pick": "Carolina Hurricanes",
    "headline": "Carolina Hurricanes",
    "total": "",
-   "edge": -5.54,
+   "edge": -8.41,
    "edge_pass": false,
    "home_spread": -1.5,
    "market_total": 6.5,
-   "flags": {
-    "dk_kalshi": "DraftKings and Kalshi disagree"
-   }
+   "flags": {}
   },
   "NHL:401893050": {
    "sport": "NHL",
@@ -6813,7 +6694,7 @@
    "pick": "Buffalo Sabres",
    "headline": "Buffalo Sabres",
    "total": "",
-   "edge": 8.3,
+   "edge": 6.54,
    "edge_pass": true,
    "home_spread": -1.5,
    "market_total": 6.5,
@@ -6840,8 +6721,8 @@
    "start_pt": "2027-01-02 17:00 PST",
    "pick": "Dallas Stars",
    "headline": "Dallas Stars",
-   "total": "",
-   "edge": -13.89,
+   "total": "Over",
+   "edge": -13.11,
    "edge_pass": false,
    "home_spread": -1.5,
    "market_total": 5.5,
@@ -6855,7 +6736,7 @@
    "pick": "New Jersey Devils",
    "headline": "New Jersey Devils",
    "total": "",
-   "edge": 4.96,
+   "edge": 3.02,
    "edge_pass": true,
    "home_spread": -1.5,
    "market_total": 6.5,
@@ -6869,7 +6750,7 @@
    "pick": "Utah Mammoth",
    "headline": "Utah Mammoth",
    "total": "",
-   "edge": -7.21,
+   "edge": -4.83,
    "edge_pass": false,
    "home_spread": -1.5,
    "market_total": 6.5,
@@ -6897,7 +6778,7 @@
    "pick": "Seattle Kraken",
    "headline": "Seattle Kraken",
    "total": "",
-   "edge": 3.4,
+   "edge": 4.76,
    "edge_pass": true,
    "home_spread": 1.5,
    "market_total": 6.5,
@@ -6927,7 +6808,7 @@
    "pick": "Nottingham Forest",
    "headline": "Fulham",
    "total": "",
-   "edge": -4.6,
+   "edge": -4.94,
    "edge_pass": false,
    "home_spread": -0.5,
    "market_total": 2.5,
@@ -6943,12 +6824,12 @@
    "pick": "Liverpool",
    "headline": "Liverpool",
    "total": "Under",
-   "edge": -18.01,
+   "edge": -18.52,
    "edge_pass": false,
    "home_spread": -1.5,
    "market_total": 3.5,
    "flags": {
-    "market_disagree": "Market disagrees (QISO 59% vs market 77% (−18 pts); spread gap 0.4)",
+    "market_disagree": "Market disagrees (QISO 59% vs market 78% (−19 pts); spread gap 0.4)",
     "benched": "Benched: SOCCER ML (26–32, 44.8%)"
    }
   },
@@ -6960,7 +6841,7 @@
    "pick": "Sunderland",
    "headline": "Hull City",
    "total": "",
-   "edge": -5.92,
+   "edge": -6.85,
    "edge_pass": false,
    "home_spread": -0.5,
    "market_total": 2.5,
@@ -6976,7 +6857,7 @@
    "pick": "Arsenal",
    "headline": "Arsenal",
    "total": "Under",
-   "edge": -7.15,
+   "edge": -7.55,
    "edge_pass": false,
    "home_spread": -2.5,
    "market_total": 3.5,
@@ -6991,7 +6872,7 @@
    "start_pt": "2027-01-02 07:00 PST",
    "pick": "Brentford",
    "headline": "Brentford",
-   "total": "",
+   "total": "Over",
    "edge": -6.48,
    "edge_pass": false,
    "home_spread": -1.5,
@@ -7007,7 +6888,7 @@
    "start_pt": "2027-01-02 09:30 PST",
    "pick": "Aston Villa",
    "headline": "Aston Villa",
-   "total": "",
+   "total": "Over",
    "edge": 9.12,
    "edge_pass": false,
    "home_spread": -0.5,
@@ -7017,5 +6898,5 @@
    }
   }
  },
- "generated_at_utc": "2027-01-01T21:27:14+00:00"
+ "generated_at_utc": "2027-01-02T05:00:18+00:00"
 }
