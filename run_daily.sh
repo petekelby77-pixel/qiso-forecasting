@@ -50,6 +50,9 @@ fi
 step "rebuild Win-Loss record (/record) from the graded prospective ledger"
 run "$PY" -m qiso.record_rebuild > "$AUD/record-rebuild-$DAY.json"
 
+step "rebuild against-the-spread (ATS) record for /record"
+"$PY" -m qiso.ats_record > "$AUD/ats-record-$DAY.json" || echo "!!! ATS record rebuild failed (/record keeps the last ATS snapshot)"
+
 if [ "$ONLINE" = 1 ]; then
   step "live feeds: ESPN odds + game status + injuries (optional The Odds API)"
   # shellcheck disable=SC2086

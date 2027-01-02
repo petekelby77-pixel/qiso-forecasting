@@ -747,6 +747,11 @@ class Handler(BaseHTTPRequestHandler):
                     doc = inject_record_phase1(doc)
                 except Exception:
                     pass
+                try:
+                    from qiso.ats_record import inject_record_ats
+                    doc = inject_record_ats(doc)
+                except Exception:
+                    pass
                 self._send(doc.encode('utf-8'), 'text/html; charset=utf-8')
             except Exception:
                 self.send_error(503, 'Win-loss tracker unavailable')
